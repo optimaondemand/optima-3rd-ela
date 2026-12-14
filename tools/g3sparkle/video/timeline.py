@@ -7,6 +7,35 @@ def silences(f):
     st = [float(x) for x in re.findall(r'silence_start: ([0-9.]+)', o)]; en = [float(x) for x in re.findall(r'silence_end: ([0-9.]+)', o)]
     dur = float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f],capture_output=True,text=True).stdout)
     return list(zip(st, en)), dur
+def _split_align(f, text, dur):
+    """Joined clip (opening + 0.25 s + a recorded g3ela-how-*.mp3): align the two parts separately (Dec 2026)."""
+    import os
+    try:
+        from trim import align, words as _w
+        log = json.load(open(os.environ.get('CLIPLOG', 'clip-log.json'), encoding='utf8'))
+    except Exception: return None
+    howdir = os.environ.get('HOWDIR', '/tmp/vid/how')
+    norm = lambda t: ' '.join(_w(t))
+    for r in log:
+        n = os.path.basename(r['file'])
+        if r.get('voice') != 'opti' or not n.startswith('g3ela-how-'): continue
+        ht = re.sub(r'\[[^\]]*\]\s*', '', r['text']).strip()
+        if not text.rstrip().endswith(ht) or not os.path.exists(os.path.join(howdir, n)): continue
+        hd = float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',os.path.join(howdir, n)],capture_output=True,text=True).stdout)
+        cut = dur - hd
+        start = len(text.rstrip()) - len(ht)
+        subprocess.run(['ffmpeg','-y','-loglevel','error','-i',f,'-t','%.3f' % (cut - 0.25),'-af','apad=pad_dur=0.5','/tmp/vid/_h.wav'],check=True)
+        subprocess.run(['ffmpeg','-y','-loglevel','error','-i',os.path.join(howdir, n),'-af','apad=pad_dur=0.5','/tmp/vid/_t.wav'],check=True)  # the saved clip itself, offset to the join
+        WT = []
+        for wav, part, off0, t0 in (('/tmp/vid/_h.wav', text[:start], 0, 0.0), ('/tmp/vid/_t.wav', text[start:], start, cut)):
+            try: al = align(wav, part)
+            except Exception: return None
+            ws = list(re.finditer(r"[A-Za-z0-9']+", part.replace('-', ' ')))
+            if [a[0] for a in al] != [_w(m.group(0))[0] for m in ws]: return None
+            WT += [(off0 + m.start(), t0 + a[1]) for m, a in zip(ws, al)]
+        print('  (aligned in two parts: opening +', n, ')')
+        return WT
+    return None
 out = {}
 for key, spec in V.items():
     f = '/tmp/vid/%s.mp3' % key
@@ -69,6 +98,7 @@ for key, spec in V.items():
             WT = [(m.start(), a[1]) for m, a in zip(ws, al)]
     except SystemExit as e: print('  (no forced alignment:', e, ')')
     except Exception as e: print('  (no forced alignment:', type(e).__name__, ')')
+    if WT is None: WT = _split_align(f, text, dur)
     def t_of(anchor, off=None):
         if anchor is None: return None
         if WT and not OV:
