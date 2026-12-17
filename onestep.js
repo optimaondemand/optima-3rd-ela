@@ -15,7 +15,7 @@
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function shown(n) { return n.nodeType === 1 && getComputedStyle(n).display !== 'none'; }
   function titleOf(act) { var t = act.querySelector('.activity-title, .spk-card-title, .oao-bh-title, [class*="-title"]'); return t ? t.textContent.replace(/\s+/g, ' ').trim() : ''; }
-  function isWhole(act) { return act.classList.contains('g5-game') || (act.classList.contains('spk-card') && !act.classList.contains('spk-copia-card')) || act.querySelector('.g5-river, .spk-wg, .wordgame, [class*="spk-wg"]'); }
+  function isWhole(act) { return act.classList.contains('g5-game') || act.classList.contains('g3-virtue') || (act.classList.contains('spk-card') && !act.classList.contains('spk-copia-card')) || act.querySelector('.g5-river, .spk-wg, .wordgame, [class*="spk-wg"]'); }
 
 
   /* ══ PILOT IMPROVEMENTS (Nov 11 2026) ══════════════════════════════
@@ -210,7 +210,8 @@
   }
 
   function setup(panel) {
-    var acts = [].slice.call(panel.querySelectorAll(':scope > .activity, :scope > .spk-copia-card, :scope > .rwm-box, :scope > .spk-card:not(.spk-journey)')).filter(function (a) {
+    if (panel.hasAttribute('data-os-all')) return;   // a tab shown whole (G3 refresh: Warm-Up, Dec 17 2026)
+    var acts = [].slice.call(panel.querySelectorAll(':scope > .activity, :scope > .spk-copia-card, :scope > .rwm-box, :scope > .spk-card:not(.spk-journey), :scope > .g3-virtue')).filter(function (a) {
       return !a.hasAttribute('data-oao-retired') && !a.hidden && a.style.display !== 'none' && getComputedStyle(a).display !== 'none';   // audit Nov 10: a retired Poetry Corner was still a stop, so Next led to a blank
     });
     if (!acts.length) return;
