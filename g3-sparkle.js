@@ -7447,12 +7447,24 @@ function teachPlayer(label, src, text, cls) {
     a.addEventListener('pause', function () { b.classList.remove('on'); });
     a.src = src;
   }
+  /* Dec 18 2026 fix: a tap always tries Opti's real clip first, even if
+     it has not finished loading yet. The computer voice is used only when
+     the clip truly is not there (play fails). Before, a tap that came
+     before the clip loaded got the computer voice at random. */
+  var missing = false;
+  if (a) a.addEventListener('error', function () { missing = true; });
   b.onclick = function () {
-    if (real && a) {
+    if (a && !missing) {
       if (!a.paused) { a.pause(); return; }
       if (window.speechSynthesis) speechSynthesis.cancel();
+      if (_ttsBtn) { _ttsBtn.classList.remove('on'); _ttsBtn = null; }
       audioStopAll(a); _nowPlaying = a; try { a.currentTime = 0; } catch (e) {}
-      b.classList.add('on'); a.play().catch(function () { b.classList.remove('on'); });
+      b.classList.add('on');
+      a.play().then(function () { real = true; }).catch(function (err) {
+        b.classList.remove('on');
+        if (err && (err.name === 'NotAllowedError' || err.name === 'AbortError')) return;
+        missing = true; ttsSay(plainScript(text), b);
+      });
     } else ttsSay(plainScript(text), b);
   };
   row.appendChild(b);
