@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Optima Academy Online — Lesson 2.1: Flat Stanley (The Big Bulletin Board (full))</title>
+<title>Optima Academy Online — Lesson 2.1: Flat Stanley (The Big Bulletin Board (full)) (Sparkle)</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Nunito:wght@400;600;700;800;900&display=swap');
 
@@ -1890,10 +1890,976 @@ body {
 .standards-codes{font-size:13px;color:rgba(255,255,255,.75);line-height:1.6;}
 .standards-codes .fl-code{color:#80CBC4;font-weight:700;}
 .footer-standards{font-size:10px;color:rgba(255,255,255,.35);margin-top:6px;letter-spacing:.3px;}
+.dol-model-label{font-size:12px;color:#34B76F;text-transform:uppercase;letter-spacing:.6px;font-weight:800;margin-bottom:6px}
+.dol-fix-label{font-size:12px;color:#B8860B;text-transform:uppercase;letter-spacing:.6px;font-weight:800;margin-bottom:6px;margin-top:16px}
+.dol-sentence-wrap{background:#fff;border:1.5px solid #E2E8F4;border-radius:10px;padding:12px 16px;font-size:17px;color:#2A0A4A;line-height:1.8;font-family:'Lora',Georgia,serif}
+.dol-highlight-word{display:inline;padding:2px 4px;border-radius:4px;cursor:pointer;transition:background .15s;border:1.5px solid transparent}
+.dol-highlight-word:hover{background:#EAF8FD}
+.dol-highlight-word.highlighted{background:#E3F8ED;border-color:#34B76F;font-weight:700}
+.dol-hint{font-size:14px;color:#7A88A8;font-style:italic;margin-top:8px}
 </style>
 <style>
 .decode-steps{margin:14px 0}.decode-step{display:flex;gap:14px;margin-bottom:16px;align-items:flex-start}.decode-step:last-child{margin-bottom:0}.decode-step-num{width:36px;height:36px;border-radius:50%;color:#fff;font-size:18px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0}.decode-step-content{flex:1}.decode-step-title{font-size:16px;font-weight:800;color:#0E1C42;margin-bottom:4px}.decode-step-text{font-size:15px;color:#3A4A6B;line-height:1.6;margin-bottom:8px}.decode-sentence{background:#FFF8F0;border:2px solid #F5E6C8;border-left:4px solid #C7922C;border-radius:10px;padding:12px 16px;font-family:"Lora",Georgia,serif;font-size:16px;color:#0E1C42;line-height:1.6;font-style:italic;margin-bottom:10px}.decode-word-parts{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0}.decode-part{display:inline-flex;padding:6px 14px;border-radius:8px;font-family:"Lora",Georgia,serif;font-size:16px;font-weight:700}.decode-part-root{background:#F0E8FF;color:#8B6FC0;border:1.5px solid #D8CCF0}.decode-part-affix{background:#EAF8FD;color:#1A6B8E;border:1.5px solid #D6F2FB}.decode-part-plus{color:#B0B8CC;font-size:12px;font-weight:800}.decode-reveal{display:none;background:#E3F8ED;border:2px solid #B8E8CF;border-left:4px solid #34B76F;border-radius:10px;padding:12px 16px;font-size:15px;color:#0E1C42;line-height:1.5;margin-top:8px}.decode-reveal.show{display:block}.vocab-decode-item{margin-bottom:14px}.fluency-passage{background:linear-gradient(135deg,#FFF8F0 0%,#FFF3DC 100%);border:2px solid #F5E6C8;border-left:6px solid #C7922C;border-radius:14px;padding:20px 24px;margin-bottom:16px;font-family:"Lora",Georgia,serif;font-size:17px;color:#0E1C42;line-height:1.85;font-style:italic}.textbox-prompt{font-size:15px;color:#3A4A6B;line-height:1.6;margin-bottom:8px;padding:10px 14px;background:#FAFBFF;border:1.5px solid #E2E8F4;border-radius:10px}
 </style>
+<script type="application/json" id="oao-lesson">
+{"grade": 3, "subject": "ela", "book": "stanley", "week": 2, "day": 1, "bookTitle": "Flat Stanley", "chapters": "Ch. 1"}
+</script>
+<script type="application/json" id="oao-data">
+{
+ "refresh": 1,
+ "wsprog": 1,
+ "writingFocus": "plan",
+ "carryLids": [
+  "1.2",
+  "1.3",
+  "1.4"
+ ],
+ "connector": "Last week you met Stanley, the boy who woke up flat. This week you’ll read Chapter 1 again and then Chapter 2, and you’ll look for the characters, the setting and the problem.",
+ "transcripts": {
+  "welcome": "Welcome to week 2! Last week, a bulletin board fell on Stanley, and he woke up flat. This week you’ll be a story detective. You’ll look for three things in every story: who is in it, where it happens, and what goes wrong. Today you’ll read all of Chapter 1 again with those three things in mind."
+ },
+ "glossary": [
+  {
+   "w": "character",
+   "m": "a person or animal in a story"
+  },
+  {
+   "w": "setting",
+   "m": "where and when a story happens"
+  },
+  {
+   "w": "problem",
+   "m": "what goes wrong in a story"
+  },
+  {
+   "w": "prefix",
+   "m": "a word part added to the front of a word, like re in redo"
+  },
+  {
+   "w": "noun",
+   "m": "a word that names a person, place or thing"
+  },
+  {
+   "w": "verb",
+   "m": "a word that shows what happened"
+  },
+  {
+   "w": "story map",
+   "m": "a plan that shows a story’s beginning, middle and end"
+  },
+  {
+   "w": "tailor",
+   "m": "a person who sews clothes and makes them fit"
+  }
+ ],
+ "sayWords": [
+  "cheerfully",
+  "politeness",
+  "measurements",
+  "altered"
+ ],
+ "notes": {
+  "wgrd": "Good readers find the characters (who is in the story), the setting (where and when it happens) and the problem (what goes wrong).",
+  "vocab": [
+   [
+    "cheerfully",
+    "in a happy, bright way"
+   ],
+   [
+    "politeness",
+    "good manners: speaking and acting kindly"
+   ],
+   [
+    "measurements",
+    "how tall, wide or thick something is"
+   ],
+   [
+    "altered",
+    "changed so it fits or is different"
+   ]
+  ],
+  "wordParts": "The prefix re means again. Put it on the front of a word: re + tell = retell, tell again.",
+  "grammar": "A noun names a person, place or thing (girl, park, kite). A verb shows what happened (ran, laughed, flew).",
+  "spelling": "CVC words have a short vowel (hop). CVCe words have a silent e that makes the vowel say its name (hope). An open syllable ends with the vowel, so it says its name (go)."
+ },
+ "dol": {
+  "a": {
+   "raw": "arthur shouted for his parents and they hurried to the bedroom",
+   "fixed": "<strong>A</strong>rthur shouted for his parents<strong>,</strong> and they hurried to the bedroom<strong>.</strong>",
+   "why": "Arthur is a name, so it gets a capital. Two whole sentences are joined with and, so a comma goes before and. The sentence ends with a period."
+  },
+  "b": {
+   "raw": "the doctor checked stanley and the nurse measured him",
+   "fixed": "<strong>T</strong>he doctor checked <strong>S</strong>tanley<strong>,</strong> and the nurse measured him<strong>.</strong>",
+   "why": "A sentence starts with a capital, and so does the name Stanley. Two whole sentences are joined with and, so a comma goes before and."
+  }
+ },
+ "hints": {
+  "fill1": {
+   "h1": "Put re on the front of build. Say the new word out loud.",
+   "why": "re + build = rebuild. It means build again."
+  },
+  "fill2": {
+   "h1": "Put re on the front of fill. Say the new word out loud.",
+   "why": "re + fill = refill. It means fill again."
+  },
+  "fill3": {
+   "h1": "Put re on the front of tell. Say the new word out loud.",
+   "why": "re + tell = retell. It means tell again."
+  },
+  "fill4": {
+   "h1": "Put re on the front of write. Keep the w, even though you don’t hear it.",
+   "why": "re + write = rewrite. It means write again."
+  }
+ },
+ "flags": {
+  "journal-q2": {
+   "quote": false,
+   "count": 1
+  },
+  "journal-q3": {
+   "quote": false,
+   "count": 1
+  }
+ },
+ "scholar": {
+  "journal-q2": "… and tell what Mr. Lambchop says to Arthur that shows it.",
+  "journal-q3": "… and tell what you would have asked Dr. Dan."
+ },
+ "virtue": {
+  "name": "good manners",
+  "title": "Manners Watch: Did they use good manners?",
+  "items": [
+   {
+    "t": "Arthur says “Excuse me” after his dad reminds him about careful words.",
+    "ok": true,
+    "why": "He fixes his words right away and says them politely."
+   },
+   {
+    "t": "Stanley answers Dr. Dan’s questions and tells him how he feels.",
+    "ok": true,
+    "why": "He listens to the doctor and answers clearly."
+   },
+   {
+    "t": "Arthur shouts “Hey! Come and look! Hey!” from the bedroom.",
+    "ok": false,
+    "why": "Shouting hey isn’t careful speech. That’s why his dad says hay is for horses."
+   }
+  ]
+ },
+ "wordgame": {
+  "type": "mail",
+  "title": "Mail Stanley",
+  "sub": "Stanley gets a letter! Every right answer adds a stamp to the envelope.",
+  "todo": "Read the question. Tap the answer you think is right. A right answer adds a stamp to Stanley’s envelope.",
+  "win": "Today’s 8 stamps are on. Come back next lesson to add more.",
+  "winWeek": "The envelope is full of stamps. Stanley’s letter is on its way!",
+  "items": [
+   {
+    "title": "Find the base word",
+    "q": "What is the base word in <b>rerun</b>?",
+    "opts": [
+     "run",
+     "rer"
+    ],
+    "a": 0,
+    "why": "re + run. Rerun means run again.",
+    "miss": {
+     "1": "Rer is not a word. Cover the re at the front. What’s left?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "What does it mean?",
+    "q": "What does <b>rejoin</b> mean?",
+    "opts": [
+     "not join",
+     "join again"
+    ],
+    "a": 1,
+    "why": "re + join. Re means again, so rejoin means join again.",
+    "miss": {
+     "0": "Un means not. Re means something else. Think of redo: do it again."
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Pick the word",
+    "q": "Which word means <b>wash again</b>?",
+    "opts": [
+     "rewash",
+     "unwash"
+    ],
+    "a": 0,
+    "why": "re + wash. Re means again.",
+    "miss": {
+     "1": "Un means not. Which prefix means again?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Pick the word",
+    "q": "Which word is built on the base word <b>spell</b>?",
+    "opts": [
+     "spill",
+     "respell"
+    ],
+    "a": 1,
+    "why": "re + spell. Respell means spell again.",
+    "miss": {
+     "0": "Spill looks a little like spell, but it’s a different word. Which one has spell inside it?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Short or long?",
+    "q": "Which word has a long o that says its name?",
+    "opts": [
+     "rod",
+     "rode"
+    ],
+    "a": 1,
+    "why": "Rode has a silent e, so the o says its name.",
+    "miss": {
+     "0": "In rod, the d closes in the o, so it’s short. Which word ends with a silent e?"
+    },
+    "s": "spell"
+   },
+   {
+    "title": "CVC or CVCe?",
+    "q": "Which word is CVC, with a short vowel?",
+    "opts": [
+     "fine",
+     "fin"
+    ],
+    "a": 1,
+    "why": "F, i, n: consonant, vowel, consonant. The i is short.",
+    "miss": {
+     "0": "Fine has a silent e, so the i says its name. That’s CVCe."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Open syllable",
+    "q": "Which word ends with the vowel, so the vowel says its name?",
+    "opts": [
+     "she",
+     "shed"
+    ],
+    "a": 0,
+    "why": "She ends with e, so the e says its name. That’s an open syllable.",
+    "miss": {
+     "1": "Shed ends with d. The d closes in the e, so it’s short."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "What did the e do?",
+    "q": "<b>mad</b> becomes <b>made</b>. What did the silent e do?",
+    "opts": [
+     "It made the a short.",
+     "It made the a say its name."
+    ],
+    "a": 1,
+    "why": "Mad has a short a. Add a silent e, and made says its name: a.",
+    "miss": {
+     "0": "Say mad. The a is already short. Now say made. Does the a sound change?"
+    },
+    "s": "spell"
+   }
+  ]
+ },
+ "miss": {
+  "match": {
+   "cheerfully": "Stanley wasn’t hurt, and he sounded happy under the board. Which meaning is about a happy way?",
+   "politeness": "The Lambchops like careful speech. Which meaning is about good manners?",
+   "measurements": "The nurse found out Stanley was four feet tall. Which meaning is about size?",
+   "altered": "A tailor works on clothes so they fit. Which meaning is about changing something?"
+  },
+  "sort": {
+   "board": "Can you put the in front of it? The board. Board names a thing, so it’s a noun.",
+   "nurse": "Nurse names a person. Can you say the nurse? Then it’s a noun.",
+   "breakfast": "Breakfast names a thing you eat. That makes it a noun.",
+   "tailor": "A tailor is a person who sews clothes. A word that names a person is a noun.",
+   "pointed": "Arthur pointed to the bed. Pointed tells what Arthur did, so it’s a verb.",
+   "hurried": "Mr. and Mrs. Lambchop hurried to lift the board. Hurried tells what they did, so it’s a verb.",
+   "examined": "Dr. Dan examined Stanley. Examined tells what the doctor did, so it’s a verb.",
+   "wrote": "Mrs. Lambchop wrote down the measurements. Wrote tells what she did, so it’s a verb.",
+   "flat": "Say flat. The t closes in the a, so the a is short. No silent e. That’s CVC.",
+   "bed": "Say bed. The d closes in the e, so it’s short. No silent e at the end.",
+   "cup": "Say cup. The p closes in the u, so it’s short. No silent e at the end.",
+   "hot": "Say hot. The t closes in the o, so it’s short. No silent e at the end.",
+   "tape": "Look at the end of tape. A silent e makes the a say its name. That’s CVCe.",
+   "ride": "Look at the end of ride. A silent e makes the i say its name. That’s CVCe.",
+   "bone": "Look at the end of bone. A silent e makes the o say its name. That’s CVCe.",
+   "mule": "Look at the end of mule. A silent e makes the u say its name. That’s CVCe."
+  }
+ },
+ "guess": [
+  {
+   "id": "morph",
+   "reveal": "#morphNotice",
+   "q": "Look at replay, redo and reread. What does re mean?",
+   "opts": [
+    {
+     "t": "again",
+     "ok": true,
+     "why": "Yes! Replay means play again. Redo means do again. Reread means read again."
+    },
+    {
+     "t": "not",
+     "ok": false,
+     "why": "Un means not. Cover the re in replay. Play is left. Replay means play… again, or not?"
+    },
+    {
+     "t": "before",
+     "ok": false,
+     "why": "Cover the re in redo. Do is left. If you redo your work, you do it again."
+    }
+   ]
+  },
+  {
+   "id": "gram",
+   "reveal": "#gramNotice",
+   "q": "The cat chased the ball. Which word shows what happened?",
+   "opts": [
+    {
+     "t": "chased",
+     "ok": true,
+     "why": "Yes! Chased tells what the cat did. It’s the verb."
+    },
+    {
+     "t": "cat",
+     "ok": false,
+     "why": "Cat names an animal. That makes it a noun. Which word tells what the cat did?"
+    },
+    {
+     "t": "ball",
+     "ok": false,
+     "why": "Ball names a thing. That makes it a noun. Which word tells what happened to it?"
+    }
+   ]
+  },
+  {
+   "id": "spell",
+   "reveal": "#spellNotice",
+   "q": "Say cub. Now say cube. What did the silent e do?",
+   "opts": [
+    {
+     "t": "The u says its name now.",
+     "ok": true,
+     "why": "Yes! Cub has a short u. Cube has a silent e, so the u says its name: you."
+    },
+    {
+     "t": "The u got short.",
+     "ok": false,
+     "why": "Say cub. That u is already short. Now say cube. Does the u say its name?"
+    },
+    {
+     "t": "Nothing changed.",
+     "ok": false,
+     "why": "Say them one after the other: cub, cube. Listen to the u. Did it change?"
+    }
+   ]
+  },
+  {
+   "id": "ww",
+   "kind": "pick",
+   "q": "Clara’s story, mixed up",
+   "choices": [
+    "Beginning",
+    "Middle",
+    "End"
+   ],
+   "items": [
+    {
+     "t": "I ran inside and called my mom.",
+     "a": 1,
+     "why": "Middle. Clara already found the bird. Now she gets help.",
+     "miss": {
+      "0": "Clara already found the bird before she ran in. The beginning is where she first finds it.",
+      "2": "The story isn’t over yet. The bird still needs help. Where does it go at the end?"
+     }
+    },
+    {
+     "t": "I pushed open the screen door.",
+     "a": 0,
+     "why": "Beginning. This is the very first thing Clara does.",
+     "miss": {
+      "1": "Nothing has happened yet when she opens the door. That’s how the story starts.",
+      "2": "This is the very first thing Clara does. Is that the start, or the end?"
+     }
+    },
+    {
+     "t": "We drove the bird to the wildlife center.",
+     "a": 2,
+     "why": "End. This is where Clara’s story wraps up.",
+     "miss": {
+      "0": "Clara hasn’t even found the bird at the beginning. This comes much later.",
+      "1": "After this, the bird is safe and the story is over. So where does it go?"
+     }
+    },
+    {
+     "t": "Mom got a shoebox, and we put soft grass inside.",
+     "a": 1,
+     "why": "Middle. Clara and her mom are helping the bird.",
+     "miss": {
+      "0": "Mom isn’t there yet at the beginning. Clara has to call her first.",
+      "2": "They still have to take the bird somewhere. That’s the end."
+     }
+    },
+    {
+     "t": "A tiny brown bird was shaking on the welcome mat.",
+     "a": 0,
+     "why": "Beginning. This is how the story starts: Clara finds the bird.",
+     "miss": {
+      "1": "This is when Clara first sees the bird. That’s how the story starts.",
+      "2": "The bird is still on the porch. Is that where the story ends?"
+     }
+    },
+    {
+     "t": "I said goodbye and felt proud and a little sad.",
+     "a": 2,
+     "why": "End. Saying goodbye is how the story wraps up.",
+     "miss": {
+      "0": "Clara can’t say goodbye before she finds the bird. This comes last.",
+      "1": "After goodbye, nothing else happens. That makes it the end."
+     }
+    }
+   ],
+   "done": "That’s Clara’s map: two parts in each box."
+  }
+ ],
+ "demos": [
+  {
+   "id": "morph",
+   "pageLabel": "Opti’s board",
+   "intro": "Tap Play to watch, or Next to go one part at a time.",
+   "doc": "repaint",
+   "end": "Now try one with me.",
+   "moves": [
+    {
+     "who": "opti",
+     "act": "none",
+     "say": "Here’s a word: repaint. Let’s look at the very front of it."
+    },
+    {
+     "who": "opti",
+     "act": "highlight",
+     "find": "re",
+     "say": "See the r and the e at the front? Cover them with your finger. Paint is left, and paint is a real word."
+    },
+    {
+     "who": "opti",
+     "act": "replace",
+     "find": "repaint",
+     "text": "re + paint",
+     "say": "So the word has two parts: re, plus the base word paint. A part on the front of a word is called a prefix."
+    },
+    {
+     "who": "opti",
+     "act": "type",
+     "find": "re + paint",
+     "text": "\n= paint again",
+     "say": "Re means again. So repaint means paint again. If rain washes the paint off a sign, you repaint it."
+    }
+   ]
+  },
+  {
+   "id": "vocab",
+   "pageLabel": "Opti’s board",
+   "intro": "Tap Play to watch, or Next to go one part at a time.",
+   "doc": "“‘What’s going on here?’ he called out cheerfully from beneath the enormous board.”\nWhat happened: the board fell on Stanley, but he was not hurt.",
+   "end": "Here’s the trick. Look at what’s happening in the story, and look for a smaller word inside. Now try one with me.",
+   "moves": [
+    {
+     "who": "opti",
+     "act": "highlight",
+     "find": "cheerfully",
+     "say": "Here’s a new word: cheerfully. Let’s use two detective tools."
+    },
+    {
+     "who": "opti",
+     "act": "highlight",
+     "find": "he was not hurt",
+     "say": "Tool one: what’s happening? A big board fell on Stanley, but he was not hurt. He isn’t crying or yelling for help."
+    },
+    {
+     "who": "opti",
+     "act": "highlight",
+     "find": "What’s going on here?",
+     "say": "He just asks, what’s going on here? So he sounds calm, and maybe even happy."
+    },
+    {
+     "who": "opti",
+     "act": "type",
+     "find": "he was not hurt.",
+     "text": "\ncheer + ful + ly = in a happy, bright way",
+     "say": "Tool two: look inside the word. I see cheer. Cheer is a happy feeling. Ful means full of. So cheerfully means in a way that’s full of cheer: happy and bright."
+    }
+   ]
+  },
+  {
+   "id": "gram",
+   "pageLabel": "Clara’s page",
+   "intro": "Tap Play to watch, or Next to go one part at a time.",
+   "doc": "My cat jumped on the table.",
+   "end": "A noun names a person, place or thing. A verb shows what happened. Most sentences need both.",
+   "moves": [
+    {
+     "who": "clara",
+     "act": "none",
+     "say": "I wrote a sentence about my cat. My cat jumped on the table."
+    },
+    {
+     "who": "opti",
+     "act": "highlight",
+     "find": "cat",
+     "say": "Cat names an animal. Table names a thing. Words that name are called nouns."
+    },
+    {
+     "who": "opti",
+     "act": "highlight",
+     "find": "jumped",
+     "say": "Jumped tells what the cat did. A word that shows what happened is called a verb."
+    },
+    {
+     "who": "clara",
+     "act": "replace",
+     "find": "jumped on",
+     "text": "slept on",
+     "say": "What if I change jumped to slept? My cat slept on the table."
+    },
+    {
+     "who": "opti",
+     "act": "highlight",
+     "find": "slept",
+     "say": "Now the cat does something different, because you changed the verb. The nouns stayed the same."
+    }
+   ]
+  },
+  {
+   "id": "spell",
+   "pageLabel": "Opti’s board",
+   "intro": "Tap Play to watch, or Next to go one part at a time.",
+   "doc": "hop\nhope\ngo",
+   "end": "When you sort, say each word out loud. Then look at the end. A silent e means the vowel says its name.",
+   "moves": [
+    {
+     "who": "opti",
+     "act": "highlight",
+     "find": "hop",
+     "say": "Say hop. H, o, p: consonant, vowel, consonant. The p closes the o in, like a door, so the o is short."
+    },
+    {
+     "who": "opti",
+     "act": "type",
+     "find": "hop",
+     "text": "  → CVC, short o",
+     "say": "That’s a CVC word, with a short vowel."
+    },
+    {
+     "who": "opti",
+     "act": "highlight",
+     "find": "hope",
+     "say": "Now add a silent e: hope. The e makes no sound, but it makes the o say its name: oh."
+    },
+    {
+     "who": "opti",
+     "act": "type",
+     "find": "hope",
+     "text": "  → CVCe, long o",
+     "say": "That’s a CVCe word, with a long vowel."
+    },
+    {
+     "who": "opti",
+     "act": "type",
+     "find": "go",
+     "text": "  → open, long o",
+     "say": "Last, say go. Nothing comes after the o, so it’s open. An open vowel says its name too."
+    }
+   ]
+  }
+ ],
+ "clues": {
+  "politeness": {
+   "lead": "Arthur has just shouted “Hey!” to get his parents.",
+   "clue": [
+    {
+     "t": "careful speech",
+     "ok": true,
+     "why": "Yes! Politeness goes together with careful speech: choosing your words with care."
+    },
+    {
+     "t": "Mr. and Mrs. Lambchop",
+     "ok": false,
+     "why": "That tells who likes it, not what it is. Look at the words right after politeness."
+    },
+    {
+     "t": "very much",
+     "ok": false,
+     "why": "That tells how much they like it. Look at the words that go with politeness."
+    }
+   ],
+   "mean": [
+    {
+     "t": "Good manners: speaking and acting kindly",
+     "ok": true,
+     "why": "Yes! Check the card."
+    },
+    {
+     "t": "Being loud and silly",
+     "ok": false,
+     "why": "Look at your clue: careful speech. Is loud and silly careful?"
+    },
+    {
+     "t": "Being very tall",
+     "ok": false,
+     "why": "Look at your clue again. Careful speech is about how you talk, not how big you are."
+    }
+   ]
+  },
+  "measurements": {
+   "lead": "Dr. Dan has finished checking Stanley.",
+   "clue": [
+    {
+     "t": "four feet tall",
+     "ok": true,
+     "why": "Yes! Four feet tall, a foot wide, half an inch thick. Those are all sizes."
+    },
+    {
+     "t": "his nurse",
+     "ok": false,
+     "why": "That tells who took them, not what they are. Read the second sentence."
+    },
+    {
+     "t": "Dr. Dan",
+     "ok": false,
+     "why": "That tells who asked for them. Read what the nurse found out."
+    }
+   ],
+   "mean": [
+    {
+     "t": "How tall, wide or thick something is",
+     "ok": true,
+     "why": "Yes! Check the card."
+    },
+    {
+     "t": "How someone feels",
+     "ok": false,
+     "why": "Look at your clue: four feet tall. Is that a feeling, or a size?"
+    },
+    {
+     "t": "A kind of medicine",
+     "ok": false,
+     "why": "Look at your clue again: four feet tall. Is that a medicine, or a size?"
+    }
+   ]
+  },
+  "altered": {
+   "lead": "Stanley is flat now, and his clothes were made for a boy who wasn’t flat.",
+   "clue": [
+    {
+     "t": "by the tailor",
+     "ok": true,
+     "why": "Yes! A tailor sews clothes and makes them fit. So the clothes will be changed."
+    },
+    {
+     "t": "Mrs. Lambchop said",
+     "ok": false,
+     "why": "That tells who is talking. Look for who will work on the clothes."
+    },
+    {
+     "t": "now",
+     "ok": false,
+     "why": "That tells when. Look for who will work on the clothes."
+    }
+   ],
+   "mean": [
+    {
+     "t": "Changed so they fit",
+     "ok": true,
+     "why": "Yes! Check the card."
+    },
+    {
+     "t": "Washed and dried",
+     "ok": false,
+     "why": "Washing won’t make them fit a flat boy. Look at your clue: a tailor sews."
+    },
+    {
+     "t": "Thrown away",
+     "ok": false,
+     "why": "The clothes go to the tailor, so they’re kept. What does a tailor do?"
+    }
+   ]
+  }
+ },
+ "rules": {
+  "morph": {
+   "rule": "The prefix re means again. Put it on the front of a word to make a new word.",
+   "ex": "paint → repaint (paint again)"
+  },
+  "vocab": {
+   "rule": "Use two tools on a new word: what’s happening in the story, and the smaller word inside it.",
+   "ex": "cheer + ful + ly = in a happy, bright way"
+  },
+  "gram": {
+   "rule": "A noun names a person, place or thing. A verb shows what happened.",
+   "ex": "My cat (noun) jumped (verb) on the table (noun)."
+  },
+  "spell": {
+   "rule": "CVC: short vowel. CVCe: the silent e makes the vowel say its name. Open: the vowel ends the syllable and says its name.",
+   "ex": "hop, hope, go"
+  }
+ },
+ "demo": {
+  "title": "Clara maps her story",
+  "doc": "My story map\nBeginning:\nMiddle:\nEnd:",
+  "moves": [
+   {
+    "who": "opti",
+    "act": "none",
+    "say": "Clara, last week you told your bird story out loud. Now let’s put it on a map. What goes in the beginning?"
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "find": "Beginning:",
+    "text": " I push open the screen door and find a tiny bird.",
+    "say": "The beginning is where it starts. I push open the screen door, and there’s a tiny bird on the mat."
+   },
+   {
+    "who": "opti",
+    "act": "none",
+    "say": "So your reader meets the problem right away: a scared little bird. What happens next?"
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "find": "Middle:",
+    "text": " I call Mom. She gets a shoebox.",
+    "say": "In the middle, I run in and call my mom. She gets a shoebox, and we put the bird inside."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "find": "End:",
+    "text": " We drive to the wildlife center.",
+    "say": "And the end is when we drive the bird to the wildlife center."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "End:",
+    "say": "Look at Clara’s map. The beginning starts the story. The middle is where things happen. The end is how it wraps up. Each box gets just one line, so it’s quick to write."
+   }
+  ],
+  "end": "Now it’s your turn. Make your own map. Write one line for the beginning, one for the middle and one for the end.",
+  "ask": {
+   "who": "clara",
+   "q": "Which box do you think will be the hardest to fill in?",
+   "opts": [
+    {
+     "t": "Beginning",
+     "reply": "Think about the very first second. Where were you standing?"
+    },
+    {
+     "t": "Middle",
+     "reply": "Me too! Ask yourself, what did I do next? Then what?"
+    },
+    {
+     "t": "End",
+     "reply": "Think about how it stopped. Where were you when it was over?"
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "That’s okay. Read your work from last week. It’s all up there."
+    }
+   ]
+  }
+ },
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My story map",
+  "glasses": [],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My story map",
+  "min": 20,
+  "items": [
+   "My map has a beginning, a middle and an end.",
+   "Each box has one line.",
+   "My map is about my small moment."
+  ],
+  "next": "Next time, you’ll put your events in order with words like first, next and then."
+ },
+ "helper": {
+  "idle": "Scroll to any activity, then tap me. I’ll give you a hint about that part.",
+  "spots": [
+   {
+    "find": "What Good Readers",
+    "say": "Characters are the people in the story. The setting is where it happens. The problem is what goes wrong.",
+    "ask": [
+     {
+      "q": "Is Dr. Dan a character?",
+      "a": "Yes. Anyone who is in the story is a character, even if they’re only in one part."
+     }
+    ]
+   },
+   {
+    "find": "Daily Oral",
+    "say": "Look at the correct sentence. Find the comma before but. Then find the joining word in your sentence and put a comma before it.",
+    "ask": [
+     {
+      "q": "When do I need a comma before and?",
+      "a": "When and joins two whole sentences. For example: I ran, and my dog ran too."
+     }
+    ]
+   },
+   {
+    "find": "Copywork",
+    "say": "Copy one word at a time. Look back at your book after each word to check it."
+   },
+   {
+    "find": "Morphology",
+    "say": "Say the word with re in front. Then ask: does it mean do it again?",
+    "ask": [
+     {
+      "q": "Is re a word by itself?",
+      "a": "No. Re is a prefix. It only means something when it’s on the front of a word."
+     }
+    ]
+   },
+   {
+    "find": "Vocabulary",
+    "say": "Read the What’s happening line first. Then read the sentence. Which words help you most?"
+   },
+   {
+    "find": "Grammar",
+    "say": "Try putting the in front of the word. The nurse works, so nurse is a noun. Then ask: can someone do it? Pointed works, so it’s a verb."
+   },
+   {
+    "find": "Spelling",
+    "say": "Say the word out loud. Then look at the very end. Is there a silent e?"
+   },
+   {
+    "find": "Mail Stanley",
+    "say": "Read both choices out loud. Which one sounds right? You can scroll up to look at today’s rules again."
+   },
+   {
+    "find": "My Word Study Week",
+    "say": "These stars show your first try on each activity. Doing an activity again is great practice, but the stars stay the same."
+   },
+   {
+    "find": "Read:",
+    "say": "Read the Pause and Think question first, so you know where to stop."
+   },
+   {
+    "find": "Manners Watch",
+    "say": "Think about what the Lambchops say about careful speech. Did the person speak or act politely?"
+   },
+   {
+    "find": "Chapter Thinking",
+    "say": "Start your answer with words from the question. For example: Mr. and Mrs. Lambchop care about…"
+   },
+   {
+    "find": "Writer",
+    "say": "Read your work from last week. What happened first? That goes in the beginning box.",
+    "ask": [
+     {
+      "q": "How much do I write in each box?",
+      "a": "Just one line. It’s a plan, so short is fine. You’ll write full sentences when you draft."
+     }
+    ]
+   }
+  ]
+ },
+ "teach": {
+  "dropTurnNotes": true,
+  "mods": [
+   {
+    "id": "wgrd",
+    "find": "What Good Readers",
+    "fold": [
+     ":scope > p:not(.g3-do)",
+     ":scope > .key-concept"
+    ],
+    "todo": "Listen to Opti. Then tap the lens you will use today.",
+    "script": "[warmly] This week, you’re a story detective. Every story has three parts to find. The characters are the people in it, like Stanley and Arthur. The setting is where it happens, like the Lambchops’ house. The problem is what goes wrong, like a board falling on Stanley. Pick one of the two lenses below. Then write the names of three characters in your journal."
+   },
+   {
+    "id": "dol",
+    "find": "Daily Oral",
+    "fold": [],
+    "todo": "Tap the yellow parts. Then pick Sentence A or B and type it the right way.",
+    "script": "Let’s fix a sentence. In the correct one, two whole sentences are joined by the word but. Stanley was as flat as a pancake. He felt fine. When but joins them, a comma goes right before but. And Stanley is a name, so it starts with a capital letter. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way."
+   },
+   {
+    "id": "morph",
+    "find": "Morphology",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll learn your first prefix. A prefix is a small part on the front of a word, and it changes what the word means. Re is a prefix, and it means again. For example, re plus paint is repaint, and repaint means paint again. Watch me take one apart. Then you’ll build some.",
+    "label": "Opti: today’s goal",
+    "video": "g3ela-2-1-teach-morph"
+   },
+   {
+    "id": "vocab",
+    "find": "Vocabulary",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll learn four words from Chapter 1, and you’ll use two detective tools. Tool one: what’s happening in the story? Tool two: is there a smaller word inside? For example, thankful has thank inside it, so it has something to do with saying thank you. Watch me try cheerfully.",
+    "label": "Opti: today’s goal",
+    "video": "g3ela-2-1-teach-vocab"
+   },
+   {
+    "id": "gram",
+    "find": "Grammar",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll learn two jobs that words do. A noun names a person, place or thing, like girl, park or kite. A verb shows what happened, like ran or laughed. For example: The girl ran to the park. Girl and park are nouns. Ran is the verb. Watch Clara and me find them.",
+    "label": "Opti: today’s goal",
+    "video": "g3ela-2-1-teach-gram"
+   },
+   {
+    "id": "spell",
+    "find": "Spelling",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll hear the difference between short and long vowels. In can, the n closes in the a, so it’s short. Add a silent e, and you get cane. Now the a says its name. That’s because the silent e changes the vowel. Watch me try three words. Then you’ll sort some.",
+    "label": "Opti: today’s goal",
+    "video": "g3ela-2-1-teach-spell"
+   },
+   {
+    "id": "read",
+    "find": "^\\s*\\S*\\s*Read:",
+    "fold": [],
+    "todo": "Read the question first. Then read all of Chapter 1 in your book.",
+    "script": "Today you’ll read all of Chapter 1 again. This time, read like a detective. Look for the characters, the setting and the problem. Read the Pause and Think question first. It’s the part where Mrs. Lambchop says she’ll take Stanley to see Dr. Dan. Stop there and say your answer out loud. Then read to the end of the chapter."
+   },
+   {
+    "id": "chq",
+    "find": "Chapter Thinking",
+    "fold": [],
+    "todo": "Say the characters’ names out loud. Then answer the two questions in full sentences.",
+    "script": "Now show what you understood. First, say the characters’ names out loud. There are more than four, so don’t forget the people Stanley meets. Then answer the two questions in full sentences. A detail from the book sounds like this: Mrs. Lambchop wrote down the measurements. Put a detail like that in each answer."
+   },
+   {
+    "id": "write",
+    "find": "Writer.s Workshop",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen. Then find Plan on the path below. That’s your step today.",
+    "script": "[warmly] This week, you’ll plan your true story. A plan is like a map. It shows where your story starts, where it goes and where it ends. Every story has three parts: a beginning, a middle and an end. For example, a story about losing a tooth starts when it feels wiggly, the middle is when it falls out, and the end is when you put it under your pillow. Today you’ll make your own map, with one line in each box. Let’s see how Clara does it.",
+    "label": "Opti: today’s goal"
+   }
+  ]
+ }
+}
+</script>
 </head>
 <body><div id="pageTop"></div><canvas id="confettiCanvas" style="position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:9999;"></canvas>
 <button id="backToTop" class="back-to-top" title="Back to top">↑</button>
@@ -2121,7 +3087,7 @@ body {
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.3.R.1.1</span> · <span class="fl-code">ELA.3.C.1.2</span> · <span class="fl-code">ELA.3.F.1.3</span> · <span class="fl-code">ELA.3.F.1.4</span> · <span class="fl-code">ELA.3.V.1.2</span> · <span class="fl-code">ELA.3.C.3.1</span></div>
     </div>
   </div>
@@ -2138,7 +3104,7 @@ body {
 <div><div class="info-label">Focus</div><div class="info-value">Nouns and verbs</div><div class="info-detail">+ CVC, CVCe, open/closed syllables</div></div></div>
 </div>
 <div class="quote-strip">
-<div class="quote-strip-text">&ldquo;Hey! Come and look! Stanley&rsquo;s flat!&rdquo;</div>
+<div class="quote-strip-text">&ldquo;Gosh!&rdquo; said Arthur. &ldquo;Stanley&rsquo;s flat!&rdquo;</div>
 <div class="quote-strip-attr">&mdash; Jeff Brown, <em>Flat Stanley</em></div></div>
 <div class="intro-section" id="introSection">
 <div class="intro-collapsed-bar" onclick="expandIntro()"><span class="intro-collapsed-icon">❓</span>
@@ -2182,52 +3148,49 @@ body {
 </div>
 
 <div class="activity bl-purple">
-<div class="activity-head"><div class="activity-num" style="background:#8B6FC0;">1</div><div style="flex:1;"><div class="activity-title">📚 What Good Readers Do</div><div class="activity-sub">Identify characters, setting, and problem.</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#8B6FC0;">1</div><div style="flex:1;"><div class="activity-title">📚 What Good Readers Do</div><div class="activity-sub">Characters, setting and problem</div></div></div>
 <div class="activity-body">
-<p>This week, good readers <strong>identify the characters, setting, and problem</strong> in a story. Here is how to do it:</p>
+<p class="g3-do" data-say="lens"><b>What to do:</b> Read the two lenses. Tap the one you will use today.</p>
+<p>Good readers find three things in every story: the <strong>characters</strong> (who is in it), the <strong>setting</strong> (where and when it happens) and the <strong>problem</strong> (what goes wrong).</p>
 <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin:10px 0;">
 <div class="key-concept-label" style="color:#3D5285;">&#x1F50D; How to Do It</div>
 <ol style="margin:6px 0 6px 20px;font-size:14px;color:#3A4A6B;line-height:1.8;">
-<li><strong>Characters:</strong> Who is in the story? Write down their names and one detail about each person.</li>
-<li><strong>Setting:</strong> Where and when does the story take place? Look for clues like room names, times of day, or descriptions.</li>
-<li><strong>Problem:</strong> What goes wrong, or what challenge does the main character face?</li>
+<li><strong>Character clue:</strong> As you read, find each person in Chapter 1. Notice one thing each person says or does.</li>
+<li><strong>Problem clue:</strong> As you read, find what goes wrong. Who has the problem?</li>
+<li><strong>Setting clue:</strong> Where does each part of the chapter happen? Look for rooms and places.</li>
 </ol>
 </div>
-<p style="font-size:15px;color:#3A4A6B;">As you read today, look for these three things and write what you find below.</p>
-<div class="socratic-box"><div class="socratic-label">🧠 Think about this</div>
-<p class="socratic-q">The Lambchops take Stanley to Dr. Dan. <strong>What details show you what kind of family they are?</strong></p></div>
-<div class="journal-label">📓 Your thoughts <span class="saved-dot" id="dot-wgrd"></span></div>
-<textarea class="journal-box" id="journal-wgrd" data-label="What Good Readers Do" placeholder="I think..." oninput="autoSave(this,'dot-wgrd')"></textarea>
+<div class="callout callout-info g3-journal"><span class="callout-icon">📓</span><p><strong>In your journal:</strong> Write the names of three characters from Chapter 1.</p></div>
+
 </div></div>
 <div class="activity bl-cyan">
-<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">2</div><div style="flex:1;"><div class="activity-title">✏️ Daily Oral Language</div><div class="activity-sub">Study the model, then fix the sentence.</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">2</div><div style="flex:1;"><div class="activity-title">✏️ Daily Oral Language</div><div class="activity-sub">Study the model. Then fix a sentence.</div></div></div>
 <div class="activity-body">
-<p>First, read the <strong>model sentence</strong> carefully. Notice what the author does right. Then, fix the <strong>second sentence</strong> using the same skills.</p>
-<div class="task-box" style="background:#E3F8ED;border-color:#B8E8CF;">
-<div class="task-label" style="color:#34B76F;">✅ Model Sentence — Study What's Right</div>
-<div class="task-sentence" style="border-left-color:#34B76F;">He pointed to Stanley&rsquo;s bed. Across it lay the enormous bulletin board that Mr. Lambchop had given the boys a Christmas ago.</div>
-<p style="font-size:14px;color:#3A4A6B;line-height:1.6;margin-top:8px;">Notice: <em>Stanley&rsquo;s</em> uses an apostrophe to show possession. <em>Mr.</em> is abbreviated. <em>Christmas</em> is capitalized as a proper noun.</p>
-</div>
+<p class="g3-do" data-say="dol"><b>What to do:</b> Tap the highlighted parts of the correct sentence to see why they are right. Then choose Sentence A or Sentence B, and type it the right way in the box.</p>
 <div class="task-box">
-<div class="task-label" style="color:#c7627e;">🔧 Fix-It Sentence — Now You Try</div>
-<div class="task-sentence" style="border-left-color:#c7627e;">arthur got jealous and tried to slide under a door but he just banged his head on the bottom</div>
+<div class="dol-model-label">&#9989; The correct sentence</div>
+<div class="dol-sentence-wrap" id="dolModel" style="border-left:4px solid #34B76F;"><span class="dol-highlight-word" onclick="dolHighlight(this,'A name, so it starts with a capital letter.')">Stanley</span> was as flat as a <span class="dol-highlight-word" onclick="dolHighlight(this,'Two whole sentences are joined here. A comma goes before the joining word.')">pancake,</span> <span class="dol-highlight-word" onclick="dolHighlight(this,'But is a joining word. It shows that the second part is a surprise.')">but</span> he felt <span class="dol-highlight-word" onclick="dolHighlight(this,'The sentence is finished, so it ends with a period.')">fine.</span></div>
+<div id="dolExplain" style="min-height:24px;margin-top:6px;font-size:15px;color:#1B7A4E;font-weight:700;"></div>
+<div class="dol-fix-label">🔧 Now fix this one</div>
+<div class="dol-sentence-wrap" style="border-left:4px solid #B8860B;">arthur shouted for his parents and they hurried to the bedroom</div>
+<div class="dol-hint">Use the correct sentence to help you.</div>
 <div class="journal-label">📓 Write the corrected sentence <span class="saved-dot" id="dot-dol"></span></div>
 <textarea class="journal-box" id="journal-dol" data-label="DOL: Corrected sentence" placeholder="Write the corrected sentence here..." oninput="autoSave(this,'dot-dol')" style="min-height:70px;"></textarea>
 <button class="dol-check-btn" onclick="document.getElementById('dolAns').classList.toggle('show')">🔍 Check My Work</button>
 <div class="dol-answer" id="dolAns">
 <p style="margin-bottom:8px;"><strong>Corrected:</strong></p>
-<p><strong>Arthur</strong> got jealous and tried to slide under a door<strong>,</strong> but he just banged his head on the bottom<strong>.</strong></p>
+<p><strong>A</strong>rthur shouted for his parents<strong>,</strong> and they hurried to the bedroom<strong>.</strong></p>
 </div></div>
 </div></div>
 <div class="activity bl-rose">
-<div class="activity-head"><div class="activity-num" style="background:#c7627e;">3</div><div style="flex:1;"><div class="activity-title">🪶 Copywork</div><div class="activity-sub">Best handwriting &mdash; and a close look at how it is built</div></div></div>
-<div class="activity-body"><div class="copywork-box">
-<div class="copywork-label">📜 From the novel</div>
-<div class="copywork-text">In his office, Dr. Dan examined Stanley all over.</div>
-<!-- copywork-directive -->
-<div class="copywork-instruction" style="margin-bottom:10px;"><strong>&#x270D;&#xFE0F; Copy it out by hand, in your best handwriting.</strong> Write it once, carefully, the way the author wrote it &mdash; punctuation and all. Slow hands notice more than fast ones.</div>
-<div class="copywork-instruction"><strong>&#x1F440; While you copy, think about this:</strong> Notice how the sentence starts by telling you where: <em>In his office</em>. A comma comes after it. <em>Dr. Dan</em> is a name, so it starts with capital letters.</div>
-</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#c7627e;">3</div><div style="flex:1;"><div class="activity-title">🪶 Copywork</div><div class="activity-sub">Your best handwriting</div></div></div>
+<div class="activity-body">
+<p class="g3-do" data-say="copy"><b>What to do:</b> Find the sentence in your book. Copy it into your journal in your best handwriting.</p>
+<div class="task-box"><div class="task-label">📖 Find it in your book</div><div class="task-sentence">Open your book to Chapter 1. Find the sentence that starts <strong>&ldquo;In his office&hellip;&rdquo;</strong> It tells where Mrs. Lambchop took Stanley.</div></div>
+<div class="callout callout-info g3-journal"><span class="callout-icon">📓</span><p><strong>In your journal:</strong> Copy the whole sentence. The author starts by telling <em>where</em>, then puts a comma. Put your comma in the same spot.</p></div>
+<div class="callout callout-info g3-sayit"><span class="callout-icon">🗣️</span><p><strong>Say it out loud:</strong> Where are Stanley and Mrs. Lambchop in this sentence? How do you know?</p></div>
+
+</div></div>
 <div class="tab-next-wrap">
 <p class="tab-transition-voice">Your mind is warmed up! Let&rsquo;s sharpen your word skills.</p>
 <button class="tab-next-btn" onclick="switchTab('words')">Continue to 🔤 Word Study →</button>
@@ -2235,25 +3198,15 @@ body {
 <div class="tab-panel" id="tab-words">
 <!-- MORPHOLOGY -->
 <div class="activity bl-purple">
-<div class="activity-head"><div class="activity-num" style="background:#8B6FC0;">1</div><div style="flex:1;"><div class="activity-title">🌱 Morphology: Prefix re- means again</div><div class="activity-sub">Day 1: Notice &mdash; work out the pattern before you are told it.</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#8B6FC0;">1</div><div style="flex:1;"><div class="activity-title">🌱 Morphology: The prefix re</div><div class="activity-sub">Re at the front means again</div></div></div>
 <div class="activity-body">
-<!-- morph-notice-first -->
-<div class="key-concept NOTICEBOX" style="background:#EAF6EF;border-color:#BEE3CC;margin:0 0 14px;">
-<div class="key-concept-label" style="color:#1B7A4E;">&#x1F9E9; Crack the word</div>
-<p>Three words, one chunk in common. Read them and watch the beginnings.</p>
-</div>
-<div class="key-concept"><div class="key-concept-label">📌 The words</div>
-<p><strong>re- + play = replay</strong></p>
-<p><strong>re- + do = redo</strong></p>
-<p><strong>re- + read = reread</strong></p>
-</div>
-<div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">&#x1F9D0;</span><p><strong>Try these first:</strong></p>
-<ul style="margin:6px 0 0 20px;font-size:15px;color:#3A4A6B;line-height:1.8;">
-<li>Which two letters start every single word?</li>
-<li>Cover those letters. Is what is left still a real word?</li>
-<li>What do all three words have in common in their <em>meaning</em>?</li>
-</ul></div>
-<button class="dol-check-btn" onclick="document.getElementById('morphNotice').classList.toggle('show')">&#x1F9E9; See if you cracked it</button>
+<p class="g3-do"><b>What to do:</b> Tap Opti: today’s goal and listen.</p>
+<h3 class="chapter-section-title g3-seed-title">Watch Opti take apart a word</h3>
+<p class="g3-ww-say">Tap <b>Play</b>. Watch Opti find the part at the front of a word.</p>
+<div class="g3-demo-host" data-demo="morph"></div>
+<h3 class="chapter-section-title g3-seed-title">Try one together</h3>
+<p class="g3-ww-say">Read the question. Then tap your answer.</p>
+<div class="g3-guess-host" data-guess="morph"></div>
 <div class="dol-answer" id="morphNotice">
 <p>The prefix <em>re-</em> means <em>again</em>.</p>
 <p style="margin:0 0 8px;"><strong>&#x1F4D6; Here is what each word means:</strong></p>
@@ -2261,166 +3214,143 @@ body {
 <p><strong>redo</strong> &mdash; to do it <em>again</em></p>
 <p><strong>reread</strong> &mdash; to read it <em>again</em></p>
 </div>
-
-<div class="callout callout-info"><span class="callout-icon">🧩</span><p><strong>Practice: Find the Base Word!</strong></p></div>
+<h3 class="chapter-section-title g3-seed-title">Your turn: add re</h3>
+<p class="g3-ww-say">Put <b>re</b> on the front of each word. Type the new word. Then tap <b>Check My Answers</b>.</p>
 <div class="fillin-game" id="fillinGame">
 <div class="fillin-item">re- + build = <input class="fillin-input" id="fill1" data-answer="rebuild" maxlength="12" placeholder="______"></div>
 <div class="fillin-item">re- + fill = <input class="fillin-input" id="fill2" data-answer="refill" maxlength="12" placeholder="______"></div>
 <div class="fillin-item">re- + tell = <input class="fillin-input" id="fill3" data-answer="retell" maxlength="12" placeholder="______"></div>
 <div class="fillin-item">re- + write = <input class="fillin-input" id="fill4" data-answer="rewrite" maxlength="12" placeholder="______"></div>
 <button class="fillin-check-btn" onclick="checkMorphFill(this)">Check My Answers</button>
-<div class="fillin-feedback">🌱 All correct!</div></div>
+<div class="fillin-feedback">🌱 All correct!</div></div><h3 class="chapter-section-title g3-seed-title">Show what you know</h3>
+<p class="g3-ww-say">Type your answer in the box.</p>
 <div class="swyk"><div class="swyk-label">🪶 Show What You Know</div>
-<div class="swyk-prompt">In your own words, explain: Prefix re- means again. Give one example.</div>
+<div class="swyk-prompt">In your own words, what does <em>re</em> mean? Write one word that starts with <em>re</em>, and tell what it means.</div>
 <div class="journal-label">📓 Your answer <span class="saved-dot" id="dot-swyk"></span></div>
-<textarea class="journal-box" id="journal-swyk" data-label="SWYK: Prefix re- means again" placeholder="I know that..." oninput="autoSave(this,'dot-swyk')"></textarea></div>
+<textarea class="journal-box" id="journal-swyk" data-label="SWYK: In your own words, what does <em>re</em> mean? Write one word that starts with <em>re</em>, and tell what it means." placeholder="Re means ... For example, ..." oninput="autoSave(this,'dot-swyk');gatherAnswers();"></textarea>
+</div>
+<h3 class="chapter-section-title g3-seed-title">So the rule is…</h3>
+<p class="g3-ww-say">Read it. Then tap <b>Keep this rule</b>.</p>
+<div class="g3-rule-host" data-rule="morph"></div>
+
 <script>
 function checkMorphFill(btn){var g=btn.closest('.fillin-game');var all=true;g.querySelectorAll('.fillin-input').forEach(function(i){var a=(i.getAttribute('data-answer')||'').toLowerCase();var v=i.value.trim().toLowerCase();if(v===a){i.classList.remove('wrong');i.classList.add('correct');i.disabled=true;}else{i.classList.remove('correct');i.classList.add('wrong');all=false;setTimeout(function(){i.classList.remove('wrong')},600);}});if(all){var f=g.querySelector('.fillin-feedback');if(f)f.classList.add('show');}}
 </script>
 </div></div>
 <!-- VOCABULARY -->
 <div class="activity bl-cyan">
-<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">2</div><div style="flex:1;"><div class="activity-title">🔤 Vocabulary: This Week's Words</div><div class="activity-sub">Decode &amp; Discover</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">2</div><div style="flex:1;"><div class="activity-title">🔤 Vocabulary</div><div class="activity-sub">Four words from Chapter 1</div></div></div>
 <div class="activity-body">
-<p>When you meet a word you don't know, use these three steps:</p>
-<div class="key-concept"><div class="key-concept-label">📌 Let's try it together: &ldquo;cheerfully&rdquo;</div></div>
-<div class="decode-steps">
-<div class="decode-step"><div class="decode-step-num" style="background:#55C8E8;">1</div><div class="decode-step-content"><div class="decode-step-title">Read the Sentence</div><div class="decode-step-text">Find the word in the book. What clues does the sentence give you?</div>
-<div class="decode-sentence">&ldquo;Stanley called out <em>cheerfully</em> from beneath the enormous board.&rdquo;</div>
-<div class="decode-step-text">A huge board just fell on him, but Stanley is calling out in a happy way. So <strong>cheerfully</strong> probably means in a happy, bright way.</div></div></div>
-<div class="decode-step"><div class="decode-step-num" style="background:#8B6FC0;">2</div><div class="decode-step-content"><div class="decode-step-title">Look at the Word Parts</div><div class="decode-step-text">Do you see a root, prefix, or suffix you recognize?</div>
-<div class="decode-word-parts">
-<span class="decode-part decode-part-affix">cheer</span>
-<span class="decode-part-plus">+</span>
-<span class="decode-part decode-part-root">-ful</span>
-<span class="decode-part-plus">+</span>
-<span class="decode-part decode-part-root">-ly</span>
-</div>
-<div class="decode-step-text"><em>Cheer</em> = happiness. <em>-ful</em> = full of. <em>-ly</em> = in that way. So <em>cheerfully</em> = in a way full of cheer.</div></div></div>
-<div class="decode-step"><div class="decode-step-num" style="background:#34B76F;">3</div><div class="decode-step-content"><div class="decode-step-title">Confirm</div><div class="decode-step-text">Were we close?</div>
-<div class="decode-reveal show" style="display:block;">✅ <strong>cheerfully</strong> means in a happy, bright way. Our context and word parts got us there!</div></div></div>
-</div>
-<div class="callout callout-info" style="margin-top:16px;"><span class="callout-icon">🎯</span><p><strong>Your turn!</strong> Each word below has its sentence from the book above it. Read the sentence, look for word parts, and guess the meaning. Then tap to check.</p></div>
+<p class="g3-do"><b>What to do:</b> Tap Opti: today’s goal and listen.</p>
+<h3 class="chapter-section-title g3-seed-title">Watch Opti figure out a word</h3>
+<p class="g3-ww-say">Tap <b>Play</b>. Watch Opti use two tools to figure out <b>cheerfully</b>.</p>
+<div class="g3-demo-host" data-demo="vocab"></div>
+<h3 class="chapter-section-title g3-seed-title">Try one together: hunt for clues</h3>
+<p class="g3-ww-say">Read the sentence. Tap the clue. Then tap what you think <b>politeness</b> means.</p>
 <div class="vocab-grid">
 <div class="vocab-decode-item">
-<div class="decode-sentence" style="margin-bottom:10px;">&ldquo;Across it lay the enormous <strong>bulletin</strong> board.&rdquo;</div>
-<div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">📋</div><div class="fc-word">bulletin</div><div class="fc-tap">think first, then tap</div></div><div class="flip-card-back"><div class="fc-word-back">bulletin</div><div class="fc-def">A board where you pin up messages and pictures.</div></div></div></div></div>
-<div class="vocab-decode-item">
-<div class="decode-sentence" style="margin-bottom:10px;">&ldquo;Stanley called out <strong>cheerfully</strong> from beneath the board.&rdquo;</div>
-<div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">😊</div><div class="fc-word">cheerfully</div><div class="fc-tap">think first, then tap</div></div><div class="flip-card-back"><div class="fc-word-back">cheerfully</div><div class="fc-def">In a happy, bright way.</div></div></div></div></div>
-<div class="vocab-decode-item">
 <div class="decode-sentence" style="margin-bottom:10px;">&ldquo;Mr. and Mrs. Lambchop were both very much in favor of <strong>politeness</strong> and careful speech.&rdquo;</div>
-<div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">🤝</div><div class="fc-word">politeness</div><div class="fc-tap">think first, then tap</div></div><div class="flip-card-back"><div class="fc-word-back">politeness</div><div class="fc-def">Good manners; speaking and behaving kindly.</div></div></div></div></div>
+<div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">🤝</div><div class="fc-word">politeness</div><div class="fc-tap">think first, then tap</div></div><div class="flip-card-back"><div class="fc-word-back">politeness</div><div class="fc-def">Good manners: speaking and acting kindly.</div></div></div></div></div>
+</div>
+<h3 class="chapter-section-title g3-seed-title">Your turn: be the word detective</h3>
+<p class="g3-ww-say">Do the same for each word: tap the clue, then the meaning. Last, play Quick Match.</p>
+<div class="vocab-grid">
 <div class="vocab-decode-item">
-<div class="decode-sentence" style="margin-bottom:10px;">&ldquo;Mrs. Lambchop said she thought Stanley&rsquo;s clothes would have to be altered by the tailor now, so Dr. Dan told his nurse to take Stanley&rsquo;s <strong>measurements</strong>.&rdquo;</div>
-<div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">📐</div><div class="fc-word">measurements</div><div class="fc-tap">think first, then tap</div></div><div class="flip-card-back"><div class="fc-word-back">measurements</div><div class="fc-def">The size of something — how tall, wide, or thick.</div></div></div></div></div>
+<div class="decode-sentence" style="margin-bottom:10px;">&ldquo;&hellip;Dr. Dan told his nurse to take Stanley&rsquo;s <strong>measurements</strong>. &hellip; Stanley was four feet tall, about a foot wide, and half an inch thick.&rdquo;</div>
+<div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">📏</div><div class="fc-word">measurements</div><div class="fc-tap">think first, then tap</div></div><div class="flip-card-back"><div class="fc-word-back">measurements</div><div class="fc-def">How tall, wide or thick something is.</div></div></div></div></div>
+<div class="vocab-decode-item">
+<div class="decode-sentence" style="margin-bottom:10px;">&ldquo;Mrs. Lambchop said she thought Stanley&rsquo;s clothes would have to be <strong>altered</strong> by the tailor now&hellip;&rdquo;</div>
+<div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">🧵</div><div class="fc-word">altered</div><div class="fc-tap">think first, then tap</div></div><div class="flip-card-back"><div class="fc-word-back">altered</div><div class="fc-def">Changed so it fits or is different.</div></div></div></div></div>
 </div>
 <div class="callout callout-info" style="margin-top:16px;"><span class="callout-icon">🎯</span><p><strong>Quick Match:</strong> Tap a word, then tap its meaning.</p></div>
 <div class="match-game" id="vocabMatch"><div class="match-grid" id="matchGrid">
-<div class="match-item is-word" data-match="A" onclick="matchClick(this)">bulletin</div>
-<div class="match-item" data-match="A" onclick="matchClick(this)">A board where you pin up messages and pictures.</div>
+<div class="match-item is-word" data-match="A" onclick="matchClick(this)">measurements</div>
+<div class="match-item" data-match="A" onclick="matchClick(this)">How tall, wide or thick something is.</div>
 <div class="match-item is-word" data-match="B" onclick="matchClick(this)">cheerfully</div>
 <div class="match-item" data-match="B" onclick="matchClick(this)">In a happy, bright way.</div>
-<div class="match-item is-word" data-match="C" onclick="matchClick(this)">politeness</div>
-<div class="match-item" data-match="C" onclick="matchClick(this)">Good manners; speaking and behaving kindly.</div>
-<div class="match-item is-word" data-match="D" onclick="matchClick(this)">measurements</div>
-<div class="match-item" data-match="D" onclick="matchClick(this)">The size of something — how tall, wide, or thick.</div>
+<div class="match-item is-word" data-match="C" onclick="matchClick(this)">altered</div>
+<div class="match-item" data-match="C" onclick="matchClick(this)">Changed so it fits or is different.</div>
+<div class="match-item is-word" data-match="D" onclick="matchClick(this)">politeness</div>
+<div class="match-item" data-match="D" onclick="matchClick(this)">Good manners: speaking and acting kindly.</div>
 </div><div class="match-feedback" id="matchFeedback">✨ All matched!</div></div>
+<h3 class="chapter-section-title g3-seed-title">So the rule is…</h3>
+<p class="g3-ww-say">Read it. Then tap <b>Keep this rule</b>.</p>
+<div class="g3-rule-host" data-rule="vocab"></div>
+
 </div></div>
 <!-- GRAMMAR -->
 <div class="activity bl-gold">
-<div class="activity-head"><div class="activity-num" style="background:#C7922C;">3</div><div style="flex:1;"><div class="activity-title">✏️ Grammar: Nouns and verbs</div><div class="activity-sub">Day 1: Notice &mdash; sort them first, then check the rule.</div>
+<div class="activity-head"><div class="activity-num" style="background:#C7922C;">3</div><div style="flex:1;"><div class="activity-title">✏️ Grammar: Nouns and verbs</div><div class="activity-sub">Words that name, words that show what happened</div>
 <!-- grammar-level -->
 <div style="margin-top:6px;"><span style="display:inline-block;background:#EAF7FC;color:#2A7E99;border:1px solid #55C8E8;border-radius:999px;padding:3px 10px;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;">🔍 Grammar Level: Word Watcher</span></div></div></div>
-<div class="activity-body"><!-- grammar-notice-first -->
-<div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin:0 0 14px;">
-<div class="key-concept-label" style="color:#3D5285;">&#x1F50E; What do you notice?</div>
-<p>Look at the words marked in each sentence. They are doing two different jobs.</p>
-</div>
-
-<div class="task-box" style="background:#FFF8E8;border-color:#F5E6C8;"><div class="task-label" style="color:#C7922C;">👀 Look</div>
-<div class="task-sentence">Stanley (noun) was (verb) not hurt.</div>
-</div>
-<div class="task-box" style="background:#FFF8E8;border-color:#F5E6C8;"><div class="task-label" style="color:#C7922C;">👀 Look</div>
-<div class="task-sentence">The enormous bulletin board (noun) fell (verb) on Stanley (noun).</div>
-</div>
-
-<div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">&#x1F4AD;</span><p><strong>Think it through.</strong></p>
-<ol style="margin:6px 0 0 20px;font-size:15px;color:#3A4A6B;line-height:1.8;">
-<li>Which words name a person, place, or thing?</li>
-<li>Which words tell you something happening?</li>
-<li>Could a sentence work with only one kind and not the other? Try it in your head.</li>
-</ol></div>
-<button class="dol-check-btn" onclick="document.getElementById('gramNotice').classList.toggle('show')">&#x1F50D; Now check your thinking</button>
+<div class="activity-body">
+<p class="g3-do"><b>What to do:</b> Tap Opti: today’s goal and listen.</p>
+<h3 class="chapter-section-title g3-seed-title">Watch Clara and Opti find nouns and verbs</h3>
+<p class="g3-ww-say">Tap <b>Play</b>. Watch Opti find the words that name things and the word that shows what happened.</p>
+<div class="g3-demo-host" data-demo="gram"></div>
+<h3 class="chapter-section-title g3-seed-title">Try one together</h3>
+<p class="g3-ww-say">Read the sentence. Then tap your answer.</p>
+<div class="g3-guess-host" data-guess="gram"></div>
 <div class="dol-answer" id="gramNotice">
-<p><strong>The Rule:</strong> A <strong>noun</strong> is a word that names a person, place, thing, or idea (like <em>Stanley</em>, <em>bedroom</em>, or <em>board</em>). A <strong>verb</strong> is a word that shows action or a state of being (like <em>called</em>, <em>fell</em>, or <em>was</em>). Every sentence needs at least one noun and one verb.</p>
-<p><em>Stanley</em> is a noun (person). <em>Was</em> is a verb (what happens).</p>
-<p><em>Bulletin board</em> is a noun (thing). <em>Enormous</em> describes it. <em>Fell</em> is a verb (what happened).</p>
+<p><strong>The Rule:</strong> A <strong>noun</strong> names a person, place or thing, like <em>girl</em>, <em>park</em> or <em>kite</em>. A <strong>verb</strong> shows what happened, like <em>ran</em>, <em>laughed</em> or <em>flew</em>. Most sentences have both.</p>
 </div>
-<div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">🎯</span><p><strong>Your turn.</strong> Eight words from the chapter. Sort them by the job each one does.</p></div>
+<h3 class="chapter-section-title g3-seed-title">Your turn: sort the words</h3>
+<p class="g3-ww-say">Eight words from Chapter 1. Tap a word. Then tap <b>Noun</b> or <b>Verb</b>.</p>
 <div class="sort-game" id="gramSort" data-total="8" data-placed="0"><div class="sort-bank">
 <span class="sort-chip" data-group="a" onclick="gramSortPick(this,'gramSort')">board</span>
-<span class="sort-chip" data-group="a" onclick="gramSortPick(this,'gramSort')">doctor</span>
-<span class="sort-chip" data-group="a" onclick="gramSortPick(this,'gramSort')">envelope</span>
-<span class="sort-chip" data-group="a" onclick="gramSortPick(this,'gramSort')">museum</span>
-<span class="sort-chip" data-group="b" onclick="gramSortPick(this,'gramSort')">fell</span>
-<span class="sort-chip" data-group="b" onclick="gramSortPick(this,'gramSort')">measured</span>
-<span class="sort-chip" data-group="b" onclick="gramSortPick(this,'gramSort')">slid</span>
-<span class="sort-chip" data-group="b" onclick="gramSortPick(this,'gramSort')">banged</span>
+<span class="sort-chip" data-group="b" onclick="gramSortPick(this,'gramSort')">pointed</span>
+<span class="sort-chip" data-group="a" onclick="gramSortPick(this,'gramSort')">nurse</span>
+<span class="sort-chip" data-group="b" onclick="gramSortPick(this,'gramSort')">hurried</span>
+<span class="sort-chip" data-group="b" onclick="gramSortPick(this,'gramSort')">examined</span>
+<span class="sort-chip" data-group="a" onclick="gramSortPick(this,'gramSort')">breakfast</span>
+<span class="sort-chip" data-group="b" onclick="gramSortPick(this,'gramSort')">wrote</span>
+<span class="sort-chip" data-group="a" onclick="gramSortPick(this,'gramSort')">tailor</span>
 </div><div class="sort-columns">
-<div class="sort-col"><div class="sort-col-header" style="background:linear-gradient(135deg,#55C8E8,#55C8E8);">Names something</div><div class="sort-col-drop" data-col="a" onclick="gramSortDrop(this,'a','gramSort')"></div></div>
-<div class="sort-col"><div class="sort-col-header" style="background:linear-gradient(135deg,#8B6FC0,#8B6FC0);">Shows what happened</div><div class="sort-col-drop" data-col="b" onclick="gramSortDrop(this,'b','gramSort')"></div></div>
+<div class="sort-col"><div class="sort-col-header" style="background:linear-gradient(135deg,#55C8E8,#55C8E8);">Noun: names something</div><div class="sort-col-drop" data-col="a" onclick="gramSortDrop(this,'a','gramSort')"></div></div>
+<div class="sort-col"><div class="sort-col-header" style="background:linear-gradient(135deg,#8B6FC0,#8B6FC0);">Verb: shows what happened</div><div class="sort-col-drop" data-col="b" onclick="gramSortDrop(this,'b','gramSort')"></div></div>
 </div><div class="sort-score" id="gramSort-score"></div></div>
-<div class="swyk"><div class="swyk-label">🪶 Show What You Know</div>
-<div class="swyk-prompt">What would you call each group? Give the two names, and say how you told them apart.</div>
-<div class="journal-label">📓 Your answer <span class="saved-dot" id="dot-grammar"></span></div>
-<textarea class="journal-box" id="journal-grammar" data-label="Grammar response" placeholder="I noticed that..." oninput="autoSave(this,'dot-grammar')"></textarea></div>
+<h3 class="chapter-section-title g3-seed-title">So the rule is…</h3>
+<p class="g3-ww-say">Tap <b>Keep this rule</b>. Then answer the journal question.</p>
+<div class="g3-rule-host" data-rule="gram"></div>
+<div class="callout callout-info g3-journal"><span class="callout-icon">📓</span><p><strong>In your journal:</strong> Pick one noun and one verb from the sort. Use both in one sentence about Chapter 1.</p></div>
 
 </div>
 </div>
 <!-- SPELLING -->
 <div class="activity bl-navy">
-<div class="activity-head"><div class="activity-num" style="background:#0E1C42;">4</div><div style="flex:1;"><div class="activity-title">🔠 Spelling: CVC, CVCe, open/closed syllable review</div><div class="activity-sub">Day 1: Notice &mdash; work out the pattern before you are told it.</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#0E1C42;">4</div><div style="flex:1;"><div class="activity-title">🔠 Spelling: CVC, CVCe and open syllables</div><div class="activity-sub">Short vowel or long vowel?</div></div></div>
 <div class="activity-body">
-<!-- spell-notice-first -->
-<div class="key-concept NOTICEBOX" style="background:#EEF3FA;border-color:#C8D6EA;margin:0 0 14px;">
-<div class="key-concept-label" style="color:#0E1C42;">&#x1F5C2;&#xFE0F; Sort them yourself first</div>
-<p>Read these words and put them into groups in your head before anyone gives you the groups.</p>
-</div>
-
-<div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">&#x1F9D0;</span><p><strong>Look at the words below, then work through these:</strong></p>
-<ul style="margin:6px 0 0 20px;font-size:15px;color:#3A4A6B;line-height:1.8;">
-<li>Which words end with a consonant, and which end with <em>e</em>?</li>
-<li>In each group, what is the vowel doing?</li>
-<li>How many groups did you end up with?</li>
-</ul></div>
-<button class="dol-check-btn" onclick="document.getElementById('spellNotice').classList.toggle('show')">&#x1F5C2;&#xFE0F; Now name the pattern</button>
+<p class="g3-do"><b>What to do:</b> Tap Opti: today’s goal and listen.</p>
+<h3 class="chapter-section-title g3-seed-title">Watch Opti listen to the vowel</h3>
+<p class="g3-ww-say">Tap <b>Play</b>. Say each word with Opti and listen to the vowel.</p>
+<div class="g3-demo-host" data-demo="spell"></div>
+<h3 class="chapter-section-title g3-seed-title">Try one together</h3>
+<p class="g3-ww-say">Say both words out loud. Then tap your answer.</p>
+<div class="g3-guess-host" data-guess="spell"></div>
 <div class="dol-answer" id="spellNotice">
-<p><strong>Spelling Patterns This Week:</strong> We are reviewing <strong>CVC</strong> (consonant-vowel-consonant, like <em>flat</em>), <strong>CVCe</strong> (consonant-vowel-consonant-silent <em>e</em>, like <em>name</em>), and <strong>open/closed syllables</strong>. A closed syllable has a short vowel; an open syllable or CVCe word has a long vowel.</p>
+<p><strong>The patterns:</strong> In a <strong>CVC</strong> word (consonant, vowel, consonant), the last consonant closes the vowel in, so it says its <strong>short</strong> sound. In a <strong>CVCe</strong> word, the silent <em>e</em> at the end makes the vowel say its <strong>name</strong>. An <strong>open</strong> syllable ends with the vowel, so the vowel says its name too.</p>
 </div>
-
-<div class="callout callout-info"><span class="callout-icon">🎮</span><p><strong>Practice: Sort the Words!</strong> Tap a word, then tap the column where it belongs.</p></div>
+<h3 class="chapter-section-title g3-seed-title">Your turn: sort the words</h3>
+<p class="g3-ww-say">Say each word. Tap it. Then tap <b>CVC</b> or <b>CVCe</b>.</p>
 <div class="sort-game" id="spellSort"><div class="sort-bank" id="sortBank">
 <span class="sort-chip" data-group="CVC" onclick="pickSortChip(this)">flat</span>
+<span class="sort-chip" data-group="CVCe" onclick="pickSortChip(this)">tape</span>
 <span class="sort-chip" data-group="CVC" onclick="pickSortChip(this)">bed</span>
-<span class="sort-chip" data-group="CVC" onclick="pickSortChip(this)">cup</span>
-<span class="sort-chip" data-group="CVC" onclick="pickSortChip(this)">hot</span>
-<span class="sort-chip" data-group="CVCe" onclick="pickSortChip(this)">name</span>
-<span class="sort-chip" data-group="CVCe" onclick="pickSortChip(this)">kite</span>
+<span class="sort-chip" data-group="CVCe" onclick="pickSortChip(this)">ride</span>
 <span class="sort-chip" data-group="CVCe" onclick="pickSortChip(this)">bone</span>
-<span class="sort-chip" data-group="CVCe" onclick="pickSortChip(this)">cute</span>
+<span class="sort-chip" data-group="CVC" onclick="pickSortChip(this)">cup</span>
+<span class="sort-chip" data-group="CVCe" onclick="pickSortChip(this)">mule</span>
+<span class="sort-chip" data-group="CVC" onclick="pickSortChip(this)">hot</span>
 </div><div class="sort-columns">
-<div class="sort-col"><div class="sort-col-header" style="background:linear-gradient(135deg,#55C8E8,#7FD8F0);">CVC</div><div class="sort-col-drop" data-col="CVC" onclick="dropSortChip(this,'CVC')"></div></div>
-<div class="sort-col"><div class="sort-col-header" style="background:linear-gradient(135deg,#55C8E8,#7FD8F0);">CVCe</div><div class="sort-col-drop" data-col="CVCe" onclick="dropSortChip(this,'CVCe')"></div></div>
+<div class="sort-col"><div class="sort-col-header" style="background:linear-gradient(135deg,#55C8E8,#7FD8F0);">CVC: short vowel</div><div class="sort-col-drop" data-col="CVC" onclick="dropSortChip(this,'CVC')"></div></div>
+<div class="sort-col"><div class="sort-col-header" style="background:linear-gradient(135deg,#55C8E8,#7FD8F0);">CVCe: long vowel</div><div class="sort-col-drop" data-col="CVCe" onclick="dropSortChip(this,'CVCe')"></div></div>
 </div><div class="sort-score" id="sortScore"></div></div>
+<h3 class="chapter-section-title g3-seed-title">So the rule is…</h3>
+<p class="g3-ww-say">Read it. Then tap <b>Keep this rule</b>.</p>
+<div class="g3-rule-host" data-rule="spell"></div>
+
 </div></div>
-<div class="activity bl-green">
-<div class="activity-head"><div class="activity-num" style="background:#34B76F;">5</div><div style="flex:1;"><div class="activity-title">🪶 Writing Connection</div><div class="activity-sub">Connect today's reading to your own writing</div></div></div>
-<div class="activity-body">
-<p>The author shows us the Lambchop family through their actions and words. Write <strong>2–3 sentences</strong> describing your own family through what they DO, not just what they look like.</p>
-<div class="journal-label">📓 Your writing <span class="saved-dot" id="dot-writing"></span></div>
-<textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="I remember a time when..." oninput="autoSave(this,'dot-writing')"></textarea>
-</div></div>
+
 <div class="tab-next-wrap">
 <p class="tab-transition-voice">Words sharpened! Time to open the book.</p>
 <button class="tab-next-btn" onclick="switchTab('reading')">Continue to 📖 Reading →</button>
@@ -2439,23 +3369,19 @@ function checkMorphFill(btn){var g=btn.closest('.fillin-game');var all=true;g.qu
 </div>
 <div class="tracker-chapter-label">📍 You are here: <strong>Chapter 1 &mdash; The Big Bulletin Board</strong></div></div>
 <div class="activity bl-cyan">
-<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">1</div><div style="flex:1;"><div class="activity-title">📕 Read: Chapter 1</div><div class="activity-sub">Read carefully. Take your time.</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">1</div><div style="flex:1;"><div class="activity-title">📕 Read: Chapter 1</div><div class="activity-sub">The Big Bulletin Board</div></div></div>
 <div class="activity-body">
-<p>Read Chapter 1 carefully. Focus on how the author introduces each character.</p>
-<!-- pause-before-reading -->
-<div class="callout callout-info" style="margin-bottom:14px;"><span class="callout-icon">&#x23F8;&#xFE0F;</span><p><strong>Read these first.</strong> Look them over before you open your book, then stop and answer each one when you reach that part.</p></div>
+<p class="g3-do" data-say="read"><b>What to do:</b> Read the Pause and Think question first. Then read all of Chapter 1 in your book. Stop at the question and say your answer out loud.</p>
 <div class="pause-columns"><div class="pause-col">
 <div class="socratic-box" style="margin-bottom:0;"><div class="socratic-label">⏸️ Pause &amp; Think</div>
-<p class="socratic-q"><strong>Stop when Mrs. Lambchop says, &ldquo;Then Stanley and I will go see Dr. Dan and hear what he has to say.&rdquo;</strong> You have met the characters and seen where they live. Now name the <strong>problem</strong> in one sentence &mdash; and say whether it is a problem for Stanley or for his family.</p></div>
-<div class="journal-label">📓 Your response <span class="saved-dot" id="dot-pause1"></span></div>
-<textarea class="journal-box" id="journal-pause1" data-label="Pause &amp; Think" placeholder="I think..." oninput="autoSave(this,'dot-pause1')"></textarea>
+<p class="socratic-q"><strong>Stop when Mrs. Lambchop says she will take Stanley to see Dr. Dan.</strong> You’ve met the characters and seen where they live. What is the problem? Is it a problem for Stanley, or for his family? Say it out loud.</p></div>
 </div></div>
-
 <div class="open-book-wrap"><div class="open-book-cover"></div><div class="open-book-spine"></div><div class="open-book-pages-3"></div><div class="open-book-pages-2"></div><div class="open-book-pages-1"></div>
 <div class="open-book"><div class="open-book-left"><div class="open-book-left-deco">📬</div></div>
 <div class="open-book-right"><div class="open-book-title"><em>Flat Stanley</em></div><div style="height:10px;"></div>
 <div class="open-book-chapter" style="font-size:14px;color:#7A88A8;font-style:normal;font-family:'Nunito',sans-serif;font-weight:700;">Chapter 1</div>
-<div class="open-book-prompt" style="margin-top:8px;">Open your book to the chapter listed above. Read at your own pace, and the Pause &amp; Think prompts above are your stopping points.</div></div></div></div>
+<div class="open-book-prompt" style="margin-top:8px;">Open your book to Chapter 1. Read the whole chapter. It ends when the nurse measures Stanley.</div></div></div></div>
+
 </div></div>
 <div class="tab-next-wrap">
 <p class="tab-transition-voice">You&rsquo;ve read and thought carefully. Time to show what you know!</p>
@@ -2465,57 +3391,43 @@ function checkMorphFill(btn){var g=btn.closest('.fillin-game');var all=true;g.qu
 <div class="callout callout-info" style="margin-bottom:20px;"><span class="callout-icon">📬</span>
 <p>Answer the comprehension questions below in complete sentences. When done, scroll down to copy or download all your work.</p></div>
 <div class="activity bl-cyan">
-<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">📖</div><div style="flex:1;"><div class="activity-title">Reading Comprehension</div><div class="activity-sub">Answer in complete sentences. Use evidence from the text.</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">📖</div><div style="flex:1;"><div class="activity-title">📖 Chapter Thinking</div><div class="activity-sub">Answer in full sentences. Use details from the book.</div></div></div>
 <div class="activity-body">
-<div class="q-block"><div class="q-text"><span class="q-num">1</span>How does the author introduce the Lambchop family? What do we learn about them in the first few paragraphs?</div></div>
-<textarea class="journal-box" id="journal-q1" data-label="Q1: How does the author introduce the Lambchop family? What do w" placeholder="The author introduces the family by..." oninput="autoSave(this,'dot-q1');gatherAnswers();" style="min-height:60px;"></textarea>
-<div class="q-block"><div class="q-text"><span class="q-num">2</span>Compare how Mr. Lambchop and Mrs. Lambchop each react to Stanley being flat. How are they different?</div></div>
-<textarea class="journal-box" id="journal-q2" data-label="Q2: Compare how Mr. Lambchop and Mrs. Lambchop each react to Sta" placeholder="Mr. Lambchop reacts by... but Mrs. Lambchop..." oninput="autoSave(this,'dot-q2');gatherAnswers();" style="min-height:60px;"></textarea>
-<div class="q-block"><div class="q-text"><span class="q-num">3</span>What does Dr. Dan say about Stanley? Why do you think the author included this scene?</div></div>
-<textarea class="journal-box" id="journal-q3" data-label="Q3: What does Dr. Dan say about Stanley? Why do you think the au" placeholder="Dr. Dan says... The author included this because..." oninput="autoSave(this,'dot-q3');gatherAnswers();" style="min-height:60px;"></textarea>
+<p class="g3-do" data-say="chq"><b>What to do:</b> Say the characters’ names out loud first. Then answer the two questions in full sentences. Use details from the book.</p>
+<div class="callout callout-info g3-sayit"><span class="callout-icon">🗣️</span><p><strong>Say it out loud:</strong> Who are the characters in Chapter 1? Name as many as you can.</p></div>
+<div class="q-block"><div class="q-text"><span class="q-num">1</span>What do Mr. and Mrs. Lambchop care about? Use a detail from the book to show it.</div></div>
+<textarea class="journal-box" id="journal-q2" data-label="Q1: What do Mr. and Mrs. Lambchop care about? Use a detail from the book to show it." placeholder="Mr. and Mrs. Lambchop care about ... I know because ..." oninput="autoSave(this,'dot-q2');gatherAnswers();" style="min-height:60px;"></textarea>
+<div class="q-block"><div class="q-text"><span class="q-num">2</span>What does Dr. Dan say about Stanley? Why do you think the author put this part in the story?</div></div>
+<textarea class="journal-box" id="journal-q3" data-label="Q2: What does Dr. Dan say about Stanley? Why do you think the author put this part in the story?" placeholder="Dr. Dan says ... I think the author put it in because ..." oninput="autoSave(this,'dot-q3');gatherAnswers();" style="min-height:60px;"></textarea>
+
 </div></div>
 <div class="activity bl-gold" style="margin-top:18px;" id="writers-workshop">
 <div class="activity-head" style="background:linear-gradient(135deg,#FFF8E8,#FFF3DC);border-bottom-color:#F5E6C8;">
 <div class="activity-num" style="background:#C7922C;">✍️</div><div style="flex:1;">
-<div class="activity-title">Writer&rsquo;s Workshop: Week 2 &middot; PLAN</div>
-<div class="activity-sub">Map your story&rsquo;s shape</div></div></div>
+<div class="activity-title">Writer&rsquo;s Workshop: Week 2 &middot; Plan</div>
+<div class="activity-sub">Map your story</div></div></div>
 <div class="activity-body">
-<div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-<span style="background:#E8F1E8;color:#4A7C2E;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Seed Ideas</span>
-<span style="background:#C7922C;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">★ Plan</span>
-<span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Draft</span>
-<span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Add Craft</span>
-<span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Revise & Edit</span>
-<span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Publish</span>
+<p class="g3-do" data-say="ww"><b>What to do:</b> Tap Opti: today’s goal and listen. Then find Plan on the path below. That’s your step today.</p>
+<p class="g3-ww-today">Today: <strong>map your story’s beginning, middle and end</strong></p><p class="g3-arc-k">Your true story, step by step</p><ol class="g3-arc"><li class="done">Seed Ideas</li><li class="now">Plan</li><li>Draft</li><li>Revise</li><li>Publish</li></ol>
+<h3 class="chapter-section-title g3-seed-title">Your week 1 work</h3>
+<p class="g3-ww-say">Here’s your moment and what you wrote last week. Don’t see it? That’s okay. Picture your moment now.</p>
+<div class="g3-carry-host"></div>
+<h3 class="chapter-section-title g3-seed-title">Clara maps her story</h3>
+<p class="g3-ww-say">Tap <b>Play</b>. Listen to Clara put her story into three boxes. Then answer Clara’s question.</p>
+<div class="g3-demo-host"></div>
+<h3 class="chapter-section-title g3-seed-title">Try it together: beginning, middle or end?</h3>
+<p class="g3-ww-say">Read each part of Clara’s story. Tap <b>Beginning</b>, <b>Middle</b> or <b>End</b>.</p>
+<div class="g3-guess-host" data-guess="ww"></div>
+<h3 class="chapter-section-title g3-seed-title">Your turn: map your story</h3>
+<p class="g3-ww-say">Type one line for each box. Start each line with its box name: <b>Beginning</b>, <b>Middle</b>, <b>End</b>.</p>
+<div class="g3-wbox">
+<div class="journal-label">📓 My story map <span class="saved-dot" id="dot-writing"></span></div>
+<textarea class="journal-box" id="journal-writing" data-label="My story map" placeholder="Beginning: I ...&#10;Middle: ...&#10;End: ..." oninput="autoSave(this,'dot-writing');gatherAnswers();" style="min-height:130px;"></textarea>
 </div>
-<div class="callout callout-info" style="margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> Today: <strong>PLAN.</strong> Use a simple Story Map: Beginning box → Problem box → 3 Event boxes → Ending box.</p></div>
-<div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-<div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Meet Clara, our example writer</div>
-<p style="font-size:14px;">Clara is a 3rd grader just like you. Watch how she works through today&rsquo;s writing step.</p>
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
-<div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;"><div style="font-size:11px;color:#C7627E;font-weight:700;">BEFORE</div><div style="font-style:italic;font-size:13px;margin-top:4px;">Clara&rsquo;s rough plan: I found a bird. I showed my mom. We helped it.</div></div>
-<div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;"><div style="font-size:11px;color:#4A7C2E;font-weight:700;">AFTER</div><div style="font-style:italic;font-size:13px;margin-top:4px;"><em>Beginning:</em> Pushed open screen door. Saw the bird. <em>Middle:</em> Called Mom. She got a box. Bird was shaking. We put grass in the box. <em>End:</em> Drove to the wildlife center. Said goodbye. Felt proud and sad.</div></div>
-</div>
-<p style="margin-top:10px;font-size:13px;color:#3A4A6B;"><strong>Notice:</strong> Clara&rsquo;s rough plan was three flat sentences. Her map has a CLEAR beginning, MIDDLE with events, and an END with feelings.</p>
-</div>
-<div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-<div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Parts of a Narrative</div>
-<p style="font-size:13px;color:#3D5285;margin-bottom:8px;"><strong>Clara&rsquo;s example (filled):</strong></p>
-<div style="background:#FFF;border:1px solid #C8DCEE;border-radius:6px;padding:10px;font-size:13px;font-style:italic;"><div style='display:grid;grid-template-columns:repeat(3,1fr);gap:8px;font-size:12px;'><div style='background:#E8F1E8;border-radius:8px;padding:8px;'><strong style='color:#4A7C2E;'>🟢 Beginning</strong><br><em>Screen door. Saw bird.</em></div><div style='background:#FFF8E1;border-radius:8px;padding:8px;'><strong style='color:#C7922C;'>🟡 Middle</strong><br><em>Called Mom. Got box. Bird shaking.</em></div><div style='background:#FDEAEA;border-radius:8px;padding:8px;'><strong style='color:#C7627E;'>🔴 End</strong><br><em>Wildlife center. Goodbye. Proud.</em></div></div></div>
-<p style="margin-top:12px;font-size:13px;color:#3D5285;"><strong>Your turn:</strong></p>
-<div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:14px;margin-top:8px;font-size:13px;"><div style='display:grid;grid-template-columns:repeat(3,1fr);gap:8px;font-size:12px;'><div style='background:#FFF;border:1px solid #E8F1E8;border-radius:6px;padding:8px;'><strong style='color:#4A7C2E;'>🟢 Beginning</strong><br>___</div><div style='background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:8px;'><strong style='color:#C7922C;'>🟡 Middle</strong><br>___</div><div style='background:#FFF;border:1px solid #F5C8C8;border-radius:6px;padding:8px;'><strong style='color:#C7627E;'>🔴 End</strong><br>___</div></div></div>
-</div>
-<div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-<div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-<p style="font-size:13px;margin-bottom:6px;">Stuck? Try one of these:</p>
-<ul style="margin:0 0 0 18px;font-size:14px;">
-<li style="margin-bottom:4px;">&ldquo;It all started when ___.&rdquo;</li>
-<li style="margin-bottom:4px;">&ldquo;Then ___ happened.&rdquo;</li>
-<li style="margin-bottom:4px;">&ldquo;In the end, I learned ___.&rdquo;</li>
-</ul></div>
-<div class="callout callout-info" style="background:#E8F1E8;border-color:#A8C8A8;margin:0 0 10px 0;padding:10px 14px;"><span class="callout-icon">📝</span><p style="font-size:14px;"><strong>Now you try.</strong> Use what Clara showed you. Borrow a sentence frame if you want.</p></div>
-<div class="textbox-prompt">Map YOUR story using Beginning, Middle, and End. Write at least one sentence for each part.</div>
-<textarea class="journal-box" id="journal-wp" data-label="Writer's Workshop: Plan" placeholder="My writing..." oninput="autoSave(this,'dot-wp');gatherAnswers();" style="min-height:100px;"></textarea>
+<h3 class="chapter-section-title g3-seed-title">Check your work</h3>
+<p class="g3-ww-say">Tap each line that is true for your map.</p>
+<div class="g3-wwcheck-host"></div>
+
 </div></div>
 <div class="gathered-card"><div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
 <div class="gathered-body"><p class="gathered-intro">Everything you typed is gathered below.</p>
@@ -2527,10 +3439,10 @@ function checkMorphFill(btn){var g=btn.closest('.fillin-game');var all=true;g.qu
 <div class="turn-in-header"><div class="turn-in-header-icon">📬</div><div><div class="turn-in-header-label">Ready to Submit?</div><div class="turn-in-header-title">Before You Turn In</div></div></div>
 <div class="turn-in-body"><p class="turn-in-intro">Check off each item.</p>
 <div class="turn-in-checklist">
-<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all comprehension questions in complete sentences.</div></div>
-<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my Show What You Know and Writing Connection.</div></div>
-<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied my work to Canvas or downloaded the PDF.</div></div>
-<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">Everything is submitted.</div></div>
+<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered both chapter questions in full sentences.</div></div>
+<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I made my story map: one line each for the beginning, middle and end.</div></div>
+<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Show What You Know about the prefix re.</div></div>
+<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied my work and pasted it in Canvas.</div></div>
 </div></div></div>
 </div><!-- /tab-assignment -->
 <div class="footer">
@@ -2568,12 +3480,13 @@ function oaoGoTabTop(tabId) {
   } catch (e) {}
 }
 
+function dolHighlight(word,explanation){word.classList.toggle('highlighted');var ex=document.getElementById('dolExplain');if(!ex)return;var on=document.querySelectorAll('#dolModel .highlighted');ex.textContent=(word.classList.contains('highlighted')&&explanation)?'→ '+explanation:(on.length?ex.textContent:'');}
 function expandIntro(){document.getElementById("introSection").classList.remove("collapsed")}
 function gatherAnswers(){var output="";var sections=[
-{title:"🌅 WARM-UP",ids:["journal-wgrd","journal-dol"]},
-{title:"🔤 WORD STUDY",ids:["journal-swyk","journal-grammar","journal-writing"]},
-{title:"📖 READING",ids:["journal-pause1"]},
-{title:"📬 COMPREHENSION",ids:["journal-q1","journal-q2","journal-q3","journal-wp"]}
+{title:"🌅 WARM-UP",ids:["journal-dol"]},
+{title:"🔤 WORD STUDY",ids:["journal-swyk"]},
+{title:"📖 CHAPTER THINKING",ids:["journal-q2","journal-q3"]},
+{title:"✍️ WRITER'S WORKSHOP",ids:["journal-writing"]}
 ];
 output+="LESSON 2.1 — Flat Stanley, The Big Bulletin Board (full)\n";
 output+="════════════════════════════════════════\n\n";
@@ -3408,4 +4321,9 @@ function gramSpotFix(word, sid){
 })();
 </script>
 
+
+<!-- ═════════ OAO SPARKLE LAYER (additive) ═════════ -->
+<link rel="stylesheet" href="g3-sparkle.css">
+<script src="g3-sparkle.js" defer></script>
+<!-- ═════════ END OAO SPARKLE ═════════ -->
 </body></html>

@@ -6,6 +6,18 @@ repo, lesson, out = sys.argv[1:4]
 h = io.open(os.path.join(repo, lesson), encoding='utf-8').read()
 js = io.open(os.path.join(repo, 'g3-sparkle.js'), encoding='utf-8').read()
 css = io.open(os.path.join(repo, 'g3-sparkle.css'), encoding='utf-8').read()
+# one step at a time: onestep.js/.css are loaded by URL at runtime, which a preview opened from the chat can't reach.
+# Data URLs worked in a browser but not in the chat's file preview (its page rules block scripts from data: URLs,
+# so Bethany saw every activity open at once). They now ride along as inline text instead (Dec 17 2026).
+import json
+_load = ("var osl = document.createElement('link'); osl.rel = 'stylesheet'; osl.href = 'onestep.css'; document.head.appendChild(osl);\n"
+         "    var oss = document.createElement('script'); oss.src = 'onestep.js'; document.body.appendChild(oss);")
+if _load in js:
+    _j = lambda f: json.dumps(io.open(os.path.join(repo, f), encoding='utf-8').read()).replace('</', '<\\/')
+    js = js.replace(_load, "var osl = document.createElement('style'); osl.textContent = %s; document.head.appendChild(osl);\n"
+                           "    var oss = document.createElement('script'); oss.setAttribute('data-os', 'inline'); oss.textContent = %s; document.body.appendChild(oss);" % (_j('onestep.css'), _j('onestep.js')))
+else:
+    raise SystemExit('preview: onestep loader not found in g3-sparkle.js')
 def uri(rel):
     p = os.path.join(repo, 'assets', rel)
     if not os.path.exists(p): return None

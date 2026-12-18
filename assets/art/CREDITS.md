@@ -75,3 +75,9 @@ AI-generated for Optima Academy Online on Nov 15 2026 (ElevenLabs Flows, model g
 - ext-edward-holbein.jpg — Edward VI as a Child, Hans Holbein the Younger, about 1538 (National Gallery of Art). Public domain (Wikimedia Commons, Google Art Project).
 - ext-godspeed-leighton.jpg — God Speed!, Edmund Blair Leighton, 1900. Public domain (Wikimedia Commons, "Leighton-God Speed!.jpg").
 - ext-reader-fragonard.jpg — A Young Girl Reading, Jean-Honoré Fragonard, about 1769 (National Gallery of Art). Public domain (Wikimedia Commons, "Fragonard, The Reader.jpg").
+
+## Week 1 (Flat Stanley) — assets/art/stanley/
+- stanley-office-board.jpg — Office Board, John F. Peto, 1885 (The Metropolitan Museum of Art). Public domain / CC0 (Wikimedia Commons, "Office Board MET DT2061.jpg"). Resized to 900 px wide.
+
+## Companions
+- companions/clara.jpg, clara-face.jpg: Clara, the 3rd-grade writer in Writer's Workshop. Original illustration made by Bethany Birchum (OAO) with ChatGPT image generation, Dec 2026.

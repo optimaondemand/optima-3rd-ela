@@ -1,0 +1,1093 @@
+{
+ "week": 2,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "_note": "ElevenLabs voices for G3 ELA (eleven_v4, one take, no filter). Clara chosen by Bethany Dec 17 2026 after a test line on two voices (flow xMmHAzDA7o671ivVhxmS). Child voices can't be designed from a prompt, so Clara uses an existing library voice.",
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "2.1",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome to week 2! Last week, a bulletin board fell on Stanley, and he woke up flat. This week you’ll be a story detective. You’ll look for three things in every story: who is in it, where it happens, and what goes wrong. Today you’ll read all of Chapter 1 again with those three things in mind.",
+   "chars": 295,
+   "file": "assets/audio/guide/opti/g3ela-2-1-welcome.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] This week, you’re a story detective. Every story has three parts to find. The characters are the people in it, like Stanley and Arthur. The setting is where it happens, like the Lambchops’ house. The problem is what goes wrong, like a board falling on Stanley. Pick one of the two lenses below. Then write the names of three characters in your journal.",
+   "chars": 361,
+   "file": "assets/audio/guide/opti/g3ela-2-1-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. In the correct one, two whole sentences are joined by the word but. Stanley was as flat as a pancake. He felt fine. When but joins them, a comma goes right before but. And Stanley is a name, so it starts with a capital letter. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 340,
+   "file": "assets/audio/guide/opti/g3ela-2-1-teach-dol.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn your first prefix. A prefix is a small part on the front of a word, and it changes what the word means. Re is a prefix, and it means again. For example, re plus paint is repaint, and repaint means paint again. Watch me take one apart. Then you’ll build some.",
+   "chars": 289,
+   "file": "assets/audio/guide/opti/g3ela-2-1-teach-morph.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn four words from Chapter 1, and you’ll use two detective tools. Tool one: what’s happening in the story? Tool two: is there a smaller word inside? For example, thankful has thank inside it, so it has something to do with saying thank you. Watch me try cheerfully.",
+   "chars": 293,
+   "file": "assets/audio/guide/opti/g3ela-2-1-teach-vocab.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn two jobs that words do. A noun names a person, place or thing, like girl, park or kite. A verb shows what happened, like ran or laughed. For example: The girl ran to the park. Girl and park are nouns. Ran is the verb. Watch Clara and me find them.",
+   "chars": 278,
+   "file": "assets/audio/guide/opti/g3ela-2-1-teach-gram.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll hear the difference between short and long vowels. In can, the n closes in the a, so it’s short. Add a silent e, and you get cane. Now the a says its name. That’s because the silent e changes the vowel. Watch me try three words. Then you’ll sort some.",
+   "chars": 276,
+   "file": "assets/audio/guide/opti/g3ela-2-1-teach-spell.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read all of Chapter 1 again. This time, read like a detective. Look for the characters, the setting and the problem. Read the Pause and Think question first. It’s the part where Mrs. Lambchop says she’ll take Stanley to see Dr. Dan. Stop there and say your answer out loud. Then read to the end of the chapter.",
+   "chars": 323,
+   "file": "assets/audio/guide/opti/g3ela-2-1-teach-read.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say the characters’ names out loud. There are more than four, so don’t forget the people Stanley meets. Then answer the two questions in full sentences. A detail from the book sounds like this: Mrs. Lambchop wrote down the measurements. Put a detail like that in each answer.",
+   "chars": 312,
+   "file": "assets/audio/guide/opti/g3ela-2-1-teach-chq.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] This week, you’ll plan your true story. A plan is like a map. It shows where your story starts, where it goes and where it ends. Every story has three parts: a beginning, a middle and an end. For example, a story about losing a tooth starts when it feels wiggly, the middle is when it falls out, and the end is when you put it under your pillow. Today you’ll make your own map, with one line in each box. Let’s see how Clara does it.",
+   "chars": 442,
+   "file": "assets/audio/guide/opti/g3ela-2-1-teach-write.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Clara, last week you told your bird story out loud. Now let’s put it on a map. What goes in the beginning?",
+   "chars": 106,
+   "file": "assets/audio/guide/demo/g3ela-2-1-ww-1.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "The beginning is where it starts. I push open the screen door, and there’s a tiny bird on the mat.",
+   "chars": 98,
+   "file": "assets/audio/guide/demo/g3ela-2-1-ww-2.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So your reader meets the problem right away: a scared little bird. What happens next?",
+   "chars": 85,
+   "file": "assets/audio/guide/demo/g3ela-2-1-ww-3.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "In the middle, I run in and call my mom. She gets a shoebox, and we put the bird inside.",
+   "chars": 88,
+   "file": "assets/audio/guide/demo/g3ela-2-1-ww-4.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "And the end is when we drive the bird to the wildlife center.",
+   "chars": 61,
+   "file": "assets/audio/guide/demo/g3ela-2-1-ww-5.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at Clara’s map. The beginning starts the story. The middle is where things happen. The end is how it wraps up. Each box gets just one line, so it’s quick to write.",
+   "chars": 168,
+   "file": "assets/audio/guide/demo/g3ela-2-1-ww-6.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Make your own map. Write one line for the beginning, one for the middle and one for the end.",
+   "chars": 112,
+   "file": "assets/audio/guide/demo/g3ela-2-1-ww-end.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which box do you think will be the hardest to fill in?",
+   "chars": 54,
+   "file": "assets/audio/guide/demo/g3ela-2-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Think about the very first second. Where were you standing?",
+   "chars": 59,
+   "file": "assets/audio/guide/demo/g3ela-2-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Me too! Ask yourself, what did I do next? Then what?",
+   "chars": 52,
+   "file": "assets/audio/guide/demo/g3ela-2-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Think about how it stopped. Where were you when it was over?",
+   "chars": 60,
+   "file": "assets/audio/guide/demo/g3ela-2-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "That’s okay. Read your work from last week. It’s all up there.",
+   "chars": 62,
+   "file": "assets/audio/guide/demo/g3ela-2-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demos[0].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a word: repaint. Let’s look at the very front of it.",
+   "chars": 59,
+   "file": "assets/audio/guide/demo/g3ela-2-1-morph-1.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demos[0].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "See the r and the e at the front? Cover them with your finger. Paint is left, and paint is a real word.",
+   "chars": 103,
+   "file": "assets/audio/guide/demo/g3ela-2-1-morph-2.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demos[0].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So the word has two parts: re, plus the base word paint. A part on the front of a word is called a prefix.",
+   "chars": 106,
+   "file": "assets/audio/guide/demo/g3ela-2-1-morph-3.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demos[0].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Re means again. So repaint means paint again. If rain washes the paint off a sign, you repaint it.",
+   "chars": 98,
+   "file": "assets/audio/guide/demo/g3ela-2-1-morph-4.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demos[0].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now try one with me.",
+   "chars": 20,
+   "file": "assets/audio/guide/demo/g3ela-2-1-morph-end.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demos[1].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a new word: cheerfully. Let’s use two detective tools.",
+   "chars": 61,
+   "file": "assets/audio/guide/demo/g3ela-2-1-vocab-1.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demos[1].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tool one: what’s happening? A big board fell on Stanley, but he was not hurt. He isn’t crying or yelling for help.",
+   "chars": 114,
+   "file": "assets/audio/guide/demo/g3ela-2-1-vocab-2.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demos[1].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "He just asks, what’s going on here? So he sounds calm, and maybe even happy.",
+   "chars": 76,
+   "file": "assets/audio/guide/demo/g3ela-2-1-vocab-3.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demos[1].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tool two: look inside the word. I see cheer. Cheer is a happy feeling. Ful means full of. So cheerfully means in a way that’s full of cheer: happy and bright.",
+   "chars": 158,
+   "file": "assets/audio/guide/demo/g3ela-2-1-vocab-4.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demos[1].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s the trick. Look at what’s happening in the story, and look for a smaller word inside. Now try one with me.",
+   "chars": 113,
+   "file": "assets/audio/guide/demo/g3ela-2-1-vocab-end.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demos[2].clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I wrote a sentence about my cat. My cat jumped on the table.",
+   "chars": 60,
+   "file": "assets/audio/guide/demo/g3ela-2-1-gram-1.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demos[2].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cat names an animal. Table names a thing. Words that name are called nouns.",
+   "chars": 75,
+   "file": "assets/audio/guide/demo/g3ela-2-1-gram-2.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demos[2].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Jumped tells what the cat did. A word that shows what happened is called a verb.",
+   "chars": 80,
+   "file": "assets/audio/guide/demo/g3ela-2-1-gram-3.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demos[2].clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What if I change jumped to slept? My cat slept on the table.",
+   "chars": 60,
+   "file": "assets/audio/guide/demo/g3ela-2-1-gram-4.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demos[2].clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now the cat does something different, because you changed the verb. The nouns stayed the same.",
+   "chars": 94,
+   "file": "assets/audio/guide/demo/g3ela-2-1-gram-5.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demos[2].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "A noun names a person, place or thing. A verb shows what happened. Most sentences need both.",
+   "chars": 92,
+   "file": "assets/audio/guide/demo/g3ela-2-1-gram-end.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demos[3].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say hop. H, o, p: consonant, vowel, consonant. The p closes the o in, like a door, so the o is short.",
+   "chars": 101,
+   "file": "assets/audio/guide/demo/g3ela-2-1-spell-1.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demos[3].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "That’s a CVC word, with a short vowel.",
+   "chars": 38,
+   "file": "assets/audio/guide/demo/g3ela-2-1-spell-2.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demos[3].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now add a silent e: hope. The e makes no sound, but it makes the o say its name: oh.",
+   "chars": 84,
+   "file": "assets/audio/guide/demo/g3ela-2-1-spell-3.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demos[3].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "That’s a CVCe word, with a long vowel.",
+   "chars": 38,
+   "file": "assets/audio/guide/demo/g3ela-2-1-spell-4.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demos[3].clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Last, say go. Nothing comes after the o, so it’s open. An open vowel says its name too.",
+   "chars": 87,
+   "file": "assets/audio/guide/demo/g3ela-2-1-spell-5.mp3"
+  },
+  {
+   "lesson": "2.1",
+   "kind": "demo",
+   "key": "demos[3].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "When you sort, say each word out loud. Then look at the end. A silent e means the vowel says its name.",
+   "chars": 102,
+   "file": "assets/audio/guide/demo/g3ela-2-1-spell-end.mp3"
+  },
+  {
+   "lesson": "2.2",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, you found the characters, the setting and the problem in Chapter 1. Today you’ll read it one more time, and you’ll listen to the characters. What people say and do tells you what they’re like. Here’s something to look for: what does Mr. Lambchop say when Arthur yells hey?",
+   "chars": 297,
+   "file": "assets/audio/guide/opti/g3ela-2-2-welcome.mp3"
+  },
+  {
+   "lesson": "2.2",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Good readers learn about characters from what they say and what they do. The author doesn’t always tell you. For example, if a girl shares her lunch with a new kid, the author doesn’t need to say she’s kind. You can tell from what she does. Pick one of the two lenses below. Then write about one character in your journal.",
+   "chars": 331,
+   "file": "assets/audio/guide/opti/g3ela-2-2-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "2.2",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. In the correct one, Arthur is talking, so his exact words go inside quotation marks. His words end with a comma, not a period, because the sentence keeps going: said Arthur. And the comma goes inside the closing mark. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 331,
+   "file": "assets/audio/guide/opti/g3ela-2-2-teach-dol.mp3"
+  },
+  {
+   "lesson": "2.2",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Remember, the prefix re means again. For example, take re off rewrap, and wrap is left. Rewrap means wrap again. Today you’ll match each word to the base word hiding after re.",
+   "chars": 193,
+   "file": "assets/audio/guide/opti/g3ela-2-2-teach-morph.mp3"
+  },
+  {
+   "lesson": "2.2",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll match our four words to their meanings: cheerfully, politeness, measurements and altered. If you get stuck, think about who said it in the story. For example, the nurse took Stanley’s measurements. So ask yourself, what did the nurse find out?",
+   "chars": 268,
+   "file": "assets/audio/guide/opti/g3ela-2-2-teach-vocab.mp3"
+  },
+  {
+   "lesson": "2.2",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Remember, a verb shows what happened. Today you’ll find the verb in each sentence. Here’s a trick: ask, what did they do? For example: The puppy barked at the mail. What did the puppy do? It barked. So barked is the verb.",
+   "chars": 239,
+   "file": "assets/audio/guide/opti/g3ela-2-2-teach-gram.mp3"
+  },
+  {
+   "lesson": "2.2",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Remember, a silent e at the end makes the vowel say its name. For example, in time, the e is silent, and the i says its name: eye. Today you’re a sound detective. Say all four words in a row, and find the one where the vowel says its name.",
+   "chars": 257,
+   "file": "assets/audio/guide/opti/g3ela-2-2-teach-spell.mp3"
+  },
+  {
+   "lesson": "2.2",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll reread Chapter 1, and you’ll listen to the characters. Read the Pause and Think question first. It’s the part where Mr. Lambchop tells Arthur what hay is for. Stop there and say your answer out loud. Then keep reading, and notice what each person says and does.",
+   "chars": 274,
+   "file": "assets/audio/guide/opti/g3ela-2-2-teach-read.mp3"
+  },
+  {
+   "lesson": "2.2",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud what Mrs. Lambchop says or does. Then answer the two questions in full sentences. Use the word but to show a difference. For example: My cat sleeps all day, but my dog runs around the yard. That’s how you can tell two characters apart.",
+   "chars": 285,
+   "file": "assets/audio/guide/opti/g3ela-2-2-teach-chq.mp3"
+  },
+  {
+   "lesson": "2.2",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Last time, you made a story map. Today you’ll put your events in order, and you’ll use time-order words. Time-order words tell your reader what happened when. They’re words like first, next, then and finally. For example: First, I mixed the batter. Then I poured it in the pan. Finally, we ate the cake. Without those words, your reader might get lost. Watch how Clara adds them.",
+   "chars": 388,
+   "file": "assets/audio/guide/opti/g3ela-2-2-teach-write.mp3"
+  },
+  {
+   "lesson": "2.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Clara, your map has your events. How will your reader know what order they go in?",
+   "chars": 81,
+   "file": "assets/audio/guide/demo/g3ela-2-2-ww-1.mp3"
+  },
+  {
+   "lesson": "2.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I’ll put First in front of the very first thing. First, I push open the screen door.",
+   "chars": 84,
+   "file": "assets/audio/guide/demo/g3ela-2-2-ww-2.mp3"
+  },
+  {
+   "lesson": "2.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Then the next thing that happened. Next, I see a tiny bird shaking on the mat.",
+   "chars": 78,
+   "file": "assets/audio/guide/demo/g3ela-2-2-ww-3.mp3"
+  },
+  {
+   "lesson": "2.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Then Mom and I put it in a shoebox.",
+   "chars": 35,
+   "file": "assets/audio/guide/demo/g3ela-2-2-ww-4.mp3"
+  },
+  {
+   "lesson": "2.2",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "And the last one gets Finally. Finally, we drive to the wildlife center.",
+   "chars": 72,
+   "file": "assets/audio/guide/demo/g3ela-2-2-ww-5.mp3"
+  },
+  {
+   "lesson": "2.2",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Those four words are called time-order words. They work like signs on a road. First tells your reader where to start, and Finally tells them the story is ending.",
+   "chars": 161,
+   "file": "assets/audio/guide/demo/g3ela-2-2-ww-6.mp3"
+  },
+  {
+   "lesson": "2.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write your events in order, one on each line. Start the lines with First, Next, Then and Finally.",
+   "chars": 117,
+   "file": "assets/audio/guide/demo/g3ela-2-2-ww-end.mp3"
+  },
+  {
+   "lesson": "2.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which time-order word is your favorite?",
+   "chars": 39,
+   "file": "assets/audio/guide/demo/g3ela-2-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "2.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Me too! It tells my reader, this is where it all starts.",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-2-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "2.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Those are good helpers in the middle. You can use both.",
+   "chars": 55,
+   "file": "assets/audio/guide/demo/g3ela-2-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "2.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Finally sounds so grown-up. It tells my reader the end is coming.",
+   "chars": 65,
+   "file": "assets/audio/guide/demo/g3ela-2-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "2.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "That’s okay. Try all four in your writing, and see how they sound.",
+   "chars": 66,
+   "file": "assets/audio/guide/demo/g3ela-2-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "2.3",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Today you’ll read Chapter 2, called Being Flat. Stanley is getting used to his new shape. Here’s something to look for: in Chapter 1, being flat was the problem. In Chapter 2, can being flat help solve a problem?",
+   "chars": 226,
+   "file": "assets/audio/guide/opti/g3ela-2-3-welcome.mp3"
+  },
+  {
+   "lesson": "2.3",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. In the correct one, Stanley is talking, so his words go inside quotation marks. His words end with a comma, because the sentence keeps going: Stanley told his mother. If someone shouts, use an exclamation point instead. For example: “Watch out!” yelled Dad. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 371,
+   "file": "assets/audio/guide/opti/g3ela-2-3-teach-dol.mp3"
+  },
+  {
+   "lesson": "2.3",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Remember, the prefix re means again. Today you’ll cover the re and type the base word. For example, in rename, cover the r and the e. Name is left. So name is the base word, and rename means name again.",
+   "chars": 220,
+   "file": "assets/audio/guide/opti/g3ela-2-3-teach-morph.mp3"
+  },
+  {
+   "lesson": "2.3",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll meet four new words from Chapter 2: grating, envelope, valuable and limber. Read each meaning first. Then put each word in a sentence where it makes sense. For example, a grating is metal bars over a hole. So a sentence about a drain might need grating.",
+   "chars": 278,
+   "file": "assets/audio/guide/opti/g3ela-2-3-teach-vocab.mp3"
+  },
+  {
+   "lesson": "2.3",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll decide if each word is a noun or a verb. Here’s a test. Put the in front of the word. The pencil works, so pencil is a noun. The painted doesn’t work. Painted shows what happened, so it’s a verb.",
+   "chars": 220,
+   "file": "assets/audio/guide/opti/g3ela-2-3-teach-gram.mp3"
+  },
+  {
+   "lesson": "2.3",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll climb a word ladder. Each rung changes one letter. Listen to what happens when a silent e comes and goes. For example, pal has a short a. Add an e, and pale says its name: ay. Take the e away, and you’re back to pal.",
+   "chars": 241,
+   "file": "assets/audio/guide/opti/g3ela-2-3-teach-spell.mp3"
+  },
+  {
+   "lesson": "2.3",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Good readers notice when a story moves. A new chapter can bring a new setting and a new problem. For example, in Chapter 1, the problem happens in Stanley’s bedroom. In Chapter 2, watch for where Stanley goes, and who has the problem this time. Pick one of the two lenses below. Then write the new problem in your journal.",
+   "chars": 331,
+   "file": "assets/audio/guide/opti/g3ela-2-3-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "2.3",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read all of Chapter 2. Read the Pause and Think question first. It’s the part where Mrs. Lambchop’s ring falls through the grating. Stop there and say your answer out loud. Then read to the end of the chapter, after Stanley comes home.",
+   "chars": 248,
+   "file": "assets/audio/guide/opti/g3ela-2-3-teach-read.mp3"
+  },
+  {
+   "lesson": "2.3",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say two things Stanley can do now that he’s flat. Then answer the two questions in full sentences. Tell the ring part in order, with time-order words. For example: First, I lost my shoe. Next, I looked under the bed. Finally, I found it. Then tell what you think about the envelope, and why.",
+   "chars": 328,
+   "file": "assets/audio/guide/opti/g3ela-2-3-teach-chq.mp3"
+  },
+  {
+   "lesson": "2.3",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today you’ll find the heart of your story. The heart is the most important part. It’s where you had your biggest feeling. For example, in a story about a soccer game, the heart might be the second you kicked the winning goal. Your stomach flipped! That’s the part your reader will remember most. Let’s see how Clara finds hers.",
+   "chars": 336,
+   "file": "assets/audio/guide/opti/g3ela-2-3-teach-write.mp3"
+  },
+  {
+   "lesson": "2.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Clara, read your events. Which part matters most to you?",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-2-3-ww-1.mp3"
+  },
+  {
+   "lesson": "2.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This one. When I saw the bird shaking, my heart jumped.",
+   "chars": 55,
+   "file": "assets/audio/guide/demo/g3ela-2-3-ww-2.mp3"
+  },
+  {
+   "lesson": "2.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Why that part, and not the drive to the wildlife center?",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-2-3-ww-3.mp3"
+  },
+  {
+   "lesson": "2.3",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Because that’s when I felt the most. I was scared for it. I didn’t know if it was hurt.",
+   "chars": 87,
+   "file": "assets/audio/guide/demo/g3ela-2-3-ww-4.mp3"
+  },
+  {
+   "lesson": "2.3",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "That’s the heart of your story. It’s the part with the biggest feeling. When Clara writes her draft, she’ll slow down there and tell more.",
+   "chars": 138,
+   "file": "assets/audio/guide/demo/g3ela-2-3-ww-5.mp3"
+  },
+  {
+   "lesson": "2.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Read your events. Find the part with your biggest feeling. Then write how you felt.",
+   "chars": 103,
+   "file": "assets/audio/guide/demo/g3ela-2-3-ww-end.mp3"
+  },
+  {
+   "lesson": "2.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What was your biggest feeling in your moment?",
+   "chars": 45,
+   "file": "assets/audio/guide/demo/g3ela-2-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "2.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ooh! That’s a great heart. Write what made you so happy.",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-2-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "2.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Me too. Scared feelings make a strong heart.",
+   "chars": 44,
+   "file": "assets/audio/guide/demo/g3ela-2-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "2.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Surprises are the best! Write what surprised you.",
+   "chars": 49,
+   "file": "assets/audio/guide/demo/g3ela-2-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "2.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Close your eyes and picture each part. Which part makes your tummy flip?",
+   "chars": 72,
+   "file": "assets/audio/guide/demo/g3ela-2-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "2.4",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! This is the last day of week 2. Today you’ll look back at both chapters, from the board falling all the way to Stanley’s trip to California. Here’s something to think about: in Chapter 1, being flat was a problem. By the end of Chapter 2, is it still a problem?",
+   "chars": 275,
+   "file": "assets/audio/guide/opti/g3ela-2-4-welcome.mp3"
+  },
+  {
+   "lesson": "2.4",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. In the correct one, Stanley is the name of a person, and California is the name of a place. Names of people and places always start with capital letters. Envelope is a thing, but it isn’t a name, so it stays lowercase. For example, Texas gets a capital, but state doesn’t. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 386,
+   "file": "assets/audio/guide/opti/g3ela-2-4-teach-dol.mp3"
+  },
+  {
+   "lesson": "2.4",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Remember, the prefix re means again. Today you’ll match each word to the base word hiding after re. For example, in reboil, cover the r and the e. Boil is left. So reboil means boil again.",
+   "chars": 206,
+   "file": "assets/audio/guide/opti/g3ela-2-4-teach-morph.mp3"
+  },
+  {
+   "lesson": "2.4",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll write your own sentences with two of our words. A good sentence shows what the word means. For example: The pumpkin was so gigantic that it took four people to lift it. The words four people to lift it show that gigantic means very, very big.",
+   "chars": 267,
+   "file": "assets/audio/guide/opti/g3ela-2-4-teach-vocab.mp3"
+  },
+  {
+   "lesson": "2.4",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Someone labeled some words, and they got one wrong in each row. Here’s the test: put the word the in front. The kite sounds right, so kite is a noun. The flew sounds wrong, so flew is a verb.",
+   "chars": 209,
+   "file": "assets/audio/guide/opti/g3ela-2-4-teach-gram.mp3"
+  },
+  {
+   "lesson": "2.4",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Roll the dice to get a word. Say it out loud, and decide: is it CVC, CVCe or open? For example, in no, nothing comes after the o, so it’s open, and the o says its name. Then tap to check yourself.",
+   "chars": 214,
+   "file": "assets/audio/guide/opti/g3ela-2-4-teach-spell.mp3"
+  },
+  {
+   "lesson": "2.4",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Good readers look back and notice what changed. For example, in Chapter 1, being flat was a problem, because a board squashed Stanley. In Chapter 2, being flat helped someone. Pick one of the two lenses below. Then write one way being flat is a problem and one way it helps.",
+   "chars": 283,
+   "file": "assets/audio/guide/opti/g3ela-2-4-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "2.4",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll look back at Chapters 1 and 2. Skim means read fast to find the big parts, so you don’t need every word. Read the Pause and Think question first. Stop when Stanley gets mailed from the box on the corner, and say your answer out loud.",
+   "chars": 246,
+   "file": "assets/audio/guide/opti/g3ela-2-4-teach-read.mp3"
+  },
+  {
+   "lesson": "2.4",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, retell both chapters out loud with First, Next, Then and Finally. Then answer the two questions in full sentences. Give one example from each chapter. For example: In first grade, I learned to ride a bike. In second grade, I learned to ride with no hands. Two times, two examples.",
+   "chars": 317,
+   "file": "assets/audio/guide/opti/g3ela-2-4-teach-chq.mp3"
+  },
+  {
+   "lesson": "2.4",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] This week, you made a map, put your events in order and found your heart. Today you’ll check your plan before you write. Writers read their plan out loud, because your ears catch things your eyes miss. For example, if you say, I lost my tooth, and then I found a dollar, you might notice you skipped the part where you put the tooth under your pillow. Watch Clara check hers.",
+   "chars": 384,
+   "file": "assets/audio/guide/opti/g3ela-2-4-teach-write.mp3"
+  },
+  {
+   "lesson": "2.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Clara, before you start writing, read your plan out loud. Listen for anything that’s missing.",
+   "chars": 93,
+   "file": "assets/audio/guide/demo/g3ela-2-4-ww-1.mp3"
+  },
+  {
+   "lesson": "2.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "First, I push open the screen door. Next, I see a tiny bird shaking on the mat.",
+   "chars": 79,
+   "file": "assets/audio/guide/demo/g3ela-2-4-ww-2.mp3"
+  },
+  {
+   "lesson": "2.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Then Mom and I put it in a shoebox. Wait. Where did Mom come from? She wasn’t on the porch!",
+   "chars": 91,
+   "file": "assets/audio/guide/demo/g3ela-2-4-ww-3.mp3"
+  },
+  {
+   "lesson": "2.4",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I skipped a part. I ran inside and called her. I’ll add that line.",
+   "chars": 66,
+   "file": "assets/audio/guide/demo/g3ela-2-4-ww-4.mp3"
+  },
+  {
+   "lesson": "2.4",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Good catch. Reading your plan out loud helps you hear what’s missing. Your reader would have wondered where Mom came from, so now they won’t.",
+   "chars": 141,
+   "file": "assets/audio/guide/demo/g3ela-2-4-ww-5.mp3"
+  },
+  {
+   "lesson": "2.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Read your plan out loud. Find one thing to fix, and write it down.",
+   "chars": 86,
+   "file": "assets/audio/guide/demo/g3ela-2-4-ww-end.mp3"
+  },
+  {
+   "lesson": "2.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What do you think you might need to fix in your plan?",
+   "chars": 53,
+   "file": "assets/audio/guide/demo/g3ela-2-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "2.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Like my mom! Read it out loud, and listen for a jump.",
+   "chars": 53,
+   "file": "assets/audio/guide/demo/g3ela-2-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "2.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Check your time-order words. Does First really come first?",
+   "chars": 58,
+   "file": "assets/audio/guide/demo/g3ela-2-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "2.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Make sure you starred the part with your biggest feeling.",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-2-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "2.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Read your plan out loud, slowly. Your ears will find it.",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-2-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 16985
+}
