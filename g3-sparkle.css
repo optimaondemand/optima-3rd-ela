@@ -2310,6 +2310,55 @@ body.os-on .os-act:not(.os-done) + .g3-virtue { display:none; }
 .g3-r1 .spk-journey .spk-card-num { width: 44px; height: 44px; border-radius: 50%; background: #fff !important; box-shadow: inset 0 0 0 2px var(--r1-gold); font-size: 22px; color: var(--r1-gold) !important; }
 .g3-r1 .tab-panel .spk-card .spk-card-title { font: 700 22px/1.25 'Lora', Georgia, serif !important; color: var(--r1-ink) !important; }
 .g3-r1 .g3-virtue { border-radius: 18px; }
+/* finished layer cards fold exactly like finished activities: one title size, one chip size (layer_wk02, Dec 18) */
+.g3-r1.os-on .tab-panel .spk-card.os-closed { border-top-width: 3px !important; }
+.g3-r1.os-on .tab-panel .spk-card.os-closed .spk-card-num { width: 34px; height: 34px; font-size: 17px; }
+.g3-r1.os-on .tab-panel .spk-card.os-closed .spk-card-title { font-size: 18px !important; }
+@media (max-width: 560px) {
+  .g3-r1 .tab-panel .spk-card .spk-card-title { font-size: 19px !important; }
+  .g3-r1 .tab-panel .spk-card .spk-card-num { width: 38px; height: 38px; font-size: 19px; }
+}
+/* Manners Watch wears the activity card look on refresh pages (layer_wk02, Dec 18) */
+.g3-r1 .tab-panel .g3-virtue { padding: 0 22px 20px; background: #fff; border: 1px solid var(--r1-line) !important; border-top: 5px solid #9B7BC8 !important;
+  border-radius: 18px; overflow: clip; box-shadow: 0 2px 0 rgba(20,33,61,.04), 0 10px 26px rgba(20,33,61,.06); }
+.g3-r1 .tab-panel .g3-virtue-head { margin: 0 -22px 14px; padding: 14px 20px; background: #F6F0FA; border-bottom: 1px solid var(--r1-line); }
+.g3-r1 .tab-panel .g3-virtue-ico { flex: none; width: 44px; height: 44px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center;
+  font-size: 22px; background: #fff; box-shadow: inset 0 0 0 2px #9B7BC8; }
+.g3-r1 .tab-panel .g3-virtue-k { display: none; }
+.g3-r1 .tab-panel .g3-virtue-t { font: 700 22px/1.25 'Lora', Georgia, serif !important; color: var(--r1-ink); }
+.g3-r1.os-on .tab-panel .g3-virtue.os-closed { border-top-width: 3px !important; padding-bottom: 0; }
+.g3-r1.os-on .tab-panel .g3-virtue.os-closed .g3-virtue-head { margin-bottom: 0; border-bottom: 0; }
+.g3-r1.os-on .tab-panel .g3-virtue.os-closed .g3-virtue-ico { width: 34px; height: 34px; font-size: 17px; }
+.g3-r1.os-on .tab-panel .g3-virtue.os-closed .g3-virtue-t { font-size: 18px !important; }
+.g3-r1.os-on .tab-panel .g3-virtue.os-closed .g3-virtue-head > div { min-width: 0; }
+.g3-r1.os-on .tab-panel .g3-virtue.os-closed .g3-virtue-t { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* the same green check the activities get when done (onestep.js only adds it to activity, layer-card and RWM heads) */
+.g3-r1.os-on .tab-panel .g3-virtue.os-done .g3-virtue-head::after { content: '\2713'; flex: none; margin-left: auto; width: 26px; height: 26px; border-radius: 999px;
+  background: #2E7D4F; color: #fff; display: inline-flex; align-items: center; justify-content: center; font: 800 15px/1 Nunito, sans-serif; }
+@media (max-width: 560px) {
+  .g3-r1 .tab-panel .g3-virtue { padding: 0 14px 16px; }
+  .g3-r1 .tab-panel .g3-virtue-head { margin: 0 -14px 12px; }
+  .g3-r1 .tab-panel .g3-virtue-t { font-size: 19px !important; }
+  .g3-r1 .tab-panel .g3-virtue-ico { width: 38px; height: 38px; font-size: 19px; }
+}
+/* Manners Watch wears the activity card look on refresh pages (layer_wk02, Dec 18) */
+.g3-r1 .tab-panel .g3-virtue { padding: 0 22px 20px; background: #fff; border: 1px solid var(--r1-line) !important; border-top: 5px solid #9B7BC8 !important;
+  border-radius: 18px; overflow: clip; box-shadow: 0 2px 0 rgba(20,33,61,.04), 0 10px 26px rgba(20,33,61,.06); }
+.g3-r1 .tab-panel .g3-virtue-head { margin: 0 -22px 14px; padding: 14px 20px; background: #F6F0FA; border-bottom: 1px solid var(--r1-line); }
+.g3-r1 .tab-panel .g3-virtue-ico { flex: none; width: 44px; height: 44px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center;
+  font-size: 22px; background: #fff; box-shadow: inset 0 0 0 2px #9B7BC8; }
+.g3-r1 .tab-panel .g3-virtue-k { display: none; }
+.g3-r1 .tab-panel .g3-virtue-t { font: 700 22px/1.25 'Lora', Georgia, serif !important; color: var(--r1-ink); }
+.g3-r1.os-on .tab-panel .g3-virtue.os-closed { border-top-width: 3px !important; padding-bottom: 0; }
+.g3-r1.os-on .tab-panel .g3-virtue.os-closed .g3-virtue-head { margin-bottom: 0; border-bottom: 0; }
+.g3-r1.os-on .tab-panel .g3-virtue.os-closed .g3-virtue-ico { width: 34px; height: 34px; font-size: 17px; }
+.g3-r1.os-on .tab-panel .g3-virtue.os-closed .g3-virtue-t { font-size: 18px !important; }
+@media (max-width: 560px) {
+  .g3-r1 .tab-panel .g3-virtue { padding: 0 14px 16px; }
+  .g3-r1 .tab-panel .g3-virtue-head { margin: 0 -14px 12px; }
+  .g3-r1 .tab-panel .g3-virtue-t { font-size: 19px !important; }
+  .g3-r1 .tab-panel .g3-virtue-ico { width: 38px; height: 38px; font-size: 19px; }
+}
 
 /* the step's direction lives in the sticky strip, so the copy under the heading is not shown twice */
 .g3-r1.os-on .g3-ww-say { display: none; }

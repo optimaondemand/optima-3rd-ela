@@ -79,7 +79,7 @@ dice = dice.replace(old, new).replace('Is it CVC or CVCe? Is the vowel short or 
 p.set_body('🔠 Spelling: CVC, CVCe, open/closed syllable review',
     do('Tap Opti: today’s goal and listen.') +
     H('Your turn: roll the dice', 'Tap <b>Roll the dice</b>. Say the word out loud. Decide if it’s CVC, CVCe or open, and if the vowel is short or long. Then tap to check.') + dice,
-    newtitle='🔠 Spelling: CVC, CVCe and open syllables', sub='Roll, say and decide')
+    newtitle='🔠 Spelling: Vowel patterns', sub='Roll, say and decide')
 
 # ── Reading ──
 p.set_body('📚 What Good Readers Do', lens_body(

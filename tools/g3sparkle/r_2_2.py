@@ -98,7 +98,7 @@ sg = ('<div class="spotter-game" id="spellGame">\n' + srow('spell1', ['lip', 'su
 p.set_body('🔠 Spelling: CVC, CVCe, open/closed syllable review',
     do('Tap Opti: today’s goal and listen.') +
     H('Your turn: be a sound detective', 'Say the four words in a row out loud. Tap the one where the vowel says its name.') + sg,
-    newtitle='🔠 Spelling: CVC, CVCe and open syllables', sub='Listen for the vowel that says its name')
+    newtitle='🔠 Spelling: Vowel patterns', sub='Listen for the vowel that says its name')
 
 # ── Reading ──
 rw = ('<h3 class="chapter-section-title g3-seed-title">Read like a writer</h3>\n<p class="g3-ww-say">Read the author’s sentence. Answer the two questions out loud. Then write your own.</p>\n'

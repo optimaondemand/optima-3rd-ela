@@ -13,6 +13,13 @@
    from g._oaoSel, which nothing has ever set, so `wrong` was always false: no DATA.miss.sort reason, no hint count,
    no owl on a right drop. It now falls back to the page's own sortSelected. Found by tools/g3sparkle/wrongtap.py on
    lesson 2.1; it also affects every Q3/Q4 page with a pickSortChip sort (40 pages), where DATA.miss.sort exists.
+4. Finished layer cards (Mail Stanley, My Word Study Week, Pin It Up…) stayed full size (22px title, 44px chip,
+   5px top border) next to finished activities (18px, 34px, 3px), so a folded Word Study tab had two font sizes
+   (Bethany, Dec 18). They now fold the same way, and match the activity sizes on phones too.
+5. Manners Watch on refresh pages was its own look (lavender box, bare emoji, Nunito 21px, an "After you read"
+   label). It now has the card look of the activities around it: round icon chip, Lora title, a top band, and the
+   same folded size. It keeps its lavender as the virtue card's color. Refresh pages only (.g3-r1), so the Q3/Q4
+   Courage Watch doesn't change.
 Each edit applies on its own, so the script can be re-run after layer_all.sh."""
 import io, os, sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
@@ -82,3 +89,37 @@ for P in ('g3-sparkle.js', 'tools/g3sparkle/g3mod.js', 'tools/g3sparkle/v3.js', 
 CSS_ANCHOR = ".g3-yn-btns { display: flex; gap: 8px; } .g3-yn-btns .g3-guess-btn { min-width: 110px; text-align: center; }\n"
 for P in ('g3-sparkle.css', 'tools/g3sparkle/g3.css', 'tools/g3sparkle/v3.css'):
     patch(P, [(CSS_ANCHOR, CSS_ANCHOR + PICK_CSS.lstrip('\n'))], '.g3-pick-btns')
+
+FOLD_ANCHOR = ".g3-r1 .g3-virtue { border-radius: 18px; }\n"
+FOLD_CSS = ("/* finished layer cards fold exactly like finished activities: one title size, one chip size (layer_wk02, Dec 18) */\n"
+            ".g3-r1.os-on .tab-panel .spk-card.os-closed { border-top-width: 3px !important; }\n"
+            ".g3-r1.os-on .tab-panel .spk-card.os-closed .spk-card-num { width: 34px; height: 34px; font-size: 17px; }\n"
+            ".g3-r1.os-on .tab-panel .spk-card.os-closed .spk-card-title { font-size: 18px !important; }\n"
+            "@media (max-width: 560px) {\n"
+            "  .g3-r1 .tab-panel .spk-card .spk-card-title { font-size: 19px !important; }\n"
+            "  .g3-r1 .tab-panel .spk-card .spk-card-num { width: 38px; height: 38px; font-size: 19px; }\n}\n")
+VIRTUE_ANCHOR = "  .g3-r1 .tab-panel .spk-card .spk-card-num { width: 38px; height: 38px; font-size: 19px; }\n}\n"
+VIRTUE_CSS = ("/* Manners Watch wears the activity card look on refresh pages (layer_wk02, Dec 18) */\n"
+  ".g3-r1 .tab-panel .g3-virtue { padding: 0 22px 20px; background: #fff; border: 1px solid var(--r1-line) !important; border-top: 5px solid #9B7BC8 !important;\n"
+  "  border-radius: 18px; overflow: clip; box-shadow: 0 2px 0 rgba(20,33,61,.04), 0 10px 26px rgba(20,33,61,.06); }\n"
+  ".g3-r1 .tab-panel .g3-virtue-head { margin: 0 -22px 14px; padding: 14px 20px; background: #F6F0FA; border-bottom: 1px solid var(--r1-line); }\n"
+  ".g3-r1 .tab-panel .g3-virtue-ico { flex: none; width: 44px; height: 44px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center;\n"
+  "  font-size: 22px; background: #fff; box-shadow: inset 0 0 0 2px #9B7BC8; }\n"
+  ".g3-r1 .tab-panel .g3-virtue-k { display: none; }\n"
+  ".g3-r1 .tab-panel .g3-virtue-t { font: 700 22px/1.25 'Lora', Georgia, serif !important; color: var(--r1-ink); }\n"
+  ".g3-r1.os-on .tab-panel .g3-virtue.os-closed { border-top-width: 3px !important; padding-bottom: 0; }\n"
+  ".g3-r1.os-on .tab-panel .g3-virtue.os-closed .g3-virtue-head { margin-bottom: 0; border-bottom: 0; }\n"
+  ".g3-r1.os-on .tab-panel .g3-virtue.os-closed .g3-virtue-ico { width: 34px; height: 34px; font-size: 17px; }\n"
+  ".g3-r1.os-on .tab-panel .g3-virtue.os-closed .g3-virtue-t { font-size: 18px !important; }\n"
+  ".g3-r1.os-on .tab-panel .g3-virtue.os-closed .g3-virtue-head > div { min-width: 0; }\n"
+  ".g3-r1.os-on .tab-panel .g3-virtue.os-closed .g3-virtue-t { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }\n"
+  "/* the same green check the activities get when done (onestep.js only adds it to activity, layer-card and RWM heads) */\n"
+  ".g3-r1.os-on .tab-panel .g3-virtue.os-done .g3-virtue-head::after { content: '\\2713'; flex: none; margin-left: auto; width: 26px; height: 26px; border-radius: 999px;\n"
+  "  background: #2E7D4F; color: #fff; display: inline-flex; align-items: center; justify-content: center; font: 800 15px/1 Nunito, sans-serif; }\n"
+  "@media (max-width: 560px) {\n"
+  "  .g3-r1 .tab-panel .g3-virtue { padding: 0 14px 16px; }\n"
+  "  .g3-r1 .tab-panel .g3-virtue-head { margin: 0 -14px 12px; }\n"
+  "  .g3-r1 .tab-panel .g3-virtue-t { font-size: 19px !important; }\n"
+  "  .g3-r1 .tab-panel .g3-virtue-ico { width: 38px; height: 38px; font-size: 19px; }\n}\n")
+for P in ('g3-sparkle.css', 'tools/g3sparkle/g3.css', 'tools/g3sparkle/refresh3.css'):
+    patch(P, [(FOLD_ANCHOR, FOLD_ANCHOR + FOLD_CSS), (VIRTUE_ANCHOR, VIRTUE_ANCHOR + VIRTUE_CSS)])

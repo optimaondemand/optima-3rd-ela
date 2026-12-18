@@ -129,7 +129,7 @@ p.set_body('🔠 Spelling: CVC, CVCe, open/closed syllable review',
     '<div class="dol-answer" id="spellNotice">\n<p><strong>The patterns:</strong> In a <strong>CVC</strong> word (consonant, vowel, consonant), the last consonant closes the vowel in, so it says its <strong>short</strong> sound. In a <strong>CVCe</strong> word, the silent <em>e</em> at the end makes the vowel say its <strong>name</strong>. An <strong>open</strong> syllable ends with the vowel, so the vowel says its name too.</p>\n</div>\n' +
     H('Your turn: sort the words', 'Say each word. Tap it. Then tap <b>CVC</b> or <b>CVCe</b>.') + ssort +
     H('So the rule is…', 'Read it. Then tap <b>Keep this rule</b>.') + host('rule', 'spell'),
-    newtitle='🔠 Spelling: CVC, CVCe and open syllables', sub='Short vowel or long vowel?')
+    newtitle='🔠 Spelling: Vowel patterns', sub='CVC, CVCe and open syllables')
 
 p.drop_activity('🪶 Writing Connection')   # merged into Writer's Workshop
 

@@ -103,7 +103,7 @@ p.set_body('🔠 Spelling: CVC, CVCe, open/closed syllable review',
     H('Your turn: climb the word ladder', 'Read the change. Say the new word in your head. Then tap the rung to check.') + ladder + scr +
     H('Show what you know', 'Type your answer in the box.') +
     swyk('How is a CVC word different from a CVCe word? Write one example of each.', placeholder='A CVC word ... A CVCe word ... For example, ...'),
-    newtitle='🔠 Spelling: CVC, CVCe and open syllables', sub='Climb the word ladder')
+    newtitle='🔠 Spelling: Vowel patterns', sub='Climb the word ladder')
 
 # ── Reading ──
 p.set_body('📚 What Good Readers Do', lens_body(
