@@ -258,6 +258,10 @@ function buildStudio() {
     var ta = document.getElementById(id); if (!ta) return;
     var cfg = Object.assign({}, S);
     if (S.compareLid) cfg.compare = 'oao.g3ela.st.' + S.compareLid + '.' + id;
+    if (S.compareNb) {   /* layer_wk04: the whole draft from notebook pages, in order */
+      var nb = Sparkle.get('oao.g3ela.nb', []) || [];
+      cfg.compare = { text: S.compareNb.map(function (lid) { var p = nb.filter(function (x) { return String(x.lid) === String(lid); })[0]; return p && p.text ? p.text : ''; }).filter(Boolean).join('\n\n') };
+    }
     mountStudio(ta, cfg);
   });
 }
@@ -516,7 +520,7 @@ function buildRecord() {
   else if (host.matches('.g3-record-host')) host.appendChild(card); else host.insertBefore(card, host.firstChild);
   var go = body.querySelector('.g3-rec-go'), tm = body.querySelector('.g3-rec-time'), msg = body.querySelector('.g3-rec-msg'), list = body.querySelector('.g3-rec-list');
   if (!navigator.mediaDevices || !window.MediaRecorder) { go.disabled = true; msg.textContent = 'This browser can’t record. Try Chrome or Edge.'; return; }
-  var mr = null, chunks = [], t0 = 0, tick = null, WK = 'wk' + LESSON.week;
+  var mr = null, chunks = [], t0 = 0, tick = null, WK = R.key || ('wk' + LESSON.week);   /* layer_wk05: R.key keeps a story recorder apart from fluency */
   function fmt(s) { s = Math.round(s); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
   function paintList() {
     g3RecDB(function (db) {

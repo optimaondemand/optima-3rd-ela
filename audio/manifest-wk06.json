@@ -1,0 +1,1073 @@
+{
+ "week": 6,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "_note": "ElevenLabs voices for G3 ELA (eleven_v4, one take, no filter). Clara chosen by Bethany Dec 17 2026 after a test line on two voices (flow xMmHAzDA7o671ivVhxmS). Child voices can't be designed from a prompt, so Clara uses an existing library voice.",
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "6.1",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome to week 6! You finished Flat Stanley and published your true story. This week you’ll read four short true articles, about maps, mail and letters. And you’ll write a real friendly letter. Today it’s maps. Here’s something to think about: how could a map help you find a park you’ve never been to?",
+   "chars": 303,
+   "file": "assets/audio/guide/opti/g3ela-6-1-welcome.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] This week you’ll read true articles. Good readers look for the central idea. That’s the one big point the whole article is about. Then they look for details, the facts that prove it. For example, an article about dogs might have this central idea: dogs make good pets. A detail would be: dogs can learn to sit. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 381,
+   "file": "assets/audio/guide/opti/g3ela-6-1-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. This week, watch for names of places. A city and a state are both names, so they get capital letters. And when you write a city and its state together, a comma goes between them. For example: Boston, Massachusetts. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 328,
+   "file": "assets/audio/guide/opti/g3ela-6-1-teach-dol.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn the suffix ing. A suffix is a word part that goes on the end. Ing tells that an action is going on. For example, I am eating means I haven’t finished. I’m still chewing! Watch me take one apart. Then you’ll build some.",
+   "chars": 249,
+   "file": "assets/audio/guide/opti/g3ela-6-1-teach-morph.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn four map words from today’s article. Here’s a detective tool: read the sentences around the word, and look for an example. For example, if an article says, a vehicle, like a car or a bus, then car and bus are examples. They tell you a vehicle is something you ride in. Watch me try scale.",
+   "chars": 319,
+   "file": "assets/audio/guide/opti/g3ela-6-1-teach-vocab.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll sort common nouns and proper nouns. A common noun, like lake, could be any lake. A proper noun is the name of one special one, like Lake Erie. Names get capitals, because they belong to just one. Watch Clara and me fix her sentence.",
+   "chars": 257,
+   "file": "assets/audio/guide/opti/g3ela-6-1-teach-gram.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll add ed and ing to words. Sometimes the word changes first. If it ends with a silent e, the e drops off. For example, dance becomes dancing. If it has one short vowel and one last letter, you double that letter. For example, skip becomes skipping. Watch me try three words.",
+   "chars": 297,
+   "file": "assets/audio/guide/opti/g3ela-6-1-teach-spell.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read a true article called What Is a Map? Read the Pause and Think question first. It’s about finding how far it is to a park. Stop after the four helpful parts of a map, and say your answer out loud. Then read to the end.",
+   "chars": 235,
+   "file": "assets/audio/guide/opti/g3ela-6-1-teach-read.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud what the whole article is about. Then answer the two questions in full sentences. To tell the central idea, start with: The central idea is. For example: The central idea is that bees help flowers grow.",
+   "chars": 252,
+   "file": "assets/audio/guide/opti/g3ela-6-1-teach-chq.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] This week, you’ll write a friendly letter. That’s a letter to someone you know. It has five parts: the heading, the greeting, the body, the closing and the signature. Today you’ll meet all five, and you’ll plan your letter. For example, you might write to your grandpa, tell him about your new puppy, and ask him what his first pet was. Watch me show you Clara’s letter.",
+   "chars": 379,
+   "file": "assets/audio/guide/opti/g3ela-6-1-teach-write.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "This is a friendly letter. Clara wrote it to Stanley. It has five parts, and each part has a job.",
+   "chars": 97,
+   "file": "assets/audio/guide/demo/g3ela-6-1-ww-1.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "At the top is the heading. It has Clara’s address and the date she wrote the letter. That way, Stanley knows where to write back.",
+   "chars": 129,
+   "file": "assets/audio/guide/demo/g3ela-6-1-ww-2.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Next is the greeting. It says hello. It starts with Dear, then the name, then a comma.",
+   "chars": 86,
+   "file": "assets/audio/guide/demo/g3ela-6-1-ww-3.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "The middle is the body. That’s where Clara shares her news and asks Stanley a question.",
+   "chars": 87,
+   "file": "assets/audio/guide/demo/g3ela-6-1-ww-4.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Then comes the closing. It says goodbye, and it ends with a comma.",
+   "chars": 66,
+   "file": "assets/audio/guide/demo/g3ela-6-1-ww-5.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "And last is my signature. That’s just my name, under the closing.",
+   "chars": 65,
+   "file": "assets/audio/guide/demo/g3ela-6-1-ww-6.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now plan your own letter. Who will you write to? What will you tell them, and what will you ask?",
+   "chars": 96,
+   "file": "assets/audio/guide/demo/g3ela-6-1-ww-end.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Who will you write your letter to?",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-6-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Family members love getting letters. Think of news they haven’t heard yet.",
+   "chars": 80,
+   "file": "assets/audio/guide/demo/g3ela-6-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Fun! Think of something you did together, or something new you want to tell them.",
+   "chars": 81,
+   "file": "assets/audio/guide/demo/g3ela-6-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Like me writing to Stanley! Ask them a question about their story.",
+   "chars": 66,
+   "file": "assets/audio/guide/demo/g3ela-6-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Think of someone who would smile when they open the mailbox. Start with them.",
+   "chars": 77,
+   "file": "assets/audio/guide/demo/g3ela-6-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demos[0].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a word: sending. Let’s look at the very end of it.",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-6-1-morph-1.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demos[0].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "See the i, the n and the g at the end? Cover them with your finger. Send is left, and send is a real word.",
+   "chars": 106,
+   "file": "assets/audio/guide/demo/g3ela-6-1-morph-2.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demos[0].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So the word has two parts: the base word send, plus the suffix ing.",
+   "chars": 67,
+   "file": "assets/audio/guide/demo/g3ela-6-1-morph-3.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demos[0].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ing tells that the action is going on. I am sending a letter means I’m doing it right now. I haven’t finished yet.",
+   "chars": 114,
+   "file": "assets/audio/guide/demo/g3ela-6-1-morph-4.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demos[0].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now try one with me.",
+   "chars": 20,
+   "file": "assets/audio/guide/demo/g3ela-6-1-morph-end.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demos[1].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a word from today’s article: scale. On a map, what could a scale be?",
+   "chars": 75,
+   "file": "assets/audio/guide/demo/g3ela-6-1-vocab-1.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demos[1].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "The sentence tells what it does. It helps you figure out real distances. A distance is how far it is from one place to another.",
+   "chars": 127,
+   "file": "assets/audio/guide/demo/g3ela-6-1-vocab-2.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demos[1].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "And here’s an example. One inch on the map stands for one mile in real life. The map is small, but the real world is big.",
+   "chars": 121,
+   "file": "assets/audio/guide/demo/g3ela-6-1-vocab-3.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demos[1].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So a scale shows how far apart real places are. If my house and the park are two inches apart on the map, they’re two miles apart for real.",
+   "chars": 139,
+   "file": "assets/audio/guide/demo/g3ela-6-1-vocab-4.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demos[1].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s the trick. Read the sentences around the word, and look for an example. Now try one with me.",
+   "chars": 99,
+   "file": "assets/audio/guide/demo/g3ela-6-1-vocab-end.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demos[2].clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I wrote where I live, for my letter. But I forgot the capital letters!",
+   "chars": 70,
+   "file": "assets/audio/guide/demo/g3ela-6-1-gram-1.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demos[2].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "The word I is always a capital. And it starts the sentence, too.",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-6-1-gram-2.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demos[2].clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Oak Lane is the name of my street! So both words get capitals.",
+   "chars": 62,
+   "file": "assets/audio/guide/demo/g3ela-6-1-gram-3.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demos[2].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Orlando is the name of one special city. It’s a proper noun, so it gets a capital too.",
+   "chars": 86,
+   "file": "assets/audio/guide/demo/g3ela-6-1-gram-4.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demos[2].clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now think about a common noun, like city. City could be any city, so it stays small. Orlando is the name of one city, so it gets a capital.",
+   "chars": 139,
+   "file": "assets/audio/guide/demo/g3ela-6-1-gram-5.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demos[2].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "A proper noun names one special person, place or thing, so it gets a capital. A common noun doesn’t.",
+   "chars": 100,
+   "file": "assets/audio/guide/demo/g3ela-6-1-gram-end.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demos[3].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Walk ends with l and k. No silent e, and no short vowel with one last letter. So I just add the ending: walked.",
+   "chars": 111,
+   "file": "assets/audio/guide/demo/g3ela-6-1-spell-1.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demos[3].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Hope ends with a silent e. Ing starts with a vowel, so the e drops off. Hope becomes hoping.",
+   "chars": 92,
+   "file": "assets/audio/guide/demo/g3ela-6-1-spell-2.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demos[3].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Dig has one short vowel, the short i, and one last letter, the g. So I double the g: digging. With one g, it would look like it has a long i.",
+   "chars": 141,
+   "file": "assets/audio/guide/demo/g3ela-6-1-spell-3.mp3"
+  },
+  {
+   "lesson": "6.1",
+   "kind": "demo",
+   "key": "demos[3].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Before you add ed or ing, look at the end of the word. Then decide: just add, drop the e, or double.",
+   "chars": 100,
+   "file": "assets/audio/guide/demo/g3ela-6-1-spell-end.mp3"
+  },
+  {
+   "lesson": "6.2",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, you read about maps, and you met the five parts of a friendly letter. Today you’ll find out what happens to a letter after you drop it in a mailbox. Here’s something to think about: how does a letter know which house to go to?",
+   "chars": 251,
+   "file": "assets/audio/guide/opti/g3ela-6-2-welcome.mp3"
+  },
+  {
+   "lesson": "6.2",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today’s article explains how something happens, step by step. Good readers find the central idea, and then follow the steps in order. Little words help. For example, in a recipe: first, crack the egg. Next, stir it. Then, cook it. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 301,
+   "file": "assets/audio/guide/opti/g3ela-6-2-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "6.2",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. Look for names. People’s names get capitals. So do days of the week. For example, Wednesday always starts with a capital W. And when a word like aunt goes with a name, like Aunt Jo, it gets a capital too. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 318,
+   "file": "assets/audio/guide/opti/g3ela-6-2-teach-dol.mp3"
+  },
+  {
+   "lesson": "6.2",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Remember, the suffix ing tells that an action is going on. Today you’ll find the base word inside each ing word. Here’s a trick: cover the ing with your finger. For example, cover the ing in talking, and talk is left. Then match.",
+   "chars": 247,
+   "file": "assets/audio/guide/opti/g3ela-6-2-teach-morph.mp3"
+  },
+  {
+   "lesson": "6.2",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll match four mail words to their meanings: carrier, sort, ZIP code and deliver. You’ll see them all in today’s article. Here’s a tip: think about the trip a letter takes. For example, the person who drives the mail truck is part of that trip. Which word is a person?",
+   "chars": 289,
+   "file": "assets/audio/guide/opti/g3ela-6-2-teach-vocab.mp3"
+  },
+  {
+   "lesson": "6.2",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Remember, a proper noun is a name, so it starts with a capital letter. Names of days are proper nouns too. Today you’ll find the proper noun in each sentence. For example, in, We swim on Saturday, Saturday is the name of a day. Try one with me first.",
+   "chars": 268,
+   "file": "assets/audio/guide/opti/g3ela-6-2-teach-gram.mp3"
+  },
+  {
+   "lesson": "6.2",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Remember the three ways to add ed or ing: just add it, drop the silent e, or double the last letter. Today you’ll pick the right spelling. Find the base word first. For example, in skating, the base word is skate. It ends with a silent e, so the e drops: s, k, a, t, i, n, g.",
+   "chars": 293,
+   "file": "assets/audio/guide/opti/g3ela-6-2-teach-spell.mp3"
+  },
+  {
+   "lesson": "6.2",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read a true article called How Does a Letter Travel? Read the Pause and Think question first. Stop after the part about ZIP codes, and say the steps so far, in order. Then read to the end, and look at the author’s first sentence below it.",
+   "chars": 251,
+   "file": "assets/audio/guide/opti/g3ela-6-2-teach-read.mp3"
+  },
+  {
+   "lesson": "6.2",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud where a letter goes right after the mailbox. Then answer the two questions in full sentences. To tell steps, use first, next and then. For example: First, I brush my teeth. Next, I put on my pajamas. Then I go to bed.",
+   "chars": 267,
+   "file": "assets/audio/guide/opti/g3ela-6-2-teach-chq.mp3"
+  },
+  {
+   "lesson": "6.2",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today you’ll write the top of your letter. First comes the heading. That’s your address on two lines, and then the date. Then you skip a line and write the greeting. It starts with Dear, then the name, then a comma. For example: Dear Uncle Ray, with a comma after Ray. Watch Clara fix hers.",
+   "chars": 299,
+   "file": "assets/audio/guide/opti/g3ela-6-2-teach-write.mp3"
+  },
+  {
+   "lesson": "6.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I started my letter, Opti. But you said my heading is missing some things.",
+   "chars": 74,
+   "file": "assets/audio/guide/demo/g3ela-6-2-ww-1.mp3"
+  },
+  {
+   "lesson": "6.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "The heading needs your address, so Stanley knows where to write back. It needs the whole date, too, with the year.",
+   "chars": 114,
+   "file": "assets/audio/guide/demo/g3ela-6-2-ww-2.mp3"
+  },
+  {
+   "lesson": "6.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My street goes on the first line. My city, state and ZIP code go on the next line. October is a month, so it gets a capital. And I added the year, with a comma after the day.",
+   "chars": 174,
+   "file": "assets/audio/guide/demo/g3ela-6-2-ww-3.mp3"
+  },
+  {
+   "lesson": "6.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at the comma between Orlando and F L. A comma goes between a city and its state.",
+   "chars": 85,
+   "file": "assets/audio/guide/demo/g3ela-6-2-ww-4.mp3"
+  },
+  {
+   "lesson": "6.2",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Now my greeting. Dear gets a capital letter. And a greeting ends with a comma, not an exclamation mark.",
+   "chars": 103,
+   "file": "assets/audio/guide/demo/g3ela-6-2-ww-5.mp3"
+  },
+  {
+   "lesson": "6.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write your heading on three lines. Skip a line. Then write your greeting.",
+   "chars": 93,
+   "file": "assets/audio/guide/demo/g3ela-6-2-ww-end.mp3"
+  },
+  {
+   "lesson": "6.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What will your greeting say?",
+   "chars": 28,
+   "file": "assets/audio/guide/demo/g3ela-6-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "6.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Don’t forget the comma after the name.",
+   "chars": 45,
+   "file": "assets/audio/guide/demo/g3ela-6-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "6.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Grandpa is used like a name there, so it gets a capital.",
+   "chars": 62,
+   "file": "assets/audio/guide/demo/g3ela-6-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "6.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "That works for a friendly letter too! Most letters use Dear, but Hi is friendly. Put a comma after the name.",
+   "chars": 108,
+   "file": "assets/audio/guide/demo/g3ela-6-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "6.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Look back at your plan. Who did you pick? Write Dear, then their name, then a comma.",
+   "chars": 84,
+   "file": "assets/audio/guide/demo/g3ela-6-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "6.3",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, you followed a letter from the mailbox all the way to the right house. Today you’ll read the story of postcards, from long ago until now. Here’s something to think about: why would someone send a card with no envelope?",
+   "chars": 243,
+   "file": "assets/audio/guide/opti/g3ela-6-3-welcome.mp3"
+  },
+  {
+   "lesson": "6.3",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. Look for names of places and months. Months are names, so each one gets a capital. For example, March starts with a capital M. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 240,
+   "file": "assets/audio/guide/opti/g3ela-6-3-teach-dol.mp3"
+  },
+  {
+   "lesson": "6.3",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Some words end with the letters i, n, g, but that isn’t the suffix ing. Here’s how to tell. Cover the ing. If a real word is left, it’s a suffix. For example, cover the ing in planting, and plant is left, so it’s real. Cover the ing in fling, and f l is left, so it’s just letters.",
+   "chars": 299,
+   "file": "assets/audio/guide/opti/g3ela-6-3-teach-morph.mp3"
+  },
+  {
+   "lesson": "6.3",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll match four postcard words to their meanings: souvenir, collect, popular and message. You’ll see them in today’s article. Here’s a tip: try each meaning in a sentence. For example, if a song is popular, lots and lots of people like it.",
+   "chars": 259,
+   "file": "assets/audio/guide/opti/g3ela-6-3-teach-vocab.mp3"
+  },
+  {
+   "lesson": "6.3",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Each sentence today has one name that forgot its capital letter. Your job is to find it. Names of people, pets, places, days and months all get capitals. For example, if I wrote, my cat whiskers, the name Whiskers needs a capital W.",
+   "chars": 250,
+   "file": "assets/audio/guide/opti/g3ela-6-3-teach-gram.mp3"
+  },
+  {
+   "lesson": "6.3",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll add ed to four words, and then you’ll explain the rule. Look at the end of each word. Silent e? Just add d. One short vowel and one last letter? Double it. For example, pat becomes patted. Watch out for x. The letter x never doubles.",
+   "chars": 258,
+   "file": "assets/audio/guide/opti/g3ela-6-3-teach-spell.mp3"
+  },
+  {
+   "lesson": "6.3",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today’s article tells the story of postcards, from long ago until now. That’s called time order. Good readers look for dates and time words. For example, an article about bikes might say, in 1870, bikes had a giant front wheel. Today, both wheels are the same size. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 336,
+   "file": "assets/audio/guide/opti/g3ela-6-3-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "6.3",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read a true article called A Short History of Postcards. Read the Pause and Think question first. Stop after the part about picture postcards, and say how they were different from the first ones. Then read to the end, and look at the author’s sentence about trading cards.",
+   "chars": 285,
+   "file": "assets/audio/guide/opti/g3ela-6-3-teach-read.mp3"
+  },
+  {
+   "lesson": "6.3",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud when and where the first government postcards were sold. Then answer the two questions in full sentences. To show a change, try: at first, and later. For example: At first, phones had cords. Later, phones fit in a pocket.",
+   "chars": 271,
+   "file": "assets/audio/guide/opti/g3ela-6-3-teach-chq.mp3"
+  },
+  {
+   "lesson": "6.3",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today you’ll write the body of your letter. That’s the biggest part. Share your news, tell how you feel and ask your reader a question. A question is important, because it gives them something to write back about. For example: Guess what? We got a puppy! I’m so happy. What should we name her? Watch Clara grow her body.",
+   "chars": 329,
+   "file": "assets/audio/guide/opti/g3ela-6-3-teach-write.mp3"
+  },
+  {
+   "lesson": "6.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I wrote the body of my letter, Opti. It’s two sentences. Is that enough?",
+   "chars": 72,
+   "file": "assets/audio/guide/demo/g3ela-6-3-ww-1.mp3"
+  },
+  {
+   "lesson": "6.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Stanley will read it and wonder, what else? A body shares news, tells how you feel and asks a question.",
+   "chars": 103,
+   "file": "assets/audio/guide/demo/g3ela-6-3-ww-2.mp3"
+  },
+  {
+   "lesson": "6.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "First, I’ll tell exactly what I heard. That’s more interesting than just, your trip.",
+   "chars": 84,
+   "file": "assets/audio/guide/demo/g3ela-6-3-ww-3.mp3"
+  },
+  {
+   "lesson": "6.3",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Then I’ll ask him a question, so he’ll want to write back.",
+   "chars": 58,
+   "file": "assets/audio/guide/demo/g3ela-6-3-ww-4.mp3"
+  },
+  {
+   "lesson": "6.3",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "And I’ll tell him how I feel. I really do want to go there.",
+   "chars": 59,
+   "file": "assets/audio/guide/demo/g3ela-6-3-ww-5.mp3"
+  },
+  {
+   "lesson": "6.3",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now Stanley gets news, a feeling and a question. That’s a body he’ll love to read.",
+   "chars": 82,
+   "file": "assets/audio/guide/demo/g3ela-6-3-ww-6.mp3"
+  },
+  {
+   "lesson": "6.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Look at your plan. Write at least three sentences: your news, how you feel and a question.",
+   "chars": 110,
+   "file": "assets/audio/guide/demo/g3ela-6-3-ww-end.mp3"
+  },
+  {
+   "lesson": "6.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What news will you share in your letter?",
+   "chars": 40,
+   "file": "assets/audio/guide/demo/g3ela-6-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "6.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Tell where you were and one thing you saw or heard.",
+   "chars": 58,
+   "file": "assets/audio/guide/demo/g3ela-6-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "6.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Fun! A new pet, a new friend, a new skill. Your reader will want to know.",
+   "chars": 73,
+   "file": "assets/audio/guide/demo/g3ela-6-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "6.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Tell what’s coming, and why you can’t wait.",
+   "chars": 49,
+   "file": "assets/audio/guide/demo/g3ela-6-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "6.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Look back at your plan. You wrote two things to tell. Start with one of them.",
+   "chars": 77,
+   "file": "assets/audio/guide/demo/g3ela-6-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "6.4",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, you read the story of postcards, and you wrote the body of your letter. Today you’ll finish it! You’ll read about the five parts of a friendly letter, and then you’ll check that yours has all five. Here’s something to think about: how does a letter say goodbye?",
+   "chars": 286,
+   "file": "assets/audio/guide/opti/g3ela-6-4-welcome.mp3"
+  },
+  {
+   "lesson": "6.4",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. Look for names of people, cities and months. Each one gets a capital letter. And remember, the word I is always a capital, even in the middle of a sentence. For example: Can I come too? Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 299,
+   "file": "assets/audio/guide/opti/g3ela-6-4-teach-dol.mp3"
+  },
+  {
+   "lesson": "6.4",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Remember, the suffix ing tells that an action is going on. Today you’ll find the base word inside four more ing words. Cover the ing with your finger. For example, cover the ing in standing, and stand is left. Then match.",
+   "chars": 239,
+   "file": "assets/audio/guide/opti/g3ela-6-4-teach-morph.mp3"
+  },
+  {
+   "lesson": "6.4",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll match four letter words to their meanings: heading, greeting, closing and signature. They’re the parts of your letter! Here’s a tip: picture a letter from top to bottom. The heading is at the very top, like the head is at the top of your body. Then you’ll use two of this week’s words in sentences.",
+   "chars": 323,
+   "file": "assets/audio/guide/opti/g3ela-6-4-teach-vocab.mp3"
+  },
+  {
+   "lesson": "6.4",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Today it’s the other way around. Each sentence has a name in it. You’ll find the common noun, the one that could be any one. For example, in, Ben ate an apple, Ben is a name. Apple could be any apple, so apple is the common noun.",
+   "chars": 247,
+   "file": "assets/audio/guide/opti/g3ela-6-4-teach-gram.mp3"
+  },
+  {
+   "lesson": "6.4",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll sort nine words by what happened to the base word. Did it stay the same? Did it lose its silent e? Or did its last letter double? For example, danced is dance without the second e, and skipped has two p’s. Find the base word first.",
+   "chars": 256,
+   "file": "assets/audio/guide/opti/g3ela-6-4-teach-spell.mp3"
+  },
+  {
+   "lesson": "6.4",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today’s article is organized part by part. Each part of a letter gets its own few sentences. Good readers find the central idea, and then notice how the parts fit together. For example, an article about a house might tell about the kitchen, then the bedroom, then the yard. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 344,
+   "file": "assets/audio/guide/opti/g3ela-6-4-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "6.4",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read a true article called The Five Parts of a Friendly Letter. Read the Pause and Think question first. Stop after the part about the greeting, and say how a greeting starts and ends. Then read to the end, and look at the author’s last sentence below it.",
+   "chars": 268,
+   "file": "assets/audio/guide/opti/g3ela-6-4-teach-read.mp3"
+  },
+  {
+   "lesson": "6.4",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud why a letter needs a greeting. Then answer the two questions in full sentences. To tell a job, try: the blank tells, or, the blank is where. For example: The title tells what the book is about.",
+   "chars": 243,
+   "file": "assets/audio/guide/opti/g3ela-6-4-teach-chq.mp3"
+  },
+  {
+   "lesson": "6.4",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today you’ll finish your letter! First, add the closing. It says goodbye, and it ends with a comma, like Love, with a comma. Then sign your name under it. Then put all five parts together and check each one. If you can, mail it for real. Somebody is going to love finding it in their mailbox. Watch Clara finish hers.",
+   "chars": 326,
+   "file": "assets/audio/guide/opti/g3ela-6-4-teach-write.mp3"
+  },
+  {
+   "lesson": "6.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I’m almost done, Opti! I signed my name at the bottom.",
+   "chars": 54,
+   "file": "assets/audio/guide/demo/g3ela-6-4-ww-1.mp3"
+  },
+  {
+   "lesson": "6.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Your signature is there. But something is missing right above it. A letter says goodbye before you sign it.",
+   "chars": 107,
+   "file": "assets/audio/guide/demo/g3ela-6-4-ww-2.mp3"
+  },
+  {
+   "lesson": "6.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "The closing! I’ll write Your friend on its own line, with a comma after it. Then my name goes under it.",
+   "chars": 103,
+   "file": "assets/audio/guide/demo/g3ela-6-4-ww-3.mp3"
+  },
+  {
+   "lesson": "6.4",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Your has a capital letter, and a comma comes after friend. The closing is the words and the comma. Your name under it is the signature.",
+   "chars": 135,
+   "file": "assets/audio/guide/demo/g3ela-6-4-ww-4.mp3"
+  },
+  {
+   "lesson": "6.4",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Now I’ll check all five parts: heading, greeting, body, closing and signature. They’re all there. It’s ready to send!",
+   "chars": 117,
+   "file": "assets/audio/guide/demo/g3ela-6-4-ww-5.mp3"
+  },
+  {
+   "lesson": "6.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Type your whole letter, all five parts. Then check each one.",
+   "chars": 80,
+   "file": "assets/audio/guide/demo/g3ela-6-4-ww-end.mp3"
+  },
+  {
+   "lesson": "6.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which closing will you use?",
+   "chars": 27,
+   "file": "assets/audio/guide/demo/g3ela-6-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "6.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Perfect for a friend. Don’t forget the comma.",
+   "chars": 45,
+   "file": "assets/audio/guide/demo/g3ela-6-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "6.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Sweet. That’s a good one for family.",
+   "chars": 36,
+   "file": "assets/audio/guide/demo/g3ela-6-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "6.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Fun! That works if you’ll see them again soon.",
+   "chars": 46,
+   "file": "assets/audio/guide/demo/g3ela-6-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "6.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Think about who your letter is for. Love is great for family, and Your friend is great for friends.",
+   "chars": 99,
+   "file": "assets/audio/guide/demo/g3ela-6-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 16923
+}

@@ -2753,11 +2753,24 @@ function buildSeed3() {
   if (seedText(st)) save();
 }
 
+/* layer_wk06: after the narrative (friendly letter and on), the day's earlier notebook pages come back on their own. */
+function buildPageCarry(box) {
+  var act = box.closest('.activity'), body = act && act.querySelector('.activity-body'); if (!body) return;
+  var pages = (Sparkle.get(NB_KEY, []) || []).filter(function (p) { return p.lid !== LID && DATA.carryLids.indexOf(String(p.lid)) >= 0; });
+  if (!pages.length) return;
+  var c = document.createElement('div'); c.className = 'g3-seed-carry g3-page-carry';
+  c.innerHTML = '<div class="g3-seed-carry-k">📒 ' + esc(DATA.carryTitle || 'Your writing so far') + '</div><div class="g3-carry-pages">' + pages.map(function (p) {
+    return '<div class="g3-carry-page"><b>Lesson ' + esc(p.lid) + ' · ' + esc(p.title) + '</b><p>' + esc(p.text).replace(/\n/g, '<br>') + '</p></div>'; }).join('') + '</div>' +
+    '<p class="g3-seed-carry-note">This only remembers work done on this computer.</p>';
+  var hostEl = body.querySelector('.g3-carry-host'); if (hostEl) hostEl.appendChild(c); else body.insertBefore(c, body.firstChild);
+}
+
 /* Later lessons of the personal narrative: the starred moment comes back. */
 function buildSeedCarry() {
   if (document.querySelector('.g3-seed')) return;
   var box = document.getElementById('journal-writing') || document.getElementById('journal-wp'); if (!box || document.querySelector('.g3-seed-carry')) return;
-  var arc = writingArc(LESSON.week); if (!arc || arc.weeks[0] !== 1) return;
+  var arc = writingArc(LESSON.week); if (arc && arc.weeks[0] !== 1 && DATA.carryLids && DATA.carryLids.length) return buildPageCarry(box);   /* layer_wk06 */
+  if (!arc || arc.weeks[0] !== 1) return;
   var st = Sparkle.get(SEED_KEY, null); if (!st || st.pick < 0 || !st.ideas || !(st.ideas[st.pick] || '').trim()) return;
   var act = box.closest('.activity'), body = act && act.querySelector('.activity-body'); if (!body) return;
   var c = document.createElement('div'); c.className = 'g3-seed-carry';
@@ -3179,6 +3192,10 @@ function buildStudio() {
     var ta = document.getElementById(id); if (!ta) return;
     var cfg = Object.assign({}, S);
     if (S.compareLid) cfg.compare = 'oao.g3ela.st.' + S.compareLid + '.' + id;
+    if (S.compareNb) {   /* layer_wk04: the whole draft from notebook pages, in order */
+      var nb = Sparkle.get('oao.g3ela.nb', []) || [];
+      cfg.compare = { text: S.compareNb.map(function (lid) { var p = nb.filter(function (x) { return String(x.lid) === String(lid); })[0]; return p && p.text ? p.text : ''; }).filter(Boolean).join('\n\n') };
+    }
     mountStudio(ta, cfg);
   });
 }
@@ -3437,7 +3454,7 @@ function buildRecord() {
   else if (host.matches('.g3-record-host')) host.appendChild(card); else host.insertBefore(card, host.firstChild);
   var go = body.querySelector('.g3-rec-go'), tm = body.querySelector('.g3-rec-time'), msg = body.querySelector('.g3-rec-msg'), list = body.querySelector('.g3-rec-list');
   if (!navigator.mediaDevices || !window.MediaRecorder) { go.disabled = true; msg.textContent = 'This browser can’t record. Try Chrome or Edge.'; return; }
-  var mr = null, chunks = [], t0 = 0, tick = null, WK = 'wk' + LESSON.week;
+  var mr = null, chunks = [], t0 = 0, tick = null, WK = R.key || ('wk' + LESSON.week);   /* layer_wk05: R.key keeps a story recorder apart from fluency */
   function fmt(s) { s = Math.round(s); return Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2); }
   function paintList() {
     g3RecDB(function (db) {

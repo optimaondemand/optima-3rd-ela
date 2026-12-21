@@ -170,10 +170,14 @@ def chq_body(do_text, say_text, q1, ph1, q2, ph2):
       '<div class="q-block"><div class="q-text"><span class="q-num">2</span>%s</div></div>\n' % q2 +
       '<textarea class="journal-box" id="journal-q3" data-label="Q2: %s" placeholder="%s" oninput="autoSave(this,\'dot-q3\');gatherAnswers();" style="min-height:60px;"></textarea>\n' % (re.sub('<[^>]+>', '', q2).replace('"', '&quot;'), ph2))
 
-def ww_head(today, step=0):
-    arc = ''.join('<li%s>%s</li>' % (' class="now"' if i == step else (' class="done"' if i < step else ''), n) for i, n in enumerate(['Seed Ideas', 'Plan', 'Draft', 'Revise', 'Publish']))
-    return (do('Tap Opti: today’s goal and listen. Then find %s on the path below. That’s your step today.' % ['Seed Ideas', 'Plan', 'Draft', 'Revise', 'Publish'][step], 'ww') +
-            '<p class="g3-ww-today">Today: <strong>%s</strong></p><p class="g3-arc-k">Your true story, step by step</p><ol class="g3-arc">%s</ol>\n' % (today, arc))
+NARRATIVE = (['Seed Ideas', 'Plan', 'Draft', 'Revise', 'Publish'], 'Your true story, step by step')
+LETTER = (['Learn the Parts', 'Heading and Greeting', 'Body', 'Closing and Check'], 'Your friendly letter, step by step')
+
+def ww_head(today, step=0, arc=NARRATIVE):
+    steps, k = arc
+    lis = ''.join('<li%s>%s</li>' % (' class="now"' if i == step else (' class="done"' if i < step else ''), n) for i, n in enumerate(steps))
+    return (do('Tap Opti: today’s goal and listen. Then find %s on the path below. That’s your step today.' % steps[step], 'ww') +
+            '<p class="g3-ww-today">Today: <strong>%s</strong></p><p class="g3-arc-k">%s</p><ol class="g3-arc">%s</ol>\n' % (today, k, lis))
 
 
 def around(p, inner, cls):
@@ -190,3 +194,82 @@ def body_of(p, title):
     b = p.s.find('<div class="activity-body"', i)
     e = p.end_of(b)
     return p.s[p.s.find('>', b) + 1:e - 6]
+
+
+# ── week 4 helpers (informational articles; sort banks) ──
+def article(title, icon, paras):
+    """a short informational article written for the course, in big readable type"""
+    return ('<div class="g3-article" style="background:#FAFBFF;border:2px solid #C8DCEE;border-radius:12px;padding:20px;margin:14px 0;">\n'
+            '<div style="font-size:21px;font-weight:800;color:#3D5285;margin-bottom:12px;">%s %s</div>\n' % (icon, title) +
+            ''.join('<p style="font-size:17px;color:#0E1C42;line-height:1.75;margin-bottom:12px;">%s</p>\n' % x for x in paras) + '</div>\n')
+
+def mix_bank(html, order):
+    """reorder a sort bank's chips (old pages listed them group by group, which gave the sort away)"""
+    chips = re.findall(r'<span class="sort-chip"[^>]*>[^<]*</span>\n?', html)
+    assert len(chips) == len(order), (len(chips), len(order))
+    first = html.index(chips[0]); last = html.index(chips[-1]) + len(chips[-1])
+    return html[:first] + ''.join(chips[i].rstrip('\n') + '\n' for i in order) + html[last:]
+
+def match_grid(gid, grid_id, fn, pairs, order='CADB'):
+    """word → meaning match with the meanings mixed (pairs: [(word, meaning)] x4)"""
+    keys = 'ABCD'
+    mixed = [pairs[keys.index(k)] for k in order]
+    return ('<div class="match-game" id="%s"><div class="match-grid" id="%s">\n' % (gid, grid_id) +
+            ''.join('<div class="match-item is-word" data-match="%s" onclick="%s(this)">%s</div>\n<div class="match-item" data-match="%s" onclick="%s(this)">%s</div>\n'
+                    % (k, fn, w, k2, fn, m2) for (k, (w, m)), (k2, (w2, m2)) in zip(zip(keys, pairs), zip(order, mixed))) +
+            '</div><div class="match-feedback" id="%sFeedback">✨ All matched!</div></div>\n' % gid)
+
+def spot_rows(rows, fn='spotterPick', label=None):
+    """tap-the-one rows: [(row id, [options], right)]; label is an optional prompt above each row"""
+    out = ''
+    for rid, ws, right in rows:
+        assert ws.count(right) == 1, (ws, right)
+        out += ('<p style="font-size:15px;color:#3A4A6B;margin:10px 0 4px;">%s</p>\n' % label if label else '') + \
+               '<div class="spotter-sentence" id="%s">' % rid + ' '.join(
+                   '<span class="spotter-word" onclick="%s(this,\'%s\')" data-correct="%s">%s</span>' % (fn, rid, 'true' if w == right else 'false', w) for w in ws) + \
+               '<div class="spotter-result" id="%s-result"></div></div>\n' % rid
+    return out
+
+
+# ── week 6-7 helpers (nonfiction weeks: the pages use the older one-line gather list and Day/objective lines) ──
+GATHER6 = ('var ids=[{t:"🌅 WARM-UP",ids:["journal-dol"]},{t:"🔤 WORD STUDY",ids:["journal-swyk"]},'
+           '{t:"📖 ARTICLE THINKING",ids:["journal-q2","journal-q3"]},{t:"✍️ WRITER\'S WORKSHOP",ids:["journal-writing"]}];')
+
+def common6(p, checklist, objectives):
+    """common() for the nonfiction pages: CPALMS, tap-to-learn DOL, the 5-box gather, the checklist and plain objectives.
+    objectives: {'Reading:': text, 'Grammar:': text, 'Spelling:': text}"""
+    from plain_wk01 import DOL_CSS, DOL_JS
+    p.rep('<div class="standards-group-label">Florida B.E.S.T.</div>', '<div class="standards-group-label">CPALMS</div>')
+    if 'function dolHighlight' not in p.s:
+        p.s = p.s.replace('</style>', DOL_CSS + '\n</style>', 1)
+        p.rep('function expandIntro(){', DOL_JS + '\nfunction expandIntro(){')
+    p.resub(r'var ids=\[\{t:"🌅 WARM-UP".*?\];', GATHER6.replace('\\', '\\\\'))
+    items = re.findall(r'<div class="turn-in-item" onclick="toggleCheck\(this\)">.*?</div></div>', p.s)
+    assert len(items) == len(checklist), (len(items), len(checklist))
+    for old, new in zip(items, checklist):
+        p.rep(old, re.sub(r'(turn-in-item-text">).*?(</div>)', lambda m: m.group(1) + new + m.group(2), old))
+    for lab, text in objectives.items():
+        p.resub(r'(<strong>' + re.escape(lab) + r'</strong>\s*).*?(?=</span>)', lambda m: m.group(1) + text)
+
+def sort_game(gid, bank_id, score_id, pick, drop, cols, chips, total=None):
+    """cols: [(key, header)], chips: [(key, word)] in display order"""
+    return ('<div class="sort-game" id="%s"%s><div class="sort-bank"%s>\n' % (gid, ' data-total="%d" data-placed="0"' % total if total else '', ' id="%s"' % bank_id if bank_id else '') +
+            ''.join('<span class="sort-chip" data-group="%s" onclick="%s">%s</span>\n' % (k, pick, w) for k, w in chips) +
+            '</div><div class="sort-columns">\n' +
+            ''.join('<div class="sort-col"><div class="sort-col-header" style="background:linear-gradient(135deg,#55C8E8,#7FD8F0);">%s</div><div class="sort-col-drop" data-col="%s" onclick="%s"></div></div>\n' % (h, k, drop % (k,)) for k, h in cols) +
+            '</div><div class="sort-score" id="%s"></div></div>\n' % score_id)
+
+def flip_card(word, emoji, sentence, meaning):
+    return ('<div class="vocab-decode-item">\n<div class="decode-sentence" style="margin-bottom:10px;">%s</div>\n'
+            '<div class="flip-card" onclick="this.classList.toggle(\'flipped\')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">%s</div><div class="fc-word">%s</div><div class="fc-tap">think first, then tap</div></div>'
+            '<div class="flip-card-back"><div class="fc-word-back">%s</div><div class="fc-def">%s</div></div></div></div></div>\n' % (sentence, emoji, word, word, meaning))
+
+def fill_game(items, btn='checkMorphFill(this)'):
+    """items: [(id, prompt, answer)]"""
+    return ('<div class="fillin-game" id="fillinGame">\n' +
+            ''.join('<div class="fillin-item">%s = <input class="fillin-input" id="%s" data-answer="%s" maxlength="16" placeholder="______"></div>\n' % (q, i, a) for i, q, a in items) +
+            '<button class="fillin-check-btn" onclick="%s">Check My Answers</button>\n<div class="fillin-feedback">🌱 All correct!</div></div>\n' % btn)
+
+def quote_swap(p, new):
+    """the header quote under the lesson title (one per page)"""
+    p.resub(r'(<div class="[^"]*quote[^"]*">\s*)&ldquo;.*?&rdquo;', lambda m: m.group(1) + '&ldquo;' + new + '&rdquo;')

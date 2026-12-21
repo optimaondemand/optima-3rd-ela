@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week 5 Family Guide · Flat Stanley · 3rd Grade ELA</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Nunito:wght@400;600;700;800;900&display=swap');
+:root{
+  --navy:#0E1C42; --ink:#3A4A6B; --muted:#5E6C8C; --line:#E2E8F4;
+  --sky:#55C8E8; --sky-bg:#EAF8FD; --gold:#C7922C; --gold-bg:#FFF3DC;
+  --green:#34B76F; --green-bg:#E3F8ED; --plum:#8B6FC0; --plum-bg:#F1ECFA;
+  --paper:#FAFBFF; --cream:#FFF8F0;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{background:var(--paper);color:var(--ink);font-family:"Nunito",sans-serif;font-size:18px;line-height:1.6;}
+.wrap{max-width:880px;margin:0 auto;padding:24px 16px 48px;}
+h1,h2,h3{font-family:"Lora",Georgia,serif;color:var(--navy);margin:0;}
+p{margin:0 0 10px;}
+strong{color:var(--navy);}
+
+/* header */
+.hero{background:var(--navy);color:#fff;border-radius:18px;overflow:hidden;display:grid;grid-template-columns:1.25fr 1fr;}
+.hero-text{padding:28px 28px 26px;}
+.brand{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#BFD0EE;margin-bottom:14px;}
+.brand img{width:38px;height:38px;border-radius:50%;background:#fff;}
+.hero h1{color:#fff;font-size:34px;line-height:1.2;margin-bottom:6px;}
+.hero .sub{font-size:19px;color:#DCE6F7;margin-bottom:16px;}
+.chips{display:flex;flex-wrap:wrap;gap:8px;}
+.chip{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:5px 13px;font-size:16px;font-weight:700;color:#fff;}
+.hero-art{background:#F5E6C8 center/cover no-repeat;min-height:240px;}
+
+/* cards */
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin-top:18px;}
+.card-head{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
+.card-head .ico{font-size:26px;line-height:1;}
+.card-head h2{font-size:24px;}
+.card-head .tag{margin-left:auto;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);}
+
+.glance{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.glance .box{border-radius:12px;padding:14px 16px;}
+.box-label{font-size:14px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px;}
+.b-sky{background:var(--sky-bg);} .b-sky .box-label{color:#1F8CB0;}
+.b-gold{background:var(--gold-bg);} .b-gold .box-label{color:#9A6C14;}
+.b-green{background:var(--green-bg);} .b-green .box-label{color:#1F8452;}
+.b-plum{background:var(--plum-bg);} .b-plum .box-label{color:#6A4FA3;}
+.quote{font-family:"Lora",Georgia,serif;font-style:italic;font-size:20px;color:var(--navy);border-left:4px solid var(--gold);padding:4px 0 4px 16px;margin:16px 0 0;}
+.quote small{display:block;font-family:"Nunito",sans-serif;font-style:normal;font-size:15px;color:var(--muted);margin-top:4px;}
+
+/* day table */
+.days{width:100%;border-collapse:collapse;}
+.days th{font-size:14px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:left;padding:8px 10px;border-bottom:2px solid var(--line);}
+.days td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top;}
+.days tr:last-child td{border-bottom:none;}
+.day-n{font-family:"Lora",Georgia,serif;font-weight:700;font-size:20px;color:var(--navy);white-space:nowrap;}
+.day-n span{display:block;font-family:"Nunito",sans-serif;font-size:15px;font-weight:700;color:var(--muted);}
+.ch{font-weight:800;color:var(--navy);}
+.small{font-size:16px;color:var(--muted);}
+.pill{display:inline-block;font-size:14px;font-weight:800;border-radius:999px;padding:2px 10px;margin:4px 4px 0 0;}
+.p-poem{background:var(--plum-bg);color:#6A4FA3;}
+.p-guide{background:var(--cream);color:#9A6C14;border:1px solid #F5E6C8;}
+.extra-row td{background:var(--paper);}
+
+/* words */
+.words{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
+.word{border:1px solid var(--line);border-radius:12px;padding:12px 16px;}
+.word b{font-family:"Lora",Georgia,serif;font-size:21px;color:var(--navy);display:block;}
+.word span{font-size:17px;}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px;}
+.skills .box{border-radius:12px;padding:14px 16px;font-size:17px;}
+.eg{display:block;margin-top:6px;font-weight:700;color:var(--navy);}
+
+/* poem */
+.poem-wrap{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center;}
+.poem{font-family:"Lora",Georgia,serif;font-size:22px;line-height:1.9;color:var(--navy);background:var(--plum-bg);border-radius:12px;padding:16px 22px;}
+.poem small{display:block;font-family:"Nunito",sans-serif;font-size:15px;color:var(--muted);line-height:1.4;margin-top:6px;}
+
+/* ask */
+.ask{list-style:none;margin:0;padding:0;counter-reset:q;}
+.ask li{counter-increment:q;position:relative;padding:12px 0 12px 50px;border-bottom:1px dashed var(--line);}
+.ask li:last-child{border-bottom:none;}
+.ask li::before{content:counter(q);position:absolute;left:0;top:11px;width:34px;height:34px;border-radius:50%;background:var(--gold-bg);color:#9A6C14;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:17px;}
+.ask .q{font-weight:800;color:var(--navy);display:block;}
+.ask .listen{font-size:16px;color:var(--muted);}
+
+/* checklist */
+.check{list-style:none;margin:0;padding:0;}
+.check li{padding:7px 0 7px 34px;position:relative;}
+.check li::before{content:"✓";position:absolute;left:4px;top:6px;color:var(--green);font-weight:900;font-size:19px;}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+
+.next{background:var(--navy);color:#DCE6F7;border:none;}
+.next h2{color:#fff;}
+.next strong{color:#fff;}
+.foot{text-align:center;font-size:15px;color:var(--muted);margin-top:26px;}
+
+.print-btn{display:inline-block;margin-top:16px;background:var(--gold);color:#fff;border:none;border-radius:999px;padding:9px 18px;font-family:"Nunito",sans-serif;font-weight:800;font-size:16px;cursor:pointer;}
+
+@media (max-width:720px){
+  .hero{grid-template-columns:1fr;}
+  .hero-art{min-height:180px;order:-1;}
+  .glance,.words,.skills,.poem-wrap,.two{grid-template-columns:1fr;}
+  .days thead{display:none;}
+  .days tr{display:block;border-bottom:1px solid var(--line);padding:8px 0;}
+  .days td{display:block;border:none;padding:4px 0;}
+}
+@media print{
+  body{background:#fff;font-size:15px;}
+  .wrap{padding:0;}
+  .print-btn{display:none;}
+  .card{break-inside:avoid;margin-top:12px;padding:14px 16px;}
+  .hero,.next{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+}
+
+/* lesson mechanics */
+.howto{background:var(--cream);border:1px solid #F5E6C8;border-radius:16px;padding:18px 22px;margin-top:18px;}
+.howto h2{font-size:21px;margin-bottom:10px;}
+.howto ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;}
+.howto li{position:relative;padding-left:32px;font-size:17px;line-height:1.5;}
+.howto li span{position:absolute;left:0;top:0;font-size:20px;}
+@media (max-width:760px){.howto ul{grid-template-columns:1fr;}}
+@media print{.howto{break-inside:avoid;}}
+.b-rose{background:#FDEEEE;border-radius:12px;padding:14px 16px;} .b-rose .box-label{color:#A8434A;}
+
+.p-museum{background:var(--sky-bg);color:#1F6F8C;}
+.p-extra{background:var(--green-bg);color:#1F8452;}
+.extras{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.extras .box{border-radius:12px;padding:14px 16px;font-size:17px;}
+.essay{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px;}
+.essay span{font-size:15px;font-weight:800;border-radius:999px;padding:4px 12px;background:var(--paper);border:1px solid var(--line);color:var(--muted);}
+.essay span.now{background:var(--gold-bg);border-color:#F5E6C8;color:#9A6C14;}
+.essay span.done{background:var(--green-bg);border-color:#CDEFDB;color:#1F8452;}
+@media (max-width:720px){.extras{grid-template-columns:1fr;}}
+.unit-link{margin:12px 0 0;font-size:16px;}.unit-link a{color:#BFD0EE;font-weight:800;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+<div class="hero-text">
+<div class="brand"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy Online">Family Guide · 3rd Grade ELA</div>
+<h1>Week 5: Flat Stanley, the Finale</h1>
+<div class="sub">Summarizing a whole book, and publishing a true story</div>
+<div class="chips">
+<span class="chip">4 lessons + fluency</span>
+<span class="chip">Look back at the whole book</span>
+<span class="chip">Check-In at week’s end</span>
+</div>
+<button class="print-btn" onclick="window.print()">🖨️ Print this guide</button>
+</div>
+<div class="hero-art" style="background-image:url('https://optimaondemand.github.io/optima-3rd-ela/assets/art/stanley/stanley-office-board.jpg');background-position:center 40%;" role="img" aria-label="A painting of an old board with letters and an envelope tucked behind ribbons"></div>
+</header>
+
+<section class="howto">
+<h2>🧭 How the Lesson Pages Work</h2>
+<ul>
+<li><span>▶️</span><strong>Start here.</strong> The gold <strong>Start here</strong> box at the top of each page holds a short video from Opti that shows how the page works.</li>
+<li><span>🗂️</span><strong>Four tabs, in order:</strong> Warm-Up → Word Study → Reading → Assignment. Each tab shows one step at a time. Tap <strong>👆 Next</strong> to go on, or <strong>Back</strong> to look again.</li>
+<li><span>🦉</span><strong>Opti the owl teaches each activity.</strong> Before each one, Opti explains what it is and what to do. On Word Study and in Writer’s Workshop, Opti shows how first, right on the page. Every activity also has a <strong>What to do</strong> line.</li>
+<li><span>👆</span><strong>Anything with a 👆 can be tapped.</strong> Words with a dotted line show what they mean when tapped. The 🔊 buttons read words out loud.</li>
+<li><span>💾</span><strong>Answers save as you type</strong>, but only in that browser on that computer. Switching computers or clearing the browser loses them.</li>
+<li><span>📋</span><strong>Turning in work:</strong> at the end of the Assignment tab, 1. tap <strong>Copy my work</strong>, 2. go back to this lesson’s assignment in Canvas, 3. paste the work in the box, then tap Submit. A lesson isn’t turned in until it’s submitted there.</li>
+<li><span>🎙️</span><strong>Fluency is a separate page</strong> in the Canvas module. Your student can record their reading and listen to it right on the page. Keep the book nearby.</li>
+<li><span>🗺️</span><strong>The Reading Road</strong> on the Reading tab is a map of the whole year. Opti stands on this week.</li>
+</ul>
+</section>
+
+<section class="card">
+<div class="card-head"><span class="ico">🧭</span><h2>This Week at a Glance</h2></div>
+<p>This is the last week of <strong><em>Flat Stanley</em></strong>. There’s no new reading. Your student looks back at the book and learns to <strong>summarize</strong>: telling only the most important events, in order. In Writer’s Workshop, the true story they’ve worked on for five weeks gets edited, copied out with a title, and <strong>published</strong>: on Day 4, your student reads it aloud and records it.</p>
+<div class="glance">
+<div class="box b-sky"><div class="box-label">Reading skill</div><strong>Summarize.</strong> Keep the big events that change the story. Leave out the small details.</div>
+<div class="box b-green"><div class="box-label">Big idea</div><strong>You’re an author now.</strong> A true story goes from a first idea to a finished piece that other people can read.</div>
+</div>
+<p class="quote">“Everyone was terribly excited and happy, of course.”<small>Jeff Brown, <em>Flat Stanley</em>, Chapter 5</small></p>
+</section>
+
+<section class="card">
+<div class="card-head"><span class="ico">📅</span><h2>Day by Day</h2></div>
+<table class="days">
+<thead><tr><th>Lesson</th><th>What your student does</th><th>Writing step</th></tr></thead>
+<tbody>
+<tr><td class="day-n">5.1<span>Day 1</span></td>
+<td><span class="ch">The whole book</span><br>Picks the three most important events and writes a summary. Watches Opti teach the ending ed, past-tense verbs and the three sounds of ed, then tries each one.<br><span class="pill p-guide">Guide: Opti</span><span class="pill p-extra">Mail Stanley</span><span class="pill p-extra">Manners Watch</span><span class="pill p-extra">What will happen next?</span></td>
+<td>Edit: capitals and end marks</td></tr>
+<tr><td class="day-n">5.2<span>Day 2</span></td>
+<td><span class="ch">Chapter 5, looked back</span><br>Summarizes the last chapter with Somebody, Wanted, But, So, Then.<br><span class="pill p-guide">Guide: Opti</span><span class="pill p-extra">Manners Watch</span></td>
+<td>Edit: keep every verb in the past</td></tr>
+<tr><td class="day-n">5.3<span>Day 3</span></td>
+<td><span class="ch">Chapter 4, looked back</span><br>Summarizes the museum chapter the same way.<br><span class="pill p-guide">Guide: Opti</span><span class="pill p-extra">Manners Watch</span></td>
+<td>Final copy, with a title</td></tr>
+<tr><td class="day-n">5.4<span>Day 4</span></td>
+<td><span class="ch">The end of the book</span><br>Tells the whole book in one sentence, and decides whether to recommend it to a friend.<br><span class="pill p-guide">Guide: Opti</span><span class="pill p-extra">Manners Watch</span></td>
+<td>Publish: read it aloud, record it and celebrate</td></tr>
+<tr class="extra-row"><td class="day-n">🎙️<span>Fluency</span></td>
+<td colspan="2">Your student reads the happy ending of Chapter 5, from Stanley’s thank-you to Mrs. Lambchop’s shout, out loud three times (for accuracy, then smoothness, then expression) and records the last reading.</td></tr>
+<tr class="extra-row"><td class="day-n">📋<span>Check-In</span></td>
+<td colspan="2">A 14-point check in Canvas: past-tense verbs, the ending ed and its three sounds, a summary of the book, and the sentence they’re proudest of in their story.</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="card">
+<div class="card-head"><span class="ico">🔤</span><h2>Words to Know</h2><span class="tag">One word from each week</span></div>
+<div class="words">
+<div class="word"><b>marvel</b><span>to be amazed or surprised by something (week 1)</span></div>
+<div class="word"><b>measurements</b><span>how tall, wide or thick something is (week 2)</span></div>
+<div class="word"><b>jealous</b><span>wanting what someone else has (week 3)</span></div>
+<div class="word"><b>expensive</b><span>costing a lot of money (week 4)</span></div>
+</div>
+<div class="skills">
+<div class="box b-sky"><div class="box-label">Ending ed</div><strong>Ed</strong> at the end of a word means it <strong>already happened</strong>.<span class="eg">jump → jumped</span></div>
+<div class="box b-gold"><div class="box-label">Spelling</div>Ed has three sounds: <strong>t</strong>, <strong>d</strong>, or an <strong>extra beat</strong> after a t or d.<span class="eg">jumped (t) · called (d) · wanted (want-ed)</span></div>
+<div class="box b-green"><div class="box-label">Grammar</div>A <strong>past-tense verb</strong> tells about something that already happened. A true story stays in the past.<span class="eg">I run (now) → I ran (yesterday)</span></div>
+</div>
+</section>
+
+<section class="card">
+<div class="card-head"><span class="ico">✨</span><h2>New This Week</h2></div>
+<div class="extras">
+<div class="box b-plum"><div class="box-label">🎙️ Record your story</div>On Day 4, your student records themselves reading their finished story, right on the page. The recording stays on this computer, and there’s a button to save a copy.</div>
+<div class="box b-gold"><div class="box-label">📝 Summaries</div>Each day practices summarizing in a new way: the three biggest events, Somebody-Wanted-But-So-Then, and the whole book in one sentence.</div>
+<div class="box b-sky"><div class="box-label">🎨 A picture</div>On Day 3, your student draws the most important moment of their story on paper. It’s a lovely thing to keep with the recording.</div>
+<div class="box b-green"><div class="box-label">📒 My Writer’s Notebook</div>Each day’s writing comes back the next day, so the story builds right up to publish day.</div>
+</div>
+<p class="small" style="margin-top:12px;">For now, Opti’s and Clara’s lines are read by the computer’s built-in voice.</p>
+</section>
+
+<section class="card">
+<div class="card-head"><span class="ico">✍️</span><h2>Your Student’s Writing</h2><span class="tag">Writer’s Workshop</span></div>
+<div class="essay"><span>Wk 1 · Seed Ideas</span><span>Wk 2 · Plan</span><span>Wk 3 · Draft</span><span>Wk 4 · Revise</span><span class="now">Wk 5 · Publish: edit, finish, share</span></div>
+<p>This is the finale. First your student <strong>edits</strong>: capitals and end marks on Day 1, and past-tense verbs on Day 2. On Day 3 they write a clean <strong>final copy</strong> with a title. On Day 4 they <strong>publish</strong>: they read the story aloud, record it, and pick the sentence they’re proudest of. Please ask to hear it! A real listener at home makes publishing feel real.</p>
+<p class="small">Clara, the example writer, publishes her story, The Bird on the Welcome Mat.</p>
+</section>
+
+<section class="card">
+<div class="card-head"><span class="ico">💬</span><h2>Ask at Home</h2></div>
+<ol class="ask">
+<li><span class="q">Tell me Flat Stanley in one sentence.</span><span class="listen">Listen for: who, the big problem and how it ended.</span></li>
+<li><span class="q">Will you read me your published story?</span><span class="listen">Listen for: a title, a beginning, a middle and an ending, all in the past tense.</span></li>
+<li><span class="q">Which sentence are you proudest of? Why?</span><span class="listen">Listen for: a reason, like a strong word, a detail or someone talking.</span></li>
+<li><span class="q">How does jumped sound different from wanted?</span><span class="listen">Listen for: jumped sounds like jumpt; wanted has an extra beat, want-ed.</span></li>
+</ol>
+</section>
+
+<div class="two">
+<section class="card">
+<div class="card-head"><span class="ico">📬</span><h2>What Gets Turned In</h2></div>
+<ul class="check">
+<li>Each lesson’s work, copied and pasted into Canvas</li>
+<li>The fluency recording</li>
+<li>The Week 5 Check-In in Canvas</li>
+</ul>
+</section>
+<section class="card">
+<div class="card-head"><span class="ico">🏡</span><h2>Try at Home</h2></div>
+<ul class="check">
+<li>Be your student’s audience on publish day, and tell them your favorite part</li>
+<li>At dinner, summarize your day in three sentences each</li>
+<li>Listen for ed words: does it sound like t, d or an extra beat?</li>
+</ul>
+</section>
+</div>
+
+<section class="card next">
+<div class="card-head"><span class="ico">🔜</span><h2>Coming Up in Week 6</h2></div>
+<p><strong>True texts and friendly letters.</strong> Your student reads short nonfiction about maps, mail and postcards, and starts writing a friendly letter.</p>
+</section>
+
+<p class="foot">Optima Academy Online · 3rd Grade ELA · Week 5 Family Guide</p>
+</div>
+</body>
+</html>

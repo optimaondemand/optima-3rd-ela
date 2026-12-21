@@ -29,6 +29,7 @@ async () => {
   for (const G of (DATA.guess || [])) {
     const host = document.querySelector('.g3-guess-host[data-guess="' + G.id + '"]'); if (!host) { say('guess ' + G.id, 'NO HOST'); continue; }
     let b;
+    if (!G.kind && G.opts && G.opts.every(o => o.ok)) { say('guess ' + G.id, 'every choice is right (nothing to get wrong)'); continue; }
     if (G.kind === 'order') b = [...host.querySelectorAll('.g3-guess-btn')].find(x => +x.dataset.i !== 0);
     else if (G.kind === 'yesno') b = host.querySelector('.g3-guess-btn[data-i="0"][data-v="' + (G.items[0].ok ? 0 : 1) + '"]');
     else if (G.kind === 'pick') { const a = [].concat(G.items[0].a); const v = G.choices.findIndex((c, k) => !a.includes(k)); b = host.querySelector('.g3-guess-btn[data-i="0"][data-v="' + v + '"]'); }

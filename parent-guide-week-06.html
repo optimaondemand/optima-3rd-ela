@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week 6 Family Guide · Letters and Maps · 3rd Grade ELA</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Nunito:wght@400;600;700;800;900&display=swap');
+:root{
+  --navy:#0E1C42; --ink:#3A4A6B; --muted:#5E6C8C; --line:#E2E8F4;
+  --sky:#55C8E8; --sky-bg:#EAF8FD; --gold:#C7922C; --gold-bg:#FFF3DC;
+  --green:#34B76F; --green-bg:#E3F8ED; --plum:#8B6FC0; --plum-bg:#F1ECFA;
+  --paper:#FAFBFF; --cream:#FFF8F0;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{background:var(--paper);color:var(--ink);font-family:"Nunito",sans-serif;font-size:18px;line-height:1.6;}
+.wrap{max-width:880px;margin:0 auto;padding:24px 16px 48px;}
+h1,h2,h3{font-family:"Lora",Georgia,serif;color:var(--navy);margin:0;}
+p{margin:0 0 10px;}
+strong{color:var(--navy);}
+
+/* header */
+.hero{background:var(--navy);color:#fff;border-radius:18px;overflow:hidden;display:grid;grid-template-columns:1.25fr 1fr;}
+.hero-text{padding:28px 28px 26px;}
+.brand{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#BFD0EE;margin-bottom:14px;}
+.brand img{width:38px;height:38px;border-radius:50%;background:#fff;}
+.hero h1{color:#fff;font-size:34px;line-height:1.2;margin-bottom:6px;}
+.hero .sub{font-size:19px;color:#DCE6F7;margin-bottom:16px;}
+.chips{display:flex;flex-wrap:wrap;gap:8px;}
+.chip{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:5px 13px;font-size:16px;font-weight:700;color:#fff;}
+.hero-art{background:#F5E6C8 center/cover no-repeat;min-height:240px;}
+
+/* cards */
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin-top:18px;}
+.card-head{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
+.card-head .ico{font-size:26px;line-height:1;}
+.card-head h2{font-size:24px;}
+.card-head .tag{margin-left:auto;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);}
+
+.glance{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.glance .box{border-radius:12px;padding:14px 16px;}
+.box-label{font-size:14px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px;}
+.b-sky{background:var(--sky-bg);} .b-sky .box-label{color:#1F8CB0;}
+.b-gold{background:var(--gold-bg);} .b-gold .box-label{color:#9A6C14;}
+.b-green{background:var(--green-bg);} .b-green .box-label{color:#1F8452;}
+.b-plum{background:var(--plum-bg);} .b-plum .box-label{color:#6A4FA3;}
+.quote{font-family:"Lora",Georgia,serif;font-style:italic;font-size:20px;color:var(--navy);border-left:4px solid var(--gold);padding:4px 0 4px 16px;margin:16px 0 0;}
+.quote small{display:block;font-family:"Nunito",sans-serif;font-style:normal;font-size:15px;color:var(--muted);margin-top:4px;}
+
+/* day table */
+.days{width:100%;border-collapse:collapse;}
+.days th{font-size:14px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:left;padding:8px 10px;border-bottom:2px solid var(--line);}
+.days td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top;}
+.days tr:last-child td{border-bottom:none;}
+.day-n{font-family:"Lora",Georgia,serif;font-weight:700;font-size:20px;color:var(--navy);white-space:nowrap;}
+.day-n span{display:block;font-family:"Nunito",sans-serif;font-size:15px;font-weight:700;color:var(--muted);}
+.ch{font-weight:800;color:var(--navy);}
+.small{font-size:16px;color:var(--muted);}
+.pill{display:inline-block;font-size:14px;font-weight:800;border-radius:999px;padding:2px 10px;margin:4px 4px 0 0;}
+.p-poem{background:var(--plum-bg);color:#6A4FA3;}
+.p-guide{background:var(--cream);color:#9A6C14;border:1px solid #F5E6C8;}
+.extra-row td{background:var(--paper);}
+
+/* words */
+.words{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
+.word{border:1px solid var(--line);border-radius:12px;padding:12px 16px;}
+.word b{font-family:"Lora",Georgia,serif;font-size:21px;color:var(--navy);display:block;}
+.word span{font-size:17px;}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px;}
+.skills .box{border-radius:12px;padding:14px 16px;font-size:17px;}
+.eg{display:block;margin-top:6px;font-weight:700;color:var(--navy);}
+
+/* poem */
+.poem-wrap{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center;}
+.poem{font-family:"Lora",Georgia,serif;font-size:22px;line-height:1.9;color:var(--navy);background:var(--plum-bg);border-radius:12px;padding:16px 22px;}
+.poem small{display:block;font-family:"Nunito",sans-serif;font-size:15px;color:var(--muted);line-height:1.4;margin-top:6px;}
+
+/* ask */
+.ask{list-style:none;margin:0;padding:0;counter-reset:q;}
+.ask li{counter-increment:q;position:relative;padding:12px 0 12px 50px;border-bottom:1px dashed var(--line);}
+.ask li:last-child{border-bottom:none;}
+.ask li::before{content:counter(q);position:absolute;left:0;top:11px;width:34px;height:34px;border-radius:50%;background:var(--gold-bg);color:#9A6C14;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:17px;}
+.ask .q{font-weight:800;color:var(--navy);display:block;}
+.ask .listen{font-size:16px;color:var(--muted);}
+
+/* checklist */
+.check{list-style:none;margin:0;padding:0;}
+.check li{padding:7px 0 7px 34px;position:relative;}
+.check li::before{content:"✓";position:absolute;left:4px;top:6px;color:var(--green);font-weight:900;font-size:19px;}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+
+.next{background:var(--navy);color:#DCE6F7;border:none;}
+.next h2{color:#fff;}
+.next strong{color:#fff;}
+.foot{text-align:center;font-size:15px;color:var(--muted);margin-top:26px;}
+
+.print-btn{display:inline-block;margin-top:16px;background:var(--gold);color:#fff;border:none;border-radius:999px;padding:9px 18px;font-family:"Nunito",sans-serif;font-weight:800;font-size:16px;cursor:pointer;}
+
+@media (max-width:720px){
+  .hero{grid-template-columns:1fr;}
+  .hero-art{min-height:180px;order:-1;}
+  .glance,.words,.skills,.poem-wrap,.two{grid-template-columns:1fr;}
+  .days thead{display:none;}
+  .days tr{display:block;border-bottom:1px solid var(--line);padding:8px 0;}
+  .days td{display:block;border:none;padding:4px 0;}
+}
+@media print{
+  body{background:#fff;font-size:15px;}
+  .wrap{padding:0;}
+  .print-btn{display:none;}
+  .card{break-inside:avoid;margin-top:12px;padding:14px 16px;}
+  .hero,.next{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+}
+
+/* lesson mechanics */
+.howto{background:var(--cream);border:1px solid #F5E6C8;border-radius:16px;padding:18px 22px;margin-top:18px;}
+.howto h2{font-size:21px;margin-bottom:10px;}
+.howto ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;}
+.howto li{position:relative;padding-left:32px;font-size:17px;line-height:1.5;}
+.howto li span{position:absolute;left:0;top:0;font-size:20px;}
+@media (max-width:760px){.howto ul{grid-template-columns:1fr;}}
+@media print{.howto{break-inside:avoid;}}
+.b-rose{background:#FDEEEE;border-radius:12px;padding:14px 16px;} .b-rose .box-label{color:#A8434A;}
+
+.p-museum{background:var(--sky-bg);color:#1F6F8C;}
+.p-extra{background:var(--green-bg);color:#1F8452;}
+.extras{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.extras .box{border-radius:12px;padding:14px 16px;font-size:17px;}
+.essay{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px;}
+.essay span{font-size:15px;font-weight:800;border-radius:999px;padding:4px 12px;background:var(--paper);border:1px solid var(--line);color:var(--muted);}
+.essay span.now{background:var(--gold-bg);border-color:#F5E6C8;color:#9A6C14;}
+.essay span.done{background:var(--green-bg);border-color:#CDEFDB;color:#1F8452;}
+@media (max-width:720px){.extras{grid-template-columns:1fr;}}
+.unit-link{margin:12px 0 0;font-size:16px;}.unit-link a{color:#BFD0EE;font-weight:800;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+<div class="hero-text">
+<div class="brand"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy Online">Family Guide · 3rd Grade ELA</div>
+<h1>Week 6: Letters and Maps</h1>
+<div class="sub">Four true articles, and a real friendly letter</div>
+<div class="chips">
+<span class="chip">4 lessons</span>
+<span class="chip">First nonfiction week</span>
+<span class="chip">Check-In at week’s end</span>
+</div>
+<button class="print-btn" onclick="window.print()">🖨️ Print this guide</button>
+</div>
+<div class="hero-art" style="background-image:url('https://optimaondemand.github.io/optima-3rd-ela/assets/art/stanley/stanley-office-board.jpg');background-position:center 40%;" role="img" aria-label="A painting of an old board with letters and an envelope tucked behind ribbons"></div>
+</header>
+
+<section class="howto">
+<h2>🧭 How the Lesson Pages Work</h2>
+<ul>
+<li><span>▶️</span><strong>Start here.</strong> The gold <strong>Start here</strong> box at the top of each page holds a short video from Opti that shows how the page works.</li>
+<li><span>🗂️</span><strong>Four tabs, in order:</strong> Warm-Up → Word Study → Reading → Assignment. Each tab shows one step at a time. Tap <strong>👆 Next</strong> to go on, or <strong>Back</strong> to look again.</li>
+<li><span>🦉</span><strong>Opti the owl teaches each activity.</strong> Before each one, Opti explains what it is and what to do. On Word Study and in Writer’s Workshop, Opti shows how first, right on the page. Every activity also has a <strong>What to do</strong> line.</li>
+<li><span>👆</span><strong>Anything with a 👆 can be tapped.</strong> Words with a dotted line show what they mean when tapped. The 🔊 buttons read words out loud.</li>
+<li><span>💾</span><strong>Answers save as you type</strong>, but only in that browser on that computer. Switching computers or clearing the browser loses them.</li>
+<li><span>📋</span><strong>Turning in work:</strong> at the end of the Assignment tab, 1. tap <strong>Copy my work</strong>, 2. go back to this lesson’s assignment in Canvas, 3. paste the work in the box, then tap Submit. A lesson isn’t turned in until it’s submitted there.</li>
+<li><span>🎙️</span><strong>No fluency page this week.</strong> This week’s reading is all on the lesson pages.</li>
+<li><span>🗺️</span><strong>The Reading Road</strong> on the Reading tab is a map of the whole year. Opti stands on this week.</li>
+</ul>
+</section>
+
+<section class="card">
+<div class="card-head"><span class="ico">🧭</span><h2>This Week at a Glance</h2></div>
+<p>Your student finished <em>Flat Stanley</em> and published a true story. This week is different: four short <strong>true articles</strong>, written for this course, about maps, how a letter travels, postcards and the parts of a letter. Each day your student finds the article’s <strong>central idea</strong> and the details that support it. In Writer’s Workshop, they write a real <strong>friendly letter</strong>, one part at a time.</p>
+<div class="glance">
+<div class="box b-sky"><div class="box-label">Reading skill</div><strong>Central idea and details.</strong> What is the whole article about? Which facts prove it?</div>
+<div class="box b-green"><div class="box-label">Big idea</div><strong>Writing reaches real people.</strong> A letter has five parts, and each part has a job.</div>
+</div>
+<p class="quote">“When all five parts are in the right place, your letter is ready to send!”<small>The Five Parts of a Friendly Letter (Lesson 6.4)</small></p>
+</section>
+
+<section class="card">
+<div class="card-head"><span class="ico">📅</span><h2>Day by Day</h2></div>
+<table class="days">
+<thead><tr><th>Lesson</th><th>What your student does</th><th>Writing step</th></tr></thead>
+<tbody>
+<tr><td class="day-n">6.1<span>Day 1</span></td>
+<td><span class="ch">What Is a Map?</span><br>Finds the central idea and learns the four parts of a map. Watches Opti teach the ending ing, common and proper nouns, and adding ed and ing, then tries each one.<br><span class="pill p-guide">Guide: Opti</span><span class="pill p-extra">Send the Letter</span><span class="pill p-extra">Manners Watch</span><span class="pill p-extra">What will happen next?</span></td>
+<td>Learn the five parts; plan the letter</td></tr>
+<tr><td class="day-n">6.2<span>Day 2</span></td>
+<td><span class="ch">How Does a Letter Travel?</span><br>Follows a letter’s trip in order, with first, next and then.<br><span class="pill p-guide">Guide: Opti</span><span class="pill p-extra">Manners Watch</span></td>
+<td>Heading and greeting</td></tr>
+<tr><td class="day-n">6.3<span>Day 3</span></td>
+<td><span class="ch">A Short History of Postcards</span><br>Notices time order, from the first postcards in 1869 to today.<br><span class="pill p-guide">Guide: Opti</span><span class="pill p-extra">Manners Watch</span></td>
+<td>The body: news, a feeling and a question</td></tr>
+<tr><td class="day-n">6.4<span>Day 4</span></td>
+<td><span class="ch">The Five Parts of a Friendly Letter</span><br>Sees how an article is organized part by part.<br><span class="pill p-guide">Guide: Opti</span><span class="pill p-extra">Manners Watch</span></td>
+<td>Closing, signature and a check of the whole letter</td></tr>
+<tr class="extra-row"><td class="day-n">📋<span>Check-In</span></td>
+<td colspan="2">A 14-point check in Canvas: proper nouns, the ending ing, adding ed and ing, the central idea of a short passage, and a greeting and closing for a letter.</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="card">
+<div class="card-head"><span class="ico">🔤</span><h2>Words to Know</h2><span class="tag">Two from each article</span></div>
+<div class="words">
+<div class="word"><b>scale</b><span>the part of a map that shows how far apart real places are</span></div>
+<div class="word"><b>compass rose</b><span>the part of a map that shows north, south, east and west</span></div>
+<div class="word"><b>ZIP code</b><span>a five-number code that tells which town and neighborhood mail is going to</span></div>
+<div class="word"><b>deliver</b><span>to bring something to the place where it’s going</span></div>
+<div class="word"><b>souvenir</b><span>something you keep to remember a place you visited</span></div>
+<div class="word"><b>popular</b><span>liked by lots of people</span></div>
+<div class="word"><b>greeting</b><span>the part of a letter that says hello, like Dear Grandma,</span></div>
+<div class="word"><b>closing</b><span>the part of a letter that says goodbye, like Your friend,</span></div>
+</div>
+<div class="skills">
+<div class="box b-sky"><div class="box-label">Ending ing</div><strong>Ing</strong> at the end of an action word tells that the action is <strong>going on</strong>.<span class="eg">I am send<b>ing</b> a letter.</span></div>
+<div class="box b-gold"><div class="box-label">Spelling</div>Before adding ed or ing: drop a silent e, double one last consonant after a short vowel, or just add it.<span class="eg">hope → hoping · dig → digging · walk → walked</span></div>
+<div class="box b-green"><div class="box-label">Grammar</div>A <strong>proper noun</strong> names one special person, place, day or month, and gets a capital. A common noun doesn’t.<span class="eg">city → Orlando · month → July</span></div>
+</div>
+</section>
+
+<section class="card">
+<div class="card-head"><span class="ico">✨</span><h2>New This Week</h2></div>
+<div class="extras">
+<div class="box b-sky"><div class="box-label">📰 True articles</div>The articles are printed right on the lesson page. There’s no book to find this week.</div>
+<div class="box b-gold"><div class="box-label">💌 A real letter</div>On Day 4 your student has a whole friendly letter. If you can, help them copy it onto paper and mail it. Getting a reply is the best part!</div>
+<div class="box b-plum"><div class="box-label">🏠 About the address</div>The heading asks for an address. Your student can use your home address or make one up for practice.</div>
+<div class="box b-green"><div class="box-label">📒 My Writer’s Notebook</div>Each day’s part of the letter comes back the next day, so the letter builds up to Day 4.</div>
+</div>
+<p class="small" style="margin-top:12px;">For now, Opti’s and Clara’s lines are read by the computer’s built-in voice.</p>
+</section>
+
+<section class="card">
+<div class="card-head"><span class="ico">✍️</span><h2>Your Student’s Writing</h2><span class="tag">Writer’s Workshop</span></div>
+<div class="essay"><span>Day 1 · Learn the parts</span><span>Day 2 · Heading and greeting</span><span>Day 3 · Body</span><span class="now">Day 4 · Closing and check</span></div>
+<p>A friendly letter has five parts: the <strong>heading</strong> (address and date), the <strong>greeting</strong> (Dear Grandma,), the <strong>body</strong>, the <strong>closing</strong> (Your friend,) and the <strong>signature</strong>. Your student plans on Day 1, then writes one part each day. A good body shares news, tells a feeling and asks a question, so the reader wants to write back.</p>
+<p class="small">Clara, the example writer, writes to Stanley from <em>Flat Stanley</em> about his trip to California by airmail.</p>
+</section>
+
+<section class="card">
+<div class="card-head"><span class="ico">💬</span><h2>Ask at Home</h2></div>
+<ol class="ask">
+<li><span class="q">What happens to a letter after you drop it in a mailbox?</span><span class="listen">Listen for: steps in order, with first, next and then.</span></li>
+<li><span class="q">Who are you writing your letter to? What will you ask them?</span><span class="listen">Listen for: a real person and a real question.</span></li>
+<li><span class="q">What are the five parts of a friendly letter?</span><span class="listen">Listen for: heading, greeting, body, closing, signature.</span></li>
+<li><span class="q">How do you spell hope + ing? What about hop + ing?</span><span class="listen">Listen for: hoping drops the e; hopping doubles the p.</span></li>
+</ol>
+</section>
+
+<div class="two">
+<section class="card">
+<div class="card-head"><span class="ico">📬</span><h2>What Gets Turned In</h2></div>
+<ul class="check">
+<li>Each lesson’s work, copied and pasted into Canvas</li>
+<li>The Week 6 Check-In in Canvas</li>
+</ul>
+</section>
+<section class="card">
+<div class="card-head"><span class="ico">🏡</span><h2>Try at Home</h2></div>
+<ul class="check">
+<li>Mail the finished letter together, and watch for a reply</li>
+<li>Look at a real map: find the compass rose, the key and the scale</li>
+<li>Find names on cereal boxes and signs. Does each one start with a capital?</li>
+</ul>
+</section>
+</div>
+
+<section class="card next">
+<div class="card-head"><span class="ico">🔜</span><h2>Coming Up in Week 7</h2></div>
+<p><strong>Text features and travel guides.</strong> Your student reads true articles with headings and other text features, and starts writing a travel guide about a place they know.</p>
+</section>
+
+<p class="foot">Optima Academy Online · 3rd Grade ELA · Week 6 Family Guide</p>
+</div>
+</body>
+</html>

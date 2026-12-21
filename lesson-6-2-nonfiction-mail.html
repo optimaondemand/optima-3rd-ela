@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Optima Academy Online — Lesson 6.2: How Does a Letter Travel?</title>
+<title>Optima Academy Online — Lesson 6.2: How Does a Letter Travel? (Sparkle)</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Nunito:wght@400;600;700;800;900&display=swap');
 
@@ -1887,12 +1887,594 @@ body {
 .standards-codes{font-size:13px;color:rgba(255,255,255,.75);line-height:1.6;}
 .standards-codes .fl-code{color:#80CBC4;font-weight:700;}
 .footer-standards{font-size:10px;color:rgba(255,255,255,.35);margin-top:6px;letter-spacing:.3px;}
+.dol-model-label{font-size:12px;color:#34B76F;text-transform:uppercase;letter-spacing:.6px;font-weight:800;margin-bottom:6px}
+.dol-fix-label{font-size:12px;color:#B8860B;text-transform:uppercase;letter-spacing:.6px;font-weight:800;margin-bottom:6px;margin-top:16px}
+.dol-sentence-wrap{background:#fff;border:1.5px solid #E2E8F4;border-radius:10px;padding:12px 16px;font-size:17px;color:#2A0A4A;line-height:1.8;font-family:'Lora',Georgia,serif}
+.dol-highlight-word{display:inline;padding:2px 4px;border-radius:4px;cursor:pointer;transition:background .15s;border:1.5px solid transparent}
+.dol-highlight-word:hover{background:#EAF8FD}
+.dol-highlight-word.highlighted{background:#E3F8ED;border-color:#34B76F;font-weight:700}
+.dol-hint{font-size:14px;color:#7A88A8;font-style:italic;margin-top:8px}
 </style>
 <style>
 .decode-steps{margin:14px 0}.decode-step{display:flex;gap:14px;margin-bottom:16px;align-items:flex-start}.decode-step:last-child{margin-bottom:0}.decode-step-num{width:36px;height:36px;border-radius:50%;color:#fff;font-size:18px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0}.decode-step-content{flex:1}.decode-step-title{font-size:16px;font-weight:800;color:#0E1C42;margin-bottom:4px}.decode-step-text{font-size:15px;color:#3A4A6B;line-height:1.6;margin-bottom:8px}.decode-sentence{background:#FFF8F0;border:2px solid #F5E6C8;border-left:4px solid #C7922C;border-radius:10px;padding:12px 16px;font-family:"Lora",Georgia,serif;font-size:16px;color:#0E1C42;line-height:1.6;font-style:italic;margin-bottom:10px}.decode-word-parts{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0}.decode-part{display:inline-flex;padding:6px 14px;border-radius:8px;font-family:"Lora",Georgia,serif;font-size:16px;font-weight:700}.decode-part-root{background:#F0E8FF;color:#8B6FC0;border:1.5px solid #D8CCF0}.decode-part-affix{background:#EAF8FD;color:#1A6B8E;border:1.5px solid #D6F2FB}.decode-part-plus{color:#B0B8CC;font-size:12px;font-weight:800}.decode-reveal{display:none;background:#E3F8ED;border:2px solid #B8E8CF;border-left:4px solid #34B76F;border-radius:10px;padding:12px 16px;font-size:15px;color:#0E1C42;line-height:1.5;margin-top:8px}.decode-reveal.show{display:block}.vocab-decode-item{margin-bottom:14px}.textbox-prompt{font-size:15px;color:#3A4A6B;line-height:1.6;margin-bottom:8px;padding:10px 14px;background:#FAFBFF;border:1.5px solid #E2E8F4;border-radius:10px}
 .nf-passage{background:#FAFBFF;border:2px solid #E2E8F4;border-left:6px solid #55C8E8;border-radius:14px;padding:20px 24px;margin-bottom:18px;font-family:"Lora",Georgia,serif;font-size:16px;color:#0E1C42;line-height:1.85}.nf-passage-title{font-family:"Nunito",sans-serif;font-size:13px;font-weight:800;color:#55C8E8;letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px}.nf-features{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.nf-feature-chip{background:#EAF8FD;color:#55C8E8;border:1.5px solid #D6F2FB;border-radius:20px;padding:4px 14px;font-size:13px;font-weight:700}
 .callout-submit{background:#E8F1E8;border:1.5px solid #A8C8A8;border-radius:10px;padding:12px 16px;display:flex;align-items:flex-start;gap:10px;margin-bottom:12px}
 </style>
+<script type="application/json" id="oao-lesson">
+{"grade": 3, "subject": "ela", "book": "nonfic", "week": 6, "day": 2, "bookTitle": "Letters and Maps", "chapters": "How Does a Letter Travel?"}
+</script>
+<script type="application/json" id="oao-data">
+{
+ "refresh": 1,
+ "wsprog": 1,
+ "writingFocus": "letter",
+ "carryLids": [
+  "6.1"
+ ],
+ "carryTitle": "Your letter plan",
+ "connector": "Last time, you read about maps, and you planned your friendly letter. Today you’ll read how a letter travels, and you’ll write the top of your letter.",
+ "transcripts": {
+  "welcome": "Welcome back! Last time, you read about maps, and you met the five parts of a friendly letter. Today you’ll find out what happens to a letter after you drop it in a mailbox. Here’s something to think about: how does a letter know which house to go to?"
+ },
+ "glossary": [
+  {
+   "w": "article",
+   "m": "a short piece of writing that gives true facts about a topic"
+  },
+  {
+   "w": "central idea",
+   "m": "the one big point a whole article is about"
+  },
+  {
+   "w": "detail",
+   "m": "a fact that supports the central idea"
+  },
+  {
+   "w": "suffix",
+   "m": "a word part added to the end of a word, like ing in jumping"
+  },
+  {
+   "w": "common noun",
+   "m": "a word for any person, place or thing, like city"
+  },
+  {
+   "w": "proper noun",
+   "m": "the name of one special person, place or thing, like Orlando; it starts with a capital letter"
+  },
+  {
+   "w": "base word",
+   "m": "the word you start with before you add an ending"
+  },
+  {
+   "w": "friendly letter",
+   "m": "a letter to someone you know, with five parts: heading, greeting, body, closing and signature"
+  },
+  {
+   "w": "heading",
+   "m": "the top of a letter, with your address and the date"
+  },
+  {
+   "w": "greeting",
+   "m": "the part of a letter that says hello, like Dear Grandma,"
+  }
+ ],
+ "sayWords": [
+  "carrier",
+  "sort",
+  "ZIP code",
+  "deliver"
+ ],
+ "notes": {
+  "wgrd": "Good readers find the central idea, the one big point an article is about. Then they find the details, the facts that support it.",
+  "vocab": [
+   [
+    "carrier",
+    "a person whose job is to pick up and bring the mail"
+   ],
+   [
+    "sort",
+    "to put things into groups"
+   ],
+   [
+    "ZIP code",
+    "a five-number code that tells which town and neighborhood mail is going to"
+   ],
+   [
+    "deliver",
+    "to bring something to the place where it’s going"
+   ]
+  ],
+  "wordParts": "The suffix ing goes on the end of an action word. It tells that the action is going on: I am reading.",
+  "grammar": "A common noun names any person, place or thing, like city. A proper noun names one special one, like Orlando, and starts with a capital letter.",
+  "spelling": "Before you add ed or ing, look at the end of the word. Silent e? Drop it: hope, hoping. One short vowel and one last consonant? Double it: run, running. Anything else? Just add it: walk, walked."
+ },
+ "dol": {
+  "a": {
+   "raw": "sam got a letter from aunt rosa on friday",
+   "fixed": "<strong>S</strong>am got a letter from <strong>A</strong>unt <strong>R</strong>osa on <strong>F</strong>riday<strong>.</strong>",
+   "why": "Sam and Rosa are names. Aunt goes with her name, so it gets a capital too: Aunt Rosa. Friday is a day of the week, so it’s a name. A period ends the sentence."
+  },
+  "b": {
+   "raw": "the mail carrier came to elm street",
+   "fixed": "<strong>T</strong>he mail carrier came to <strong>E</strong>lm <strong>S</strong>treet<strong>.</strong>",
+   "why": "The starts the sentence. Elm Street is the name of a street, so both words get capitals. Mail carrier isn’t a name, so it stays small."
+  }
+ },
+ "flags": {
+  "journal-q2": {
+   "quote": false,
+   "count": 3
+  },
+  "journal-q3": {
+   "quote": false,
+   "count": 1
+  }
+ },
+ "scholar": {
+  "journal-q2": "… and tell what happens at the very end, when the letter arrives.",
+  "journal-q3": "… and tell what might happen to a letter with no ZIP code."
+ },
+ "virtue": {
+  "name": "good manners",
+  "title": "Manners Watch: Did they use good manners?",
+  "items": [
+   {
+    "t": "A girl writes a thank-you letter to her mail carrier.",
+    "ok": true,
+    "why": "Thanking someone for their work is kind. Carriers bring mail in rain and heat."
+   },
+   {
+    "t": "A boy writes the right ZIP code so his letter gets to his grandma.",
+    "ok": true,
+    "why": "Taking care with the address helps the mail workers, and it gets the letter to the right place."
+   },
+   {
+    "t": "A girl opens her brother’s letter before he gets home.",
+    "ok": false,
+    "why": "That letter belongs to her brother. Only the person it’s for should open it."
+   }
+  ]
+ },
+ "predict": {
+  "title": "What will happen next?",
+  "sub": "Make a guess. Next lesson, Opti will show you if you were right.",
+  "q": "Next time, you’ll read about postcards. What do you think was on the very first postcards?",
+  "opts": [
+   "A big, bright photo",
+   "Nothing but room for a short message",
+   "A map of the world"
+  ]
+ },
+ "wordgame": {
+  "type": "mail",
+  "title": "Send the Letter",
+  "sub": "Every right answer adds a stamp to your letter.",
+  "todo": "Read the question. Tap the answer you think is right. A right answer adds a stamp to the envelope.",
+  "win": "Today’s 8 stamps are on. Come back next lesson to add more.",
+  "winWeek": "The envelope is full of stamps. Your letter is on its way!",
+  "items": [
+   {
+    "title": "Find the base word",
+    "q": "What is the base word in <b>buzzing</b>?",
+    "opts": [
+     "buzz",
+     "buzzi"
+    ],
+    "a": 0,
+    "why": "buzz + ing. The base word is buzz.",
+    "miss": {
+     "1": "Buzzi isn’t a word. Cover the ing. What’s left?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Which one is going on?",
+    "q": "The baby is ___ across the rug.",
+    "opts": [
+     "crawled",
+     "crawling"
+    ],
+    "a": 1,
+    "why": "The baby is crawling. Ing tells the crawling is going on.",
+    "miss": {
+     "0": "Read it out loud: the baby is crawled. Is goes with an ing word. Which one ends with ing?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Find the base word",
+    "q": "What is the base word in <b>fixing</b>?",
+    "opts": [
+     "fixi",
+     "fix"
+    ],
+    "a": 1,
+    "why": "fix + ing. The base word is fix.",
+    "miss": {
+     "0": "Fixi isn’t a word. Cover the ing. What real word is left?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Add the ending",
+    "q": "Add ing to <b>wish</b>.",
+    "opts": [
+     "wishing",
+     "wishhing"
+    ],
+    "a": 0,
+    "why": "wish + ing = wishing. Wish ends with two consonants, s and h, so just add ing.",
+    "miss": {
+     "1": "Wish ends with two letters, s and h. Only one last consonant gets doubled. Just add ing."
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Spell it",
+    "q": "Which spelling is right?",
+    "opts": [
+     "takeing",
+     "taking"
+    ],
+    "a": 1,
+    "why": "Take ends with a silent e. Drop it, then add ing: taking.",
+    "miss": {
+     "0": "Take ends with a silent e. Drop the e before you add ing."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Spell it",
+    "q": "Which spelling is right?",
+    "opts": [
+     "batted",
+     "bated"
+    ],
+    "a": 0,
+    "why": "Bat has a short a and one last consonant, so double the t: batted.",
+    "miss": {
+     "1": "Bat has a short a and ends with one t. Double the t before you add ed."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Spell it",
+    "q": "Which spelling is right?",
+    "opts": [
+     "shoutted",
+     "shouted"
+    ],
+    "a": 1,
+    "why": "Shout has two vowels before the t, so just add ed: shouted.",
+    "miss": {
+     "0": "Shout has two vowels, o and u, before the t. Don’t double. Just add ed."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Spell it",
+    "q": "Which spelling is right?",
+    "opts": [
+     "diving",
+     "diveing"
+    ],
+    "a": 0,
+    "why": "Dive ends with a silent e. Drop it, then add ing: diving.",
+    "miss": {
+     "1": "Dive ends with a silent e. Drop the e before you add ing."
+    },
+    "s": "spell"
+   }
+  ]
+ },
+ "miss": {
+  "match": {
+   "carrier": "This person picks up your letter and brings mail to your door. Which meaning is about a person’s job?",
+   "sort": "Machines put the letters into groups by ZIP code. Which meaning is about putting things into groups?",
+   "ZIP code": "It’s a number on the envelope that tells where the letter is going. Which meaning is about a number?",
+   "deliver": "The carrier brings the letter to the right mailbox. Which meaning is about bringing something?"
+  },
+  "morph": {
+   "dreaming": "Cover the ing in dreaming. What word is left?",
+   "kicking": "Cover the ing in kicking. What word is left?",
+   "floating": "Cover the ing in floating. What word is left?",
+   "ringing": "Cover the ing in ringing. What word is left?"
+  },
+  "spot": {
+   "bakeing": "Bake ends with a silent e. The e drops before ing.",
+   "bakking": "Bake has a long a, so the k doesn’t double. Drop the e, then add ing.",
+   "swiming": "Swim has a short i and one last letter, m. Double the m before ing.",
+   "swimeing": "Swim doesn’t end with an e. Look for the one that doubles the m.",
+   "playd": "Play needs the whole ending: e, d.",
+   "playyed": "Play ends with a vowel and y. Don’t double. Just add ed.",
+   "joged": "Jog has a short o and one last letter, g. Double the g before ed.",
+   "jogeed": "Jog doesn’t end with an e. Look for the one that doubles the g.",
+   "gram1": "That word isn’t a name. Which word names one special state?",
+   "gram2": "That word isn’t a name. Which word names one special person?",
+   "gram3": "That word isn’t a name. Which word names one special day?",
+   "gram4": "That word isn’t a name. Which word names one special city?",
+   "My": "My starts the sentence, so it has a capital. But it isn’t a name. Which word names one special place?",
+   "Our": "Our starts the sentence, so it has a capital. But it isn’t a name. Which word names one special day?",
+   "The": "The starts the sentence, so it has a capital. But it isn’t a name. Which word names one special person?",
+   "carrier": "A carrier could be any mail carrier. Which word is a person’s name?",
+   "postcard": "A postcard could be any postcard. Which word is a person’s name?",
+   "uncle": "Uncle could be anyone’s uncle here. Which word names one special city?",
+   "post": "Post office could be any post office. Which word names one special day?",
+   "letter": "Letter could be any letter. Which word names one special state?"
+  }
+ },
+ "guess": [
+  {
+   "id": "gram",
+   "reveal": "#gramNotice",
+   "q": "We go to the library every tuesday. Which word needs a capital?",
+   "opts": [
+    {
+     "t": "tuesday",
+     "ok": true,
+     "why": "Yes! Days of the week are names, so Tuesday gets a capital."
+    },
+    {
+     "t": "library",
+     "ok": false,
+     "why": "Library could be any library. It isn’t a name. Which word names one special day?"
+    },
+    {
+     "t": "every",
+     "ok": false,
+     "why": "Every isn’t a name. Which word names one special day of the week?"
+    }
+   ]
+  },
+  {
+   "id": "ww",
+   "q": "Which greeting is written the right way?",
+   "opts": [
+    {
+     "t": "Dear Grandma,",
+     "ok": true,
+     "why": "Yes! Dear has a capital, Grandma has a capital, and a comma comes after the name."
+    },
+    {
+     "t": "dear Grandma,",
+     "ok": false,
+     "why": "Look at the very first letter. A greeting starts with a capital: Dear."
+    },
+    {
+     "t": "Dear Grandma.",
+     "ok": false,
+     "why": "Look at the very end. A greeting ends with a comma, not a period."
+    }
+   ]
+  }
+ ],
+ "demo": {
+  "title": "Clara fixes her heading",
+  "doc": "october 3\n\ndear Stanley!",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "I started my letter, Opti. But you said my heading is missing some things."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "october 3",
+    "say": "The heading needs your address, so Stanley knows where to write back. It needs the whole date, too, with the year."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "find": "october 3",
+    "text": "12 Oak Lane\nOrlando, FL 32801\nOctober 3, 2026",
+    "say": "My street goes on the first line. My city, state and ZIP code go on the next line. October is a month, so it gets a capital. And I added the year, with a comma after the day."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "Orlando, FL",
+    "say": "Look at the comma between Orlando and F L. A comma goes between a city and its state."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "find": "dear Stanley!",
+    "text": "Dear Stanley,",
+    "say": "Now my greeting. Dear gets a capital letter. And a greeting ends with a comma, not an exclamation mark."
+   }
+  ],
+  "end": "Now it’s your turn. Write your heading on three lines. Skip a line. Then write your greeting.",
+  "ask": {
+   "who": "clara",
+   "q": "What will your greeting say?",
+   "opts": [
+    {
+     "t": "Dear and a name",
+     "reply": "Great. Don’t forget the comma after the name."
+    },
+    {
+     "t": "Dear and a family word, like Dear Grandpa",
+     "reply": "Nice. Grandpa is used like a name there, so it gets a capital."
+    },
+    {
+     "t": "Hi and a name",
+     "reply": "That works for a friendly letter too! Most letters use Dear, but Hi is friendly. Put a comma after the name."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Look back at your plan. Who did you pick? Write Dear, then their name, then a comma."
+    }
+   ]
+  }
+ },
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My heading and greeting",
+  "glasses": [
+   "capital",
+   "i"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My heading and greeting",
+  "min": 15,
+  "items": [
+   "My heading has an address and the date.",
+   "A comma goes between my city and state, and between the day and the year.",
+   "My greeting starts with a capital and ends with a comma."
+  ],
+  "next": "Next time, you’ll write the body of your letter."
+ },
+ "helper": {
+  "idle": "Scroll to any activity, then tap me. I’ll give you a hint about that part.",
+  "spots": [
+   {
+    "find": "What Good Readers",
+    "say": "Look for the words First, Next and Then in the article. Each one starts a new step."
+   },
+   {
+    "find": "Daily Oral",
+    "say": "Look for names: people, places and days of the week. Each one gets a capital."
+   },
+   {
+    "find": "Poetry",
+    "say": "Read it like you are the letter. Where did you go?"
+   },
+   {
+    "find": "Morphology",
+    "say": "Cover the ing with your finger. The word that’s left is the base word."
+   },
+   {
+    "find": "Vocabulary",
+    "say": "Think about the trip a letter takes. Which job or step does each word name?"
+   },
+   {
+    "find": "Grammar",
+    "say": "Ask: is this the name of one special person, place or day? If yes, it’s the proper noun."
+   },
+   {
+    "find": "Spelling",
+    "say": "Find the base word first. Does it end with a silent e? Does it have one short vowel and one last letter?"
+   },
+   {
+    "find": "Send the Letter",
+    "say": "Read both choices out loud. You can scroll up to look at the rules again."
+   },
+   {
+    "find": "My Word Study Week",
+    "say": "These stars show your first try on each activity. Doing an activity again is great practice, but the stars stay the same."
+   },
+   {
+    "find": "Read:",
+    "say": "Read the Pause and Think question first, so you know where to stop."
+   },
+   {
+    "find": "What will happen next",
+    "say": "There’s no wrong guess. Think about what a card looks like with no envelope."
+   },
+   {
+    "find": "Manners Watch",
+    "say": "Think about how each person treats someone else, or someone else’s things."
+   },
+   {
+    "find": "Article Thinking",
+    "say": "Look back at the article. Find the words First, Next and Then."
+   },
+   {
+    "find": "Writer",
+    "say": "Look at Clara’s heading. Copy her shape: street, then city and state, then the date.",
+    "ask": [
+     {
+      "q": "Do I have to use my real address?",
+      "a": "No. You can use your own address, or make one up for practice."
+     }
+    ]
+   }
+  ]
+ },
+ "teach": {
+  "dropTurnNotes": true,
+  "mods": [
+   {
+    "id": "wgrd",
+    "find": "What Good Readers",
+    "fold": [
+     ":scope > p:not(.g3-do)",
+     ":scope > .key-concept"
+    ],
+    "todo": "Listen to Opti. Then tap the lens you will use today.",
+    "script": "[warmly] Today’s article explains how something happens, step by step. Good readers find the central idea, and then follow the steps in order. Little words help. For example, in a recipe: first, crack the egg. Next, stir it. Then, cook it. Pick one of the two lenses below. Then write in your journal."
+   },
+   {
+    "id": "dol",
+    "find": "Daily Oral",
+    "fold": [],
+    "todo": "Tap the yellow parts. Then pick Sentence A or B and type it the right way.",
+    "script": "Let’s fix a sentence. Look for names. People’s names get capitals. So do days of the week. For example, Wednesday always starts with a capital W. And when a word like aunt goes with a name, like Aunt Jo, it gets a capital too. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way."
+   },
+   {
+    "id": "morph",
+    "find": "Morphology",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. Remember, the suffix ing tells that an action is going on. Today you’ll find the base word inside each ing word. Here’s a trick: cover the ing with your finger. For example, cover the ing in talking, and talk is left. Then match.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "vocab",
+    "find": "Vocabulary",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll match four mail words to their meanings: carrier, sort, ZIP code and deliver. You’ll see them all in today’s article. Here’s a tip: think about the trip a letter takes. For example, the person who drives the mail truck is part of that trip. Which word is a person?",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "gram",
+    "find": "Grammar",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. Remember, a proper noun is a name, so it starts with a capital letter. Names of days are proper nouns too. Today you’ll find the proper noun in each sentence. For example, in, We swim on Saturday, Saturday is the name of a day. Try one with me first.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "spell",
+    "find": "Spelling",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. Remember the three ways to add ed or ing: just add it, drop the silent e, or double the last letter. Today you’ll pick the right spelling. Find the base word first. For example, in skating, the base word is skate. It ends with a silent e, so the e drops: s, k, a, t, i, n, g.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "read",
+    "find": "^\\s*\\S*\\s*Read:",
+    "fold": [],
+    "todo": "Read the question first. Then read the article.",
+    "script": "Today you’ll read a true article called How Does a Letter Travel? Read the Pause and Think question first. Stop after the part about ZIP codes, and say the steps so far, in order. Then read to the end, and look at the author’s first sentence below it."
+   },
+   {
+    "id": "chq",
+    "find": "Article Thinking",
+    "fold": [],
+    "todo": "Say your answer to the first question out loud. Then answer the two questions in full sentences.",
+    "script": "Now show what you understood. First, say out loud where a letter goes right after the mailbox. Then answer the two questions in full sentences. To tell steps, use first, next and then. For example: First, I brush my teeth. Next, I put on my pajamas. Then I go to bed."
+   },
+   {
+    "id": "write",
+    "find": "Writer.s Workshop",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen. Then find Heading and Greeting on the path below. That’s your step today.",
+    "script": "[warmly] Today you’ll write the top of your letter. First comes the heading. That’s your address on two lines, and then the date. Then you skip a line and write the greeting. It starts with Dear, then the name, then a comma. For example: Dear Uncle Ray, with a comma after Ray. Watch Clara fix hers.",
+    "label": "Opti: today’s goal"
+   }
+  ]
+ }
+}
+</script>
 </head>
 <body>
 <div id="pageTop"></div>
@@ -2120,7 +2702,7 @@ body {
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.3.R.2.2</span> · <span class="fl-code">ELA.3.C.1.5</span> · <span class="fl-code">ELA.3.C.3.1</span> · <span class="fl-code">ELA.3.F.1.3</span> · <span class="fl-code">ELA.3.V.1.2</span> · <span class="fl-code">ELA.K12.EE.5.1</span></div>
     </div>
   </div>
@@ -2137,7 +2719,7 @@ body {
 <div><div class="info-label">Focus</div><div class="info-value">Common and proper nouns review</div><div class="info-detail">Adding -ed and -ing to base words</div></div></div>
 </div>
 <div class="quote-strip">
-<div class="quote-strip-text">&ldquo;Before email, a letter was the fastest way to share news with someone far away.&rdquo;</div>
+<div class="quote-strip-text">&ldquo;When you drop a letter in a mailbox, it starts a trip.&rdquo;</div>
 <div class="quote-strip-attr">&mdash; <em>How Does a Letter Travel?</em></div></div>
 <div class="intro-section" id="introSection">
 <div class="intro-collapsed-bar" onclick="expandIntro()"><span class="intro-collapsed-icon">❓</span>
@@ -2150,9 +2732,9 @@ body {
 <div class="intro-card theme-objectives"><div class="intro-card-head"><div class="intro-card-head-icon">🎯</div>
 <div><div class="intro-card-head-label">Today's Objectives</div><div class="intro-card-head-title">By the end of this lesson&hellip;</div></div></div>
 <div class="intro-card-body">
-<div class="obj-line"><span class="obj-icon">📰</span><span><strong>Reading:</strong> Today&rsquo;s text explains what happens to a letter after you mail it. As you read, pay attention to the <strong>steps</strong> and the <strong>order</strong> they happen in.</span></div>
-<div class="obj-line"><span class="obj-icon">✏️</span><span><strong>Grammar:</strong> I will <em>identify</em> common and proper nouns review.</span></div>
-<div class="obj-line"><span class="obj-icon">🔤</span><span><strong>Spelling:</strong> I will practice adding -ed and -ing to base words.</span></div>
+<div class="obj-line"><span class="obj-icon">📰</span><span><strong>Reading:</strong> I will follow the steps in a true article, in the order they happen.</span></div>
+<div class="obj-line"><span class="obj-icon">✏️</span><span><strong>Grammar:</strong> I will find the proper noun in a sentence.</span></div>
+<div class="obj-line"><span class="obj-icon">🔤</span><span><strong>Spelling:</strong> I will pick the right spelling for words with ed and ing.</span></div>
 </div></div></div>
 <div class="need-strip"><span class="need-strip-label">You'll need:</span>
 <span class="need-chip">📓 Reading Journal</span><span class="need-chip">✏️ Pencil</span><span class="need-chip">📰 Your Text</span></div></div>
@@ -2179,44 +2761,44 @@ body {
 </div>
 
 <div class="activity bl-purple">
-<div class="activity-head"><div class="activity-num" style="background:#8B6FC0;">1</div><div style="flex:1;"><div class="activity-title">📚 What Good Readers Do</div><div class="activity-sub">Identify central idea and supporting details.</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#8B6FC0;">1</div><div style="flex:1;"><div class="activity-title">📚 What Good Readers Do</div><div class="activity-sub">Follow the steps in order</div></div></div>
 <div class="activity-body">
-<p>Good nonfiction readers <strong>look for the central idea</strong> as they read. The central idea is the most important point the author wants you to understand. Supporting details back it up.</p>
+<p class="g3-do" data-say="lens"><b>What to do:</b> Read the two lenses. Tap the one you will use today.</p>
+<p>Some articles explain how something happens, <strong>step by step</strong>. Good readers find the central idea, then follow the steps <strong>in order</strong>. Words like <em>first</em>, <em>next</em> and <em>then</em> help.</p>
 <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin:10px 0;">
 <div class="key-concept-label" style="color:#3D5285;">&#x1F50D; How to Do It</div>
 <ol style="margin:6px 0 6px 20px;font-size:14px;color:#3A4A6B;line-height:1.8;">
-<li><strong>Read the whole page first:</strong> Do not stop at the first sentence &mdash; the central idea is usually spread across the page.</li>
-<li><strong>Ask what the author keeps coming back to:</strong> That repeated point is the central idea.</li>
-<li><strong>Find the details that back it up:</strong> Look for two or three facts, examples, or numbers that support the big idea.</li>
+<li><strong>Central idea clue:</strong> Ask: what is the whole article explaining?</li>
+<li><strong>Order clue:</strong> Find the words first, next and then. What happens at each one?</li>
 </ol>
 </div>
-<div class="socratic-box"><div class="socratic-label">🧠 Think about this</div>
-<p class="socratic-q">What happens to a letter between the moment you drop it in a mailbox and the moment someone opens it?</p></div>
-<div class="journal-label">📓 Your thoughts <span class="saved-dot" id="dot-wgrd"></span></div>
-<textarea class="journal-box" id="journal-wgrd" data-label="What Good Readers Do" placeholder="I think..." oninput="autoSave(this,'dot-wgrd')"></textarea>
+<div class="callout callout-info g3-journal"><span class="callout-icon">📓</span><p><strong>In your journal:</strong> Write the central idea of today’s article. Then write the first step.</p></div>
+
 </div></div>
 <div class="activity bl-cyan">
-<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">2</div><div style="flex:1;"><div class="activity-title">✏️ Daily Oral Language</div><div class="activity-sub">Study the model, then fix the sentence.</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">2</div><div style="flex:1;"><div class="activity-title">✏️ Daily Oral Language</div><div class="activity-sub">Study the model. Then fix a sentence.</div></div></div>
 <div class="activity-body">
-<p>Read the <strong>model sentence</strong> carefully — notice what is correct. Then fix the <strong>fix-it sentence</strong>.</p>
-<div class="task-box" style="background:#E3F8ED;border-color:#B8E8CF;">
-<div class="task-label" style="color:#34B76F;">✅ Model Sentence — Study What's Right</div>
-<div class="task-sentence" style="border-left-color:#34B76F;">When the letter reaches the right city, it goes to another post office.</div>
-<p style="font-size:14px;color:#3A4A6B;line-height:1.6;margin-top:8px;">Notice: a comma follows the introductory phrase <em>When the letter reaches the right city</em>. This is a dependent clause &mdash; it cannot stand alone, so it needs the comma to attach to the main sentence.</p>
-</div>
+<p class="g3-do" data-say="dol"><b>What to do:</b> Tap the highlighted parts of the correct sentence to see why they are right. Then choose Sentence A or Sentence B, and type it the right way in the box.</p>
 <div class="task-box">
-<div class="task-label" style="color:#c7627e;">🔧 Fix-It Sentence — Now You Try</div>
-<div class="task-sentence" style="border-left-color:#c7627e;">after the letters are sorted by zip code they are loaded onto trucks trains or airplanes</div>
+<div class="dol-model-label">&#9989; The correct sentence</div>
+<div class="dol-sentence-wrap" id="dolModel" style="border-left:4px solid #34B76F;"><span class="dol-highlight-word" onclick="dolHighlight(this,'Ms. is a title that goes with a name. It starts with a capital and ends with a period.')">Ms.</span> <span class="dol-highlight-word" onclick="dolHighlight(this,'Park is her name, so it gets a capital letter.')">Park</span> mailed a letter to <span class="dol-highlight-word" onclick="dolHighlight(this,'Ohio is the name of a state, so it gets a capital.')">Ohio</span> on <span class="dol-highlight-word" onclick="dolHighlight(this,'Days of the week are names, so Monday gets a capital. The sentence ends with a period.')">Monday.</span></div>
+<div id="dolExplain" style="min-height:24px;margin-top:6px;font-size:15px;color:#1B7A4E;font-weight:700;"></div>
+<div class="dol-fix-label">🔧 Now fix this one</div>
+<div class="dol-sentence-wrap" style="border-left:4px solid #B8860B;">sam got a letter from aunt rosa on friday</div>
+<div class="dol-hint">Use the correct sentence to help you.</div>
 <div class="journal-label">📓 Write the corrected sentence <span class="saved-dot" id="dot-dol"></span></div>
 <textarea class="journal-box" id="journal-dol" data-label="DOL: Corrected sentence" placeholder="Write the corrected sentence here..." oninput="autoSave(this,'dot-dol')" style="min-height:70px;"></textarea>
 <button class="dol-check-btn" onclick="document.getElementById('dolAns').classList.toggle('show')">🔍 Check My Work</button>
 <div class="dol-answer" id="dolAns">
-<p style="margin-bottom:6px;"><strong>Corrected:</strong></p><p><strong>After</strong> the letters are sorted by <strong>ZIP</strong> code<strong>,</strong> they are loaded onto trucks<strong>,</strong> trains<strong>,</strong> or airplanes<strong>.</strong></p>
+<p style="margin-bottom:8px;"><strong>Corrected:</strong></p>
+<p><strong>S</strong>am got a letter from <strong>A</strong>unt <strong>R</strong>osa on <strong>F</strong>riday<strong>.</strong></p>
 </div></div>
 </div></div>
 <div class="activity bl-rose">
 <div class="activity-head"><div class="activity-num" style="background:#c7627e;">3</div><div style="flex:1;"><div class="activity-title">🪶 Poetry</div><div class="activity-sub">Read and enjoy</div></div></div>
-<div class="activity-body"><div class="poem-box">
+<div class="activity-body">
+<p class="g3-do"><b>What to do:</b> Read the poem out loud two times. The second time, read it like you are the letter, telling about your trip.</p>
+<div class="poem-box">
 <div class="poem-title">The Letter&rsquo;s Journey</div>
 <div class="poem-author">&mdash; an original poem</div>
 <div class="poem-text">I started in a mailbox,
@@ -2235,124 +2817,85 @@ I&rsquo;ve traveled far today.</div>
 <div class="tab-panel" id="tab-words">
 <!-- MORPHOLOGY -->
 <div class="activity bl-purple">
-<div class="activity-head"><div class="activity-num" style="background:#8B6FC0;">1</div><div style="flex:1;"><div class="activity-title">🌱 Morphology: Suffix -ing shows action happening</div><div class="activity-sub">Identify the skill<script>
+<div class="activity-head"><div class="activity-num" style="background:#8B6FC0;">1</div><div style="flex:1;"><div class="activity-title">🌱 Morphology: The ending ing</div><div class="activity-sub">Find the base word before ing<script>
 function morphMatchClick(item){var g=item.closest('.match-grid');if(!g)return;if(item.classList.contains('matched'))return;var sel=g.querySelector('.match-item.selected');if(!sel){item.classList.add('selected');return;}if(sel===item){sel.classList.remove('selected');return;}if(sel.getAttribute('data-match')===item.getAttribute('data-match')&&sel.classList.contains('is-word')!==item.classList.contains('is-word')){sel.classList.remove('selected');sel.classList.add('matched');item.classList.add('matched');if(g.querySelectorAll('.match-item.matched').length===g.querySelectorAll('.match-item').length){var fb=g.parentElement.querySelector('.match-feedback');if(fb)fb.classList.add('show');}}else{item.classList.add('wrong-flash');sel.classList.add('wrong-flash');setTimeout(function(){item.classList.remove('wrong-flash');sel.classList.remove('wrong-flash','selected');},500);}}
 </script>
 </div></div></div>
 <div class="activity-body">
-<!-- morph-notice-first -->
-<div class="callout callout-info" style="margin-bottom:14px;"><span class="callout-icon">&#x1F50D;</span><p>Before you start: find the base word, then check whether its spelling changed.</p></div>
-<div class="key-concept"><div class="key-concept-label">📌 Examples</div>
-<p><strong>communicate + -ing = communicating</strong> &mdash; drop the e, add -ing</p>
-<p><strong>travel + -ing = traveling</strong> &mdash; keep the whole base word, add -ing</p>
-</div>
-<div class="callout callout-info"><span class="callout-icon">🎯</span><p><strong>Practice: Match the word to its base!</strong></p></div>
+<p class="g3-do"><b>What to do:</b> Tap Opti: today’s goal and listen.</p>
+<h3 class="chapter-section-title g3-seed-title">Your turn: match each word to its base word</h3>
+<p class="g3-ww-say">Tap a word that ends with ing. Then tap the base word hiding inside it.</p>
 <div class="match-game" id="morphMatch"><div class="match-grid" id="morphMatchGrid">
-<div class="match-item is-word" data-match="A" onclick="morphMatchClick(this)">communicating</div>
-<div class="match-item" data-match="A" onclick="morphMatchClick(this)">communicate</div>
-<div class="match-item is-word" data-match="B" onclick="morphMatchClick(this)">signaling</div>
-<div class="match-item" data-match="B" onclick="morphMatchClick(this)">signal</div>
-<div class="match-item is-word" data-match="C" onclick="morphMatchClick(this)">inventing</div>
-<div class="match-item" data-match="C" onclick="morphMatchClick(this)">invent</div>
-<div class="match-item is-word" data-match="D" onclick="morphMatchClick(this)">sending</div>
-<div class="match-item" data-match="D" onclick="morphMatchClick(this)">send</div>
+<div class="match-item is-word" data-match="A" onclick="morphMatchClick(this)">dreaming</div>
+<div class="match-item" data-match="C" onclick="morphMatchClick(this)">float</div>
+<div class="match-item is-word" data-match="B" onclick="morphMatchClick(this)">kicking</div>
+<div class="match-item" data-match="A" onclick="morphMatchClick(this)">dream</div>
+<div class="match-item is-word" data-match="C" onclick="morphMatchClick(this)">floating</div>
+<div class="match-item" data-match="D" onclick="morphMatchClick(this)">ring</div>
+<div class="match-item is-word" data-match="D" onclick="morphMatchClick(this)">ringing</div>
+<div class="match-item" data-match="B" onclick="morphMatchClick(this)">kick</div>
 </div><div class="match-feedback" id="morphMatchFeedback">✨ All matched!</div></div>
+
 </div></div>
 <!-- VOCABULARY -->
 <div class="activity bl-cyan">
-<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">2</div><div style="flex:1;"><div class="activity-title">🔤 Vocabulary: This Week&rsquo;s Words</div><div class="activity-sub">Practice &amp; Apply</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">2</div><div style="flex:1;"><div class="activity-title">🔤 Vocabulary</div><div class="activity-sub">Four mail words</div></div></div>
 <div class="activity-body">
-<p>These words come from this week's nonfiction texts. Tap a card to check the definition.</p>
-<div class="vocab-grid">
-<div class="vocab-decode-item">
-<div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">🗺️</div><div class="fc-word">map</div><div class="fc-tap">tap to flip</div></div><div class="flip-card-back"><div class="fc-word-back">map</div><div class="fc-def">A drawing that shows what a place looks like from above.</div></div></div></div></div>
-<div class="vocab-decode-item">
-<div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">🧭</div><div class="fc-word">compass rose</div><div class="fc-tap">tap to flip</div></div><div class="flip-card-back"><div class="fc-word-back">compass rose</div><div class="fc-def">A symbol showing directions on a map.</div></div></div></div></div>
-<div class="vocab-decode-item">
-<div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">📏</div><div class="fc-word">scale</div><div class="fc-tap">tap to flip</div></div><div class="flip-card-back"><div class="fc-word-back">scale</div><div class="fc-def">A line that helps measure real distances on a map.</div></div></div></div></div>
-<div class="vocab-decode-item">
-<div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">🔑</div><div class="fc-word">key</div><div class="fc-tap">tap to flip</div></div><div class="flip-card-back"><div class="fc-word-back">key</div><div class="fc-def">A box that explains symbols on a map.</div></div></div></div></div>
-</div>
-<div class="callout callout-info" style="margin-top:16px;"><span class="callout-icon">🎯</span><p><strong>Quick Match:</strong> Tap a word, then tap its meaning.</p></div>
-<div class="match-game" id="vocabMatch"><div class="match-grid" id="vocabGrid">
-<div class="match-item is-word" data-match="A" onclick="vocabClick(this)">map</div>
-<div class="match-item" data-match="A" onclick="vocabClick(this)">A drawing that shows what a place looks like from above.</div>
-<div class="match-item is-word" data-match="B" onclick="vocabClick(this)">compass rose</div>
-<div class="match-item" data-match="B" onclick="vocabClick(this)">A symbol showing directions on a map.</div>
-<div class="match-item is-word" data-match="C" onclick="vocabClick(this)">scale</div>
-<div class="match-item" data-match="C" onclick="vocabClick(this)">A line that helps measure real distances on a map.</div>
-<div class="match-item is-word" data-match="D" onclick="vocabClick(this)">key</div>
-<div class="match-item" data-match="D" onclick="vocabClick(this)">A box that explains symbols on a map.</div>
-</div><div class="match-feedback" id="vocabFeedback">✨ All matched!</div></div>
+<p class="g3-do"><b>What to do:</b> Tap Opti: today’s goal and listen.</p>
+<h3 class="chapter-section-title g3-seed-title">Your turn: match each word to its meaning</h3>
+<p class="g3-ww-say">Tap a word. Then tap what it means. You’ll see all four words in today’s article.</p>
+<div class="match-game" id="vocabMatch"><div class="match-grid" id="matchGrid">
+<div class="match-item is-word" data-match="A" onclick="matchClick(this)">carrier</div>
+<div class="match-item" data-match="D" onclick="matchClick(this)">To bring something to the place where it’s going.</div>
+<div class="match-item is-word" data-match="B" onclick="matchClick(this)">sort</div>
+<div class="match-item" data-match="C" onclick="matchClick(this)">A five-number code that tells which town and neighborhood mail is going to.</div>
+<div class="match-item is-word" data-match="C" onclick="matchClick(this)">ZIP code</div>
+<div class="match-item" data-match="A" onclick="matchClick(this)">A person whose job is to pick up and bring the mail.</div>
+<div class="match-item is-word" data-match="D" onclick="matchClick(this)">deliver</div>
+<div class="match-item" data-match="B" onclick="matchClick(this)">To put things into groups.</div>
+</div><div class="match-feedback" id="vocabMatchFeedback">✨ All matched!</div></div>
+
 </div></div>
 <!-- GRAMMAR -->
 <div class="activity bl-gold">
-<div class="activity-head"><div class="activity-num" style="background:#C7922C;">3</div><div style="flex:1;"><div class="activity-title">✏️ Grammar: Common and proper nouns review</div><div class="activity-sub">Day 2: Identify &mdash; find the pattern at work in the reading.</div>
+<div class="activity-head"><div class="activity-num" style="background:#C7922C;">3</div><div style="flex:1;"><div class="activity-title">✏️ Grammar: Proper nouns</div><div class="activity-sub">Find the name in each sentence</div>
 <!-- grammar-level -->
 <div style="margin-top:6px;"><span style="display:inline-block;background:#EAF7FC;color:#2A7E99;border:1px solid #55C8E8;border-radius:999px;padding:3px 10px;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;">🔍 Grammar Level: Word Watcher</span></div></div></div>
-<div class="activity-body"><!-- grammar-notice-first -->
-<div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin:0 0 14px;">
-<div class="key-concept-label" style="color:#3D5285;">&#x1F9E0; From yesterday</div>
-<p>Say the difference out loud before you look: what makes the second one different from the first?</p>
-</div>
-
-<div class="task-box" style="background:#FFF8E8;border-color:#F5E6C8;"><div class="task-label" style="color:#C7922C;">👀 Look</div>
-<div class="task-sentence">post office &nbsp;&middot;&nbsp; Orlando, Florida</div>
-</div>
-
-<button class="dol-check-btn" onclick="document.getElementById('gramNotice').classList.toggle('show')">&#x1F50D; Check yourself</button>
-<div class="dol-answer" id="gramNotice">
-<p>A specific city and state = proper noun, capitalized with a comma between city and state.</p>
-</div>
-<div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">🎯</span><p><strong>Your turn.</strong> Tap the <strong>proper noun</strong> in each sentence &mdash; the one that names a specific place and starts with a capital letter. Tap a word to check &mdash; green means you got it.</p></div>
+<div class="activity-body">
+<p class="g3-do"><b>What to do:</b> Tap Opti: today’s goal and listen.</p>
+<h3 class="chapter-section-title g3-seed-title">Try one together</h3>
+<p class="g3-ww-say">Read the sentence. Then tap your answer.</p>
+<div class="g3-guess-host" data-guess="gram"></div>
+<div class="dol-answer" id="gramNotice"><p><strong>Remember:</strong> A <strong>proper noun</strong> names one special person, place or thing. Days of the week are proper nouns too. They all start with a capital letter.</p></div>
+<h3 class="chapter-section-title g3-seed-title">Your turn: tap the proper noun</h3>
+<p class="g3-ww-say">Read each sentence. Tap the word that names one special person, place or day.</p>
 <div class="spotter-game" id="grammarGame">
-<div class="spotter-sentence" id="gspot1"><span class="spotter-word" onclick="spotterPick(this,'gspot1')" data-correct="false">The</span> <span class="spotter-word" onclick="spotterPick(this,'gspot1')" data-correct="false">mail</span> <span class="spotter-word" onclick="spotterPick(this,'gspot1')" data-correct="false">truck</span> <span class="spotter-word" onclick="spotterPick(this,'gspot1')" data-correct="false">drove</span> <span class="spotter-word" onclick="spotterPick(this,'gspot1')" data-correct="false">to</span> <span class="spotter-word" onclick="spotterPick(this,'gspot1')" data-correct="true">Denver</span> <span class="spotter-word" onclick="spotterPick(this,'gspot1')" data-correct="false">today.</span><div class="spotter-result" id="gspot1-result"></div></div>
-<div class="spotter-sentence" id="gspot2"><span class="spotter-word" onclick="spotterPick(this,'gspot2')" data-correct="false">The</span> <span class="spotter-word" onclick="spotterPick(this,'gspot2')" data-correct="false">postcard</span> <span class="spotter-word" onclick="spotterPick(this,'gspot2')" data-correct="false">came</span> <span class="spotter-word" onclick="spotterPick(this,'gspot2')" data-correct="false">from</span> <span class="spotter-word" onclick="spotterPick(this,'gspot2')" data-correct="true">California</span> <span class="spotter-word" onclick="spotterPick(this,'gspot2')" data-correct="false">last</span> <span class="spotter-word" onclick="spotterPick(this,'gspot2')" data-correct="false">week.</span><div class="spotter-result" id="gspot2-result"></div></div>
-<div class="spotter-sentence" id="gspot3"><span class="spotter-word" onclick="spotterPick(this,'gspot3')" data-correct="false">A</span> <span class="spotter-word" onclick="spotterPick(this,'gspot3')" data-correct="false">mail</span> <span class="spotter-word" onclick="spotterPick(this,'gspot3')" data-correct="false">carrier</span> <span class="spotter-word" onclick="spotterPick(this,'gspot3')" data-correct="false">brings</span> <span class="spotter-word" onclick="spotterPick(this,'gspot3')" data-correct="false">letters</span> <span class="spotter-word" onclick="spotterPick(this,'gspot3')" data-correct="false">to</span> <span class="spotter-word" onclick="spotterPick(this,'gspot3')" data-correct="false">every</span> <span class="spotter-word" onclick="spotterPick(this,'gspot3')" data-correct="false">house</span> <span class="spotter-word" onclick="spotterPick(this,'gspot3')" data-correct="false">in</span> <span class="spotter-word" onclick="spotterPick(this,'gspot3')" data-correct="true">Sacramento.</span><div class="spotter-result" id="gspot3-result"></div></div>
-<div class="spotter-sentence" id="gspot4"><span class="spotter-word" onclick="spotterPick(this,'gspot4')" data-correct="false">The</span> <span class="spotter-word" onclick="spotterPick(this,'gspot4')" data-correct="false">river</span> <span class="spotter-word" onclick="spotterPick(this,'gspot4')" data-correct="false">runs</span> <span class="spotter-word" onclick="spotterPick(this,'gspot4')" data-correct="false">south</span> <span class="spotter-word" onclick="spotterPick(this,'gspot4')" data-correct="false">through</span> <span class="spotter-word" onclick="spotterPick(this,'gspot4')" data-correct="true">Louisiana.</span><div class="spotter-result" id="gspot4-result"></div></div>
+<div class="spotter-sentence" id="gram1"><span class="spotter-word" onclick="spotterPick(this,'gram1')" data-correct="false">My</span> <span class="spotter-word" onclick="spotterPick(this,'gram1')" data-correct="false">letter</span> <span class="spotter-word" onclick="spotterPick(this,'gram1')" data-correct="false">went</span> <span class="spotter-word" onclick="spotterPick(this,'gram1')" data-correct="false">to</span> <span class="spotter-word" onclick="spotterPick(this,'gram1')" data-correct="true">Kansas.</span><div class="spotter-result" id="gram1-result"></div></div>
+<div class="spotter-sentence" id="gram2"><span class="spotter-word" onclick="spotterPick(this,'gram2')" data-correct="false">The</span> <span class="spotter-word" onclick="spotterPick(this,'gram2')" data-correct="false">carrier</span> <span class="spotter-word" onclick="spotterPick(this,'gram2')" data-correct="false">gave</span> <span class="spotter-word" onclick="spotterPick(this,'gram2')" data-correct="true">Maria</span> <span class="spotter-word" onclick="spotterPick(this,'gram2')" data-correct="false">a</span> <span class="spotter-word" onclick="spotterPick(this,'gram2')" data-correct="false">postcard.</span><div class="spotter-result" id="gram2-result"></div></div>
+<div class="spotter-sentence" id="gram3"><span class="spotter-word" onclick="spotterPick(this,'gram3')" data-correct="false">Our</span> <span class="spotter-word" onclick="spotterPick(this,'gram3')" data-correct="false">post</span> <span class="spotter-word" onclick="spotterPick(this,'gram3')" data-correct="false">office</span> <span class="spotter-word" onclick="spotterPick(this,'gram3')" data-correct="false">is</span> <span class="spotter-word" onclick="spotterPick(this,'gram3')" data-correct="false">closed</span> <span class="spotter-word" onclick="spotterPick(this,'gram3')" data-correct="false">on</span> <span class="spotter-word" onclick="spotterPick(this,'gram3')" data-correct="true">Sunday.</span><div class="spotter-result" id="gram3-result"></div></div>
+<div class="spotter-sentence" id="gram4"><span class="spotter-word" onclick="spotterPick(this,'gram4')" data-correct="false">My</span> <span class="spotter-word" onclick="spotterPick(this,'gram4')" data-correct="false">uncle</span> <span class="spotter-word" onclick="spotterPick(this,'gram4')" data-correct="false">lives</span> <span class="spotter-word" onclick="spotterPick(this,'gram4')" data-correct="false">near</span> <span class="spotter-word" onclick="spotterPick(this,'gram4')" data-correct="true">Chicago.</span><div class="spotter-result" id="gram4-result"></div></div>
 </div>
+<h3 class="chapter-section-title g3-seed-title">Show what you know</h3>
+<p class="g3-ww-say">Type your answer in the box.</p>
 <div class="swyk"><div class="swyk-label">🪶 Show What You Know</div>
-<div class="swyk-prompt">Find one proper noun in today&rsquo;s reading. Write the sentence it appears in.</div>
-<div class="journal-label">📓 Your answer <span class="saved-dot" id="dot-grammar"></span></div>
-<textarea class="journal-box" id="journal-grammar" data-label="Grammar response" placeholder="I noticed that..." oninput="autoSave(this,'dot-grammar')"></textarea></div>
+<div class="swyk-prompt">Write one sentence about a place you would like to visit. Then write the proper noun and one common noun from your sentence.</div>
+<div class="journal-label">📓 Your answer <span class="saved-dot" id="dot-swyk"></span></div>
+<textarea class="journal-box" id="journal-swyk" data-label="SWYK: Write one sentence about a place you would like to visit. Then write the proper noun and one common noun from your sentence." placeholder="I would like to visit ... The proper noun is ... A common noun is ..." oninput="autoSave(this,'dot-swyk');gatherAnswers();"></textarea>
+</div>
+
 </div></div>
 <!-- SPELLING -->
 <div class="activity bl-navy">
-<div class="activity-head"><div class="activity-num" style="background:#0E1C42;">4</div><div style="flex:1;"><div class="activity-title">🔠 Spelling: Adding -ed and -ing to base words</div><div class="activity-sub">Identify the pattern by ear.</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#0E1C42;">4</div><div style="flex:1;"><div class="activity-title">🔠 Spelling: Adding ed and ing</div><div class="activity-sub">Just add, drop the e, or double</div></div></div>
 <div class="activity-body">
-<!-- spell-notice-first -->
-<div class="callout callout-info" style="margin-bottom:14px;"><span class="callout-icon">&#x1F440;</span><p>Before you start: compare each base word with its longer form. What changed?</p></div>
-<div class="callout callout-gold" style="margin-bottom:14px;background:#FFF8E8;border:2px solid #F5E6C8;border-left:5px solid #C7922C;border-radius:10px;padding:14px 18px;"><span class="callout-icon">📖</span><p style="font-size:15px;color:#0E1C42;line-height:1.6;"><strong>The Rule:</strong> Before you add <strong>-ed</strong> or <strong>-ing</strong>, look at the base word. Ends in silent <em>e</em>? <strong>Drop it</strong> (hope &rarr; hoping). One short vowel and one final consonant? <strong>Double it</strong> (run &rarr; running). Anything else? <strong>Just add the ending</strong> (walk &rarr; walked).</p></div>
-<div class="callout callout-info"><span class="callout-icon">🔎</span><p><strong>Sound Detective!</strong> Each row has one word whose base had to change before the ending went on.</p></div>
+<p class="g3-do"><b>What to do:</b> Tap Opti: today’s goal and listen.</p>
+<h3 class="chapter-section-title g3-seed-title">Your turn: pick the right spelling</h3>
+<p class="g3-ww-say">Find the base word first. Then tap the word that is spelled right.</p>
 <div class="spotter-game" id="spellGame">
-<p style="font-size:14px;color:#3A4A6B;margin:10px 0 4px;">Tap the word whose base <strong>dropped a silent e</strong>.</p>
-<div class="spotter-sentence" id="spell1">
-<span class="spotter-word" onclick="spotterPick(this,'spell1')" data-correct="false">jumped</span>
-<span class="spotter-word" onclick="spotterPick(this,'spell1')" data-correct="true">smiled</span>
-<span class="spotter-word" onclick="spotterPick(this,'spell1')" data-correct="false">walked</span>
-<span class="spotter-word" onclick="spotterPick(this,'spell1')" data-correct="false">helped</span>
-<div class="spotter-result" id="spell1-result"></div></div>
-<p style="font-size:14px;color:#3A4A6B;margin:10px 0 4px;">Tap the word whose base <strong>doubled its last letter</strong>.</p>
-<div class="spotter-sentence" id="spell2">
-<span class="spotter-word" onclick="spotterPick(this,'spell2')" data-correct="true">running</span>
-<span class="spotter-word" onclick="spotterPick(this,'spell2')" data-correct="false">reading</span>
-<span class="spotter-word" onclick="spotterPick(this,'spell2')" data-correct="false">painting</span>
-<span class="spotter-word" onclick="spotterPick(this,'spell2')" data-correct="false">mailing</span>
-<div class="spotter-result" id="spell2-result"></div></div>
-<p style="font-size:14px;color:#3A4A6B;margin:10px 0 4px;">Tap the word whose base <strong>dropped a silent e</strong>.</p>
-<div class="spotter-sentence" id="spell3">
-<span class="spotter-word" onclick="spotterPick(this,'spell3')" data-correct="false">helping</span>
-<span class="spotter-word" onclick="spotterPick(this,'spell3')" data-correct="true">hoping</span>
-<span class="spotter-word" onclick="spotterPick(this,'spell3')" data-correct="false">shouting</span>
-<span class="spotter-word" onclick="spotterPick(this,'spell3')" data-correct="false">landing</span>
-<div class="spotter-result" id="spell3-result"></div></div>
-<p style="font-size:14px;color:#3A4A6B;margin:10px 0 4px;">Tap the word whose base <strong>doubled its last letter</strong>.</p>
-<div class="spotter-sentence" id="spell4">
-<span class="spotter-word" onclick="spotterPick(this,'spell4')" data-correct="false">asked</span>
-<span class="spotter-word" onclick="spotterPick(this,'spell4')" data-correct="false">played</span>
-<span class="spotter-word" onclick="spotterPick(this,'spell4')" data-correct="true">stopped</span>
-<span class="spotter-word" onclick="spotterPick(this,'spell4')" data-correct="false">wanted</span>
-<div class="spotter-result" id="spell4-result"></div></div>
+<div class="spotter-sentence" id="spell1"><span class="spotter-word" onclick="spotterPick(this,'spell1')" data-correct="false">bakeing</span> <span class="spotter-word" onclick="spotterPick(this,'spell1')" data-correct="true">baking</span> <span class="spotter-word" onclick="spotterPick(this,'spell1')" data-correct="false">bakking</span><div class="spotter-result" id="spell1-result"></div></div>
+<div class="spotter-sentence" id="spell2"><span class="spotter-word" onclick="spotterPick(this,'spell2')" data-correct="false">swiming</span> <span class="spotter-word" onclick="spotterPick(this,'spell2')" data-correct="false">swimeing</span> <span class="spotter-word" onclick="spotterPick(this,'spell2')" data-correct="true">swimming</span><div class="spotter-result" id="spell2-result"></div></div>
+<div class="spotter-sentence" id="spell3"><span class="spotter-word" onclick="spotterPick(this,'spell3')" data-correct="true">played</span> <span class="spotter-word" onclick="spotterPick(this,'spell3')" data-correct="false">playd</span> <span class="spotter-word" onclick="spotterPick(this,'spell3')" data-correct="false">playyed</span><div class="spotter-result" id="spell3-result"></div></div>
+<div class="spotter-sentence" id="spell4"><span class="spotter-word" onclick="spotterPick(this,'spell4')" data-correct="false">joged</span> <span class="spotter-word" onclick="spotterPick(this,'spell4')" data-correct="true">jogged</span> <span class="spotter-word" onclick="spotterPick(this,'spell4')" data-correct="false">jogeed</span><div class="spotter-result" id="spell4-result"></div></div>
 </div>
 
 </div></div>
@@ -2372,53 +2915,31 @@ function morphMatchClick(item){var g=item.closest('.match-grid');if(!g)return;if
 </div>
 <div class="tracker-chapter-label">📍 Today: <strong>How Does a Letter Travel?</strong></div></div>
 <div class="activity bl-cyan">
-<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">1</div><div style="flex:1;"><div class="activity-title">📰 Read: How Does a Letter Travel?</div><div class="activity-sub">Read carefully. Use what you know about text features.</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">1</div><div style="flex:1;"><div class="activity-title">📰 Read: How Does a Letter Travel?</div><div class="activity-sub">A true article about mail</div></div></div>
 <div class="activity-body">
-<p>Today&rsquo;s text explains what happens to a letter after you mail it. As you read, pay attention to the <strong>steps</strong> and the <strong>order</strong> they happen in. The Pause &amp; Think prompts are above &mdash; read them first, then stop at each one as you go.</p>
-<!-- pause-before-reading -->
-<div class="callout callout-info" style="margin-bottom:14px;"><span class="callout-icon">&#x23F8;&#xFE0F;</span><p><strong>Read these first.</strong> Look them over before you open your book, then stop and answer each one when you reach that part.</p></div>
-<div class="socratic-box" style="margin-top:18px;"><div class="socratic-label">⏸️ Pause &amp; Think</div>
-<p class="socratic-q"><strong>Stop when the letter reaches the right city and goes to another post office.</strong> You have read half the journey. Is this article mainly about the mailbox, the ZIP code, or the whole trip? <strong>Name the central idea, and one detail that supports it.</strong></p></div>
-<div class="journal-label">📓 Your response <span class="saved-dot" id="dot-pause1"></span></div>
-<textarea class="journal-box" id="journal-pause1" data-label="Pause &amp; Think" placeholder="I think..." oninput="autoSave(this,'dot-pause1')"></textarea>
-
-<div class="nf-passage"><div class="nf-passage-title">📰 How Does a Letter Travel?</div>
-When you drop a letter in a mailbox, it begins a long journey. A mail carrier picks it up and takes it to a post office. At the post office, workers sort the letters by ZIP code — a five-digit number that tells exactly where each letter needs to go. Then the letters are loaded onto trucks, trains, or airplanes depending on how far they have to travel. When the letter reaches the right city, it goes to another post office. A carrier picks it up one last time and delivers it to the door. The whole trip can take one day for nearby mail or a week for mail sent far away. Before email, a letter was the fastest way to share news with someone far away.
-</div>
-<div class="nf-features">
-<span style="font-size:13px;font-weight:700;color:#3A4A6B;">Key terms in this text:</span>
-<span class="nf-feature-chip">ZIP code</span>
-<span class="nf-feature-chip">Sorting</span>
-<span class="nf-feature-chip">Carriers</span>
-<span class="nf-feature-chip">Delivery</span>
-</div>
+<p class="g3-do" data-say="read"><b>What to do:</b> Read the Pause and Think question first. Then read the article. Stop at the question and say your answer out loud.</p>
+<div class="pause-columns"><div class="pause-col">
+<div class="socratic-box" style="margin-bottom:0;"><div class="socratic-label">⏸️ Pause &amp; Think</div>
+<p class="socratic-q"><strong>Stop after the part about ZIP codes.</strong> What has happened to the letter so far? Say the steps in order.</p></div>
 </div></div>
-<div class="rwm-box">
-<div class="rwm-header">📖 RWM &mdash; Read like a Reader, Read like a Writer, Mimic</div>
-<div class="rwm-sentence">&ldquo;A mail carrier picks it up and takes it to a post office.&rdquo;</div>
-<div class="rwm-step">
-<div class="rwm-step-label">📖 Read like a Reader</div>
-<div class="rwm-step-text">This is one step in a much longer journey. What has already happened to the letter, and what happens next?</div>
-<div class="textbox-prompt">Write 1 sentence: where is the letter in its journey right now?</div>
-<div class="journal-label">📓 Your response <span class="saved-dot" id="dot-rwm-reader"></span></div>
-<textarea class="journal-box" id="journal-rwm-reader" data-label="RWM &mdash; Read like a Reader" placeholder="At this point the letter..." oninput="autoSave(this,'dot-rwm-reader');gatherAnswers();"></textarea>
+<div class="g3-article" style="background:#FAFBFF;border:2px solid #C8DCEE;border-radius:12px;padding:20px;margin:14px 0;">
+<div style="font-size:21px;font-weight:800;color:#3D5285;margin-bottom:12px;">✉️ How Does a Letter Travel?</div>
+<p style="font-size:17px;color:#0E1C42;line-height:1.75;margin-bottom:12px;">When you drop a letter in a mailbox, it starts a trip. <strong>First</strong>, a mail carrier picks it up and takes it to the post office.</p>
+<p style="font-size:17px;color:#0E1C42;line-height:1.75;margin-bottom:12px;"><strong>Next</strong>, the letter goes to a big mail center. There, machines sort the letters by ZIP code. A ZIP code is a five-number code that tells which town and neighborhood a letter is going to.</p>
+<p style="font-size:17px;color:#0E1C42;line-height:1.75;margin-bottom:12px;"><strong>Then</strong> the letters ride in trucks. Letters going far away may fly on airplanes.</p>
+<p style="font-size:17px;color:#0E1C42;line-height:1.75;margin-bottom:12px;">When a letter gets close to the place it’s going, it goes to the post office in that town. A mail carrier picks it up one last time and delivers it to the right mailbox.</p>
+<p style="font-size:17px;color:#0E1C42;line-height:1.75;margin-bottom:12px;">A letter to a nearby town can arrive in a day or two. A letter going across the country can take up to five days.</p>
+<p style="font-size:17px;color:#0E1C42;line-height:1.75;margin-bottom:12px;">Long ago, before phones and email, letters were the main way people shared news with someone far away. Today, a letter is still a special thing to find in your mailbox.</p>
 </div>
-<div class="rwm-step">
-<div class="rwm-step-label">✏️ Read like a Writer</div>
-<div class="rwm-step-text">Informational writing puts facts <strong>in the order they happen</strong>. The writer could have listed everything the post office does &mdash; instead they gave you one step at a time, so you can follow along.</div>
-<div class="textbox-prompt">Write 1 sentence: why does the writer give the steps one at a time?</div>
-<div class="journal-label">📓 Your response <span class="saved-dot" id="dot-rwm-writer"></span></div>
-<textarea class="journal-box" id="journal-rwm-writer" data-label="RWM &mdash; Read like a Writer" placeholder="The writer gives one step at a time because..." oninput="autoSave(this,'dot-rwm-writer');gatherAnswers();"></textarea>
-</div>
-<div class="rwm-step">
-<div class="rwm-step-label">🖊️ Mimic</div>
-<div class="rwm-step-text">Think of something you do in steps &mdash; feeding a pet, packing a bag. Write <em>one</em> step, the way this writer did.</div>
-<div class="rwm-frame">Sentence frame: [Someone] [does one thing] and [does the next thing].</div>
-<div class="textbox-prompt">Write one step of a process, in order.</div>
-<div class="journal-label">📓 Your sentence <span class="saved-dot" id="dot-rwm-mimic"></span></div>
-<textarea class="journal-box" id="journal-rwm-mimic" data-label="RWM &mdash; Mimic" placeholder="Write your sentence here..." oninput="autoSave(this,'dot-rwm-mimic');gatherAnswers();"></textarea>
-</div>
-</div>
+<h3 class="chapter-section-title g3-seed-title">Read like a writer</h3>
+<p class="g3-ww-say">Read the author’s sentence. Answer the question out loud. Then write your own.</p>
+<div class="task-box"><div class="task-label">📰 The author’s sentence</div><div class="task-sentence">First, a mail carrier picks it up and takes it to the post office.</div></div>
+<p>Look at the first word: <strong>First</strong>. True articles that explain how something happens put the facts <strong>in the order they happen</strong>. Words like <em>first</em>, <em>next</em> and <em>then</em> tell you where you are, so you can follow along.</p>
+<div class="callout callout-info g3-sayit"><span class="callout-icon">🗣️</span><p><strong>Say it out loud:</strong> Find the words Next and Then in the article. What happens at each one?</p></div>
+<div class="callout callout-info g3-journal"><span class="callout-icon">📓</span><p><strong>In your journal:</strong> Think of something you do in steps, like feeding a pet. Write the first step. Start with <em>First</em>. For example: <em>First, I scoop the food into the bowl.</em></p></div>
+
+</div></div>
+
 <div class="tab-next-wrap"><p class="tab-transition-voice">Great reading! Time to show what you know.</p>
 <button class="tab-next-btn" onclick="switchTab('assignment')">Continue to 📬 Assignment →</button></div>
 </div><!-- /tab-reading -->
@@ -2426,14 +2947,15 @@ When you drop a letter in a mailbox, it begins a long journey. A mail carrier pi
 <div class="callout callout-info" style="margin-bottom:20px;"><span class="callout-icon">📬</span>
 <p>Answer the comprehension questions in complete sentences. Use evidence from the text.</p></div>
 <div class="activity bl-cyan">
-<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">📰</div><div style="flex:1;"><div class="activity-title">Reading Comprehension</div><div class="activity-sub">Answer in complete sentences. Use the text for evidence.</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">📰</div><div style="flex:1;"><div class="activity-title">📖 Article Thinking</div><div class="activity-sub">Answer in full sentences. Use details from the article.</div></div></div>
 <div class="activity-body">
-<div class="q-block"><div class="q-text"><span class="q-num">1</span>What are the steps a letter takes from the mailbox to the door? List them in order.</div></div>
-<textarea class="journal-box" id="journal-q1" data-label="Q1: What are the steps a letter takes from the mailbox to the do" placeholder="First... Then... Next... Finally..." oninput="autoSave(this,'dot-q1');gatherAnswers();" style="min-height:60px;"></textarea>
-<div class="q-block"><div class="q-text"><span class="q-num">2</span>What is a ZIP code and why is it important?</div></div>
-<textarea class="journal-box" id="journal-q2" data-label="Q2: What is a ZIP code and why is it important?" placeholder="A ZIP code is... It is important because..." oninput="autoSave(this,'dot-q2');gatherAnswers();" style="min-height:60px;"></textarea>
-<div class="q-block"><div class="q-text"><span class="q-num">3</span>How does this text connect to Flat Stanley? Use a detail from both.</div></div>
-<textarea class="journal-box" id="journal-q3" data-label="Q3: How does this text connect to Flat Stanley? Use a detail fro" placeholder="This connects to Flat Stanley because..." oninput="autoSave(this,'dot-q3');gatherAnswers();" style="min-height:60px;"></textarea>
+<p class="g3-do" data-say="chq"><b>What to do:</b> Say your answer to the first question out loud. Then answer the two questions in full sentences. Use details from the article.</p>
+<div class="callout callout-info g3-sayit"><span class="callout-icon">🗣️</span><p><strong>Say it out loud:</strong> Where does a letter go right after the mailbox?</p></div>
+<div class="q-block"><div class="q-text"><span class="q-num">1</span>Tell three steps a letter takes, from the mailbox to the right mailbox. Use first, next and then.</div></div>
+<textarea class="journal-box" id="journal-q2" data-label="Q1: Tell three steps a letter takes, from the mailbox to the right mailbox. Use first, next and then." placeholder="First, ... Next, ... Then ..." oninput="autoSave(this,'dot-q2');gatherAnswers();" style="min-height:60px;"></textarea>
+<div class="q-block"><div class="q-text"><span class="q-num">2</span>Why does a letter need a ZIP code? Use a detail from the article.</div></div>
+<textarea class="journal-box" id="journal-q3" data-label="Q2: Why does a letter need a ZIP code? Use a detail from the article." placeholder="A letter needs a ZIP code because ..." oninput="autoSave(this,'dot-q3');gatherAnswers();" style="min-height:60px;"></textarea>
+
 </div></div>
 <div class="activity bl-gold" style="margin-top:18px;" id="writers-workshop">
 <div class="activity-head" style="background:linear-gradient(135deg,#FFF8E8,#FFF3DC);border-bottom-color:#F5E6C8;">
@@ -2441,36 +2963,27 @@ When you drop a letter in a mailbox, it begins a long journey. A mail carrier pi
 <div class="activity-title">Writer&rsquo;s Workshop: Week 6 &middot; Friendly Letters</div>
 <div class="activity-sub">Heading and greeting</div></div></div>
 <div class="activity-body">
-<div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:10px;">
-<span style="background:#E8F1E8;color:#4A7C2E;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Learn the Parts</span>
-<span style="background:#C7922C;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">★ Practice Heading/Greeting</span>
-<span style="background:#F2F4F8;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Draft the Body</span>
-<span style="background:#F2F4F8;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Finish &amp; Check</span>
+<p class="g3-do" data-say="ww"><b>What to do:</b> Tap Opti: today’s goal and listen. Then find Heading and Greeting on the path below. That’s your step today.</p>
+<p class="g3-ww-today">Today: <strong>write the heading and the greeting</strong></p><p class="g3-arc-k">Your friendly letter, step by step</p><ol class="g3-arc"><li class="done">Learn the Parts</li><li class="now">Heading and Greeting</li><li>Body</li><li>Closing and Check</li></ol>
+<h3 class="chapter-section-title g3-seed-title">Your letter plan</h3>
+<p class="g3-ww-say">Here’s the plan you wrote last time. Don’t see it? That’s okay. Think of who you’re writing to.</p>
+<div class="g3-carry-host"></div>
+<h3 class="chapter-section-title g3-seed-title">Clara fixes her heading</h3>
+<p class="g3-ww-say">Tap <b>Play</b>. Watch Clara fix the top of her letter. Then answer Clara’s question.</p>
+<div class="g3-demo-host"></div>
+<h3 class="chapter-section-title g3-seed-title">Try it together: pick the greeting</h3>
+<p class="g3-ww-say">Read all three. Then tap the one written the right way.</p>
+<div class="g3-guess-host" data-guess="ww"></div>
+<h3 class="chapter-section-title g3-seed-title">Your turn: write your heading and greeting</h3>
+<p class="g3-ww-say">Type your address on two lines, then today’s date. You can use your own address or make one up. Skip a line, then type your greeting.</p>
+<div class="g3-wbox">
+<div class="journal-label">📓 My heading and greeting <span class="saved-dot" id="dot-writing"></span></div>
+<textarea class="journal-box" id="journal-writing" data-label="My heading and greeting" placeholder="Street address&#10;City, State ZIP&#10;Month Day, Year&#10;&#10;Dear ...," oninput="autoSave(this,'dot-writing');gatherAnswers();" style="min-height:170px;"></textarea>
 </div>
-<div class="callout callout-info" style="margin:0 0 14px;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> Today: <strong>IDENTIFY.</strong> Practice writing a heading and greeting for your letter.</p></div>
-<div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-<div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Meet Clara, our example writer</div>
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
-<div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;"><div style="font-size:11px;color:#C7627E;font-weight:700;">BEFORE</div><div style="font-style:italic;font-size:13px;margin-top:4px;">Clara&rsquo;s first try at a heading: &ldquo;October 3&rdquo;</div></div>
-<div style="background:#FFF;border:1px solid #B8E8CF;border-radius:6px;padding:10px;"><div style="font-size:11px;color:#4A7C2E;font-weight:700;">AFTER</div><div style="font-size:13px;margin-top:4px;">Clara&rsquo;s correct heading:<br>12 Oak Lane<br>Orlando, FL 32801<br>October 3, 2024<br><br>Dear Stanley,</div></div>
-</div>
-<p style="margin-top:10px;font-size:13px;color:#3A4A6B;"><strong>Notice:</strong> The heading needs your address AND the date. The greeting starts with <em>Dear</em>, uses the person&rsquo;s name, and ends with a comma &mdash; not an exclamation mark.</p>
-</div>
-<div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-<div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Heading + Greeting Practice</div>
-<p style="margin-top:12px;font-size:13px;color:#3D5285;"><strong>Your turn:</strong></p><div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:14px;margin-top:8px;font-size:13px;">Write YOUR heading (your address + today&rsquo;s date) and a greeting for a letter to someone you know.</div>
-</div>
-<div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-<div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-<ul style="margin:0 0 0 18px;font-size:14px;">
-<li style="margin-bottom:4px;">___ ___ Street <span style="color:#7A88A8;font-size:12px;">(your number + street)</span></li>
-<li style="margin-bottom:4px;">___, ___ ___ <span style="color:#7A88A8;font-size:12px;">(city, state, ZIP)</span></li>
-<li style="margin-bottom:4px;">___ ___, 2026 <span style="color:#7A88A8;font-size:12px;">(month, day, year)</span></li>
-<li style="margin-bottom:4px;">Dear ___,</li>
-</ul></div>
-<div class="callout callout-info" style="background:#E8F1E8;border-color:#A8C8A8;margin:0 0 10px;padding:10px 14px;"><span class="callout-icon">📝</span><p style="font-size:14px;"><strong>Now you try.</strong></p></div>
-<div class="textbox-prompt">Write a correct heading and greeting for your letter. Who will you write to?</div>
-<textarea class="journal-box" id="journal-wp" data-label="Writer's Workshop" placeholder="My writing..." oninput="autoSave(this,'dot-wp');gatherAnswers();" style="min-height:120px;"></textarea>
+<h3 class="chapter-section-title g3-seed-title">Check your work</h3>
+<p class="g3-ww-say">Tap each line that is true for your writing.</p>
+<div class="g3-wwcheck-host"></div>
+
 </div></div>
 <div class="gathered-card"><div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
 <div class="gathered-body"><p class="gathered-intro">Everything you typed is gathered below.</p>
@@ -2480,10 +2993,10 @@ When you drop a letter in a mailbox, it begins a long journey. A mail carrier pi
 <div class="gathered-copied" id="gatheredCopied">✅ Copied!</div></div></div>
 <div class="turn-in-card" style="margin-top:18px;"><div class="turn-in-header"><div class="turn-in-header-icon">📬</div><div><div class="turn-in-header-label">Ready to Submit?</div><div class="turn-in-header-title">Before You Turn In</div></div></div>
 <div class="turn-in-body"><div class="turn-in-checklist">
-<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all three comprehension questions in complete sentences.</div></div>
-<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my Show What You Know and Writing Connection.</div></div>
-<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my Writer's Workshop section.</div></div>
-<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied or downloaded my work and submitted it in Canvas.</div></div>
+<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered both questions in full sentences.</div></div>
+<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my heading and greeting.</div></div>
+<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Show What You Know about proper nouns.</div></div>
+<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied my work and pasted it in Canvas.</div></div>
 </div></div></div>
 </div><!-- /tab-assignment -->
 <div class="footer">
@@ -2521,12 +3034,13 @@ function oaoGoTabTop(tabId) {
   } catch (e) {}
 }
 
+function dolHighlight(word,explanation){word.classList.toggle('highlighted');var ex=document.getElementById('dolExplain');if(!ex)return;var on=document.querySelectorAll('#dolModel .highlighted');ex.textContent=(word.classList.contains('highlighted')&&explanation)?'→ '+explanation:(on.length?ex.textContent:'');}
 function expandIntro(){document.getElementById("introSection").classList.remove("collapsed")}
 function updateProgress(){const t=document.querySelectorAll(".tab-btn").length;const v=document.querySelectorAll(".tab-btn.visited").length;const p=Math.round((v/t)*100);document.getElementById("progressFill").style.width=p+"%";document.getElementById("progressPct").textContent=p+"%"}
 document.querySelector(".tab-btn.active").classList.add("visited");updateProgress();
 function gatherAnswers(){var out="";
 out+="LESSON 6.2 — How Does a Letter Travel?\n════════════════════\n\n";
-var ids=[{t:"🌅 WARM-UP",ids:["journal-wgrd","journal-dol"]},{t:"🔤 WORD STUDY",ids:["journal-swyk","journal-grammar"]},{t:"📰 READING",ids:["journal-pause1","journal-rwm-reader","journal-rwm-writer","journal-rwm-mimic"]},{t:"📬 ASSIGNMENT",ids:["journal-q1","journal-q2","journal-q3","journal-wp"]}];
+var ids=[{t:"🌅 WARM-UP",ids:["journal-dol"]},{t:"🔤 WORD STUDY",ids:["journal-swyk"]},{t:"📖 ARTICLE THINKING",ids:["journal-q2","journal-q3"]},{t:"✍️ WRITER'S WORKSHOP",ids:["journal-writing"]}];
 ids.forEach(function(s){out+=s.t+"\n────────────────\n";s.ids.forEach(function(id){var el=document.getElementById(id);if(!el)return;var v=el.value.trim();out+="\n"+(el.getAttribute("data-label")||id)+"\n"+(v||"(no answer)")+"\n"});out+="\n"});
 
 
@@ -3331,4 +3845,9 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+
+<!-- ═════════ OAO SPARKLE LAYER (additive) ═════════ -->
+<link rel="stylesheet" href="g3-sparkle.css">
+<script src="g3-sparkle.js" defer></script>
+<!-- ═════════ END OAO SPARKLE ═════════ -->
 </body></html>
