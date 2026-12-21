@@ -566,5 +566,11 @@
     "label": "Opti: today’s goal"
    }
   ]
+ },
+ "plate": {
+  "src": "art/nonfic/nonfic-mail-coach.jpg",
+  "alt": "A painting of a coach pulled by four horses racing down a country road",
+  "credit": "Mail Coaches on the Road: the Louth-London Royal Mail · Charles Cooper Henderson, about 1820–1830 · Public domain",
+  "look": "About 200 years ago in England, letters rode in mail coaches pulled by fast horses, day and night. Today’s article tells how letters travel now."
  }
 }

@@ -884,5 +884,11 @@
     "label": "Opti: today’s goal"
    }
   ]
+ },
+ "plate": {
+  "src": "art/nonfic/nonfic-geographer.jpg",
+  "alt": "A painting of a man at a window, leaning over a table covered with maps, with a globe on the cupboard behind him",
+  "credit": "The Geographer · Johannes Vermeer, about 1669 · Städel Museum, Frankfurt · Public domain",
+  "look": "A geographer studies maps and the land. This one holds a tool for measuring distances on a map, and a globe sits behind him. Today’s article is all about maps."
  }
 }

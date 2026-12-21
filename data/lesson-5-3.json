@@ -569,5 +569,11 @@
     "label": "Opti: today’s goal"
    }
   ]
+ },
+ "plate": {
+  "src": "art/stanley/stanley-grande-galerie.jpg",
+  "alt": "A painting of a very long museum hall with a curved glass ceiling and paintings on both walls",
+  "credit": "Project for the Grande Galerie of the Louvre · Hubert Robert, 1796 · Musée du Louvre · Public domain",
+  "look": "Hubert Robert painted a plan for the long hall of the Louvre museum in Paris, with light coming in from the ceiling. Today you’ll look back at Chapter 4, when Stanley stands still in a frame in the Famous Museum of Art."
  }
 }

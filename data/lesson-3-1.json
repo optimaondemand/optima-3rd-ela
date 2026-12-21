@@ -916,5 +916,11 @@
     "label": "Opti: today’s goal"
    }
   ]
+ },
+ "plate": {
+  "src": "art/stanley/stanley-kite.jpg",
+  "alt": "A painting of people outdoors watching a kite fly high in the sky",
+  "credit": "The Kite · Francisco de Goya, about 1777–1778 · Museo del Prado, Madrid · Public domain",
+  "look": "Francisco de Goya painted friends flying a kite outdoors in Spain, almost 250 years ago. In Chapter 3, kids fly kites in the park, and Arthur flies Stanley like a kite."
  }
 }

@@ -540,5 +540,11 @@
     "label": "Opti: today’s goal"
    }
   ]
+ },
+ "plate": {
+  "src": "art/stanley/stanley-breakfast-birch.jpg",
+  "alt": "A painting of a family eating breakfast together at a long table under a big tree",
+  "credit": "Breakfast under the Big Birch · Carl Larsson, 1896 · Public domain",
+  "look": "Carl Larsson painted his own family eating breakfast outside in Sweden. In Chapter 5, the whole Lambchop family is happy together when Stanley is round again."
  }
 }

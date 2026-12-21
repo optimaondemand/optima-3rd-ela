@@ -560,5 +560,11 @@
     "label": "Opti: today’s goal"
    }
   ]
+ },
+ "plate": {
+  "src": "art/stanley/stanley-girl-reading.jpg",
+  "alt": "A painting of a girl in a yellow dress reading a small book",
+  "credit": "Young Girl Reading · Jean-Honoré Fragonard, about 1769 · National Gallery of Art · CC0",
+  "look": "A painting of a girl who is lost in her book. Is she reading a made-up story, or a book of true facts? Today you’ll compare fiction and informational writing."
  }
 }

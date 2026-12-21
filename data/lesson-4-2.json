@@ -571,5 +571,11 @@
     "label": "Opti: today’s goal"
    }
   ]
+ },
+ "plate": {
+  "src": "art/stanley/stanley-map-1867.jpg",
+  "alt": "An old hand-colored map of the United States with each state in a different color",
+  "credit": "Map of the United States · Samuel Augustus Mitchell, 1867 · Public domain",
+  "look": "A map of the United States made in 1867, colored by hand. Some states you know weren’t states yet! Find California on the left side. That’s where Stanley went."
  }
 }

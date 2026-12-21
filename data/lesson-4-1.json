@@ -906,5 +906,11 @@
     "label": "Opti: today’s goal"
    }
   ]
+ },
+ "plate": {
+  "src": "art/stanley/stanley-pony-express.jpg",
+  "alt": "A painting of a rider jumping onto a fresh horse while another rider rides away with the mail",
+  "credit": "The Coming and Going of the Pony Express · Frederic Remington, 1900 · Public domain",
+  "look": "A painting of the Pony Express, which carried mail across the West on horseback in 1860 and 1861. A rider grabbed the mail and jumped onto a fresh horse. Today’s article is about how mail travels now."
  }
 }

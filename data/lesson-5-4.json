@@ -539,5 +539,11 @@
     "label": "Opti: today’s goal"
    }
   ]
+ },
+ "plate": {
+  "src": "art/stanley/stanley-snap-the-whip.jpg",
+  "alt": "A painting of boys holding hands and running in a line in a field outside a red schoolhouse",
+  "credit": "Snap the Whip · Winslow Homer, 1872 · Butler Institute of American Art · Public domain",
+  "look": "Winslow Homer painted kids playing a game called Snap the Whip outside their school. Friends share games, and they share good books too. Today you’ll decide if you’d tell a friend to read Flat Stanley."
  }
 }

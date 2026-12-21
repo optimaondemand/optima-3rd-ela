@@ -895,5 +895,11 @@
     "label": "Opti: today’s goal"
    }
   ]
+ },
+ "plate": {
+  "src": "art/stanley/stanley-bookshelves.jpg",
+  "alt": "A painting of two wooden shelves packed with old books",
+  "credit": "Bookshelves · Giuseppe Maria Crespi, about 1725 · Museo internazionale e biblioteca della musica, Bologna · Public domain",
+  "look": "Almost 300 years ago, Giuseppe Maria Crespi painted shelves full of old books. A summary is like a book on a shelf: small, but it holds the whole story. Today you’ll summarize all of Flat Stanley."
  }
 }

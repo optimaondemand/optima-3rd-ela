@@ -523,5 +523,11 @@
     "label": "Opti: today’s goal"
    }
   ]
+ },
+ "plate": {
+  "src": "art/stanley/stanley-letter-rack.jpg",
+  "alt": "A painting of a board with ribbons holding old letters, a newspaper, a photo and a blue book",
+  "credit": "Old Souvenirs · John F. Peto, about 1881 · The Metropolitan Museum of Art · CC0",
+  "look": "A painting of old letters and envelopes tucked behind ribbons on a board. It looks so real you might try to pick one up! In Chapter 2, Stanley travels to California inside an envelope."
  }
 }

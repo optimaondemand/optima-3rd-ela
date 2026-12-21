@@ -546,5 +546,11 @@
     "label": "Opti: today’s goal"
    }
   ]
+ },
+ "plate": {
+  "src": "art/nonfic/nonfic-lady-writing.jpg",
+  "alt": "A painting of a woman in a yellow jacket at a table, holding a feather pen and looking up from her letter",
+  "credit": "A Lady Writing · Johannes Vermeer, about 1665 · National Gallery of Art · Public domain",
+  "look": "Johannes Vermeer painted a woman writing a letter with a feather pen, more than 350 years ago. People have written letters to friends for a very long time. Today you’ll finish your own friendly letter."
  }
 }
