@@ -814,11 +814,14 @@ var BOARD_W = 1536, BOARD_H = 1024, BOARD_R = 35;
    way an unread book lies flat on the shelf: the board then shows the
    year filling with colour as they go. */
 var BOARD_WORLDS = [
-  { id:'stanley', x:  30, y: 700, w: 560, h: 310 },
-  { id:'nonfic',  x: 740, y: 700, w: 780, h: 310 },
+  /* Dec 21 2026: Stanley/Post Office and North Tower/Knights' Hall
+     swapped sides with their signboards; each row splits where one
+     book's spaces end and the next begin */
+  { id:'stanley', x: 600, y: 700, w: 920, h: 310 },
+  { id:'nonfic',  x:  30, y: 700, w: 570, h: 310 },
   { id:'desp',    x:  30, y: 470, w:1490, h: 240 },
-  { id:'wb',      x:  40, y: 290, w:1040, h: 215 },
-  { id:'med',     x:1060, y: 320, w: 460, h: 215 },
+  { id:'wb',      x: 850, y: 300, w: 670, h: 215 },
+  { id:'med',     x:  40, y: 290, w: 810, h: 215 },
   { id:'lww',     x:  30, y:  95, w:1100, h: 235 },
   { id:'ext',     x:1110, y: 100, w: 410, h: 230 }
 ];
@@ -835,12 +838,18 @@ function worldReached(prog, id) {
   return false;
 }
 var BOARD_SPACES = [
-  [296,961,'#A8701F'], [415,952,'#A8701F'], [535,940,'#A8701F'], [651,928,'#A8701F'], [777,923,'#A8701F'],
-  [1241,917,'#4F7A3E'], [1364,916,'#4F7A3E'],
+  /* Dec 21 2026: listed in the order the PAINTED ROAD runs, start to end.
+     The road starts at the bottom right, runs left, climbs on the left,
+     runs right past the Mouse Castle, climbs on the right, runs left,
+     climbs on the left and ends at Journey's End. The Stanley/Post Office
+     and North Tower/Knights' Hall signboards were swapped in the art to
+     match, so the owl never walks backward or jumps a stretch. */
+  [1364,916,'#A8701F'], [1241,917,'#A8701F'], [777,923,'#A8701F'], [651,928,'#A8701F'],
+  [535,940,'#4F7A3E'], [415,952,'#4F7A3E'], [296,961,'#4F7A3E'],
   [505,657,'#8A3E66'], [611,649,'#8A3E66'], [713,641,'#8A3E66'], [819,640,'#8A3E66'], [925,637,'#8A3E66'],
   [1033,640,'#8A3E66'], [1141,644,'#8A3E66'], [1243,656,'#8A3E66'], [1347,656,'#8A3E66'], [1444,627,'#8A3E66'],
-  [544,467,'#3B4A86'], [665,449,'#3B4A86'], [785,447,'#3B4A86'], [908,449,'#3B4A86'], [1029,465,'#3B4A86'],
-  [1213,489,'#7A6234'], [1352,478,'#7A6234'],
+  [1352,478,'#3B4A86'], [1213,489,'#3B4A86'], [1029,465,'#3B4A86'], [908,449,'#3B4A86'],
+  [785,447,'#7A6234'], [665,449,'#7A6234'], [544,467,'#7A6234'],
   [400,269,'#2F6380'], [527,267,'#2F6380'], [657,278,'#2F6380'], [778,280,'#2F6380'], [897,286,'#2F6380'], [1023,290,'#2F6380'],
   [1181,279,'#A8801F'], [1304,272,'#A8801F']
 ];
@@ -860,11 +869,11 @@ var BOARD_N = BOARD_SPACES.length;
    Change the artwork and these anchors have to be re-measured with
    it — they describe the painting, not the curriculum. */
 var BOARD_LEGS = [
-  { id:'stanley', weeks:[1,  5], spaces:[ 1,  5] },
-  { id:'nonfic',  weeks:[6,  7], spaces:[ 6,  7] },
+  { id:'stanley', weeks:[1,  5], spaces:[ 1,  4] },
+  { id:'nonfic',  weeks:[6,  7], spaces:[ 5,  7] },
   { id:'desp',    weeks:[8, 17], spaces:[ 8, 17] },
-  { id:'wb',      weeks:[18,22], spaces:[18, 22] },
-  { id:'med',     weeks:[23,24], spaces:[23, 24] },
+  { id:'wb',      weeks:[18,22], spaces:[18, 21] },
+  { id:'med',     weeks:[23,24], spaces:[22, 24] },
   { id:'lww',     weeks:[25,30], spaces:[25, 30] },
   { id:'ext',     weeks:[31,32], spaces:[31, 32] }
 ];
