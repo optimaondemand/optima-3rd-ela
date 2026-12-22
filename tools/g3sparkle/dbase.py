@@ -234,3 +234,23 @@ VOCAB_MISS_W11D = {
  "reputation": "Everyone knows Cook is good with difficult helpers. Which meaning is about what people think of someone?",
  "depths": "The smell comes up from the deepest, darkest part of the dungeon. Which meaning is about the deepest parts?",
  "bungle": "Cook is sure Mig will mess up the job. Which meaning is about doing something badly?"}
+VOCAB_MISS_W12A = {
+ "ominous": "The dungeon is quiet, but not in a good way. Which meaning is about feeling that something bad will happen?",
+ "ferocious": "Mig is amazed that Gregory eats the bones. Which meaning is about being fierce and wild?",
+ "admiringly": "Mig watches Gregory eat, and she thinks he’s wonderful. Which meaning is about thinking someone is great?",
+ "foolish": "Gregory says everyone has a silly dream, even him. Which meaning is about not being wise?"}
+VOCAB_MISS_W12B = {
+ "aspirations": "Roscuro says these make a serving girl wish to be a princess. Which meaning is about hopes and dreams?",
+ "triumph": "Roscuro says it’s time for Mig to have glory. Which meaning is about a big win?",
+ "diabolical": "Roscuro’s plan is to bring the princess to darkness. Which meaning is about being wicked?",
+ "skedaddle": "Mig asks the mouse if he’s going to run off. Which meaning is about running away fast?"}
+VOCAB_MISS_W12C = {
+ "pondering": "Despereaux sits and wonders what he’ll do without his tail. Which meaning is about thinking hard?",
+ "gratitude": "Despereaux was saved just in time, and he’s thankful. Which meaning is about feeling thankful?",
+ "exhaustion": "Right after he weeps, Despereaux lies down and sleeps. Which meaning is about being very tired?",
+ "covert": "Roscuro tells Mig to whisper so no one finds out. Which meaning is about being secret?"}
+VOCAB_MISS_W12D = {
+ "annoyed": "The Pea is woken up in the night and asked, Whatever for? Which meaning is about being bothered?",
+ "defiant": "The Pea lifts her head and stares right at the rat. Which meaning is about standing up to someone?",
+ "sorrow": "The Pea is deeply sad that her mother is gone. Which meaning is about deep sadness?",
+ "empathy": "The Pea thinks about how badly Mig wants to be a princess. Which meaning is about understanding how someone feels?"}

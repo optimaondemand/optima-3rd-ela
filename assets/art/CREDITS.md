@@ -125,3 +125,9 @@ Downloaded from Wikimedia Commons at 900 px wide (smaller originals kept at full
 - `desp/desp-procession.jpg` (11.2): Procession of the Youngest King (detail) · Benozzo Gozzoli, 1459 · Palazzo Medici Riccardi, Florence · Public domain (photo of a two-dimensional public-domain work). Wikimedia Commons: File:Detail-Procession of the Youngest King by Benozzo Gozzoli-Cappella dei Magi-Palazzo Medici Riccardi-Florence.jpg
 - `desp/desp-tapestry.jpg` (11.3): The Bayeux Tapestry, scene 1 · English embroiderers, about 1070s · Bayeux Museum, France · Public domain. Wikimedia Commons: File:Bayeux Tapestry scene1 Edward.jpg
 - `desp/desp-milkmaid.jpg` (11.4): The Milkmaid · Johannes Vermeer, about 1658 · Rijksmuseum, Amsterdam · Public domain. Wikimedia Commons: File:Johannes Vermeer - Het melkmeisje - Google Art Project.jpg
+
+## Semester Refresh 1 plates, week 12 (Dec 22 2026)
+- `desp/desp-crypt.jpg` (12.1): The Crypt of San Martino ai Monti, Rome · François-Marius Granet, about 1806 · Public domain. Wikimedia Commons: File:François-Marius Granet - Crypt of San Martino ai Monti, Rome - WGA10363.jpg
+- `desp/desp-scullery-maid.jpg` (12.2): The Scullery Maid · Jean-Siméon Chardin, about 1738 · National Gallery of Art, Washington · Public domain. Wikimedia Commons: File:Jean-Siméon Chardin, The Scullery Maid, c. 1738, NGA 110960.jpg
+- `desp/desp-knight-dream.jpg` (12.3): Vision of a Knight · Raphael, about 1504 · National Gallery, London · Public domain. Wikimedia Commons: File:Vision of a Knight.jpg
+- `desp/desp-candle-girl.jpg` (12.4): Young Girl with a Candle · Godfried Schalcken, late 1600s · Public domain. Wikimedia Commons: File:Godfried Schalcken - Young Girl with a Candle - WGA20944.jpg

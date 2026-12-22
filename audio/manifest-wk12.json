@@ -1,0 +1,1053 @@
+{
+ "week": 12,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "_note": "ElevenLabs voices for G3 ELA (eleven_v4, one take, no filter). Clara chosen by Bethany Dec 17 2026 after a test line on two voices (flow xMmHAzDA7o671ivVhxmS). Child voices can't be designed from a prompt, so Clara uses an existing library voice.",
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "12.1",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last week, Mig tried job after job, until Cook sent her down to the dungeon. This week, she carries Gregory’s lunch down the dark stairs. Here’s something to watch for: what would you hear down there, and why doesn’t Mig hear it?",
+   "chars": 243,
+   "file": "assets/audio/guide/opti/g3ela-12-1-welcome.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] This week, watch the setting. The setting is where and when a story happens. Authors make a setting real with details you can see, hear and smell. For example, a story at the beach: waves crash, the sand is hot, and everything smells like sunscreen. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 320,
+   "file": "assets/audio/guide/opti/g3ela-12-1-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. This week, the sentences have talking in them. Put quotation marks around the exact words someone says. For example: Let’s eat, said Dad. The words Let’s eat go inside the marks, with a comma before the closing marks. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 331,
+   "file": "assets/audio/guide/opti/g3ela-12-1-teach-dol.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll take long words apart into a base word and a suffix. The suffix goes on the end and changes the meaning. For example, brightly. Cover the ly, and bright is left. Ly means in a way, so brightly means in a bright way. Watch me take one apart. Then you’ll find some base words.",
+   "chars": 299,
+   "file": "assets/audio/guide/opti/g3ela-12-1-teach-morph.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn four words from Chapters 31 and 32. Here’s a detective trick: look for clue words that tell you if a word is good or bad. For example: The sky turned a dark, angry gray. Dark and angry tell me something bad is coming, like a storm. Watch me try ominous.",
+   "chars": 284,
+   "file": "assets/audio/guide/opti/g3ela-12-1-teach-vocab.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn how to punctuate dialogue. Dialogue is the words characters say out loud. Put quotation marks around the exact words. For example: Sam asked, Can I help? The comma goes after asked, and the words Can I help go inside the marks. Watch Clara and me fix her sentences.",
+   "chars": 296,
+   "file": "assets/audio/guide/opti/g3ela-12-1-teach-gram.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll spell long words that end in a suffix. Long words look hard, but they’re just parts you already know. Spell the base word first, then the suffix. For example, punishment: punish, then ment. Watch me try it.",
+   "chars": 231,
+   "file": "assets/audio/guide/opti/g3ela-12-1-teach-spell.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read Chapters 31 and 32. Mig carries Gregory’s lunch down into the dungeon. Read the Pause and Think question first. It’s in Chapter 31, when Mig reaches the bottom of the stairs. Stop there and say your answer out loud. Then read on.",
+   "chars": 247,
+   "file": "assets/audio/guide/opti/g3ela-12-1-teach-read.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud what Mig brings to the dungeon, and who it’s for. Then answer the two questions in full sentences. When you write about a setting, use details. For example: The gym smelled like sneakers and echoed with bouncing balls.",
+   "chars": 268,
+   "file": "assets/audio/guide/opti/g3ela-12-1-teach-chq.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] This week, you’ll revise again. This time, you’ll make your setting come alive. Readers want to feel like they’re standing right there. For example, instead of, Pebble swam in the pond, try, Pebble swam through the cold, green pond, past the croaking frogs. Now you can see it and hear it. Let’s see how Clara does it.",
+   "chars": 327,
+   "file": "assets/audio/guide/opti/g3ela-12-1-teach-write.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This is the start of my story. Wren went to the garden.",
+   "chars": 55,
+   "file": "assets/audio/guide/demo/g3ela-12-1-ww-1.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Which garden? What does it look like? What does it sound like, or smell like? The book does this. The author doesn’t just say Mig went to the dungeon. She tells you what you would hear if you stood down there.",
+   "chars": 209,
+   "file": "assets/audio/guide/demo/g3ela-12-1-ww-2.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Hmm. It’s behind the school. There are tomato vines on the fence. And it smells like dirt after the rain.",
+   "chars": 105,
+   "file": "assets/audio/guide/demo/g3ela-12-1-ww-3.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Wren went to the garden behind the school, where tomato vines climbed the fence and the dirt smelled like rain.",
+   "chars": 111,
+   "file": "assets/audio/guide/demo/g3ela-12-1-ww-4.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now I can see the vines and smell the dirt. Your reader is standing right there with Wren.",
+   "chars": 90,
+   "file": "assets/audio/guide/demo/g3ela-12-1-ww-5.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Pick one place in your story. Add something your reader can see, and something they can hear or smell.",
+   "chars": 122,
+   "file": "assets/audio/guide/demo/g3ela-12-1-ww-end.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which sense will you add to your setting?",
+   "chars": 41,
+   "file": "assets/audio/guide/demo/g3ela-12-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Pick colors and shapes your reader can picture.",
+   "chars": 53,
+   "file": "assets/audio/guide/demo/g3ela-12-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Is it loud, like a bus, or quiet, like a ticking clock?",
+   "chars": 61,
+   "file": "assets/audio/guide/demo/g3ela-12-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ooh. Smells make a place feel real. What would your character smell there?",
+   "chars": 74,
+   "file": "assets/audio/guide/demo/g3ela-12-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Close your eyes and picture your character’s place. What’s the first thing you notice?",
+   "chars": 86,
+   "file": "assets/audio/guide/demo/g3ela-12-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demos[0].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a long word: thoughtful. Look at the end. See the f, u, l? Cover it with your finger. Thought is left, and thought is a real word.",
+   "chars": 137,
+   "file": "assets/audio/guide/demo/g3ela-12-1-morph-1.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demos[0].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So the word has two parts: the base word thought, plus the suffix ful.",
+   "chars": 70,
+   "file": "assets/audio/guide/demo/g3ela-12-1-morph-2.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demos[0].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ful means full of. So thoughtful means full of thought. A thoughtful friend thinks about how you feel.",
+   "chars": 102,
+   "file": "assets/audio/guide/demo/g3ela-12-1-morph-3.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demos[0].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now try one with me.",
+   "chars": 20,
+   "file": "assets/audio/guide/demo/g3ela-12-1-morph-end.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demos[1].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a new word: ominous. It’s about the dungeon.",
+   "chars": 51,
+   "file": "assets/audio/guide/demo/g3ela-12-1-vocab-1.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demos[1].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "The author says the dungeon is quiet, but not in a good way. So ominous is not a good kind of quiet. Something feels wrong.",
+   "chars": 123,
+   "file": "assets/audio/guide/demo/g3ela-12-1-vocab-2.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demos[1].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "It’s a dark dungeon, full of rats. When a place is quiet and dark and wrong, you feel like something bad is coming.",
+   "chars": 115,
+   "file": "assets/audio/guide/demo/g3ela-12-1-vocab-3.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demos[1].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So ominous means making you feel that something bad will happen.",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-12-1-vocab-4.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demos[1].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s the trick. Look for clue words that tell you if a word is good or bad. Now try one with me.",
+   "chars": 98,
+   "file": "assets/audio/guide/demo/g3ela-12-1-vocab-end.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demos[2].clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My characters are talking here. But you can’t tell where the talking starts and stops.",
+   "chars": 86,
+   "file": "assets/audio/guide/demo/g3ela-12-1-gram-1.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demos[2].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "What does Wren say, exactly? Let’s plant beans. Those words go inside quotation marks. Said comes after, so a comma goes inside the closing marks.",
+   "chars": 146,
+   "file": "assets/audio/guide/demo/g3ela-12-1-gram-2.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demos[2].clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Let’s plant beans, said Wren. Now you can see Wren’s exact words.",
+   "chars": 65,
+   "file": "assets/audio/guide/demo/g3ela-12-1-gram-3.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demos[2].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now Mason. This time, asked comes first. Put a comma after asked. Then the quotation marks, and a capital W, because it’s the first word he says.",
+   "chars": 145,
+   "file": "assets/audio/guide/demo/g3ela-12-1-gram-4.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demos[2].clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Mason asked, What are you doing? And his question mark goes inside the marks.",
+   "chars": 77,
+   "file": "assets/audio/guide/demo/g3ela-12-1-gram-5.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demos[2].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the exact words someone says. Put quotation marks around them. Then check the capital and the comma.",
+   "chars": 105,
+   "file": "assets/audio/guide/demo/g3ela-12-1-gram-end.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demos[3].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a long word: punishment. Three beats: pun, ish, ment. Look at the end. That’s the suffix ment.",
+   "chars": 101,
+   "file": "assets/audio/guide/demo/g3ela-12-1-spell-1.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demos[3].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So the parts are punish plus ment.",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-12-1-spell-2.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demos[3].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "First I spell punish: p, u, n, i, s, h. Then I spell ment: m, e, n, t. Put them together, and that’s punishment.",
+   "chars": 112,
+   "file": "assets/audio/guide/demo/g3ela-12-1-spell-3.mp3"
+  },
+  {
+   "lesson": "12.1",
+   "kind": "demo",
+   "key": "demos[3].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Spell the base word first. Then spell the suffix. A long word is just two parts you already know.",
+   "chars": 97,
+   "file": "assets/audio/guide/demo/g3ela-12-1-spell-end.mp3"
+  },
+  {
+   "lesson": "12.2",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, Mig took Gregory his lunch, and Roscuro followed her down the stairs. Today, he finally talks to her. Here’s something to watch for: the story moves from the dark stairs to the bright kitchen. How does each place feel?",
+   "chars": 243,
+   "file": "assets/audio/guide/opti/g3ela-12-2-welcome.mp3"
+  },
+  {
+   "lesson": "12.2",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today, the story moves from one place to another. Watch how the setting changes, and how each place feels. For example, you step out of a warm, cozy house into a cold, windy snowstorm. Same day, but a totally different feeling. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 298,
+   "file": "assets/audio/guide/opti/g3ela-12-2-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "12.2",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. Find the exact words someone says, and put quotation marks around them. If it’s a question, the question mark goes inside the marks. For example: Is it raining? asked Jo. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 284,
+   "file": "assets/audio/guide/opti/g3ela-12-2-teach-dol.mp3"
+  },
+  {
+   "lesson": "12.2",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll match each long word to what it means. Here’s the trick: cover the suffix, say the base word, then add the suffix’s meaning. For example, gently. Cover the ly, and gentle is left. Ly means in a way, so gently means in a gentle way.",
+   "chars": 256,
+   "file": "assets/audio/guide/opti/g3ela-12-2-teach-morph.mp3"
+  },
+  {
+   "lesson": "12.2",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll meet four new words from Chapters 33 and 34. First, read each sentence and flip its card. Then match each word to its meaning. Here’s a tip: picture the scene. For example: The puppy zoomed out the door and was gone in a flash. I can picture him running away fast.",
+   "chars": 289,
+   "file": "assets/audio/guide/opti/g3ela-12-2-teach-vocab.mp3"
+  },
+  {
+   "lesson": "12.2",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll pick the line where the dialogue is punctuated right. Check three things: quotation marks on both sides, a capital on the first word someone says, and a comma or end mark inside the closing marks. For example: See you later, said Nia. Then you’ll explain the rule in your own words.",
+   "chars": 307,
+   "file": "assets/audio/guide/opti/g3ela-12-2-teach-gram.mp3"
+  },
+  {
+   "lesson": "12.2",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll pick the right spelling for long words. Spell the base word, then check the suffix. Remember, ful has only one l, and less and ness end in two s’s. For example, mouthful: mouth, then f, u, l, with just one l.",
+   "chars": 233,
+   "file": "assets/audio/guide/opti/g3ela-12-2-teach-spell.mp3"
+  },
+  {
+   "lesson": "12.2",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read Chapters 33 and 34. Read the Pause and Think question first. Stop at the end of Chapter 33 and say your answer out loud. Then read Chapter 34. That’s where Book the Fourth begins, and Despereaux is back in the story.",
+   "chars": 234,
+   "file": "assets/audio/guide/opti/g3ela-12-2-teach-read.mp3"
+  },
+  {
+   "lesson": "12.2",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud why Mig can hear Roscuro so well. Then answer the two questions in full sentences. When you compare two places, use a detail from each one. For example: The library was quiet, but the lunchroom was loud and smelled like pizza.",
+   "chars": 276,
+   "file": "assets/audio/guide/opti/g3ela-12-2-teach-chq.mp3"
+  },
+  {
+   "lesson": "12.2",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Last time, you added details your reader can see, hear and smell. Today, you’ll make your setting show a feeling. If your character is scared, make the place feel scary, too. For example, instead of, Pebble hid under a rock, try, The pond went dark and cold, and Pebble hid under a rock. Watch Clara try it.",
+   "chars": 316,
+   "file": "assets/audio/guide/opti/g3ela-12-2-teach-write.mp3"
+  },
+  {
+   "lesson": "12.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This is my worst moment. The bulldozer rolled into the garden.",
+   "chars": 62,
+   "file": "assets/audio/guide/demo/g3ela-12-2-ww-1.mp3"
+  },
+  {
+   "lesson": "12.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "How should your reader feel here? Scared. The book does this. Mig goes down dark stairs with only one candle, and the dark makes us feel afraid.",
+   "chars": 144,
+   "file": "assets/audio/guide/demo/g3ela-12-2-ww-2.mp3"
+  },
+  {
+   "lesson": "12.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "So the setting can feel scary, too. Maybe the sky gets gray, and the bulldozer makes a big shadow.",
+   "chars": 98,
+   "file": "assets/audio/guide/demo/g3ela-12-2-ww-3.mp3"
+  },
+  {
+   "lesson": "12.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Gray clouds hung low as the bulldozer rumbled into the garden, and its long shadow fell over the tomato vines.",
+   "chars": 110,
+   "file": "assets/audio/guide/demo/g3ela-12-2-ww-4.mp3"
+  },
+  {
+   "lesson": "12.2",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Gray clouds and a long shadow. Now the setting feels as scary as the moment.",
+   "chars": 76,
+   "file": "assets/audio/guide/demo/g3ela-12-2-ww-5.mp3"
+  },
+  {
+   "lesson": "12.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Pick a moment in your story. Name the feeling. Then add setting details that match it.",
+   "chars": 106,
+   "file": "assets/audio/guide/demo/g3ela-12-2-ww-end.mp3"
+  },
+  {
+   "lesson": "12.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What feeling will your setting show?",
+   "chars": 36,
+   "file": "assets/audio/guide/demo/g3ela-12-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "12.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Try dark places, strange sounds or a cold wind.",
+   "chars": 47,
+   "file": "assets/audio/guide/demo/g3ela-12-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "12.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Try sunshine, bright colors or music.",
+   "chars": 37,
+   "file": "assets/audio/guide/demo/g3ela-12-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "12.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Try rain, gray skies or an empty room.",
+   "chars": 38,
+   "file": "assets/audio/guide/demo/g3ela-12-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "12.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Find the biggest moment in your story. How does your character feel right then?",
+   "chars": 79,
+   "file": "assets/audio/guide/demo/g3ela-12-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "12.3",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, Despereaux got away, but he lost his tail. Today, he sleeps and dreams, and late at night, Mig climbs the stairs with Roscuro in her pocket. Here’s something to watch for: why does the plan happen at night?",
+   "chars": 231,
+   "file": "assets/audio/guide/opti/g3ela-12-3-welcome.mp3"
+  },
+  {
+   "lesson": "12.3",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today, notice when things happen. The time of day can change how a story feels. For example, hide and seek in the daytime is fun. But hide and seek in the dark feels a lot spookier. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 252,
+   "file": "assets/audio/guide/opti/g3ela-12-3-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "12.3",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. If someone is yelling, use an exclamation point, and put it inside the quotation marks. For example: Wait up! shouted Kai. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 236,
+   "file": "assets/audio/guide/opti/g3ela-12-3-teach-dol.mp3"
+  },
+  {
+   "lesson": "12.3",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll build long words yourself. Read what the word means, find the base word, then add the suffix. For example: in a kind way. Kind plus ly is kindly.",
+   "chars": 170,
+   "file": "assets/audio/guide/opti/g3ela-12-3-teach-morph.mp3"
+  },
+  {
+   "lesson": "12.3",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll meet four words from Chapters 35 and 36. Read each sentence, flip the card, and then match each word to its meaning. Here’s a tip: say the word in your own sentence. For example, if the word is drowsy: After the long car ride, I felt drowsy.",
+   "chars": 266,
+   "file": "assets/audio/guide/opti/g3ela-12-3-teach-vocab.mp3"
+  },
+  {
+   "lesson": "12.3",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Each line of dialogue has one mistake. Read it carefully and tap the part that’s wrong. For example: Hello said Ana. There’s no comma after Hello, so that part needs fixing.",
+   "chars": 191,
+   "file": "assets/audio/guide/opti/g3ela-12-3-teach-gram.mp3"
+  },
+  {
+   "lesson": "12.3",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll spell long words by putting the parts together. Spell the base word, then add the suffix. For example, wish plus ful is wishful, with one l. Then you’ll explain how you spell a long word.",
+   "chars": 212,
+   "file": "assets/audio/guide/opti/g3ela-12-3-teach-spell.mp3"
+  },
+  {
+   "lesson": "12.3",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read Chapters 35 and 36. Read the Pause and Think question first. It’s in Despereaux’s dream, when the knight takes the armor off his head. Stop there and say your answer out loud. Then read Chapter 36, when Mig climbs the stairs late at night.",
+   "chars": 257,
+   "file": "assets/audio/guide/opti/g3ela-12-3-teach-read.mp3"
+  },
+  {
+   "lesson": "12.3",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud where Despereaux falls asleep, and what he dreams about. Then answer the two questions in full sentences. When you explain why something happens at a certain time, give a reason. For example: The owl hunts at night, because that’s when mice come out.",
+   "chars": 300,
+   "file": "assets/audio/guide/opti/g3ela-12-3-teach-chq.mp3"
+  },
+  {
+   "lesson": "12.3",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Last time, you made your setting show a feeling. Today, you’ll tell when and where each scene happens. Put it right at the start, so your reader isn’t lost. For example, instead of, Pebble found a shiny shell, try, On a foggy morning, down at the beach, Pebble found a shiny shell. Watch Clara try it.",
+   "chars": 310,
+   "file": "assets/audio/guide/opti/g3ela-12-3-teach-write.mp3"
+  },
+  {
+   "lesson": "12.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This is where a new part of my story starts. Wren made posters for the garden.",
+   "chars": 78,
+   "file": "assets/audio/guide/demo/g3ela-12-3-ww-1.mp3"
+  },
+  {
+   "lesson": "12.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "When does this happen? And where? The book tells you right at the start of a scene. Late at night, when the castle was dark, Mig climbed the stairs. Right away you know it’s night, in the castle.",
+   "chars": 195,
+   "file": "assets/audio/guide/demo/g3ela-12-3-ww-2.mp3"
+  },
+  {
+   "lesson": "12.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "She makes them that same night, at her kitchen table.",
+   "chars": 53,
+   "file": "assets/audio/guide/demo/g3ela-12-3-ww-3.mp3"
+  },
+  {
+   "lesson": "12.3",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "That night, at her kitchen table, Wren made posters for the garden.",
+   "chars": 67,
+   "file": "assets/audio/guide/demo/g3ela-12-3-ww-4.mp3"
+  },
+  {
+   "lesson": "12.3",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now your reader knows when and where before anything happens. A few words make a big difference.",
+   "chars": 96,
+   "file": "assets/audio/guide/demo/g3ela-12-3-ww-5.mp3"
+  },
+  {
+   "lesson": "12.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Find two places where a new scene starts. Add a few words that tell when and where.",
+   "chars": 103,
+   "file": "assets/audio/guide/demo/g3ela-12-3-ww-end.mp3"
+  },
+  {
+   "lesson": "12.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which kind of when will you use?",
+   "chars": 32,
+   "file": "assets/audio/guide/demo/g3ela-12-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "12.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Try words like that afternoon or late at night.",
+   "chars": 53,
+   "file": "assets/audio/guide/demo/g3ela-12-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "12.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Try words like on Saturday or the next day.",
+   "chars": 49,
+   "file": "assets/audio/guide/demo/g3ela-12-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "12.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ooh. Try words like that winter or on a rainy morning.",
+   "chars": 54,
+   "file": "assets/audio/guide/demo/g3ela-12-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "12.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Read your story and find where something new starts. Ask: when is this happening?",
+   "chars": 81,
+   "file": "assets/audio/guide/demo/g3ela-12-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "12.4",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, Mig climbed the dark stairs to the princess’s room, with Roscuro in her pocket. Today, she wakes the Pea. Here’s something to watch for: the whole castle is dark and asleep, and there’s only one light. What does it shine on?",
+   "chars": 249,
+   "file": "assets/audio/guide/opti/g3ela-12-4-welcome.mp3"
+  },
+  {
+   "lesson": "12.4",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today, watch how the setting makes you feel. The author puts the Pea in a big, dark, sleeping castle, with only one small light. For example, an empty playground at sunset, with the swings creaking in the wind, feels lonely. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 295,
+   "file": "assets/audio/guide/opti/g3ela-12-4-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "12.4",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. Look for every capital this one needs: the first spoken word, any name, and the word I. For example: Are we there yet? asked Ivy. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 243,
+   "file": "assets/audio/guide/opti/g3ela-12-4-teach-dol.mp3"
+  },
+  {
+   "lesson": "12.4",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Each pair of words has the same base word, but a different suffix. Read the meaning, and pick the suffix that matches. For example: one who bakes. Baker ends in er, which means one who. Baking doesn’t.",
+   "chars": 219,
+   "file": "assets/audio/guide/opti/g3ela-12-4-teach-morph.mp3"
+  },
+  {
+   "lesson": "12.4",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll meet four words from Chapters 37 and 38 and match them to their meanings. Then you’ll use two of them in sentences about the Pea. Here’s a tip: say your sentence out loud first, then write it. For example, if the word is brave: The Pea was brave on the dark stairs.",
+   "chars": 290,
+   "file": "assets/audio/guide/opti/g3ela-12-4-teach-vocab.mp3"
+  },
+  {
+   "lesson": "12.4",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Each pair has the same words, but only one is punctuated right. Check the quotation marks, the capitals and the comma. For example: Good night, said Mom. The comma goes inside the marks, and Mom gets a capital.",
+   "chars": 228,
+   "file": "assets/audio/guide/opti/g3ela-12-4-teach-gram.mp3"
+  },
+  {
+   "lesson": "12.4",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll clap the beats in long words. Each beat is a syllable. For example, government: gov, ern, ment. That’s three beats. Clapping helps you spell a long word one part at a time.",
+   "chars": 197,
+   "file": "assets/audio/guide/opti/g3ela-12-4-teach-spell.mp3"
+  },
+  {
+   "lesson": "12.4",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read Chapters 37 and 38. Mig wakes the princess, and some parts are scary. Read the Pause and Think question first. It’s in Chapter 37, when Roscuro asks the Pea if she knows him. Stop there and say your answer out loud. Then read to the end.",
+   "chars": 255,
+   "file": "assets/audio/guide/opti/g3ela-12-4-teach-read.mp3"
+  },
+  {
+   "lesson": "12.4",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud what the Pea is dreaming about when Mig wakes her. Then answer the two questions in full sentences. Use details from the book. For example: The empty gym felt spooky because the lights were off.",
+   "chars": 244,
+   "file": "assets/audio/guide/opti/g3ela-12-4-teach-chq.mp3"
+  },
+  {
+   "lesson": "12.4",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today, you’ll put all your setting revisions together and read your whole story out loud. As you read, ask at each new part: can my reader picture where and when this is? For example, if you read, Pebble found his friend, ask: where? In the reeds, by the old log. Then make sure that’s in the story. Watch Clara read hers.",
+   "chars": 331,
+   "file": "assets/audio/guide/opti/g3ela-12-4-teach-write.mp3"
+  },
+  {
+   "lesson": "12.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I’m reading my whole revised story out loud. I’m in the middle now.",
+   "chars": 67,
+   "file": "assets/audio/guide/demo/g3ela-12-4-ww-1.mp3"
+  },
+  {
+   "lesson": "12.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Good. As you read, ask at each new part: can my reader picture where this is happening?",
+   "chars": 87,
+   "file": "assets/audio/guide/demo/g3ela-12-4-ww-2.mp3"
+  },
+  {
+   "lesson": "12.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Wait. Mason tore them down. But where? I never said.",
+   "chars": 52,
+   "file": "assets/audio/guide/demo/g3ela-12-4-ww-3.mp3"
+  },
+  {
+   "lesson": "12.4",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "You found a gap. Reading out loud helps you catch it. Where were the posters?",
+   "chars": 77,
+   "file": "assets/audio/guide/demo/g3ela-12-4-ww-4.mp3"
+  },
+  {
+   "lesson": "12.4",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "The next day, in the school hallway, Mason tore them down.",
+   "chars": 58,
+   "file": "assets/audio/guide/demo/g3ela-12-4-ww-5.mp3"
+  },
+  {
+   "lesson": "12.4",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now every part has a place. That’s revising: you read it, you find a gap, and you fix it.",
+   "chars": 89,
+   "file": "assets/audio/guide/demo/g3ela-12-4-ww-6.mp3"
+  },
+  {
+   "lesson": "12.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write your whole story with your revisions in it. Then read it out loud, and check that your reader can picture where and when each part happens.",
+   "chars": 165,
+   "file": "assets/audio/guide/demo/g3ela-12-4-ww-end.mp3"
+  },
+  {
+   "lesson": "12.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What did you find when you read your story out loud?",
+   "chars": 52,
+   "file": "assets/audio/guide/demo/g3ela-12-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "12.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great catch! Add where it happens, and one thing your reader can see or hear.",
+   "chars": 77,
+   "file": "assets/audio/guide/demo/g3ela-12-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "12.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Add a few words at the start, like that afternoon or the next day.",
+   "chars": 66,
+   "file": "assets/audio/guide/demo/g3ela-12-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "12.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice work. Read it one more time to someone at home.",
+   "chars": 52,
+   "file": "assets/audio/guide/demo/g3ela-12-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "12.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Read slowly, one part at a time. After each one, ask: where am I?",
+   "chars": 65,
+   "file": "assets/audio/guide/demo/g3ela-12-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 15914
+}
