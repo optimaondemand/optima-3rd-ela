@@ -1,0 +1,152 @@
+{
+ "id": "g3-ela-wk13-checkin",
+ "title": "Week 13 Check-In · The Tale of Despereaux, Chapters 39–45",
+ "description": "This week Despereaux forgave his father, set out on a quest and shared soup with Cook. You learned about adjectives and comparing, the prefix non, and closed syllables. You also wrote your first literary response. Show what you know!",
+ "quarter": 2,
+ "chapters": "Chapters 39–45",
+ "questions": [
+  {
+   "n": 1,
+   "section": "Grammar",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Which sentence compares two things the right way?",
+   "options": [
+    "My cat is more fluffier than your cat.",
+    "My cat is fluffier than your cat.",
+    "My cat is fluffiest than your cat."
+   ],
+   "answer": 1,
+   "from": "13.1 So the rule is…, 13.3 build the comparing word, 13.4 pick the right one",
+   "status": "new (the old one only asked which sentence had an adjective)"
+  },
+  {
+   "n": 2,
+   "section": "Grammar",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Fix the capital letter and the comparing word. Write the sentence the right way: this is the most longest bridge in the city",
+   "from": "13.1–13.4 Daily Oral Language",
+   "status": "new"
+  },
+  {
+   "n": 3,
+   "section": "Grammar",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Write two sentences about Cook. Use an adjective in the first one. In the second one, compare Cook to someone else with an er word.",
+   "from": "13.1 journal, 13.2 Show What You Know, 13.4 journal",
+   "status": "kept the shape (adjectives about a character)"
+  },
+  {
+   "n": 4,
+   "section": "Prefix non",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Break the word nonstick into its prefix and base word. Then tell what nonstick means.",
+   "from": "13.1 Opti’s demo and find the base word",
+   "status": "new (nonstick is Opti’s demo word, taught on 13.1, not a game answer; the old questions tested the suffix ly)"
+  },
+  {
+   "n": 5,
+   "section": "Prefix non",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Mom bought nondairy ice cream for my cousin. What does nondairy mean?",
+   "options": [
+    "made with lots of milk",
+    "made with no milk",
+    "made on a farm"
+   ],
+   "answer": 1,
+   "from": "13.1 find the base word, 13.4 pick the word that fits",
+   "status": "new"
+  },
+  {
+   "n": 6,
+   "section": "Prefix non",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Write a word that starts with the prefix non. Then use it in a sentence that shows what it means.",
+   "from": "13.3 build the word",
+   "status": "new"
+  },
+  {
+   "n": 7,
+   "section": "Spelling",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Split each word into syllables: puzzle, pencil, traffic",
+   "from": "13.1 sort, 13.2 which split is right, 13.3 find the first syllable",
+   "status": "new (the old questions tested au, which week 13 doesn’t teach)"
+  },
+  {
+   "n": 8,
+   "section": "Spelling",
+   "type": "essay_question",
+   "points": 1,
+   "text": "What is a closed syllable? Why is the a in the first syllable of basket short?",
+   "from": "13.1 So the rule is…, 13.3 Show What You Know",
+   "status": "new"
+  },
+  {
+   "n": 9,
+   "section": "Spelling",
+   "type": "essay_question",
+   "points": 1,
+   "text": "One word is split the wrong way: pu · ppy, sum · mer. Write the one that’s wrong the right way.",
+   "from": "13.2 which split is right",
+   "status": "new"
+  },
+  {
+   "n": 10,
+   "section": "Reading",
+   "type": "essay_question",
+   "points": 1,
+   "text": "What does Lester ask Despereaux, and what does Despereaux answer? Use a detail from the passage.",
+   "from": "13.1 What Good Readers Do and Chapter Thinking",
+   "status": "new (the old passage described events after Chapter 45)"
+  },
+  {
+   "n": 11,
+   "section": "Reading",
+   "type": "essay_question",
+   "points": 1,
+   "text": "The king won’t help, so what does Despereaux decide to do?",
+   "from": "13.2 What Good Readers Do and Chapter Thinking",
+   "status": "new"
+  },
+  {
+   "n": 12,
+   "section": "Reading",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Cook used to hate mice. How does she treat Despereaux in Chapter 45? What theme do you think this shows?",
+   "from": "13.3 and 13.4 What Good Readers Do and Chapter Thinking",
+   "status": "new"
+  },
+  {
+   "n": 13,
+   "section": "Writing",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Model: “The king, as I have already mentioned, had several faults.” The author puts an extra part in the middle, between two commas. Write your own interrupted sentence about someone in this week’s chapters.",
+   "from": "13.2–13.4 Read like a writer",
+   "status": "new (the scope’s mentor idea for week 13)"
+  },
+  {
+   "n": 14,
+   "section": "Writing",
+   "type": "essay_question",
+   "points": 1,
+   "text": "This week you wrote a literary response. Write your theme in one sentence. Then write one piece of evidence from the book that proves it.",
+   "from": "13.1–13.4 Writer’s Workshop",
+   "status": "new (checks the week’s writing)"
+  }
+ ],
+ "passage": {
+  "before": 10,
+  "title": "Reading passage (a retelling of Chapters 39–45)",
+  "text": "When Despereaux woke up, the princess was gone. He went to find the king, and on the way he came upon the Mouse Council. His father, Lester, looked old and gray. Lester said he had been wrong to beat the drum that sent his son to the dungeon, and he asked, “Will you forgive me?” Despereaux said, “I forgive you, Pa.” Then he found the king, but the king would not listen to a mouse. So Despereaux decided to save the princess himself. Hovis gave him a spool of red thread and a needle. At midnight, Despereaux pushed the thread into the kitchen, where Cook was secretly making soup. Cook laughed at him. Then she gave him a saucer of soup and held the dungeon door open.\n— Retold from The Tale of Despereaux by Kate DiCamillo"
+ }
+}

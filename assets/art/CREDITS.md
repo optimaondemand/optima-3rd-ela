@@ -131,3 +131,9 @@ Downloaded from Wikimedia Commons at 900 px wide (smaller originals kept at full
 - `desp/desp-scullery-maid.jpg` (12.2): The Scullery Maid · Jean-Siméon Chardin, about 1738 · National Gallery of Art, Washington · Public domain. Wikimedia Commons: File:Jean-Siméon Chardin, The Scullery Maid, c. 1738, NGA 110960.jpg
 - `desp/desp-knight-dream.jpg` (12.3): Vision of a Knight · Raphael, about 1504 · National Gallery, London · Public domain. Wikimedia Commons: File:Vision of a Knight.jpg
 - `desp/desp-candle-girl.jpg` (12.4): Young Girl with a Candle · Godfried Schalcken, late 1600s · Public domain. Wikimedia Commons: File:Godfried Schalcken - Young Girl with a Candle - WGA20944.jpg
+
+## Semester Refresh 1 plates, week 13 (Dec 22 2026)
+- `desp/desp-prodigal.jpg` (13.1): The Return of the Prodigal Son · Rembrandt, about 1669 · Hermitage Museum, St. Petersburg · Public domain. Wikimedia Commons: File:Rembrandt Harmensz van Rijn - Return of the Prodigal Son - Google Art Project.jpg
+- `desp/desp-galahad.jpg` (13.2): Sir Galahad · George Frederic Watts, 1860–1862 · Harvard Art Museums · Public domain. Wikimedia Commons: File:George Frederick Watts, 1860-62, Sir Galahad, oil on canvas, 191.8 x 107 cm, Harvard Art Museums, Fogg Museum.jpg
+- `desp/desp-kitchen.jpg` (13.3): Interior of a Kitchen · Martin Drolling, 1815 · Musée du Louvre, Paris · Public domain. Wikimedia Commons: File:Martin Drolling - Interior of a Kitchen - WGA6678.jpg
+- `desp/desp-soup-girl.jpg` (13.4): Girl Eating Soup · Albert Anker, 1898 · Public domain. Wikimedia Commons: File:Albert Anker - Suppe essendes Mädchen (1898).jpg

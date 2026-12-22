@@ -1,0 +1,1043 @@
+{
+ "week": 13,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "_note": "ElevenLabs voices for G3 ELA (eleven_v4, one take, no filter). Clara chosen by Bethany Dec 17 2026 after a test line on two voices (flow xMmHAzDA7o671ivVhxmS). Child voices can't be designed from a prompt, so Clara uses an existing library voice.",
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "13.1",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last week, Mig and Roscuro took the princess down into the dungeon, while Despereaux slept. This week, he wakes up. Here’s something to watch for: Despereaux has to make some big choices. What do his choices teach you?",
+   "chars": 232,
+   "file": "assets/audio/guide/opti/g3ela-13-1-welcome.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] This week, look for theme clues. A theme is a lesson the whole story teaches. For example, in The Tortoise and the Hare, the slow tortoise wins, so the lesson is: slow and steady wins the race. Watch what Despereaux chooses this week. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 305,
+   "file": "assets/audio/guide/opti/g3ela-13-1-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. This week, the sentences compare things. Count how many you’re comparing. For example: A cat is bigger than a mouse. That’s two, so add er. An elephant is the biggest of all. That’s more than two, so add est. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 322,
+   "file": "assets/audio/guide/opti/g3ela-13-1-teach-dol.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn the prefix non. It goes at the front of a word, and it means not. For example, nonstick. A nonstick pan is a pan that food does not stick to. Watch me take it apart. Then you’ll find some base words.",
+   "chars": 230,
+   "file": "assets/audio/guide/opti/g3ela-13-1-teach-morph.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn four words from Chapters 39 and 40. Here’s a detective trick: ask what just happened. A feeling word usually matches it. For example: Mia’s kite blew away, and she felt glum. Losing a kite is sad, so glum must be a sad word. Watch me try despair.",
+   "chars": 277,
+   "file": "assets/audio/guide/opti/g3ela-13-1-teach-vocab.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn about adjectives. An adjective describes a noun. For example: a fluffy dog. Fluffy tells what kind of dog. And adjectives can compare: a dog can be fluffier than a cat. Watch Clara and me add some to her sentences.",
+   "chars": 245,
+   "file": "assets/audio/guide/opti/g3ela-13-1-teach-gram.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll split long words into closed syllables. A closed syllable ends in a consonant, so its vowel is short. For example, napkin splits into nap and kin. Both are short. Watch me try it.",
+   "chars": 204,
+   "file": "assets/audio/guide/opti/g3ela-13-1-teach-spell.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read Chapters 39 and 40. Some of the news in Chapter 39 is sad. Read the Pause and Think question first. It’s in Chapter 39, when Despereaux slips out of the pantry. Stop there and say your answer out loud. Then read Chapter 40, when he faces his father.",
+   "chars": 267,
+   "file": "assets/audio/guide/opti/g3ela-13-1-teach-read.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud what bad news Despereaux hears in the kitchen. Then answer the two questions in full sentences. When you explain why a character does something, use because. For example: Sam shared his lunch because his friend forgot hers.",
+   "chars": 273,
+   "file": "assets/audio/guide/opti/g3ela-13-1-teach-chq.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] This week, you’ll take a break from your story and write about a book. That’s called a literary response. First you pick a theme, a lesson the book teaches. Then you prove it with things that happen in the book. For example, in The Three Little Pigs, the lesson is: hard work pays off. The proof: the brick house is the only one that stands. Today, pick your theme. Watch Clara try it.",
+   "chars": 394,
+   "file": "assets/audio/guide/opti/g3ela-13-1-teach-write.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This week we’re writing about the book. Here’s my idea for a theme: courage.",
+   "chars": 76,
+   "file": "assets/audio/guide/demo/g3ela-13-1-ww-1.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Courage is a topic. It’s one word. A theme says something true about it, in a whole sentence. For example, about friends: A true friend sticks with you on a bad day.",
+   "chars": 165,
+   "file": "assets/audio/guide/demo/g3ela-13-1-ww-2.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "So what does the book say about courage? Despereaux is scared a lot, but he keeps going anyway.",
+   "chars": 95,
+   "file": "assets/audio/guide/demo/g3ela-13-1-ww-3.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Being brave means doing the right thing, even when you’re scared.",
+   "chars": 65,
+   "file": "assets/audio/guide/demo/g3ela-13-1-ww-4.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now that’s a theme. It’s a lesson about people, not just about one mouse.",
+   "chars": 73,
+   "file": "assets/audio/guide/demo/g3ela-13-1-ww-5.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write two theme ideas, each as a whole sentence. Then star the one you could prove best.",
+   "chars": 108,
+   "file": "assets/audio/guide/demo/g3ela-13-1-ww-end.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which big idea will your theme be about?",
+   "chars": 40,
+   "file": "assets/audio/guide/demo/g3ela-13-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. What does the book say about being brave?",
+   "chars": 47,
+   "file": "assets/audio/guide/demo/g3ela-13-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. What does the book say about forgiving someone?",
+   "chars": 53,
+   "file": "assets/audio/guide/demo/g3ela-13-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ooh. What does the book say about hope, or light in the dark?",
+   "chars": 61,
+   "file": "assets/audio/guide/demo/g3ela-13-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Think about a choice a character made. What lesson does it teach?",
+   "chars": 65,
+   "file": "assets/audio/guide/demo/g3ela-13-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demos[0].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a word: nonstick. Look at the front. See the n, o, n? Cover it with your finger. Stick is left, and stick is a real word.",
+   "chars": 128,
+   "file": "assets/audio/guide/demo/g3ela-13-1-morph-1.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demos[0].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So the word has two parts: the prefix non, plus the base word stick.",
+   "chars": 68,
+   "file": "assets/audio/guide/demo/g3ela-13-1-morph-2.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demos[0].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Non means not. A nonstick pan is a pan that food does not stick to. Your pancakes slide right off.",
+   "chars": 98,
+   "file": "assets/audio/guide/demo/g3ela-13-1-morph-3.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demos[0].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now try one with me.",
+   "chars": 20,
+   "file": "assets/audio/guide/demo/g3ela-13-1-morph-end.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demos[1].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a new word: despair. It’s a feeling Despereaux has.",
+   "chars": 58,
+   "file": "assets/audio/guide/demo/g3ela-13-1-vocab-1.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demos[1].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "What just happened? He slept too long. He was supposed to save the princess, and now he’s too late.",
+   "chars": 99,
+   "file": "assets/audio/guide/demo/g3ela-13-1-vocab-2.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demos[1].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "The rat already took her. When you’re too late and it feels like nothing can fix it, you lose hope.",
+   "chars": 99,
+   "file": "assets/audio/guide/demo/g3ela-13-1-vocab-3.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demos[1].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So despair means a feeling of having no hope.",
+   "chars": 45,
+   "file": "assets/audio/guide/demo/g3ela-13-1-vocab-4.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demos[1].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s the trick. Ask what just happened. A feeling word usually matches it. Now try one with me.",
+   "chars": 97,
+   "file": "assets/audio/guide/demo/g3ela-13-1-vocab-end.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demos[2].clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Here are two sentences from my notes. They feel kind of plain.",
+   "chars": 62,
+   "file": "assets/audio/guide/demo/g3ela-13-1-gram-1.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demos[2].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Plant is a noun. What kind of plant? Add a word that describes it. That’s an adjective.",
+   "chars": 87,
+   "file": "assets/audio/guide/demo/g3ela-13-1-gram-2.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demos[2].clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Wren found a tiny, droopy plant. Tiny and droopy tell what kind.",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-13-1-gram-3.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demos[2].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now this one compares. This plant, and the other plants. When you compare, the adjective changes. Sad becomes sadder.",
+   "chars": 117,
+   "file": "assets/audio/guide/demo/g3ela-13-1-gram-4.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demos[2].clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This plant looked sadder than the others. Sad has a short a, so I double the d before er.",
+   "chars": 89,
+   "file": "assets/audio/guide/demo/g3ela-13-1-gram-5.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demos[2].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "An adjective tells what kind. To compare two things, add er. To compare three or more, add est.",
+   "chars": 95,
+   "file": "assets/audio/guide/demo/g3ela-13-1-gram-end.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demos[3].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a long word: napkin. Look in the middle. There are two consonants, p and k, between two vowels.",
+   "chars": 102,
+   "file": "assets/audio/guide/demo/g3ela-13-1-spell-1.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demos[3].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So I split between them: nap, kin.",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-13-1-spell-2.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demos[3].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Nap ends in p. The p shuts the a in, so it’s short. Kin ends in n, so the i is short too. Two closed syllables make napkin.",
+   "chars": 123,
+   "file": "assets/audio/guide/demo/g3ela-13-1-spell-3.mp3"
+  },
+  {
+   "lesson": "13.1",
+   "kind": "demo",
+   "key": "demos[3].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Two consonants between two vowels? Split between them. Then spell one short syllable at a time.",
+   "chars": 95,
+   "file": "assets/audio/guide/demo/g3ela-13-1-spell-end.mp3"
+  },
+  {
+   "lesson": "13.2",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, Despereaux forgave his father and told the Mouse Council they were wrong. Today, he finds the king. Here’s something to watch for: when nobody else will save the princess, what does Despereaux decide?",
+   "chars": 225,
+   "file": "assets/audio/guide/opti/g3ela-13-2-welcome.mp3"
+  },
+  {
+   "lesson": "13.2",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today, watch the choices. A big choice is often a theme clue. For example, a girl finds a wallet full of money and gives it back. Her choice teaches a lesson about honesty. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 243,
+   "file": "assets/audio/guide/opti/g3ela-13-2-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "13.2",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. Use most or est to compare, but never both. For example: That’s the tallest tree in the yard. Not the most tallest. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 229,
+   "file": "assets/audio/guide/opti/g3ela-13-2-teach-dol.mp3"
+  },
+  {
+   "lesson": "13.2",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll match each non word to what it means. Here’s the trick: cover the non, say the base word, then put not in front of it. For example, a nonstick pan. Cover the non, and stick is left. Put not in front: food does not stick to it.",
+   "chars": 251,
+   "file": "assets/audio/guide/opti/g3ela-13-2-teach-morph.mp3"
+  },
+  {
+   "lesson": "13.2",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll meet four new words from Chapters 41 and 42. First, read each sentence and flip its card. Then match each word to its meaning. Here’s a tip: picture the scene. For example: The giant cupcake had sparkly candles and three layers. I can picture it, so I know it’s special.",
+   "chars": 295,
+   "file": "assets/audio/guide/opti/g3ela-13-2-teach-vocab.mp3"
+  },
+  {
+   "lesson": "13.2",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll find the adjective in each sentence. Find the noun first. Then ask, what kind? For example: The puppy chewed a muddy shoe. Shoe is the noun. What kind of shoe? Muddy. That’s the adjective. Then you’ll explain adjectives in your own words.",
+   "chars": 263,
+   "file": "assets/audio/guide/opti/g3ela-13-2-teach-gram.mp3"
+  },
+  {
+   "lesson": "13.2",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll pick the right way to split long words. Find the two consonants in the middle, and split between them. For example, button: but, ton. The two t’s get split apart.",
+   "chars": 187,
+   "file": "assets/audio/guide/opti/g3ela-13-2-teach-spell.mp3"
+  },
+  {
+   "lesson": "13.2",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read Chapters 41 and 42. Read the Pause and Think question first. It’s in Chapter 41, when the king covers his ears. Stop there and say your answer out loud. Then read Chapter 42, when Despereaux visits Hovis, the threadmaster.",
+   "chars": 240,
+   "file": "assets/audio/guide/opti/g3ela-13-2-teach-read.mp3"
+  },
+  {
+   "lesson": "13.2",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud where Despereaux finds the king. Then answer the two questions in full sentences. When you tell how something will help, say what it will do. For example: The flashlight will help Max, because he can see in the dark cave.",
+   "chars": 271,
+   "file": "assets/audio/guide/opti/g3ela-13-2-teach-chq.mp3"
+  },
+  {
+   "lesson": "13.2",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Last time, you picked a theme. Today, you’ll find evidence. Evidence is something that happens in the book that proves your theme. For example, if the theme is, hard work pays off, the evidence is: the third pig builds with bricks, and the wolf can’t blow his house down. Watch Clara find hers.",
+   "chars": 303,
+   "file": "assets/audio/guide/opti/g3ela-13-2-teach-write.mp3"
+  },
+  {
+   "lesson": "13.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Here’s my theme, and here’s my evidence.",
+   "chars": 40,
+   "file": "assets/audio/guide/demo/g3ela-13-2-ww-1.mp3"
+  },
+  {
+   "lesson": "13.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Hmm. That says your theme again, in other words. Evidence is something that happens in the book, so a reader can go check it. What does Despereaux do that’s brave, and scary?",
+   "chars": 174,
+   "file": "assets/audio/guide/demo/g3ela-13-2-ww-2.mp3"
+  },
+  {
+   "lesson": "13.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "In Chapter 41, he’s terrified of the crying king. But he talks to him anyway.",
+   "chars": 77,
+   "file": "assets/audio/guide/demo/g3ela-13-2-ww-3.mp3"
+  },
+  {
+   "lesson": "13.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "In Chapter 41, Despereaux is terrified of the crying king, but he speaks up anyway.",
+   "chars": 83,
+   "file": "assets/audio/guide/demo/g3ela-13-2-ww-4.mp3"
+  },
+  {
+   "lesson": "13.2",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now a reader can check it. And it matches your theme: he’s scared, and he still does the right thing.",
+   "chars": 101,
+   "file": "assets/audio/guide/demo/g3ela-13-2-ww-5.mp3"
+  },
+  {
+   "lesson": "13.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write your theme. Then write two things that happen in the book that prove it, and say which chapter.",
+   "chars": 121,
+   "file": "assets/audio/guide/demo/g3ela-13-2-ww-end.mp3"
+  },
+  {
+   "lesson": "13.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Where will you look for your evidence?",
+   "chars": 38,
+   "file": "assets/audio/guide/demo/g3ela-13-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "13.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Lots happens this week. Look at Chapters 39 to 42.",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-13-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "13.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Look back at a big moment, like the Mouse Council or the dungeon.",
+   "chars": 71,
+   "file": "assets/audio/guide/demo/g3ela-13-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "13.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. One from earlier and one from this week makes strong proof.",
+   "chars": 66,
+   "file": "assets/audio/guide/demo/g3ela-13-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "13.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Think of a time a character made a big choice. Does it match your theme?",
+   "chars": 72,
+   "file": "assets/audio/guide/demo/g3ela-13-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "13.3",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, the king wouldn’t listen, so Despereaux decided to save the princess himself. Today, he pushes his spool of thread through the dark castle at midnight. Here’s something to watch for: what gives a tiny, tired mouse the strength to keep going?",
+   "chars": 266,
+   "file": "assets/audio/guide/opti/g3ela-13-3-welcome.mp3"
+  },
+  {
+   "lesson": "13.3",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today, notice what helps Despereaux keep going. When an author shows what gives a character strength, that’s a theme clue. For example, a runner wants to quit, but she hears her friends cheering, so she finishes the race. The lesson might be: friends help you keep going. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 342,
+   "file": "assets/audio/guide/opti/g3ela-13-3-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "13.3",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. Use more or er, but never both. For example: My backpack is heavier than yours. Not more heavier. And good is special: good, better, best. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 252,
+   "file": "assets/audio/guide/opti/g3ela-13-3-teach-dol.mp3"
+  },
+  {
+   "lesson": "13.3",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll build non words yourself. Read what the word means, find the base word, then put non in front. For example: a pan that food does not stick to. Stick is the base word. Non plus stick is nonstick.",
+   "chars": 219,
+   "file": "assets/audio/guide/opti/g3ela-13-3-teach-morph.mp3"
+  },
+  {
+   "lesson": "13.3",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll meet four words from Chapters 43 and 44. Read each sentence, flip the card, and then match each word to its meaning. Here’s a tip: say the word in your own sentence. For example, if the word is drowsy: After the long car ride, I felt drowsy.",
+   "chars": 266,
+   "file": "assets/audio/guide/opti/g3ela-13-3-teach-vocab.mp3"
+  },
+  {
+   "lesson": "13.3",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll build comparing words. Two things? Add er. Three or more? Add est. For example: My cup is full. Your cup is fuller. Grandpa’s cup is the fullest of all.",
+   "chars": 177,
+   "file": "assets/audio/guide/opti/g3ela-13-3-teach-gram.mp3"
+  },
+  {
+   "lesson": "13.3",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll find the first syllable in long words. Find the two consonants in the middle, and split between them. For example, button. Two t’s in the middle. Split them: but, ton. The first syllable is but. Then you’ll explain closed syllables in your own words.",
+   "chars": 275,
+   "file": "assets/audio/guide/opti/g3ela-13-3-teach-spell.mp3"
+  },
+  {
+   "lesson": "13.3",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read Chapters 43 and 44. Read the Pause and Think question first. It’s at the end of Chapter 43, when Cook shouts, Who’s there? Stop there and say your answer out loud. Then read Chapter 44.",
+   "chars": 203,
+   "file": "assets/audio/guide/opti/g3ela-13-3-teach-read.mp3"
+  },
+  {
+   "lesson": "13.3",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud how much Despereaux weighs, and how heavy his spool is. Then answer the two questions in full sentences. When you tell how a character feels, give a reason. For example: Ella felt proud because she finally learned to ride her bike.",
+   "chars": 281,
+   "file": "assets/audio/guide/opti/g3ela-13-3-teach-chq.mp3"
+  },
+  {
+   "lesson": "13.3",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Last time, you found evidence for your theme. Today, you’ll put it all together in a paragraph: your theme, your evidence, and a sentence that explains it. Here’s one about The Three Little Pigs: The story teaches that hard work pays off. The wolf can’t blow down the brick house. This shows that doing the hard thing keeps you safe. Watch Clara try it.",
+   "chars": 362,
+   "file": "assets/audio/guide/opti/g3ela-13-3-teach-write.mp3"
+  },
+  {
+   "lesson": "13.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Here’s my draft. My theme comes first. Then my evidence.",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-13-3-ww-1.mp3"
+  },
+  {
+   "lesson": "13.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Good start. But your reader might ask: so what? You need one more sentence that explains how the evidence proves your theme. Try starting it with This shows.",
+   "chars": 157,
+   "file": "assets/audio/guide/demo/g3ela-13-3-ww-2.mp3"
+  },
+  {
+   "lesson": "13.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Okay. Despereaux is scared, but he still helps. So…",
+   "chars": 51,
+   "file": "assets/audio/guide/demo/g3ela-13-3-ww-3.mp3"
+  },
+  {
+   "lesson": "13.3",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This shows that a brave person can feel scared and still do what’s right.",
+   "chars": 73,
+   "file": "assets/audio/guide/demo/g3ela-13-3-ww-4.mp3"
+  },
+  {
+   "lesson": "13.3",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now your paragraph has all three parts: the theme, the evidence, and what the evidence shows.",
+   "chars": 93,
+   "file": "assets/audio/guide/demo/g3ela-13-3-ww-5.mp3"
+  },
+  {
+   "lesson": "13.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write your theme, then your evidence, then a sentence that starts with This shows.",
+   "chars": 102,
+   "file": "assets/audio/guide/demo/g3ela-13-3-ww-end.mp3"
+  },
+  {
+   "lesson": "13.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which part of your paragraph is hardest?",
+   "chars": 40,
+   "file": "assets/audio/guide/demo/g3ela-13-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "13.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Start with: In The Tale of Despereaux, … Then say your lesson.",
+   "chars": 62,
+   "file": "assets/audio/guide/demo/g3ela-13-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "13.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Start with: For example, in Chapter … Then tell what happens.",
+   "chars": 61,
+   "file": "assets/audio/guide/demo/g3ela-13-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "13.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ask: how does my evidence prove my theme? Then say it in one sentence.",
+   "chars": 70,
+   "file": "assets/audio/guide/demo/g3ela-13-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "13.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Look at last time’s notebook page. Your theme and evidence are already there.",
+   "chars": 77,
+   "file": "assets/audio/guide/demo/g3ela-13-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "13.4",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, Cook caught Despereaux in her kitchen, and she laughed instead of hurting him. Today, the two of them are alone with a pot of secret soup. Here’s something to watch for: soup has been in this story since the very beginning. What is it doing now?",
+   "chars": 270,
+   "file": "assets/audio/guide/opti/g3ela-13-4-welcome.mp3"
+  },
+  {
+   "lesson": "13.4",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today, watch for something that comes back. When an author keeps bringing something back, it’s a theme clue. For example, in a story where a grandma’s quilt shows up again and again, the quilt might stand for family. Soup has been in this book since Chapter 1. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 331,
+   "file": "assets/audio/guide/opti/g3ela-13-4-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "13.4",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. When a word ends in y, change the y to i before you add er or est. For example: happy, happier, happiest. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 219,
+   "file": "assets/audio/guide/opti/g3ela-13-4-teach-dol.mp3"
+  },
+  {
+   "lesson": "13.4",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Read each meaning, and pick the word that matches. Only one has the prefix non. For example: a pan that food doesn’t stick to. Sticky? No. Nonstick, because non means not.",
+   "chars": 189,
+   "file": "assets/audio/guide/opti/g3ela-13-4-teach-morph.mp3"
+  },
+  {
+   "lesson": "13.4",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll meet four words from Chapter 45 and match them to their meanings. Then you’ll use two of them in sentences about Cook or Despereaux. Here’s a tip: say your sentence out loud first, then write it. For example, if the word is grumpy: Cook was grumpy before she tasted the soup.",
+   "chars": 300,
+   "file": "assets/audio/guide/opti/g3ela-13-4-teach-vocab.mp3"
+  },
+  {
+   "lesson": "13.4",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Pick the right comparing word in each sentence. Count how many things are compared. Two? Use er. Three or more? Use est. And never use more with er. For example: My cat is louder than my dog. Not more louder.",
+   "chars": 226,
+   "file": "assets/audio/guide/opti/g3ela-13-4-teach-gram.mp3"
+  },
+  {
+   "lesson": "13.4",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll sort long words by where they split. Two consonants in the middle? Split between them, like but, ton. Just one consonant, and a long vowel? Split after the vowel, like ba, by.",
+   "chars": 200,
+   "file": "assets/audio/guide/opti/g3ela-13-4-teach-spell.mp3"
+  },
+  {
+   "lesson": "13.4",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read Chapter 45. Read the Pause and Think question first. It’s near the end, when Cook laughs and asks if a mouse is going to save the princess. Stop there and say your answer out loud. Then read to the end of the chapter.",
+   "chars": 235,
+   "file": "assets/audio/guide/opti/g3ela-13-4-teach-read.mp3"
+  },
+  {
+   "lesson": "13.4",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud what soup Cook gives Despereaux. Then answer the two questions in full sentences. When you tell how a character changes, say what they did before and what they do now. For example: Before, Leo was afraid of the dog. Now he feeds it every day.",
+   "chars": 292,
+   "file": "assets/audio/guide/opti/g3ela-13-4-teach-chq.mp3"
+  },
+  {
+   "lesson": "13.4",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today, you’ll revise your literary response and read it out loud. Ask: does my evidence prove the exact thing my theme says? If not, add one exact detail from the book. For example, instead of, The wolf came to the brick house, try, The wolf huffed and puffed, but the brick house didn’t move. Watch Clara revise hers.",
+   "chars": 327,
+   "file": "assets/audio/guide/opti/g3ela-13-4-teach-write.mp3"
+  },
+  {
+   "lesson": "13.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I’m reading my paragraph out loud. Here’s my evidence and my last sentence.",
+   "chars": 75,
+   "file": "assets/audio/guide/demo/g3ela-13-4-ww-1.mp3"
+  },
+  {
+   "lesson": "13.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Good. Now ask: does my evidence really prove my theme? Your theme says scared. Does your evidence show he was scared?",
+   "chars": 117,
+   "file": "assets/audio/guide/demo/g3ela-13-4-ww-2.mp3"
+  },
+  {
+   "lesson": "13.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Oops. I left out the scary part. Without it, it just sounds like he’s talking.",
+   "chars": 78,
+   "file": "assets/audio/guide/demo/g3ela-13-4-ww-3.mp3"
+  },
+  {
+   "lesson": "13.4",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Despereaux is terrified of the crying king, but he speaks up anyway, even when the king covers his ears.",
+   "chars": 104,
+   "file": "assets/audio/guide/demo/g3ela-13-4-ww-4.mp3"
+  },
+  {
+   "lesson": "13.4",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now the evidence matches the theme. One exact detail from the book makes your proof much stronger.",
+   "chars": 98,
+   "file": "assets/audio/guide/demo/g3ela-13-4-ww-5.mp3"
+  },
+  {
+   "lesson": "13.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write your whole paragraph with your changes. Add one exact detail from the book. Then read it out loud.",
+   "chars": 124,
+   "file": "assets/audio/guide/demo/g3ela-13-4-ww-end.mp3"
+  },
+  {
+   "lesson": "13.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What did you change when you read your paragraph out loud?",
+   "chars": 58,
+   "file": "assets/audio/guide/demo/g3ela-13-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "13.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Exact details are what make proof strong.",
+   "chars": 48,
+   "file": "assets/audio/guide/demo/g3ela-13-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "13.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Make sure it ties back to your theme.",
+   "chars": 43,
+   "file": "assets/audio/guide/demo/g3ela-13-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "13.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Read it one more time to someone at home.",
+   "chars": 47,
+   "file": "assets/audio/guide/demo/g3ela-13-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "13.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Read your evidence. Ask: does it show the exact thing my theme says?",
+   "chars": 68,
+   "file": "assets/audio/guide/demo/g3ela-13-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 15517
+}

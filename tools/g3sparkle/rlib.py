@@ -173,6 +173,7 @@ def chq_body(do_text, say_text, q1, ph1, q2, ph2):
 NARRATIVE = (['Seed Ideas', 'Plan', 'Draft', 'Revise', 'Publish'], 'Your true story, step by step')
 FICTION = (['Seed Ideas', 'Develop', 'Draft', 'Revise', 'Publish'], 'Your made-up story, step by step')
 LETTER = (['Learn the Parts', 'Heading and Greeting', 'Body', 'Closing and Check'], 'Your friendly letter, step by step')
+RESPONSE = (['Pick a Theme', 'Find Evidence', 'Draft', 'Revise'], 'Your literary response, step by step')
 
 def ww_head(today, step=0, arc=NARRATIVE):
     steps, k = arc

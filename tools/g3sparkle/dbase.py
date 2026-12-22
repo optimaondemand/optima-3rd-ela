@@ -254,3 +254,23 @@ VOCAB_MISS_W12D = {
  "defiant": "The Pea lifts her head and stares right at the rat. Which meaning is about standing up to someone?",
  "sorrow": "The Pea is deeply sad that her mother is gone. Which meaning is about deep sadness?",
  "empathy": "The Pea thinks about how badly Mig wants to be a princess. Which meaning is about understanding how someone feels?"}
+VOCAB_MISS_W13A = {
+ "despair": "Despereaux slept too long, and the rat has already taken the princess. Which meaning is about having no hope?",
+ "comfort": "Cook is crying, and soup used to make people feel better. Which meaning is about helping someone feel better?",
+ "forgiveness": "Lester asks his son to stop being angry at him. Which meaning is about letting go of anger?",
+ "repent": "Despereaux tells the Council they did wrong and should be sorry. Which meaning is about being truly sorry?"}
+VOCAB_MISS_W13B = {
+ "extraordinary": "The king loves with his whole heart, and that’s special. Which meaning is about being very unusual?",
+ "dismay": "The king won’t listen, and Despereaux stares at him, worried. Which meaning is about a sinking, worried feeling?",
+ "quest": "Despereaux is going back into the dungeon to save the princess. Which meaning is about a long, important trip?",
+ "disagreeable": "Hovis talks about the jobs nobody wants to do. Which meaning is about something unpleasant?"}
+VOCAB_MISS_W13C = {
+ "perspective": "The author helps you see how small Despereaux really is. Which meaning is about a way of seeing something?",
+ "purpose": "Despereaux has a reason for pushing the thread: to save the princess. Which meaning is about the reason you do something?",
+ "emboldened": "The smell of soup makes Despereaux feel braver. Which meaning is about being made braver?",
+ "paralyzed": "Despereaux is so scared he can’t move at all. Which meaning is about not being able to move?"}
+VOCAB_MISS_W13D = {
+ "wafted": "The smell of soup floats over to Despereaux’s nose. Which meaning is about floating through the air?",
+ "anxiously": "Cook is worried that Despereaux won’t like her soup. Which meaning is about being worried?",
+ "opportunity": "Cook says this is a mouse’s one chance to get away. Which meaning is about a good chance?",
+ "indicator": "Cook says feeding a mouse soup is a sign of strange days. Which meaning is about a sign?"}
