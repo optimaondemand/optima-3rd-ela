@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Optima Academy Online — Lesson 7.1: Text Features Help Readers</title>
+<title>Optima Academy Online — Lesson 7.1: Text Features Help Readers (Sparkle)</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Nunito:wght@400;600;700;800;900&display=swap');
 
@@ -1887,12 +1887,911 @@ body {
 .standards-codes{font-size:13px;color:rgba(255,255,255,.75);line-height:1.6;}
 .standards-codes .fl-code{color:#80CBC4;font-weight:700;}
 .footer-standards{font-size:10px;color:rgba(255,255,255,.35);margin-top:6px;letter-spacing:.3px;}
+.dol-model-label{font-size:12px;color:#34B76F;text-transform:uppercase;letter-spacing:.6px;font-weight:800;margin-bottom:6px}
+.dol-fix-label{font-size:12px;color:#B8860B;text-transform:uppercase;letter-spacing:.6px;font-weight:800;margin-bottom:6px;margin-top:16px}
+.dol-sentence-wrap{background:#fff;border:1.5px solid #E2E8F4;border-radius:10px;padding:12px 16px;font-size:17px;color:#2A0A4A;line-height:1.8;font-family:'Lora',Georgia,serif}
+.dol-highlight-word{display:inline;padding:2px 4px;border-radius:4px;cursor:pointer;transition:background .15s;border:1.5px solid transparent}
+.dol-highlight-word:hover{background:#EAF8FD}
+.dol-highlight-word.highlighted{background:#E3F8ED;border-color:#34B76F;font-weight:700}
+.dol-hint{font-size:14px;color:#7A88A8;font-style:italic;margin-top:8px}
+.g3-chips .spotter-word{display:inline-block;border:2px solid #C8DCEE;background:#fff;padding:6px 14px;margin:4px 6px 4px 0;border-radius:10px;font-weight:700;}
 </style>
 <style>
 .decode-steps{margin:14px 0}.decode-step{display:flex;gap:14px;margin-bottom:16px;align-items:flex-start}.decode-step:last-child{margin-bottom:0}.decode-step-num{width:36px;height:36px;border-radius:50%;color:#fff;font-size:18px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0}.decode-step-content{flex:1}.decode-step-title{font-size:16px;font-weight:800;color:#0E1C42;margin-bottom:4px}.decode-step-text{font-size:15px;color:#3A4A6B;line-height:1.6;margin-bottom:8px}.decode-sentence{background:#FFF8F0;border:2px solid #F5E6C8;border-left:4px solid #C7922C;border-radius:10px;padding:12px 16px;font-family:"Lora",Georgia,serif;font-size:16px;color:#0E1C42;line-height:1.6;font-style:italic;margin-bottom:10px}.decode-word-parts{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0}.decode-part{display:inline-flex;padding:6px 14px;border-radius:8px;font-family:"Lora",Georgia,serif;font-size:16px;font-weight:700}.decode-part-root{background:#F0E8FF;color:#8B6FC0;border:1.5px solid #D8CCF0}.decode-part-affix{background:#EAF8FD;color:#1A6B8E;border:1.5px solid #D6F2FB}.decode-part-plus{color:#B0B8CC;font-size:12px;font-weight:800}.decode-reveal{display:none;background:#E3F8ED;border:2px solid #B8E8CF;border-left:4px solid #34B76F;border-radius:10px;padding:12px 16px;font-size:15px;color:#0E1C42;line-height:1.5;margin-top:8px}.decode-reveal.show{display:block}.vocab-decode-item{margin-bottom:14px}.textbox-prompt{font-size:15px;color:#3A4A6B;line-height:1.6;margin-bottom:8px;padding:10px 14px;background:#FAFBFF;border:1.5px solid #E2E8F4;border-radius:10px}
 .nf-passage{background:#FAFBFF;border:2px solid #E2E8F4;border-left:6px solid #55C8E8;border-radius:14px;padding:20px 24px;margin-bottom:18px;font-family:"Lora",Georgia,serif;font-size:16px;color:#0E1C42;line-height:1.85}.nf-passage-title{font-family:"Nunito",sans-serif;font-size:13px;font-weight:800;color:#55C8E8;letter-spacing:.06em;text-transform:uppercase;margin-bottom:10px}.nf-features{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.nf-feature-chip{background:#EAF8FD;color:#55C8E8;border:1.5px solid #D6F2FB;border-radius:20px;padding:4px 14px;font-size:13px;font-weight:700}
 .callout-submit{background:#E8F1E8;border:1.5px solid #A8C8A8;border-radius:10px;padding:12px 16px;display:flex;align-items:flex-start;gap:10px;margin-bottom:12px}
 </style>
+<script type="application/json" id="oao-lesson">
+{"grade": 3, "subject": "ela", "book": "nonfic", "week": 7, "day": 1, "bookTitle": "Letters and Maps", "chapters": "Text Features Help Readers"}
+</script>
+<script type="application/json" id="oao-data">
+{
+ "refresh": 1,
+ "wsprog": 1,
+ "writingFocus": "travel",
+ "carryLids": [],
+ "connector": "Last week you read about maps and mail, and you wrote a friendly letter. This week you’ll read about text features and places to visit, and you’ll write a travel guide.",
+ "transcripts": {
+  "welcome": "Welcome to week 7! Last week you wrote a friendly letter. This week you’ll write a travel guide, a short guide that helps people visit a place you know. Today’s article is about text features, the tools in a nonfiction book that help you find things fast. Here’s something to think about: when you open a new book, what do you look at first?"
+ },
+ "glossary": [
+  {
+   "w": "article",
+   "m": "a short piece of writing that gives true facts about a topic"
+  },
+  {
+   "w": "text feature",
+   "m": "a tool in nonfiction that helps you find or understand information, like a heading or a caption"
+  },
+  {
+   "w": "central idea",
+   "m": "the one big point a whole article is about"
+  },
+  {
+   "w": "suffix",
+   "m": "a word part added to the end of a word, like ful in helpful"
+  },
+  {
+   "w": "base word",
+   "m": "the word you start with before you add an ending"
+  },
+  {
+   "w": "short vowel",
+   "m": "a vowel that says its short sound, like the a in cat"
+  },
+  {
+   "w": "travel guide",
+   "m": "writing that helps people visit a place: what it’s like, what to do there and helpful tips"
+  }
+ ],
+ "sayWords": [
+  "heading",
+  "caption",
+  "glossary",
+  "diagram"
+ ],
+ "notes": {
+  "wgrd": "Good readers use text features on purpose. Before reading, they look at the headings. During reading, they read the captions.",
+  "vocab": [
+   [
+    "heading",
+    "a title for one part of an article"
+   ],
+   [
+    "caption",
+    "a sentence under a picture that tells what you are looking at"
+   ],
+   [
+    "glossary",
+    "a list at the back of a book that tells what important words mean"
+   ],
+   [
+    "diagram",
+    "a drawing with labels that shows how something works"
+   ]
+  ],
+  "wordParts": "The suffix ful means full of. joy + ful = joyful, full of joy. Ful has just one l.",
+  "grammar": "In a date, a comma goes between the day and the year: June 5, 2026. In a place, a comma goes between the city and the state: Orlando, Florida.",
+  "spelling": "One short vowel, then one consonant at the end? Double the consonant before ed, ing, er or est: hum, humming. Two consonants, two vowels or an x? Just add the ending."
+ },
+ "dol": {
+  "a": {
+   "raw": "we moved to denver colorado on may 2 2025",
+   "fixed": "<strong>W</strong>e moved to <strong>D</strong>enver<strong>,</strong> <strong>C</strong>olorado<strong>,</strong> on <strong>M</strong>ay 2<strong>,</strong> 2025<strong>.</strong>",
+   "why": "We starts the sentence. Denver, Colorado and May are names, so they get capitals. A comma goes between the city and the state, after the state in the middle of a sentence, and between the day and the year."
+  },
+  "b": {
+   "raw": "my aunt visited miami florida",
+   "fixed": "<strong>M</strong>y aunt visited <strong>M</strong>iami<strong>,</strong> <strong>F</strong>lorida<strong>.</strong>",
+   "why": "My starts the sentence. Miami and Florida are names. A comma goes between the city and the state, and a period ends the sentence."
+  }
+ },
+ "hints": {
+  "fill1": {
+   "h1": "Put ful on the end of thank. Ful has one l.",
+   "why": "thank + ful = thankful, full of thanks."
+  },
+  "fill2": {
+   "h1": "Put ful on the end of color. Ful has one l.",
+   "why": "color + ful = colorful, full of color."
+  },
+  "fill3": {
+   "h1": "Put ful on the end of play. Ful has one l.",
+   "why": "play + ful = playful, full of play."
+  },
+  "fill4": {
+   "h1": "Use ends with a silent e. Keep the e, and put ful on the end.",
+   "why": "use + ful = useful, full of use. Ful starts with a consonant, so the e stays."
+  }
+ },
+ "flags": {
+  "journal-q2": {
+   "quote": false,
+   "count": 1
+  },
+  "journal-q3": {
+   "quote": false,
+   "count": 2
+  }
+ },
+ "scholar": {
+  "journal-q2": "… and tell where you would find each one on a page.",
+  "journal-q3": "… and tell which feature you use the most."
+ },
+ "virtue": {
+  "name": "good manners",
+  "title": "Manners Watch: Did they use good manners?",
+  "items": [
+   {
+    "t": "A girl reads the caption out loud to her little brother, who can’t read yet.",
+    "ok": true,
+    "why": "Helping someone understand is kind."
+   },
+   {
+    "t": "A boy puts the library book back on the shelf where he found it.",
+    "ok": true,
+    "why": "Taking care of shared things helps the next reader find them."
+   },
+   {
+    "t": "A boy tears a map out of a library book to keep.",
+    "ok": false,
+    "why": "That book belongs to everyone. Now the next reader can’t see the map."
+   }
+  ]
+ },
+ "predict": {
+  "title": "What will happen next?",
+  "sub": "Make a guess. Next lesson, Opti will show you if you were right.",
+  "q": "Next time, you’ll read how people sent messages long ago. What was one of the fastest ways, long, long ago?",
+  "opts": [
+   "Signal fires",
+   "Text messages",
+   "Email"
+  ]
+ },
+ "wordgame": {
+  "type": "mail",
+  "title": "Send the Letter",
+  "sub": "Every right answer adds a stamp to your letter.",
+  "todo": "Read the question. Tap the answer you think is right. A right answer adds a stamp to the envelope.",
+  "win": "Today’s 8 stamps are on. Come back next lesson to add more.",
+  "winWeek": "The envelope is full of stamps. Your letter is on its way!",
+  "items": [
+   {
+    "title": "Find the base word",
+    "q": "What is the base word in <b>hopeful</b>?",
+    "opts": [
+     "hopef",
+     "hope"
+    ],
+    "a": 1,
+    "why": "hope + ful. Hopeful means full of hope.",
+    "miss": {
+     "0": "Hopef isn’t a word. Cover the ful. What’s left?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "What does it mean?",
+    "q": "What does <b>tearful</b> mean?",
+    "opts": [
+     "full of tears",
+     "no tears at all"
+    ],
+    "a": 0,
+    "why": "tear + ful. Ful means full of.",
+    "miss": {
+     "1": "Ful means full, not none. Look at the ending again."
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Pick the word",
+    "q": "Which word means <b>full of doubt</b>?",
+    "opts": [
+     "doubting",
+     "doubtful"
+    ],
+    "a": 1,
+    "why": "doubt + ful. Ful means full of.",
+    "miss": {
+     "0": "Doubting ends with ing, which tells it’s going on. Which ending means full of?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Find the base word",
+    "q": "What is the base word in <b>wishful</b>?",
+    "opts": [
+     "wish",
+     "wishf"
+    ],
+    "a": 0,
+    "why": "wish + ful. Wishful means full of wishes.",
+    "miss": {
+     "1": "Wishf isn’t a word. Cover the ful. What real word is left?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Spell it",
+    "q": "Which spelling is right?",
+    "opts": [
+     "stoping",
+     "stopping"
+    ],
+    "a": 1,
+    "why": "Stop has a short o and ends with one p, so double the p: stopping.",
+    "miss": {
+     "0": "Stop has a short o and one last consonant. Double the p before you add ing."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Spell it",
+    "q": "Which spelling is right?",
+    "opts": [
+     "drummer",
+     "drumer"
+    ],
+    "a": 0,
+    "why": "Drum has a short u and ends with one m, so double the m: drummer.",
+    "miss": {
+     "1": "Drum has a short u and one last consonant. Double the m before you add er."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Spell it",
+    "q": "Which spelling is right?",
+    "opts": [
+     "jumpped",
+     "jumped"
+    ],
+    "a": 1,
+    "why": "Jump ends with two consonants, m and p, so just add ed: jumped.",
+    "miss": {
+     "0": "Jump ends with two consonants. Only one last consonant gets doubled. Just add ed."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Spell it",
+    "q": "Which spelling is right?",
+    "opts": [
+     "hotter",
+     "hoter"
+    ],
+    "a": 0,
+    "why": "Hot has a short o and ends with one t, so double the t: hotter.",
+    "miss": {
+     "1": "Hot has a short o and one last consonant. Double the t before you add er."
+    },
+    "s": "spell"
+   }
+  ]
+ },
+ "miss": {
+  "match": {
+   "heading": "It’s a title, but just for one part of the article. Which meaning fits that?",
+   "caption": "You find it under a picture. Which meaning is about a picture?",
+   "glossary": "It’s at the back of a book, and it tells what words mean. Which meaning fits that?",
+   "diagram": "It’s a drawing with labels and arrows. Which meaning is about a drawing?"
+  },
+  "spot": {
+   "July, 4 1776": "The comma moved to the wrong spot. It goes after the day, before the year.",
+   "July 4 1776": "There’s no comma. A comma goes between the day and the year.",
+   "Dallas Texas": "There’s no comma. A comma goes between the city and the state.",
+   "Dallas, texas": "The comma is right, but Texas is a name. It needs a capital T.",
+   "May, 1, 2027": "That has one comma too many. No comma goes after the month, only between the day and the year.",
+   "May 1 2027": "There’s no comma. A comma goes between the day and the year.",
+   "Tampa Florida,": "The comma is at the end. It goes between the city and the state.",
+   "tampa, Florida": "The comma is right, but Tampa is a name. It needs a capital T."
+  },
+  "sort": {
+   "skipped": "Find the base word: skip. Count the p’s in skipped.",
+   "patted": "Find the base word: pat. Count the t’s in patted.",
+   "trimmed": "Find the base word: trim. Count the m’s in trimmed.",
+   "fattest": "Find the base word: fat. Count the t’s in fattest.",
+   "melted": "Find the base word: melt. It ends with two consonants, l and t. Did a letter double?",
+   "boxing": "Find the base word: box. An x never doubles.",
+   "painted": "Find the base word: paint. It has two vowels and ends with two consonants. Did a letter double?",
+   "spelling": "Find the base word: spell. It already ends with two l’s. Did anything get added before ing?"
+  }
+ },
+ "guess": [
+  {
+   "id": "morph",
+   "reveal": "#morphNotice",
+   "q": "Look at joyful, painful and boastful. What does ful mean?",
+   "opts": [
+    {
+     "t": "full of",
+     "ok": true,
+     "why": "Yes! Joyful is full of joy. Painful is full of pain. Boastful is full of boasting."
+    },
+    {
+     "t": "not",
+     "ok": false,
+     "why": "Cover the ful in joyful. Joy is left. Does joyful mean not joy, or full of joy?"
+    },
+    {
+     "t": "again",
+     "ok": false,
+     "why": "Re means again, and it goes at the front. Ful goes at the end. Is joyful full of joy?"
+    }
+   ]
+  },
+  {
+   "id": "gram",
+   "reveal": "#gramNotice",
+   "q": "Which date is written the right way?",
+   "opts": [
+    {
+     "t": "March 3, 2027",
+     "ok": true,
+     "why": "Yes! The comma goes between the day, 3, and the year, 2027."
+    },
+    {
+     "t": "March, 3 2027",
+     "ok": false,
+     "why": "The comma went after the month. It goes after the day, before the year."
+    },
+    {
+     "t": "March 3 2027",
+     "ok": false,
+     "why": "Look between the 3 and the 2027. Something is missing there."
+    }
+   ]
+  },
+  {
+   "id": "spell",
+   "reveal": "#spellNotice",
+   "q": "Slip has a short i and ends with one p. How do you spell slip + ed?",
+   "opts": [
+    {
+     "t": "slipped",
+     "ok": true,
+     "why": "Yes! Short vowel, one last consonant, so the p doubles: s, l, i, p, p, e, d."
+    },
+    {
+     "t": "sliped",
+     "ok": false,
+     "why": "With one p, it would look like a long i, like in wiped. Double the p."
+    },
+    {
+     "t": "slipt",
+     "ok": false,
+     "why": "The ending is spelled e, d, even when it sounds like t. Double the p, then add ed."
+    }
+   ]
+  },
+  {
+   "id": "ww",
+   "q": "Clara’s note says: Bring bug spray. Which section does it go in?",
+   "opts": [
+    {
+     "t": "Helpful Tips",
+     "ok": true,
+     "why": "Yes! Bug spray is something to bring. That’s a helpful tip."
+    },
+    {
+     "t": "About the Place",
+     "ok": false,
+     "why": "About the Place tells where it is and what it’s like. Bug spray is something you bring. Which section is for advice?"
+    },
+    {
+     "t": "Things to Do",
+     "ok": false,
+     "why": "Things to Do is for fun activities, like feeding ducks. Bug spray is something you bring. Which section is for advice?"
+    }
+   ]
+  }
+ ],
+ "demos": [
+  {
+   "id": "morph",
+   "pageLabel": "Opti’s board",
+   "intro": "Tap Play to watch, or Next to go one part at a time.",
+   "doc": "helpful",
+   "end": "Now try one with me.",
+   "moves": [
+    {
+     "who": "opti",
+     "act": "none",
+     "say": "Here’s a word: helpful. Let’s look at the very end of it."
+    },
+    {
+     "who": "opti",
+     "act": "highlight",
+     "find": "ful",
+     "say": "See the f, the u and the l at the end? Cover them with your finger. Help is left, and help is a real word."
+    },
+    {
+     "who": "opti",
+     "act": "replace",
+     "find": "helpful",
+     "text": "help + ful",
+     "say": "So the word has two parts: the base word help, plus the suffix ful."
+    },
+    {
+     "who": "opti",
+     "act": "type",
+     "find": "help + ful",
+     "text": "\n= full of help",
+     "say": "Ful means full of. So helpful means full of help. A helpful friend is full of help. And look: the suffix ful has just one l, even though the word full has two."
+    }
+   ]
+  },
+  {
+   "id": "vocab",
+   "pageLabel": "Opti’s board",
+   "intro": "Tap Play to watch, or Next to go one part at a time.",
+   "doc": "A heading is a title for one part of the text. It tells what that part is about.",
+   "end": "Here’s the trick. When an article says a word is something, the words right after it often tell what it means. Now try one with me.",
+   "moves": [
+    {
+     "who": "opti",
+     "act": "highlight",
+     "find": "heading",
+     "say": "Here’s a word from today’s article: heading. Let’s see what the article tells us."
+    },
+    {
+     "who": "opti",
+     "act": "highlight",
+     "find": "is a title for one part of the text",
+     "say": "Look right after the word: is a title for one part of the text. When an article says a word is something, it’s telling you what it means."
+    },
+    {
+     "who": "opti",
+     "act": "highlight",
+     "find": "It tells what that part is about.",
+     "say": "And the next sentence tells its job. It tells what that part is about."
+    },
+    {
+     "who": "opti",
+     "act": "type",
+     "find": "is about.",
+     "text": "\nheading = a title for one part of an article",
+     "say": "So a heading is a title for one part of an article. In a cookbook, the heading Cookies tells you every recipe under it is a cookie."
+    }
+   ]
+  },
+  {
+   "id": "gram",
+   "pageLabel": "Clara’s page",
+   "intro": "Tap Play to watch, or Next to go one part at a time.",
+   "doc": "orlando florida\njune 5 2026",
+   "end": "A comma goes between a city and its state, and between the day and the year.",
+   "moves": [
+    {
+     "who": "clara",
+     "act": "none",
+     "say": "I’m writing a postcard. I wrote where I am and the date at the top. Does it look right?"
+    },
+    {
+     "who": "opti",
+     "act": "replace",
+     "find": "orlando florida",
+     "text": "Orlando, Florida",
+     "say": "Orlando and Florida are names, so they get capitals. And a comma goes between the city and the state."
+    },
+    {
+     "who": "clara",
+     "act": "replace",
+     "find": "june 5 2026",
+     "text": "June 5, 2026",
+     "say": "June is a month, so it gets a capital. Then I put a comma between the day and the year."
+    },
+    {
+     "who": "opti",
+     "act": "highlight",
+     "find": "5, 2026",
+     "say": "Right. The comma keeps the two numbers apart. Without it, five and twenty twenty six would run together."
+    }
+   ]
+  },
+  {
+   "id": "spell",
+   "pageLabel": "Opti’s board",
+   "intro": "Tap Play to watch, or Next to go one part at a time.",
+   "doc": "hum\nred\njump",
+   "end": "Look at the end of the word. One short vowel, then one consonant? Double it. Anything else? Just add the ending.",
+   "moves": [
+    {
+     "who": "opti",
+     "act": "replace",
+     "find": "hum",
+     "text": "hum → humming",
+     "say": "Hum has one short vowel, the short u, and one last consonant, the m. So I double the m: humming."
+    },
+    {
+     "who": "opti",
+     "act": "replace",
+     "find": "red",
+     "text": "red → redder",
+     "say": "Red has a short e and ends with one d. Double the d, then add er: redder. It works with er and est, too."
+    },
+    {
+     "who": "opti",
+     "act": "replace",
+     "find": "jump",
+     "text": "jump → jumping",
+     "say": "Jump ends with two consonants, m and p. That’s not one consonant, so nothing doubles. I just add ing: jumping."
+    }
+   ]
+  }
+ ],
+ "clues": {
+  "caption": {
+   "lead": "The article is telling the text features you see on a page.",
+   "clue": [
+    {
+     "t": "a sentence under a picture",
+     "ok": true,
+     "why": "Yes! The article says a caption is a sentence under a picture."
+    },
+    {
+     "t": "looking",
+     "ok": false,
+     "why": "Looking tells what you do. Which words tell what a caption is and where it goes?"
+    }
+   ],
+   "mean": [
+    {
+     "t": "A sentence under a picture that tells what you are looking at.",
+     "ok": true,
+     "why": "Yes! Check the card."
+    },
+    {
+     "t": "A title for one part of an article.",
+     "ok": false,
+     "why": "That’s a heading. Your clue says the caption goes under a picture."
+    },
+    {
+     "t": "A list of words at the back of a book.",
+     "ok": false,
+     "why": "That’s a glossary. Your clue says the caption goes under a picture."
+    }
+   ]
+  },
+  "glossary": {
+   "lead": "The article is telling the text features that help you find your way around a book.",
+   "clue": [
+    {
+     "t": "tells what the important words mean",
+     "ok": true,
+     "why": "Yes! A glossary tells what words mean."
+    },
+    {
+     "t": "at the back of a book",
+     "ok": false,
+     "why": "That tells where it is. Which words tell what a glossary does?"
+    }
+   ],
+   "mean": [
+    {
+     "t": "A list at the back of a book that tells what important words mean.",
+     "ok": true,
+     "why": "Yes! Check the card."
+    },
+    {
+     "t": "A list of chapters and page numbers.",
+     "ok": false,
+     "why": "That’s a table of contents. Your clue says a glossary tells what words mean."
+    },
+    {
+     "t": "A box of extra facts.",
+     "ok": false,
+     "why": "That’s a sidebar. Your clue says a glossary tells what words mean."
+    }
+   ]
+  },
+  "diagram": {
+   "lead": "The article is telling the text features you see on a page.",
+   "clue": [
+    {
+     "t": "labels and arrows",
+     "ok": true,
+     "why": "Yes! A diagram uses labels and arrows."
+    },
+    {
+     "t": "something",
+     "ok": false,
+     "why": "Something could be anything. Which words tell what a diagram uses?"
+    }
+   ],
+   "mean": [
+    {
+     "t": "A drawing with labels that shows how something works.",
+     "ok": true,
+     "why": "Yes! Check the card."
+    },
+    {
+     "t": "A sentence under a picture.",
+     "ok": false,
+     "why": "That’s a caption. Your clue is labels and arrows."
+    },
+    {
+     "t": "A title for one part of an article.",
+     "ok": false,
+     "why": "That’s a heading. Your clue is labels and arrows."
+    }
+   ]
+  }
+ },
+ "rules": {
+  "morph": {
+   "rule": "The suffix ful means full of.",
+   "ex": "help → helpful, full of help"
+  },
+  "vocab": {
+   "rule": "When an article says a word is something, the words right after it tell what it means.",
+   "ex": "A heading is a title for one part."
+  },
+  "gram": {
+   "rule": "A comma goes between the day and the year, and between a city and its state.",
+   "ex": "Orlando, Florida · June 5, 2026"
+  },
+  "spell": {
+   "rule": "One short vowel, then one consonant? Double it before the ending. Anything else? Just add it.",
+   "ex": "humming, redder, jumping"
+  }
+ },
+ "demo": {
+  "title": "Clara plans her guide",
+  "doc": "My place: my neighborhood",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "I want to write a travel guide about my neighborhood!"
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "my neighborhood",
+    "say": "A neighborhood has lots of places in it. A travel guide works best for one place you know really well."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "find": "my neighborhood",
+    "text": "Lakeside Park",
+    "say": "Then I’ll pick Lakeside Park. I go there almost every weekend."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "find": "Lakeside Park",
+    "text": "\nAbout the Place: near my house, a big lake, lots of trees",
+    "say": "First, notes about the place: where it is and what it’s like."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "find": "lots of trees",
+    "text": "\nThings to Do: feed the ducks, ride a paddleboat, have a picnic",
+    "say": "Next, the fun things to do there."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "find": "have a picnic",
+    "text": "\nHelpful Tips: go in the morning, bring bug spray",
+    "say": "Last, tips. Things I wish someone had told me before my first visit."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "Helpful Tips",
+    "say": "Three sections, just like a real travel guide. About the Place, Things to Do and Helpful Tips."
+   }
+  ],
+  "end": "Now plan yours. Pick one place you know well, and write a few notes for each section.",
+  "ask": {
+   "who": "clara",
+   "q": "What place will you write about?",
+   "opts": [
+    {
+     "t": "A park or playground",
+     "reply": "Great. You probably know the best spots already."
+    },
+    {
+     "t": "A library or museum",
+     "reply": "Nice. Think about what a first-time visitor should see."
+    },
+    {
+     "t": "A town I visited",
+     "reply": "Fun! Pick the parts of the town you remember best."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Think of a place you go a lot. You’re already the expert on it."
+    }
+   ]
+  }
+ },
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My travel guide plan",
+  "glasses": [],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My travel guide plan",
+  "min": 20,
+  "items": [
+   "I picked one place I know well.",
+   "I wrote notes for About the Place.",
+   "I wrote notes for Things to Do and Helpful Tips."
+  ],
+  "next": "Next time, you’ll write the first section: About the Place."
+ },
+ "helper": {
+  "idle": "Scroll to any activity, then tap me. I’ll give you a hint about that part.",
+  "spots": [
+   {
+    "find": "What Good Readers",
+    "say": "Look at the headings first. They tell what each part is about."
+   },
+   {
+    "find": "Daily Oral",
+    "say": "Look for a city and a state, and a date. Each one needs a comma."
+   },
+   {
+    "find": "Copywork",
+    "say": "Copy one word at a time. Look back after each word to check it."
+   },
+   {
+    "find": "Morphology",
+    "say": "Say the word with ful on the end. Does it mean full of?",
+    "ask": [
+     {
+      "q": "Is it ful or full?",
+      "a": "As a suffix, it’s ful, with one l."
+     }
+    ]
+   },
+   {
+    "find": "Vocabulary",
+    "say": "Read the What’s happening line first. Then look for the clue in the sentence."
+   },
+   {
+    "find": "Grammar",
+    "say": "Find the day and the year, or the city and the state. The comma goes between them."
+   },
+   {
+    "find": "Spelling",
+    "say": "Cover the ending. Look at the base word. One short vowel and one consonant at the end? Then it doubled."
+   },
+   {
+    "find": "Send the Letter",
+    "say": "Read both choices out loud. You can scroll up to look at today’s rules again."
+   },
+   {
+    "find": "My Word Study Week",
+    "say": "These stars show your first try on each activity. Doing an activity again is great practice, but the stars stay the same."
+   },
+   {
+    "find": "Read:",
+    "say": "Read the Pause and Think question first, so you know where to stop."
+   },
+   {
+    "find": "What will happen next",
+    "say": "There’s no wrong guess. Think about what people had long ago, before electricity."
+   },
+   {
+    "find": "Manners Watch",
+    "say": "Think about how each person treats someone else, or someone else’s things."
+   },
+   {
+    "find": "Article Thinking",
+    "say": "Look back at the bold words in the article. Each one is a text feature."
+   },
+   {
+    "find": "Writer",
+    "say": "Pick a place you’ve been many times. You know it better than a visitor does.",
+    "ask": [
+     {
+      "q": "Do I write the whole guide today?",
+      "a": "Not yet. Today you plan. You’ll write one section at a time this week."
+     }
+    ]
+   }
+  ]
+ },
+ "teach": {
+  "dropTurnNotes": true,
+  "mods": [
+   {
+    "id": "wgrd",
+    "find": "What Good Readers",
+    "fold": [
+     ":scope > p:not(.g3-do)",
+     ":scope > .key-concept"
+    ],
+    "todo": "Listen to Opti. Then tap the lens you will use today.",
+    "script": "[warmly] This week’s first article is about text features. Those are the tools in a nonfiction book that help you find things fast. Good readers use them on purpose. For example, in a book about animals, the heading Snakes tells you that whole part is about snakes. If you only want to read about snakes, you can skip right to it. Pick one of the two lenses below. Then write in your journal."
+   },
+   {
+    "id": "dol",
+    "find": "Daily Oral",
+    "fold": [],
+    "todo": "Tap the yellow parts. Then pick Sentence A or B and type it the right way.",
+    "script": "Let’s fix a sentence. This week, watch for commas in dates and places. A comma goes between the day and the year, like December 25, 2026. And a comma goes between a city and its state, like Chicago, Illinois. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way."
+   },
+   {
+    "id": "morph",
+    "find": "Morphology",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll learn the suffix ful. Ful means full of. For example, a joyful puppy is full of joy. It’s so happy! And here’s a spelling tip: as a suffix, ful has just one l. Watch me take one apart. Then you’ll build some.",
+    "label": "Opti: today’s goal",
+    "video": "g3ela-7-1-teach-morph"
+   },
+   {
+    "id": "vocab",
+    "find": "Vocabulary",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll learn four text feature words from today’s article. Here’s a detective tool. When an article says a word is something, the words right after it tell you what it means. For example: a fawn is a baby deer. Right after is, you find the meaning. Watch me try heading.",
+    "label": "Opti: today’s goal",
+    "video": "g3ela-7-1-teach-vocab"
+   },
+   {
+    "id": "gram",
+    "find": "Grammar",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll put commas in dates and places. In a date, the comma goes between the day and the year, like April 2, 2027. In a place, it goes between the city and the state, like Provo, Utah. The comma keeps the two parts from running together. Watch Clara and me fix her postcard.",
+    "label": "Opti: today’s goal",
+    "video": "g3ela-7-1-teach-gram"
+   },
+   {
+    "id": "spell",
+    "find": "Spelling",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll learn when to double the last letter. Look at a short word. If it has one short vowel and then one consonant at the end, double that consonant before you add an ending. For example, tap becomes tapping, with two p’s. With one p, it would say taping, like tape! Watch me try three words.",
+    "label": "Opti: today’s goal",
+    "video": "g3ela-7-1-teach-spell"
+   },
+   {
+    "id": "read",
+    "find": "^\\s*\\S*\\s*Read:",
+    "fold": [],
+    "todo": "Read the question first. Then read the article.",
+    "script": "Today you’ll read a true article called Text Features Help Readers. Read the Pause and Think question first. It’s about finding what a hard word means. Stop after the part about the table of contents and the glossary, and say your answer out loud. Then read to the end."
+   },
+   {
+    "id": "chq",
+    "find": "Article Thinking",
+    "fold": [],
+    "todo": "Say your answer to the first question out loud. Then answer the two questions in full sentences.",
+    "script": "Now show what you understood. First, say out loud what the whole article is about. Then answer the two questions in full sentences. To tell a difference, use but. For example: A title names the whole book, but a heading names just one part."
+   },
+   {
+    "id": "write",
+    "find": "Writer.s Workshop",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen. Then find Plan Your Guide on the path below. That’s your step today.",
+    "script": "[warmly] This week, you’ll write a travel guide. A travel guide helps someone visit a place. It has three sections: About the Place, Things to Do and Helpful Tips. Today you’ll pick one place you know really well and plan. For example, if you pick your library, a tip might be: get there early for story time. Watch Clara plan hers.",
+    "label": "Opti: today’s goal"
+   }
+  ]
+ },
+ "plate": {
+  "src": "art/nonfic/nonfic-orbis-pictus.jpg",
+  "alt": "An old printed page with a heading in Latin and German and a picture of a town and hills with small numbers in it",
+  "credit": "Orbis Pictus (The World in Pictures), chapter 137, “Kingdom and Region” · John Amos Comenius, 1658 · Public domain",
+  "look": "A page from one of the first picture books ever made for children, printed in 1658. The heading tells what the page is about, and small numbers in the picture match numbered words on the next page, a lot like labels. Today’s article is about text features."
+ }
+}
+</script>
 </head>
 <body>
 <div id="pageTop"></div>
@@ -2120,7 +3019,7 @@ body {
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.3.R.2.1</span> · <span class="fl-code">ELA.3.C.1.4</span> · <span class="fl-code">ELA.3.C.1.5</span> · <span class="fl-code">ELA.3.F.1.3</span> · <span class="fl-code">ELA.3.V.1.2</span> · <span class="fl-code">ELA.3.C.3.1</span></div>
     </div>
   </div>
@@ -2150,9 +3049,9 @@ body {
 <div class="intro-card theme-objectives"><div class="intro-card-head"><div class="intro-card-head-icon">🎯</div>
 <div><div class="intro-card-head-label">Today's Objectives</div><div class="intro-card-head-title">By the end of this lesson&hellip;</div></div></div>
 <div class="intro-card-body">
-<div class="obj-line"><span class="obj-icon">📰</span><span><strong>Reading:</strong> Today we learn about text features &mdash; the special tools nonfiction writers use to organize information and help readers understand.</span></div>
-<div class="obj-line"><span class="obj-icon">✏️</span><span><strong>Grammar:</strong> I will <em>define</em> commas in dates and places.</span></div>
-<div class="obj-line"><span class="obj-icon">🔤</span><span><strong>Spelling:</strong> I will practice doubling the final consonant before adding -ed or -ing.</span></div>
+<div class="obj-line"><span class="obj-icon">📰</span><span><strong>Reading:</strong> I will use text features, like headings and captions, to find information on purpose.</span></div>
+<div class="obj-line"><span class="obj-icon">✏️</span><span><strong>Grammar:</strong> I will put commas in dates and between a city and its state.</span></div>
+<div class="obj-line"><span class="obj-icon">🔤</span><span><strong>Spelling:</strong> I will double the last letter of a short-vowel word before adding ed or ing.</span></div>
 </div></div></div>
 <div class="need-strip"><span class="need-strip-label">You'll need:</span>
 <span class="need-chip">📓 Reading Journal</span><span class="need-chip">✏️ Pencil</span><span class="need-chip">📰 Your Text</span></div></div>
@@ -2179,254 +3078,198 @@ body {
 </div>
 
 <div class="activity bl-purple">
-<div class="activity-head"><div class="activity-num" style="background:#8B6FC0;">1</div><div style="flex:1;"><div class="activity-title">📚 What Good Readers Do</div><div class="activity-sub">Use text features to understand information.</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#8B6FC0;">1</div><div style="flex:1;"><div class="activity-title">📚 What Good Readers Do</div><div class="activity-sub">Use text features on purpose</div></div></div>
 <div class="activity-body">
-<p>Good nonfiction readers use <strong>text features</strong> to find information fast. Headings, bold words, captions, maps, and diagrams are not decoration &mdash; they tell you what a page is about before you read a single paragraph.</p>
+<p class="g3-do" data-say="lens"><b>What to do:</b> Read the two lenses. Tap the one you will use today.</p>
+<p>Nonfiction has <strong>text features</strong>: headings, captions, diagrams and more. Good readers use them <strong>on purpose</strong>. Before reading, they look at the headings to see what’s coming. During reading, they read the captions under the pictures.</p>
 <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin:10px 0;">
 <div class="key-concept-label" style="color:#3D5285;">&#x1F50D; How to Do It</div>
 <ol style="margin:6px 0 6px 20px;font-size:14px;color:#3A4A6B;line-height:1.8;">
-<li><strong>Scan before you read:</strong> Look at the headings, bold words, captions, maps, and diagrams first.</li>
-<li><strong>Ask what each feature is telling you:</strong> A caption explains a picture. A heading names the section. A map shows where.</li>
-<li><strong>Read the words and connect:</strong> Check how the feature and the paragraph work together to explain the same idea.</li>
+<li><strong>Before clue:</strong> Look at the title and headings first. What do you think you’ll learn?</li>
+<li><strong>During clue:</strong> Find one text feature in the article. What did it help you understand?</li>
 </ol>
 </div>
-<div class="socratic-box"><div class="socratic-label">🧠 Think about this</div>
-<p class="socratic-q">Before you read the words, what does a nonfiction book teach you just by how it looks?</p></div>
-<div class="journal-label">📓 Your thoughts <span class="saved-dot" id="dot-wgrd"></span></div>
-<textarea class="journal-box" id="journal-wgrd" data-label="What Good Readers Do" placeholder="I think..." oninput="autoSave(this,'dot-wgrd')"></textarea>
+<div class="callout callout-info g3-journal"><span class="callout-icon">📓</span><p><strong>In your journal:</strong> Name one text feature and tell how it helps a reader.</p></div>
+
 </div></div>
 <div class="activity bl-cyan">
-<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">2</div><div style="flex:1;"><div class="activity-title">✏️ Daily Oral Language</div><div class="activity-sub">Study the model, then fix the sentence.</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">2</div><div style="flex:1;"><div class="activity-title">✏️ Daily Oral Language</div><div class="activity-sub">Study the model. Then fix a sentence.</div></div></div>
 <div class="activity-body">
-<p>Read the <strong>model sentence</strong> carefully — notice what is correct. Then fix the <strong>fix-it sentence</strong>.</p>
-<div class="task-box" style="background:#E3F8ED;border-color:#B8E8CF;">
-<div class="task-label" style="color:#34B76F;">✅ Model Sentence — Study What's Right</div>
-<div class="task-sentence" style="border-left-color:#34B76F;">A caption is a sentence under a photo or picture that explains what you are looking at.</div>
-<p style="font-size:14px;color:#3A4A6B;line-height:1.6;margin-top:8px;">Notice: this is a definition sentence. It names the word (<em>caption</em>), says what it is (<em>a sentence under a photo</em>), and explains what it does. Commas are not needed in this structure.</p>
-</div>
+<p class="g3-do" data-say="dol"><b>What to do:</b> Tap the highlighted parts of the correct sentence to see why they are right. Then choose Sentence A or Sentence B, and type it the right way in the box.</p>
 <div class="task-box">
-<div class="task-label" style="color:#c7627e;">🔧 Fix-It Sentence — Now You Try</div>
-<div class="task-sentence" style="border-left-color:#c7627e;">a table of contents lists all the chapters in a book and tells you what page each chapter begins on</div>
+<div class="dol-model-label">&#9989; The correct sentence</div>
+<div class="dol-sentence-wrap" id="dolModel" style="border-left:4px solid #34B76F;">Our trip to <span class="dol-highlight-word" onclick="dolHighlight(this,'Austin is a city. A comma goes between a city and its state.')">Austin,</span> <span class="dol-highlight-word" onclick="dolHighlight(this,'Texas is the state.')">Texas,</span> began on <span class="dol-highlight-word" onclick="dolHighlight(this,'June is a month, so it gets a capital. A comma goes between the day and the year.')">June 5,</span> <span class="dol-highlight-word" onclick="dolHighlight(this,'The year comes last, and a period ends the sentence.')">2026.</span></div>
+<div id="dolExplain" style="min-height:24px;margin-top:6px;font-size:15px;color:#1B7A4E;font-weight:700;"></div>
+<div class="dol-fix-label">🔧 Now fix this one</div>
+<div class="dol-sentence-wrap" style="border-left:4px solid #B8860B;">we moved to denver colorado on may 2 2025</div>
+<div class="dol-hint">Use the correct sentence to help you.</div>
 <div class="journal-label">📓 Write the corrected sentence <span class="saved-dot" id="dot-dol"></span></div>
 <textarea class="journal-box" id="journal-dol" data-label="DOL: Corrected sentence" placeholder="Write the corrected sentence here..." oninput="autoSave(this,'dot-dol')" style="min-height:70px;"></textarea>
 <button class="dol-check-btn" onclick="document.getElementById('dolAns').classList.toggle('show')">🔍 Check My Work</button>
 <div class="dol-answer" id="dolAns">
-<p style="margin-bottom:6px;"><strong>Corrected:</strong></p><p><strong>A</strong> table of contents lists all the chapters in a book and tells you what page each chapter begins on<strong>.</strong></p>
+<p style="margin-bottom:8px;"><strong>Corrected:</strong></p>
+<p><strong>W</strong>e moved to <strong>D</strong>enver<strong>,</strong> <strong>C</strong>olorado<strong>,</strong> on <strong>M</strong>ay 2<strong>,</strong> 2025<strong>.</strong></p>
 </div></div>
 </div></div>
 <div class="activity bl-rose">
-<div class="activity-head"><div class="activity-num" style="background:#c7627e;">3</div><div style="flex:1;"><div class="activity-title">🪶 Copywork</div><div class="activity-sub">Best handwriting &mdash; and a close look at how it is built</div></div></div>
-<div class="activity-body"><div class="copywork-box">
-<div class="copywork-label">📜 From the text</div>
-<div class="copywork-text">Before reading, they look at the headings and pictures to preview. During reading, they use captions to understand photos.</div>
-<!-- copywork-directive -->
-<div class="copywork-instruction" style="margin-bottom:10px;"><strong>&#x270D;&#xFE0F; Copy it out by hand, in your best handwriting.</strong> Take it slowly. Copywork is not a race &mdash; it is a few quiet minutes to look closely at how a good sentence is built.</div>
-<div class="copywork-instruction"><strong>&#x1F440; While you copy, think about this:</strong> Notice how the author uses <em>Before</em> and <em>During</em> to organize the sentences. These are transition words that show sequence.</div>
-</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#c7627e;">3</div><div style="flex:1;"><div class="activity-title">🪶 Copywork</div><div class="activity-sub">Your best handwriting</div></div></div>
+<div class="activity-body">
+<p class="g3-do"><b>What to do:</b> Copy the sentence into your journal in your best handwriting.</p>
+<div class="task-box"><div class="task-label">📰 From today’s article</div><div class="task-sentence">A caption is a sentence under a picture that tells what you are looking at.</div></div>
+<div class="callout callout-info g3-journal"><span class="callout-icon">📓</span><p><strong>In your journal:</strong> Copy the whole sentence. Check that every word is spelled just like the article.</p></div>
+<div class="callout callout-info g3-sayit"><span class="callout-icon">🗣️</span><p><strong>Say it out loud:</strong> Where would you look to find a caption?</p></div>
+
+</div></div>
 <div class="tab-next-wrap"><p class="tab-transition-voice">Warmed up! Time to sharpen your word skills.</p>
 <button class="tab-next-btn" onclick="switchTab('words')">Continue to 🔤 Word Study →</button></div>
 </div><!-- /tab-warmup -->
 <div class="tab-panel" id="tab-words">
 <!-- MORPHOLOGY -->
 <div class="activity bl-green">
-    <div class="activity-head"><div class="activity-num" style="background:#34B76F;">1</div><div style="flex:1;"><div class="activity-title">🌱 Morphology: -ful</div><div class="activity-sub">Day 1: Notice &mdash; work out the pattern before you are told it.</div><script>
+    <div class="activity-head"><div class="activity-num" style="background:#34B76F;">1</div><div style="flex:1;"><div class="activity-title">🌱 Morphology: The ending ful</div><div class="activity-sub">Ful means full of</div><script>
 function checkMorphFill(btn){var g=btn.closest('.fillin-game');var all=true;g.querySelectorAll('.fillin-input').forEach(function(i){var a=(i.getAttribute('data-answer')||'').toLowerCase();var v=i.value.trim().toLowerCase();if(v===a){i.classList.remove('wrong');i.classList.add('correct');i.disabled=true;}else{i.classList.remove('correct');i.classList.add('wrong');all=false;setTimeout(function(){i.classList.remove('wrong')},600);}});if(all){var f=g.querySelector('.fillin-feedback');if(f)f.classList.add('show');}}
 </script>
 </div></div>
     <div class="activity-body">
-<!-- morph-notice-first -->
-<div class="key-concept NOTICEBOX" style="background:#EAF6EF;border-color:#BEE3CC;margin:0 0 14px;">
-<div class="key-concept-label" style="color:#1B7A4E;">&#x1F9E9; Crack the word</div>
-<p>Four words, and each one is full of something.</p>
-</div>
-<div class="key-concept"><div class="key-concept-label">📌 The words</div>
-        <p><strong>hopeful</strong></p>
-        <p><strong>fearful</strong></p>
-        <p><strong>careful</strong></p>
-        <p><strong>wonderful</strong></p>
-        </div>
-      
-<div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">&#x1F9D0;</span><p><strong>Try these first:</strong></p>
-<ul style="margin:6px 0 0 20px;font-size:15px;color:#3A4A6B;line-height:1.8;">
-<li>What four letters end every word?</li>
-<li>What is the base word underneath?</li>
-<li>Put them together: <em>hope</em> + that ending means what?</li>
-</ul></div>
-<button class="dol-check-btn" onclick="document.getElementById('morphNotice').classList.toggle('show')">&#x1F9E9; See if you cracked it</button>
+<p class="g3-do"><b>What to do:</b> Tap Opti: today’s goal and listen.</p>
+<h3 class="chapter-section-title g3-seed-title">Watch Opti take apart a word</h3>
+<p class="g3-ww-say">Tap <b>Play</b>. Watch Opti find the ending of a word.</p>
+<div class="g3-demo-host" data-demo="morph"></div>
+<h3 class="chapter-section-title g3-seed-title">Try one together</h3>
+<p class="g3-ww-say">Read the question. Then tap your answer.</p>
+<div class="g3-guess-host" data-guess="morph"></div>
 <div class="dol-answer" id="morphNotice">
-<p>When we add <strong>-ful</strong> to a noun, it becomes an adjective meaning <em>full of</em> that thing. The suffix keeps only one <em>l</em>, even though the word <em>full</em> has two.</p>
-<p style="margin:0 0 8px;"><strong>&#x1F4D6; Here is what each word means:</strong></p>
-<p><strong>hopeful</strong> &mdash; base word <em>hope</em> = full of hope</p>
-<p><strong>fearful</strong> &mdash; base word <em>fear</em> = full of fear</p>
-<p><strong>careful</strong> &mdash; base word <em>care</em> = full of care</p>
-<p><strong>wonderful</strong> &mdash; base word <em>wonder</em> = full of wonder</p>
+<p><strong>The rule:</strong> The suffix <strong>ful</strong> means <strong>full of</strong>. Put it on the end of a word: <em>joy + ful = joyful</em>, full of joy. Ful has just one l.</p>
 </div>
+<h3 class="chapter-section-title g3-seed-title">Your turn: build the word</h3>
+<p class="g3-ww-say">Put <b>ful</b> on the end of each word. Type the new word. Then tap <b>Check My Answers</b>.</p>
+<div class="fillin-game" id="fillinGame">
+<div class="fillin-item">thank + ful = <input class="fillin-input" id="fill1" data-answer="thankful" maxlength="16" placeholder="______"></div>
+<div class="fillin-item">color + ful = <input class="fillin-input" id="fill2" data-answer="colorful" maxlength="16" placeholder="______"></div>
+<div class="fillin-item">play + ful = <input class="fillin-input" id="fill3" data-answer="playful" maxlength="16" placeholder="______"></div>
+<div class="fillin-item">use + ful = <input class="fillin-input" id="fill4" data-answer="useful" maxlength="16" placeholder="______"></div>
+<button class="fillin-check-btn" onclick="checkMorphFill(this)">Check My Answers</button>
+<div class="fillin-feedback">🌱 All correct!</div></div>
+<h3 class="chapter-section-title g3-seed-title">Show what you know</h3>
+<p class="g3-ww-say">Type your answer in the box.</p>
+<div class="swyk"><div class="swyk-label">🪶 Show What You Know</div>
+<div class="swyk-prompt">In your own words, what does <em>ful</em> mean? Write one word that ends with <em>ful</em>, and tell what it means.</div>
+<div class="journal-label">📓 Your answer <span class="saved-dot" id="dot-swyk"></span></div>
+<textarea class="journal-box" id="journal-swyk" data-label="SWYK: In your own words, what does <em>ful</em> mean? Write one word that ends with <em>ful</em>, and tell what it means." placeholder="Ful means ... For example, ..." oninput="autoSave(this,'dot-swyk');gatherAnswers();"></textarea>
+</div>
+<h3 class="chapter-section-title g3-seed-title">So the rule is…</h3>
+<p class="g3-ww-say">Read it. Then tap <b>Keep this rule</b>.</p>
+<div class="g3-rule-host" data-rule="morph"></div>
 
-<div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">🧩</span><p><strong>Practice: Build it.</strong> Type the base word hiding inside each one.</p></div>
-      <div class="fillin-game" id="fillinGame">
-        <div class="fillin-item"><input class="fillin-input" id="fill1" data-answer="hope" maxlength="12" placeholder="______"> &rarr; <strong>hopeful</strong></div>
-        <div class="fillin-item"><input class="fillin-input" id="fill2" data-answer="fear" maxlength="12" placeholder="______"> &rarr; <strong>fearful</strong></div>
-        <div class="fillin-item"><input class="fillin-input" id="fill3" data-answer="care" maxlength="12" placeholder="______"> &rarr; <strong>careful</strong></div>
-        <div class="fillin-item"><input class="fillin-input" id="fill4" data-answer="wonder" maxlength="12" placeholder="______"> &rarr; <strong>wonderful</strong></div>
-        <button class="fillin-check-btn" onclick="checkMorphFill(this)">Check My Words</button>
-        <div class="fillin-feedback">🌱 All base words correct!</div>
-      </div>
-      <div class="swyk">
-        <div class="swyk-label">🪶 Show What You Know</div>
-        <div class="swyk-prompt">In your own words, what does <strong>-ful</strong> mean? Give one example word and explain what the word part adds.</div>
-        <div class="journal-label">📓 Your answer <span class="saved-dot" id="dot-morph"></span></div>
-        <textarea class="journal-box" id="journal-morph" data-label="Morphology: -ful" placeholder="The word part -ful means..." oninput="autoSave(this,'dot-morph')"></textarea>
-      </div>
-    </div>
+</div>
   </div>
 <!-- VOCABULARY -->
 <div class="activity bl-cyan">
-<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">2</div><div style="flex:1;"><div class="activity-title">🔤 Vocabulary: This Week&rsquo;s Words</div><div class="activity-sub">Decode &amp; Discover</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">2</div><div style="flex:1;"><div class="activity-title">🔤 Vocabulary</div><div class="activity-sub">Four text feature words</div></div></div>
 <div class="activity-body">
-<p>When you meet a word you don't know in nonfiction, use these three steps:</p>
-<div class="key-concept"><div class="key-concept-label">📌 Let's try it together: &ldquo;glossary&rdquo;</div></div>
-<div class="decode-steps">
-<div class="decode-step"><div class="decode-step-num" style="background:#55C8E8;">1</div><div class="decode-step-content"><div class="decode-step-title">Read the Sentence</div><div class="decode-step-text">Find the word in the text. What clues does the sentence give?</div><div class="decode-sentence">A <em>glossary</em> defines important words.</div><div class="decode-step-text">Nonfiction books often have hard words. A <strong>glossary</strong> must be something that helps you with those hard words &mdash; like a mini-dictionary at the back.</div></div></div>
-<div class="decode-step"><div class="decode-step-num" style="background:#8B6FC0;">2</div><div class="decode-step-content"><div class="decode-step-title">Look at the Word Parts</div><div class="decode-step-text">Do you see a root, prefix, or suffix you recognize?</div>
-<div class="decode-word-parts">
-<span class="decode-part decode-part-affix">gloss-</span>
-<span class="decode-part-plus">+</span>
-<span class="decode-part decode-part-root">-ary</span>
-</div>
-<div class="decode-step-text"><em>-ary</em> means &ldquo;a place for&rdquo; or &ldquo;connected to.&rdquo; A glossary = a place for word explanations.</div></div></div>
-<div class="decode-step"><div class="decode-step-num" style="background:#34B76F;">3</div><div class="decode-step-content"><div class="decode-step-title">Confirm</div><div class="decode-step-text">Were we close?</div><div class="decode-reveal show">✅ <strong>glossary</strong> means a list of important words and their definitions, found at the back of a nonfiction book.</div></div></div>
-</div>
-<div class="callout callout-info" style="margin-top:16px;"><span class="callout-icon">🎯</span><p><strong>Your turn!</strong> Each word below has its sentence from the text. Read the sentence, think about the meaning, then tap to check.</p></div>
+<p class="g3-do"><b>What to do:</b> Tap Opti: today’s goal and listen.</p>
+<h3 class="chapter-section-title g3-seed-title">Watch Opti figure out a word</h3>
+<p class="g3-ww-say">Tap <b>Play</b>. Watch Opti use the article to figure out <b>heading</b>.</p>
+<div class="g3-demo-host" data-demo="vocab"></div>
+<h3 class="chapter-section-title g3-seed-title">Try one together: hunt for clues</h3>
+<p class="g3-ww-say">Read the sentence. Tap the clue. Then tap what you think <b>caption</b> means.</p>
 <div class="vocab-grid">
 <div class="vocab-decode-item">
-<div class="decode-sentence" style="margin-bottom:10px;">A <strong>heading</strong> is a title for one section of text.</div>
-<div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">📑</div><div class="fc-word">heading</div><div class="fc-tap">think first, then tap</div></div><div class="flip-card-back"><div class="fc-word-back">heading</div><div class="fc-def">A title for one section of a nonfiction text.</div></div></div></div></div>
+<div class="decode-sentence" style="margin-bottom:10px;">A <strong>caption</strong> is a sentence under a picture that tells what you are looking at.</div>
+<div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">🖼️</div><div class="fc-word">caption</div><div class="fc-tap">think first, then tap</div></div><div class="flip-card-back"><div class="fc-word-back">caption</div><div class="fc-def">A sentence under a picture that tells what you are looking at.</div></div></div></div></div>
+</div>
+<h3 class="chapter-section-title g3-seed-title">Your turn: be the word detective</h3>
+<p class="g3-ww-say">Do the same for each word: tap the clue, then the meaning. Last, play Quick Match.</p>
+<div class="vocab-grid">
 <div class="vocab-decode-item">
-<div class="decode-sentence" style="margin-bottom:10px;">A <strong>caption</strong> is a sentence under a photo or picture.</div>
-<div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">🖼️</div><div class="fc-word">caption</div><div class="fc-tap">think first, then tap</div></div><div class="flip-card-back"><div class="fc-word-back">caption</div><div class="fc-def">A sentence under a photo that explains what you see.</div></div></div></div></div>
+<div class="decode-sentence" style="margin-bottom:10px;">A <strong>glossary</strong> at the back of a book tells what the important words mean.</div>
+<div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">📖</div><div class="fc-word">glossary</div><div class="fc-tap">think first, then tap</div></div><div class="flip-card-back"><div class="fc-word-back">glossary</div><div class="fc-def">A list at the back of a book that tells what important words mean.</div></div></div></div></div>
 <div class="vocab-decode-item">
-<div class="decode-sentence" style="margin-bottom:10px;">A <strong>diagram</strong> shows how something works with labels and arrows.</div>
-<div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">📊</div><div class="fc-word">diagram</div><div class="fc-tap">think first, then tap</div></div><div class="flip-card-back"><div class="fc-word-back">diagram</div><div class="fc-def">A drawing that shows how something works, with labels.</div></div></div></div></div>
-<div class="vocab-decode-item">
-<div class="decode-sentence" style="margin-bottom:10px;">A <strong>glossary</strong> defines important words at the back of a book.</div>
-<div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">📖</div><div class="fc-word">glossary</div><div class="fc-tap">think first, then tap</div></div><div class="flip-card-back"><div class="fc-word-back">glossary</div><div class="fc-def">A list of important words and their definitions, at the back of a book.</div></div></div></div></div>
+<div class="decode-sentence" style="margin-bottom:10px;">A <strong>diagram</strong> uses labels and arrows to show how something works.</div>
+<div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">📐</div><div class="fc-word">diagram</div><div class="fc-tap">think first, then tap</div></div><div class="flip-card-back"><div class="fc-word-back">diagram</div><div class="fc-def">A drawing with labels that shows how something works.</div></div></div></div></div>
 </div>
 <div class="callout callout-info" style="margin-top:16px;"><span class="callout-icon">🎯</span><p><strong>Quick Match:</strong> Tap a word, then tap its meaning.</p></div>
-<div class="match-game" id="vocabMatch"><div class="match-grid" id="vocabGrid">
-<div class="match-item is-word" data-match="A" onclick="vocabClick(this)">heading</div>
-<div class="match-item" data-match="A" onclick="vocabClick(this)">A title for one section of a nonfiction text.</div>
-<div class="match-item is-word" data-match="B" onclick="vocabClick(this)">caption</div>
-<div class="match-item" data-match="B" onclick="vocabClick(this)">A sentence under a photo that explains what you see.</div>
-<div class="match-item is-word" data-match="C" onclick="vocabClick(this)">diagram</div>
-<div class="match-item" data-match="C" onclick="vocabClick(this)">A drawing that shows how something works, with labels.</div>
-<div class="match-item is-word" data-match="D" onclick="vocabClick(this)">glossary</div>
-<div class="match-item" data-match="D" onclick="vocabClick(this)">A list of important words and their definitions, at the back of a book.</div>
-</div><div class="match-feedback" id="vocabFeedback">✨ All matched!</div></div>
+<div class="match-game" id="vocabMatch"><div class="match-grid" id="matchGrid">
+<div class="match-item is-word" data-match="A" onclick="matchClick(this)">heading</div>
+<div class="match-item" data-match="C" onclick="matchClick(this)">A list at the back of a book that tells what important words mean.</div>
+<div class="match-item is-word" data-match="B" onclick="matchClick(this)">caption</div>
+<div class="match-item" data-match="A" onclick="matchClick(this)">A title for one part of an article that tells what the part is about.</div>
+<div class="match-item is-word" data-match="C" onclick="matchClick(this)">glossary</div>
+<div class="match-item" data-match="D" onclick="matchClick(this)">A drawing with labels that shows how something works.</div>
+<div class="match-item is-word" data-match="D" onclick="matchClick(this)">diagram</div>
+<div class="match-item" data-match="B" onclick="matchClick(this)">A sentence under a picture that tells what you are looking at.</div>
+</div><div class="match-feedback" id="vocabMatchFeedback">✨ All matched!</div></div>
+<h3 class="chapter-section-title g3-seed-title">So the rule is…</h3>
+<p class="g3-ww-say">Read it. Then tap <b>Keep this rule</b>.</p>
+<div class="g3-rule-host" data-rule="vocab"></div>
+
 </div></div>
 <!-- GRAMMAR -->
 <div class="activity bl-gold">
-<div class="activity-head"><div class="activity-num" style="background:#C7922C;">3</div><div style="flex:1;"><div class="activity-title">✏️ Grammar: Commas in dates and places</div><div class="activity-sub">Day 1: Notice &mdash; sort them first, then check the rule.</div>
+<div class="activity-head"><div class="activity-num" style="background:#C7922C;">3</div><div style="flex:1;"><div class="activity-title">✏️ Grammar: Commas in dates and places</div><div class="activity-sub">Day, year · City, state</div>
 <!-- grammar-level -->
 <div style="margin-top:6px;"><span style="display:inline-block;background:#EAF7FC;color:#2A7E99;border:1px solid #55C8E8;border-radius:999px;padding:3px 10px;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;">🔍 Grammar Level: Word Watcher</span></div></div></div>
-<div class="activity-body"><!-- grammar-notice-first -->
-<div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin:0 0 14px;">
-<div class="key-concept-label" style="color:#3D5285;">&#x1F50E; What do you notice?</div>
-<p>Find every comma below, then look at what sits on each side of it.</p>
-</div>
-
-<div class="task-box" style="background:#FFF8E8;border-color:#F5E6C8;"><div class="task-label" style="color:#C7922C;">👀 Look</div>
-<div class="task-sentence">October 3, 2024</div>
-</div>
-<div class="task-box" style="background:#FFF8E8;border-color:#F5E6C8;"><div class="task-label" style="color:#C7922C;">👀 Look</div>
-<div class="task-sentence">Orlando, Florida</div>
-</div>
-
-<div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">&#x1F4AD;</span><p><strong>Think it through.</strong></p>
-<ol style="margin:6px 0 0 20px;font-size:15px;color:#3A4A6B;line-height:1.8;">
-<li>What kind of information comes right before each comma?</li>
-<li>What comes right after it?</li>
-<li>Try reading a sentence without its comma. What gets harder?</li>
-</ol></div>
-<button class="dol-check-btn" onclick="document.getElementById('gramNotice').classList.toggle('show')">&#x1F50D; Now check your thinking</button>
+<div class="activity-body">
+<p class="g3-do"><b>What to do:</b> Tap Opti: today’s goal and listen.</p>
+<h3 class="chapter-section-title g3-seed-title">Watch Clara and Opti add the commas</h3>
+<p class="g3-ww-say">Tap <b>Play</b>. Watch Opti help Clara with the top of a postcard.</p>
+<div class="g3-demo-host" data-demo="gram"></div>
+<h3 class="chapter-section-title g3-seed-title">Try one together</h3>
+<p class="g3-ww-say">Read the question. Then tap your answer.</p>
+<div class="g3-guess-host" data-guess="gram"></div>
 <div class="dol-answer" id="gramNotice">
-<p>In a date, a comma separates the day number from the year.</p>
-<p>A comma always goes between a city and its state.</p>
+<p><strong>The rule:</strong> In a date, a comma goes <strong>between the day and the year</strong>: <em>June 5, 2026</em>. In a place, a comma goes <strong>between the city and the state</strong>: <em>Orlando, Florida</em>.</p>
 </div>
-<div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">🎯</span><p><strong>Your turn.</strong> Eight of these. Four are punctuated properly and four are not. Sort them.</p></div>
-<div class="sort-game" id="gramSort" data-total="8" data-placed="0"><div class="sort-bank">
-<span class="sort-chip" data-group="a" onclick="gramSortPick(this,'gramSort')">Miami Florida</span>
-<span class="sort-chip" data-group="a" onclick="gramSortPick(this,'gramSort')">March 3 1999</span>
-<span class="sort-chip" data-group="a" onclick="gramSortPick(this,'gramSort')">Denver Colorado</span>
-<span class="sort-chip" data-group="a" onclick="gramSortPick(this,'gramSort')">January 15 2024</span>
-<span class="sort-chip" data-group="b" onclick="gramSortPick(this,'gramSort')">Miami, Florida</span>
-<span class="sort-chip" data-group="b" onclick="gramSortPick(this,'gramSort')">March 3, 1999</span>
-<span class="sort-chip" data-group="b" onclick="gramSortPick(this,'gramSort')">Denver, Colorado</span>
-<span class="sort-chip" data-group="b" onclick="gramSortPick(this,'gramSort')">January 15, 2024</span>
-</div><div class="sort-columns">
-<div class="sort-col"><div class="sort-col-header" style="background:linear-gradient(135deg,#55C8E8,#55C8E8);">Needs a comma</div><div class="sort-col-drop" data-col="a" onclick="gramSortDrop(this,'a','gramSort')"></div></div>
-<div class="sort-col"><div class="sort-col-header" style="background:linear-gradient(135deg,#8B6FC0,#8B6FC0);">Already correct</div><div class="sort-col-drop" data-col="b" onclick="gramSortDrop(this,'b','gramSort')"></div></div>
-</div><div class="sort-score" id="gramSort-score"></div></div>
-<div class="swyk"><div class="swyk-label">🪶 Show What You Know</div>
-<div class="swyk-prompt">In a date, what sits on each side of the comma? In a place name, what sits on each side?</div>
-<div class="journal-label">📓 Your answer <span class="saved-dot" id="dot-grammar"></span></div>
-<textarea class="journal-box" id="journal-grammar" data-label="Grammar response" placeholder="I noticed that..." oninput="autoSave(this,'dot-grammar')"></textarea></div>
+<h3 class="chapter-section-title g3-seed-title">Your turn: find the one written right</h3>
+<p class="g3-ww-say">Read all three in each row. Tap the one with the comma in the right place.</p>
+<div class="spotter-game g3-chips" id="grammarGame">
+<div class="spotter-sentence" id="gram1"><span class="spotter-word" onclick="spotterPick(this,'gram1')" data-correct="true">July 4, 1776</span> <span class="spotter-word" onclick="spotterPick(this,'gram1')" data-correct="false">July, 4 1776</span> <span class="spotter-word" onclick="spotterPick(this,'gram1')" data-correct="false">July 4 1776</span><div class="spotter-result" id="gram1-result"></div></div>
+<div class="spotter-sentence" id="gram2"><span class="spotter-word" onclick="spotterPick(this,'gram2')" data-correct="false">Dallas Texas</span> <span class="spotter-word" onclick="spotterPick(this,'gram2')" data-correct="true">Dallas, Texas</span> <span class="spotter-word" onclick="spotterPick(this,'gram2')" data-correct="false">Dallas, texas</span><div class="spotter-result" id="gram2-result"></div></div>
+<div class="spotter-sentence" id="gram3"><span class="spotter-word" onclick="spotterPick(this,'gram3')" data-correct="false">May, 1, 2027</span> <span class="spotter-word" onclick="spotterPick(this,'gram3')" data-correct="false">May 1 2027</span> <span class="spotter-word" onclick="spotterPick(this,'gram3')" data-correct="true">May 1, 2027</span><div class="spotter-result" id="gram3-result"></div></div>
+<div class="spotter-sentence" id="gram4"><span class="spotter-word" onclick="spotterPick(this,'gram4')" data-correct="true">Tampa, Florida</span> <span class="spotter-word" onclick="spotterPick(this,'gram4')" data-correct="false">Tampa Florida,</span> <span class="spotter-word" onclick="spotterPick(this,'gram4')" data-correct="false">tampa, Florida</span><div class="spotter-result" id="gram4-result"></div></div>
+</div>
+<h3 class="chapter-section-title g3-seed-title">So the rule is…</h3>
+<p class="g3-ww-say">Tap <b>Keep this rule</b>. Then answer the journal question.</p>
+<div class="g3-rule-host" data-rule="gram"></div>
+<div class="callout callout-info g3-journal"><span class="callout-icon">📓</span><p><strong>In your journal:</strong> Write your birthday with the year, and the city and state where you live. Put the commas in.</p></div>
+
 </div></div>
 <!-- SPELLING -->
 <div class="activity bl-navy">
-    <div class="activity-head"><div class="activity-num" style="background:#0E1C42;">4</div><div style="flex:1;"><div class="activity-title">🔠 Spelling: Doubling final consonants in short-vowel words</div><div class="activity-sub">Day 1: Notice &mdash; work out the pattern before you are told it.</div></div></div>
+    <div class="activity-head"><div class="activity-num" style="background:#0E1C42;">4</div><div style="flex:1;"><div class="activity-title">🔠 Spelling: Double the last letter</div><div class="activity-sub">Short vowel + one consonant? Double it</div></div></div>
     <div class="activity-body">
-<!-- spell-notice-first -->
-<div class="key-concept NOTICEBOX" style="background:#EEF3FA;border-color:#C8D6EA;margin:0 0 14px;">
-<div class="key-concept-label" style="color:#0E1C42;">&#x1F440; Look at what changed</div>
-<p>Compare the short word with the long one.</p>
-</div>
-
-<div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">&#x1F9D0;</span><p><strong>Look at the words below, then work through these:</strong></p>
-<ul style="margin:6px 0 0 20px;font-size:15px;color:#3A4A6B;line-height:1.8;">
-<li>What letter got doubled?</li>
-<li>What is the vowel doing in the short word &mdash; short sound or long?</li>
-<li>Try it without doubling: <em>hoping</em> or <em>hopping</em>? What changed?</li>
-</ul></div>
-<button class="dol-check-btn" onclick="document.getElementById('spellNotice').classList.toggle('show')">&#x1F440; Now name the pattern</button>
+<p class="g3-do"><b>What to do:</b> Tap Opti: today’s goal and listen.</p>
+<h3 class="chapter-section-title g3-seed-title">Watch Opti add the endings</h3>
+<p class="g3-ww-say">Tap <b>Play</b>. Watch what happens to each word when Opti adds an ending.</p>
+<div class="g3-demo-host" data-demo="spell"></div>
+<h3 class="chapter-section-title g3-seed-title">Try one together</h3>
+<p class="g3-ww-say">Read the question. Then tap your answer.</p>
+<div class="g3-guess-host" data-guess="spell"></div>
 <div class="dol-answer" id="spellNotice">
-<p><strong>The Rule:</strong> When a base word has <strong>one short vowel</strong> and ends in <strong>one consonant</strong>, double that consonant before an ending that starts with a vowel: <em>hop</em> &rarr; <strong>hopped</strong>. Two consonants at the end, or a long vowel, and you double nothing: <em>jump</em> &rarr; <strong>jumped</strong>.</p>
-<p>When a short word ends in <strong>one vowel + one consonant</strong>, double that last consonant before adding <em>-ed</em> or <em>-ing</em>: <em>stop &rarr; stopped</em>.</p>
-<p>If the word already ends in two consonants, or in a vowel team, do <strong>not</strong> double: <em>jump &rarr; jumped</em>.</p>
+<p><strong>The pattern:</strong> Look at the end of a short word. <strong>One short vowel, then one consonant?</strong> Double that consonant before you add ed, ing, er or est: <em>hum → humming</em>, <em>red → redder</em>. Two consonants at the end, two vowels, or an x? Just add the ending: <em>jump → jumping</em>, <em>rain → raining</em>, <em>mix → mixing</em>.</p>
 </div>
+<h3 class="chapter-section-title g3-seed-title">Your turn: sort the words</h3>
+<p class="g3-ww-say">Find each word’s base word. Tap the word. Then tap what happened to the base word.</p>
+<div class="sort-game" id="spellSort"><div class="sort-bank" id="sortBank">
+<span class="sort-chip" data-group="just" onclick="pickSortChip(this)">melted</span>
+<span class="sort-chip" data-group="double" onclick="pickSortChip(this)">skipped</span>
+<span class="sort-chip" data-group="double" onclick="pickSortChip(this)">patted</span>
+<span class="sort-chip" data-group="just" onclick="pickSortChip(this)">boxing</span>
+<span class="sort-chip" data-group="double" onclick="pickSortChip(this)">trimmed</span>
+<span class="sort-chip" data-group="just" onclick="pickSortChip(this)">painted</span>
+<span class="sort-chip" data-group="just" onclick="pickSortChip(this)">spelling</span>
+<span class="sort-chip" data-group="double" onclick="pickSortChip(this)">fattest</span>
+</div><div class="sort-columns">
+<div class="sort-col"><div class="sort-col-header" style="background:linear-gradient(135deg,#55C8E8,#7FD8F0);">Double the last letter</div><div class="sort-col-drop" data-col="double" onclick="dropSortChip(this,'double')"></div></div>
+<div class="sort-col"><div class="sort-col-header" style="background:linear-gradient(135deg,#55C8E8,#7FD8F0);">Just add the ending</div><div class="sort-col-drop" data-col="just" onclick="dropSortChip(this,'just')"></div></div>
+</div><div class="sort-score" id="sortScore"></div></div>
+<h3 class="chapter-section-title g3-seed-title">So the rule is…</h3>
+<p class="g3-ww-say">Read it. Then tap <b>Keep this rule</b>.</p>
+<div class="g3-rule-host" data-rule="spell"></div>
 
-<div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">🎮</span><p><strong>Practice: Sort the words.</strong> Tap a word, then tap the column it belongs in.</p></div>
-      <div class="sort-game" id="spellSort">
-        <div class="sort-bank" id="sortBank">
-          <span class="sort-chip" data-group="double" onclick="pickSortChip(this)">stopped</span>
-          <span class="sort-chip" data-group="double" onclick="pickSortChip(this)">snapped</span>
-          <span class="sort-chip" data-group="double" onclick="pickSortChip(this)">wrapped</span>
-          <span class="sort-chip" data-group="double" onclick="pickSortChip(this)">nodding</span>
-          <span class="sort-chip" data-group="no-double" onclick="pickSortChip(this)">jumped</span>
-          <span class="sort-chip" data-group="no-double" onclick="pickSortChip(this)">shouted</span>
-          <span class="sort-chip" data-group="no-double" onclick="pickSortChip(this)">looked</span>
-          <span class="sort-chip" data-group="no-double" onclick="pickSortChip(this)">wanted</span>
-        </div>
-        <div class="sort-columns">
-          <div class="sort-col"><div class="sort-col-header" style="background:linear-gradient(135deg,#55C8E8,#55C8E8);">Doubled the consonant</div><div class="sort-col-drop" data-col="double" onclick="dropSortChip(this,'double')"></div></div>
-          <div class="sort-col"><div class="sort-col-header" style="background:linear-gradient(135deg,#8B6FC0,#8B6FC0);">Did not double</div><div class="sort-col-drop" data-col="no-double" onclick="dropSortChip(this,'no-double')"></div></div>
-        </div>
-        <div class="sort-score" id="sortScore"></div>
-      </div>
-      <div class="swyk">
-        <div class="swyk-label">🪶 Show What You Know</div>
-        <div class="swyk-prompt">In your own words, explain the rule for doubling the final consonant. Give one example.</div>
-        <div class="journal-label">📓 Your explanation <span class="saved-dot" id="dot-spelling"></span></div>
-        <textarea class="journal-box" id="journal-spelling" data-label="Spelling: Doubling final consonants in short-vowel words" placeholder="The rule is..." oninput="autoSave(this,'dot-spelling')"></textarea>
-      </div>
-    </div>
+</div>
   </div>
-<div class="activity bl-green">
-<div class="activity-head"><div class="activity-num" style="background:#34B76F;">5</div><div style="flex:1;"><div class="activity-title">🪶 Writing Connection</div><div class="activity-sub">Connect today's reading to your own writing</div></div></div>
-<div class="activity-body">
-<p>Nonfiction writers use headings to organize their writing. Write <strong>2&ndash;3 sentences</strong> explaining how headings help a reader who is looking for specific information.</p>
-<div class="journal-label">📓 Your writing <span class="saved-dot" id="dot-writing"></span></div>
-<textarea class="journal-box" id="journal-writing" data-label="Writing Connection" placeholder="I think..." oninput="autoSave(this,'dot-writing')"></textarea>
-</div></div>
+
 <div class="tab-next-wrap"><p class="tab-transition-voice">Words sharpened! Time to read.</p>
 <button class="tab-next-btn" onclick="switchTab('reading')">Continue to 📰 Reading →</button></div>
 </div><!-- /tab-words -->
@@ -2443,27 +3286,21 @@ function checkMorphFill(btn){var g=btn.closest('.fillin-game');var all=true;g.qu
 </div>
 <div class="tracker-chapter-label">📍 Today: <strong>Text Features Help Readers</strong></div></div>
 <div class="activity bl-cyan">
-<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">1</div><div style="flex:1;"><div class="activity-title">📰 Read: Text Features Help Readers</div><div class="activity-sub">Read carefully. Use what you know about text features.</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">1</div><div style="flex:1;"><div class="activity-title">📰 Read: Text Features Help Readers</div><div class="activity-sub">A true article about text features</div></div></div>
 <div class="activity-body">
-<p>Today we learn about text features &mdash; the special tools nonfiction writers use to organize information and help readers understand. The Pause &amp; Think prompts are above &mdash; read them first, then stop at each one as you go.</p>
-<!-- pause-before-reading -->
-<div class="callout callout-info" style="margin-bottom:14px;"><span class="callout-icon">&#x23F8;&#xFE0F;</span><p><strong>Read these first.</strong> Look them over before you open your book, then stop and answer each one when you reach that part.</p></div>
-<div class="socratic-box" style="margin-top:18px;"><div class="socratic-label">⏸️ Pause &amp; Think</div>
-<p class="socratic-q"><strong>Stop after the article explains what a diagram is.</strong> You have just read about six text features. Now look at <strong>this page</strong>: name one text feature this lesson uses on you, and say what it helps you do.</p></div>
-<div class="journal-label">📓 Your response <span class="saved-dot" id="dot-pause1"></span></div>
-<textarea class="journal-box" id="journal-pause1" data-label="Pause &amp; Think" placeholder="I think..." oninput="autoSave(this,'dot-pause1')"></textarea>
+<p class="g3-do" data-say="read"><b>What to do:</b> Read the Pause and Think question first. Then read the article. Stop at the question and say your answer out loud.</p>
+<div class="pause-columns"><div class="pause-col">
+<div class="socratic-box" style="margin-bottom:0;"><div class="socratic-label">⏸️ Pause &amp; Think</div>
+<p class="socratic-q"><strong>Stop after the part about the table of contents and the glossary.</strong> You want to know what a hard word means. Which feature helps you? Say it out loud.</p></div>
+</div></div>
+<div class="g3-article" style="background:#FAFBFF;border:2px solid #C8DCEE;border-radius:12px;padding:20px;margin:14px 0;">
+<div style="font-size:21px;font-weight:800;color:#3D5285;margin-bottom:12px;">🔎 Text Features Help Readers</div>
+<p style="font-size:17px;color:#0E1C42;line-height:1.75;margin-bottom:12px;">When you open a nonfiction book or article, you’ll find tools that help you understand it. These tools are called <strong>text features</strong>.</p>
+<p style="font-size:17px;color:#0E1C42;line-height:1.75;margin-bottom:12px;">A <strong>heading</strong> is a title for one part of the text. It tells what that part is about. A <strong>caption</strong> is a sentence under a picture that tells what you are looking at. A <strong>sidebar</strong> is a box of extra facts beside the main text.</p>
+<p style="font-size:17px;color:#0E1C42;line-height:1.75;margin-bottom:12px;">Some features help you find your way around a book. A <strong>table of contents</strong> lists the chapters and their page numbers. A <strong>glossary</strong>, at the back, tells what the important words mean. A <strong>diagram</strong> is a drawing with labels and arrows that shows how something works, like the parts of a bike.</p>
+<p style="font-size:17px;color:#0E1C42;line-height:1.75;margin-bottom:12px;">Good readers use these features on purpose. <strong>Before</strong> reading, they look at the headings and pictures to see what’s coming. <strong>During</strong> reading, they read the captions. <strong>After</strong> reading, they check the glossary for tricky words.</p>
+</div>
 
-<div class="nf-passage"><div class="nf-passage-title">📰 Text Features Help Readers</div>
-When you pick up a nonfiction book or article, you will notice features that help you understand the information. A <strong>heading</strong> is a title for one section. It tells you what that section is about. A <strong>caption</strong> is a sentence under a photo or picture. It explains what you are looking at. A <strong>sidebar</strong> is a box of extra facts beside the main text. A <strong>table of contents</strong> lists all the chapters and their page numbers. A <strong>glossary</strong> defines important words. A <strong>diagram</strong> shows how something works with labels and arrows. Good readers use these features on purpose. Before reading, they look at the headings and pictures to preview. During reading, they use captions to understand photos. After reading, they check the glossary for tricky words.
-</div>
-<div class="nf-features">
-<span style="font-size:13px;font-weight:700;color:#3A4A6B;">Key terms in this text:</span>
-<span class="nf-feature-chip">Heading</span>
-<span class="nf-feature-chip">Caption</span>
-<span class="nf-feature-chip">Sidebar</span>
-<span class="nf-feature-chip">Glossary</span>
-<span class="nf-feature-chip">Diagram</span>
-</div>
 </div></div>
 <div class="tab-next-wrap"><p class="tab-transition-voice">Great reading! Time to show what you know.</p>
 <button class="tab-next-btn" onclick="switchTab('assignment')">Continue to 📬 Assignment →</button></div>
@@ -2472,51 +3309,40 @@ When you pick up a nonfiction book or article, you will notice features that hel
 <div class="callout callout-info" style="margin-bottom:20px;"><span class="callout-icon">📬</span>
 <p>Answer the comprehension questions in complete sentences. Use evidence from the text.</p></div>
 <div class="activity bl-cyan">
-<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">📰</div><div style="flex:1;"><div class="activity-title">Reading Comprehension</div><div class="activity-sub">Answer in complete sentences. Use the text for evidence.</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">📰</div><div style="flex:1;"><div class="activity-title">📖 Article Thinking</div><div class="activity-sub">Answer in full sentences. Use details from the article.</div></div></div>
 <div class="activity-body">
-<div class="q-block"><div class="q-text"><span class="q-num">1</span>Name four text features and explain what each one does for a reader.</div></div>
-<textarea class="journal-box" id="journal-q1" data-label="Q1: Name four text features and explain what each one does for a" placeholder="Four text features are..." oninput="autoSave(this,'dot-q1');gatherAnswers();" style="min-height:60px;"></textarea>
-<div class="q-block"><div class="q-text"><span class="q-num">2</span>What is the difference between a heading and a caption?</div></div>
-<textarea class="journal-box" id="journal-q2" data-label="Q2: What is the difference between a heading and a caption?" placeholder="A heading is... but a caption is..." oninput="autoSave(this,'dot-q2');gatherAnswers();" style="min-height:60px;"></textarea>
-<div class="q-block"><div class="q-text"><span class="q-num">3</span>How could using text features help you read a nonfiction book about a topic you find difficult?</div></div>
-<textarea class="journal-box" id="journal-q3" data-label="Q3: How could using text features help you read a nonfiction boo" placeholder="Text features could help me because..." oninput="autoSave(this,'dot-q3');gatherAnswers();" style="min-height:60px;"></textarea>
+<p class="g3-do" data-say="chq"><b>What to do:</b> Say your answer to the first question out loud. Then answer the two questions in full sentences. Use details from the article.</p>
+<div class="callout callout-info g3-sayit"><span class="callout-icon">🗣️</span><p><strong>Say it out loud:</strong> What is the whole article about?</p></div>
+<div class="q-block"><div class="q-text"><span class="q-num">1</span>What is the difference between a heading and a caption?</div></div>
+<textarea class="journal-box" id="journal-q2" data-label="Q1: What is the difference between a heading and a caption?" placeholder="A heading ..., but a caption ..." oninput="autoSave(this,'dot-q2');gatherAnswers();" style="min-height:60px;"></textarea>
+<div class="q-block"><div class="q-text"><span class="q-num">2</span>Pick two text features. Tell how each one helps a reader.</div></div>
+<textarea class="journal-box" id="journal-q3" data-label="Q2: Pick two text features. Tell how each one helps a reader." placeholder="A ... helps a reader ... A ... helps ..." oninput="autoSave(this,'dot-q3');gatherAnswers();" style="min-height:60px;"></textarea>
+
 </div></div>
 <div class="activity bl-gold" style="margin-top:18px;" id="writers-workshop">
 <div class="activity-head" style="background:linear-gradient(135deg,#FFF8E8,#FFF3DC);border-bottom-color:#F5E6C8;">
 <div class="activity-num" style="background:#C7922C;">✍️</div><div style="flex:1;">
 <div class="activity-title">Writer&rsquo;s Workshop: Week 7 &middot; Travel Guide</div>
-<div class="activity-sub">What is a travel guide?</div></div></div>
+<div class="activity-sub">Plan your guide</div></div></div>
 <div class="activity-body">
-<div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:10px;">
-<span style="background:#C7922C;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">★ Plan Your Guide</span>
-<span style="background:#F2F4F8;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Draft Section 1</span>
-<span style="background:#F2F4F8;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Draft Sections 2 &amp; 3</span>
-<span style="background:#F2F4F8;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Publish!</span>
+<p class="g3-do" data-say="ww"><b>What to do:</b> Tap Opti: today’s goal and listen. Then find Plan Your Guide on the path below. That’s your step today.</p>
+<p class="g3-ww-today">Today: <strong>pick a place you know, and plan your travel guide</strong></p><p class="g3-arc-k">Your travel guide, step by step</p><ol class="g3-arc"><li class="now">Plan Your Guide</li><li>Draft Section 1</li><li>Draft Sections 2 and 3</li><li>Publish</li></ol>
+<h3 class="chapter-section-title g3-seed-title">Clara plans her guide</h3>
+<p class="g3-ww-say">Tap <b>Play</b>. Watch Clara pick her place and sort her notes into three sections. Then answer Clara’s question.</p>
+<div class="g3-demo-host"></div>
+<h3 class="chapter-section-title g3-seed-title">Try it together: where does the note go?</h3>
+<p class="g3-ww-say">Read the question. Then tap your answer.</p>
+<div class="g3-guess-host" data-guess="ww"></div>
+<h3 class="chapter-section-title g3-seed-title">Your turn: plan your guide</h3>
+<p class="g3-ww-say">Type the name of your place. Then type a few notes for each section: About the Place, Things to Do and Helpful Tips.</p>
+<div class="g3-wbox">
+<div class="journal-label">📓 My travel guide plan <span class="saved-dot" id="dot-writing"></span></div>
+<textarea class="journal-box" id="journal-writing" data-label="My travel guide plan" placeholder="My place: ...&#10;About the Place: ...&#10;Things to Do: ...&#10;Helpful Tips: ..." oninput="autoSave(this,'dot-writing');gatherAnswers();" style="min-height:170px;"></textarea>
 </div>
-<div class="callout callout-info" style="margin:0 0 14px;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> Today: <strong>DEFINE.</strong> A travel guide helps people explore a place. Today we learn what goes in one.</p></div>
-<div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-<div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Meet Clara, our example writer</div>
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
-<div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;"><div style="font-size:11px;color:#C7627E;font-weight:700;">BEFORE</div><div style="font-style:italic;font-size:13px;margin-top:4px;">Clara&rsquo;s idea: &ldquo;I want to write about my neighborhood.&rdquo;</div></div>
-<div style="background:#FFF;border:1px solid #B8E8CF;border-radius:6px;padding:10px;"><div style="font-size:11px;color:#4A7C2E;font-weight:700;">AFTER</div><div style="font-size:13px;margin-top:4px;">Clara&rsquo;s plan: <em>My Travel Guide to Lakeside Park</em><br>Section 1: About the Park (where it is, what it&rsquo;s like)<br>Section 2: Things to Do (the best spots)<br>Section 3: Helpful Tips (best time to go, what to bring)</div></div>
-</div>
-<p style="margin-top:10px;font-size:13px;color:#3A4A6B;"><strong>Notice:</strong> Clara picked ONE specific place she knows well. Then she organized it into three sections, just like a real travel guide.</p>
-</div>
-<div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-<div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Travel Guide Planner</div>
-<p style="font-size:13px;color:#3D5285;margin-bottom:8px;"><strong>Clara&rsquo;s example:</strong></p><div style="background:#FFF;border:1px solid #C8DCEE;border-radius:6px;padding:10px;font-size:13px;"><strong>Clara&rsquo;s Place:</strong> Lakeside Park<br><strong>Section 1 &mdash; About the Place:</strong> near my house, has a big lake, lots of trees<br><strong>Section 2 &mdash; Things to Do:</strong> feed ducks, rent paddleboats, picnic tables<br><strong>Section 3 &mdash; Tips:</strong> go in the morning, bring bug spray</div>
-<p style="margin-top:12px;font-size:13px;color:#3D5285;"><strong>Your turn:</strong></p><div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:14px;margin-top:8px;font-size:13px;"><strong>My Place:</strong> ___<br><strong>Section 1 &mdash; About the Place:</strong> ___<br><strong>Section 2 &mdash; Things to Do:</strong> ___<br><strong>Section 3 &mdash; Tips:</strong> ___</div>
-</div>
-<div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-<div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-<ul style="margin:0 0 0 18px;font-size:14px;">
-<li style="margin-bottom:4px;">&ldquo;___ is located in ___.&rdquo;</li>
-<li style="margin-bottom:4px;">&ldquo;One of the best things to do there is ___.&rdquo;</li>
-<li style="margin-bottom:4px;">&ldquo;A helpful tip: ___.&rdquo;</li>
-</ul></div>
-<div class="callout callout-info" style="background:#E8F1E8;border-color:#A8C8A8;margin:0 0 10px;padding:10px 14px;"><span class="callout-icon">📝</span><p style="font-size:14px;"><strong>Now you try.</strong></p></div>
-<div class="textbox-prompt">Choose a place you know well &mdash; a park, your neighborhood, a city you visited, or even your school. Fill in the Travel Guide Planner.</div>
-<textarea class="journal-box" id="journal-wp" data-label="Writer's Workshop" placeholder="My writing..." oninput="autoSave(this,'dot-wp');gatherAnswers();" style="min-height:120px;"></textarea>
+<h3 class="chapter-section-title g3-seed-title">Check your work</h3>
+<p class="g3-ww-say">Tap each line that is true for your writing.</p>
+<div class="g3-wwcheck-host"></div>
+
 </div></div>
 <div class="gathered-card"><div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
 <div class="gathered-body"><p class="gathered-intro">Everything you typed is gathered below.</p>
@@ -2526,10 +3352,10 @@ When you pick up a nonfiction book or article, you will notice features that hel
 <div class="gathered-copied" id="gatheredCopied">✅ Copied!</div></div></div>
 <div class="turn-in-card" style="margin-top:18px;"><div class="turn-in-header"><div class="turn-in-header-icon">📬</div><div><div class="turn-in-header-label">Ready to Submit?</div><div class="turn-in-header-title">Before You Turn In</div></div></div>
 <div class="turn-in-body"><div class="turn-in-checklist">
-<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all three comprehension questions in complete sentences.</div></div>
-<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my Show What You Know and Writing Connection.</div></div>
-<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my Writer's Workshop section.</div></div>
-<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied or downloaded my work and submitted it in Canvas.</div></div>
+<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered both questions in full sentences.</div></div>
+<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I planned my travel guide: my place and notes for all three sections.</div></div>
+<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Show What You Know about the ending ful.</div></div>
+<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied my work and pasted it in Canvas.</div></div>
 </div></div></div>
 </div><!-- /tab-assignment -->
 <div class="footer">
@@ -2567,12 +3393,13 @@ function oaoGoTabTop(tabId) {
   } catch (e) {}
 }
 
+function dolHighlight(word,explanation){word.classList.toggle('highlighted');var ex=document.getElementById('dolExplain');if(!ex)return;var on=document.querySelectorAll('#dolModel .highlighted');ex.textContent=(word.classList.contains('highlighted')&&explanation)?'→ '+explanation:(on.length?ex.textContent:'');}
 function expandIntro(){document.getElementById("introSection").classList.remove("collapsed")}
 function updateProgress(){const t=document.querySelectorAll(".tab-btn").length;const v=document.querySelectorAll(".tab-btn.visited").length;const p=Math.round((v/t)*100);document.getElementById("progressFill").style.width=p+"%";document.getElementById("progressPct").textContent=p+"%"}
 document.querySelector(".tab-btn.active").classList.add("visited");updateProgress();
 function gatherAnswers(){var out="";
 out+="LESSON 7.1 — Text Features Help Readers\n════════════════════\n\n";
-var ids=[{t:"🌅 WARM-UP",ids:["journal-wgrd","journal-dol"]},{t:"🔤 WORD STUDY",ids:["journal-swyk","journal-grammar","journal-writing"]},{t:"📰 READING",ids:["journal-pause1"]},{t:"📬 ASSIGNMENT",ids:["journal-q1","journal-q2","journal-q3","journal-wp"]}];
+var ids=[{t:"🌅 WARM-UP",ids:["journal-dol"]},{t:"🔤 WORD STUDY",ids:["journal-swyk"]},{t:"📖 ARTICLE THINKING",ids:["journal-q2","journal-q3"]},{t:"✍️ WRITER'S WORKSHOP",ids:["journal-writing"]}];
 ids.forEach(function(s){out+=s.t+"\n────────────────\n";s.ids.forEach(function(id){var el=document.getElementById(id);if(!el)return;var v=el.value.trim();out+="\n"+(el.getAttribute("data-label")||id)+"\n"+(v||"(no answer)")+"\n"});out+="\n"});
 
 
@@ -3435,4 +4262,9 @@ function gramSpotFix(word, sid){
 })();
 </script>
 
+
+<!-- ═════════ OAO SPARKLE LAYER (additive) ═════════ -->
+<link rel="stylesheet" href="g3-sparkle.css">
+<script src="g3-sparkle.js" defer></script>
+<!-- ═════════ END OAO SPARKLE ═════════ -->
 </body></html>

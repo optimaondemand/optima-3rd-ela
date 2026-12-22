@@ -1,0 +1,566 @@
+{
+ "refresh": 1,
+ "wsprog": 1,
+ "writingFocus": "seed",
+ "carryLids": [
+  "8.1",
+  "8.2"
+ ],
+ "carryTitle": "Your character so far",
+ "connector": "Last time, Despereaux found the music, and you gave your character a name and a look. Today the princess meets Despereaux, and you’ll show how others treat your character.",
+ "transcripts": {
+  "welcome": "Welcome back! Last time, Despereaux followed the music all the way to the king’s feet. Today the Princess Pea gets a close look at him, and so does his brother Furlough. Here’s something to watch for: each character treats Despereaux differently. Who is kind to him, and who isn’t?"
+ },
+ "glossary": [
+  {
+   "w": "character",
+   "m": "a person or animal in a story"
+  },
+  {
+   "w": "introduce",
+   "m": "to tell about someone for the first time"
+  },
+  {
+   "w": "unusual",
+   "m": "not like everyone else"
+  },
+  {
+   "w": "suffix",
+   "m": "a word part added to the end of a word, like less in fearless"
+  },
+  {
+   "w": "singular",
+   "m": "a noun that names one: cat"
+  },
+  {
+   "w": "plural",
+   "m": "a noun that names more than one: cats"
+  },
+  {
+   "w": "silent e",
+   "m": "an e at the end of a word that you don’t say"
+  },
+  {
+   "w": "litter",
+   "m": "all the babies a mother animal has at one time"
+  },
+  {
+   "w": "council",
+   "m": "a group that meets to make decisions"
+  },
+  {
+   "w": "knight",
+   "m": "a soldier long ago who served a king or queen"
+  }
+ ],
+ "sayWords": [
+  "adoringly",
+  "council",
+  "velvet",
+  "honor"
+ ],
+ "notes": {
+  "wgrd": "Good readers notice how an author introduces a character. The first things the author tells you are clues about who that character is.",
+  "vocab": [
+   [
+    "adoringly",
+    "in a way that shows great love"
+   ],
+   [
+    "council",
+    "a group that meets to make decisions"
+   ],
+   [
+    "velvet",
+    "a very soft, smooth cloth"
+   ],
+   [
+    "honor",
+    "to show someone great respect"
+   ]
+  ],
+  "wordParts": "The suffix less means without: sleep + less = sleepless, without sleep.",
+  "grammar": "A singular noun names one (a cat). A plural noun names more than one (two cats). After s, x, ch or sh, add es (buses). A few change their middle (man, men).",
+  "spelling": "When a word ends in a silent e, look at the ending. A vowel ending drops the e (hope, hoping). A consonant ending keeps it (hope, hopeful)."
+ },
+ "dol": {
+  "a": {
+   "raw": "our class read four storys about brave knights",
+   "fixed": "<strong>O</strong>ur class read four <strong>stories</strong> about brave knights<strong>.</strong>",
+   "why": "Our starts the sentence, so it needs a capital. Story ends in a consonant and y, so the y changes to i and adds es: stories. The sentence ends with a period."
+  },
+  "b": {
+   "raw": "ava picked six cherrys from the tree",
+   "fixed": "<strong>A</strong>va picked six <strong>cherries</strong> from the tree<strong>.</strong>",
+   "why": "Ava is a name, so it needs a capital. Cherry ends in a consonant and y, so the y changes to i and adds es: cherries. The sentence ends with a period."
+  }
+ },
+ "hints": {
+  "gfill1": {
+   "h1": "Wish ends in sh. What do words that end in sh add?",
+   "why": "wish + es = wishes."
+  },
+  "gfill2": {
+   "h1": "Berry ends in a consonant and y. Change the y to i, then add es.",
+   "why": "berry → berries."
+  },
+  "gfill3": {
+   "h1": "Child doesn’t add s. It changes. Think: one child, a room full of ...",
+   "why": "one child, two children."
+  },
+  "gfill4": {
+   "h1": "Tooth changes in the middle, like foot and feet.",
+   "why": "one tooth, two teeth."
+  },
+  "sfill1": {
+   "h1": "Ing starts with a vowel. Drop the silent e from dance first.",
+   "why": "dance + ing = dancing."
+  },
+  "sfill2": {
+   "h1": "Ly starts with a consonant. Does the e in love stay or go?",
+   "why": "love + ly = lovely. The e stays."
+  },
+  "sfill3": {
+   "h1": "Ed starts with a vowel. Drop the silent e from rake first.",
+   "why": "rake + ed = raked."
+  },
+  "sfill4": {
+   "h1": "Est starts with a vowel. Drop the silent e from nice first.",
+   "why": "nice + est = nicest."
+  }
+ },
+ "flags": {
+  "journal-q2": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q3": {
+   "quote": false,
+   "count": 2
+  }
+ },
+ "scholar": {
+  "journal-q2": "… and tell what the princess says about his ears.",
+  "journal-q3": "… and tell what Despereaux says as he runs to the hole in the wall."
+ },
+ "virtue": {
+  "name": "kindness",
+  "title": "Kindness Watch: Was it kind?",
+  "items": [
+   {
+    "t": "The Pea tells Despereaux his ears are like small pieces of velvet.",
+    "ok": true,
+    "why": "Other mice made fun of his big ears. She says something nice about them."
+   },
+   {
+    "t": "Despereaux holds out his handkerchief when the princess cries.",
+    "ok": true,
+    "why": "He sees she’s sad, and he tries to help, even though it’s dangerous for him."
+   },
+   {
+    "t": "The king stamps his foot and shouts “Scat!” at Despereaux.",
+    "ok": false,
+    "why": "He scares a tiny mouse who only wanted to listen to the music."
+   }
+  ]
+ },
+ "since": {
+  "reveal": {
+   "8.2": "She’s kind to him! She smiles at him and touches the top of his head."
+  }
+ },
+ "wordgame": {
+  "type": "tower",
+  "title": "Up to the Music",
+  "sub": "Despereaux follows a sweet sound through the castle. Every right answer lights a step.",
+  "look": "This is a castle tower at night. Tiny stairs zig-zag up the stone wall. You light 8 steps each day this week. On Day 4 you reach the glowing window at the top.",
+  "todo": "Read the question. Tap the answer you think is right. A right answer lights the next step.",
+  "win": "Today’s 8 steps are lit. Come back next lesson to climb higher.",
+  "winWeek": "You reached the glowing window at the top of the tower!",
+  "items": [
+   {
+    "title": "Find the base word",
+    "q": "What is the base word in <b>hatless</b>?",
+    "opts": [
+     "hat",
+     "hatl"
+    ],
+    "a": 0,
+    "why": "hat + less. Hatless means without a hat.",
+    "miss": {
+     "1": "Hatl isn’t a word. Cover the less at the end. What’s left?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "What does it mean?",
+    "q": "What does <b>starless</b> mean?",
+    "opts": [
+     "full of stars",
+     "without stars"
+    ],
+    "a": 1,
+    "why": "star + less. A starless night has no stars.",
+    "miss": {
+     "0": "Ful means full of. Less means something else. Think of sleepless: without sleep."
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Pick the word",
+    "q": "Which word means <b>without sleeves</b>?",
+    "opts": [
+     "sleeveless",
+     "sleevey"
+    ],
+    "a": 0,
+    "why": "sleeve + less. A sleeveless shirt has no sleeves.",
+    "miss": {
+     "1": "That one doesn’t end in less. Which one has the ending that means without?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Pick the word",
+    "q": "Which word is built on the base word <b>friend</b>?",
+    "opts": [
+     "fried",
+     "friendless"
+    ],
+    "a": 1,
+    "why": "friend + less. Friendless means without any friends.",
+    "miss": {
+     "0": "Fried has some of the same letters, but friend isn’t hiding inside it."
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Drop the e?",
+    "q": "<b>write</b> + ing. Which spelling is right?",
+    "opts": [
+     "writeing",
+     "writing"
+    ],
+    "a": 1,
+    "why": "Ing starts with a vowel, so the silent e drops: writing.",
+    "miss": {
+     "0": "Ing starts with i, a vowel. What happens to the silent e before a vowel ending?"
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Drop the e?",
+    "q": "<b>save</b> + ed. Which spelling is right?",
+    "opts": [
+     "saved",
+     "saveed"
+    ],
+    "a": 0,
+    "why": "Ed starts with a vowel, so the silent e drops: saved.",
+    "miss": {
+     "1": "Ed starts with e, a vowel. The silent e drops, so there’s only one e."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Drop the e?",
+    "q": "<b>safe</b> + er. Which spelling is right?",
+    "opts": [
+     "safeer",
+     "safer"
+    ],
+    "a": 1,
+    "why": "Er starts with a vowel, so the silent e drops: safer.",
+    "miss": {
+     "0": "Er starts with e, a vowel. Drop the silent e first."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Keep the e?",
+    "q": "<b>move</b> + ment. Which spelling is right?",
+    "opts": [
+     "movement",
+     "movment"
+    ],
+    "a": 0,
+    "why": "Ment starts with a consonant, so the e stays: movement.",
+    "miss": {
+     "1": "Ment starts with m. That’s a consonant. Does the e drop or stay?"
+    },
+    "s": "spell"
+   }
+  ]
+ },
+ "miss": {
+  "match": {
+   "adoringly": "Despereaux has just fallen in love with the princess. Which meaning is about love?",
+   "council": "Lester calls a meeting so the mice can decide something together. Which meaning is about a group that meets?",
+   "velvet": "The Pea says Despereaux’s ears are soft, like this. Which meaning is about something soft?",
+   "honor": "The knight in Despereaux’s book says it to the fair maiden. Which meaning is about great respect?"
+  },
+  "spot": {
+   "mspot1": "Ful means full of. Less means without. Which one means without rest?",
+   "mspot2": "Ful means full of. Less means without. Which one means without power?",
+   "mspot3": "Ful means full of. Less means without. Which one means without thinking of others?",
+   "mspot4": "Ful means full of. Less means without. Which one means without any taste?"
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which sentence shows how Mason feels about Wren?",
+   "opts": [
+    {
+     "t": "Mason doesn’t like Wren.",
+     "ok": false,
+     "why": "That tells you, but it doesn’t show you. What would Mason say or do?"
+    },
+    {
+     "t": "Mason rolled his eyes and walked away.",
+     "ok": true,
+     "why": "Yes! You can see what he does, so you can figure out how he feels."
+    },
+    {
+     "t": "Mason is in Wren’s class.",
+     "ok": false,
+     "why": "That tells where he is, not how he feels about her. Which one shows what he does?"
+    }
+   ]
+  }
+ ],
+ "demo": {
+  "title": "Clara shows how others treat Wren",
+  "doc": "The other kids think Wren is weird.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "I wrote how other kids treat Wren. The other kids think Wren is weird."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "The other kids think Wren is weird.",
+    "say": "That tells me, but it doesn’t show me. In the book, Furlough yells, “He’s nuts!” and runs off. What does one kid say or do to Wren?"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "find": "The other kids think Wren is weird.",
+    "text": "Mason rolled his eyes. “She talks to weeds,” he said.",
+    "say": "Mason rolled his eyes. She talks to weeds, he said."
+   },
+   {
+    "who": "opti",
+    "act": "none",
+    "say": "Now I can see it. Is anyone kind to Wren, like the Princess Pea was kind to Despereaux?"
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "find": "he said.",
+    "text": "\nBut Grandpa Joe handed her a watering can. “What are the beans saying today?” he asked.",
+    "say": "But Grandpa Joe handed her a watering can. What are the beans saying today? he asked."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "But Grandpa Joe",
+    "say": "One unkind, one kind. Each one shows what the person says or does, so your reader figures out how they feel."
+   }
+  ],
+  "end": "Now it’s your turn. Show how two characters treat yours: one who is unkind, and one who is kind.",
+  "ask": {
+   "who": "clara",
+   "q": "Who will be kind to your character?",
+   "opts": [
+    {
+     "t": "A friend",
+     "reply": "Nice. What does your friend do that shows they care?"
+    },
+    {
+     "t": "Someone in their family",
+     "reply": "Great. Someone in a family can be kind, even when others aren’t."
+    },
+    {
+     "t": "Someone unexpected",
+     "reply": "Ooh, I love that. The princess was a surprise for Despereaux too."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Think about who might understand your character. Start with them."
+    }
+   ]
+  }
+ },
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "How others treat my character",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "repeat"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "How others treat my character",
+  "min": 50,
+  "items": [
+   "I showed one character who is unkind to mine.",
+   "I showed one character who is kind to mine.",
+   "I showed what each one says or does."
+  ],
+  "next": "Next time, you’ll put your whole character card together."
+ },
+ "helper": {
+  "idle": "Scroll to any activity, then tap me. I’ll give you a hint about that part.",
+  "spots": [
+   {
+    "find": "Daily Oral",
+    "say": "Look at the correct sentence. Which nouns mean more than one? How did they change?"
+   },
+   {
+    "find": "Copywork",
+    "say": "Copy one word at a time. Look back at your book after each word to check it."
+   },
+   {
+    "find": "Up to the Music",
+    "say": "Read both choices out loud. Which one sounds right? You can scroll up to look at today’s rules again."
+   },
+   {
+    "find": "My Word Study Week",
+    "say": "These stars show your first try on each activity. Doing an activity again is great practice, but the stars stay the same."
+   },
+   {
+    "find": "Kindness Watch",
+    "say": "Think about how the mouse on the other end would feel. Would it make them feel good, or bad?"
+   },
+   {
+    "find": "What Good Readers",
+    "say": "Watch each character who sees Despereaux. What do they say? What do they do?"
+   },
+   {
+    "find": "Morphology",
+    "say": "Ful means full of. Less means without. Read both words, then tap the without word."
+   },
+   {
+    "find": "Vocabulary",
+    "say": "Read the sentence first. Then flip the card. Does the meaning fit the sentence?"
+   },
+   {
+    "find": "Grammar",
+    "say": "Check the end of the word. Does it end in sh or y? Or is it one that changes in the middle?"
+   },
+   {
+    "find": "Spelling",
+    "say": "Look at the first letter of the ending. A vowel? Drop the e. A consonant? Keep it."
+   },
+   {
+    "find": "Read:",
+    "say": "Read the Pause and Think question first. It’s when Furlough sees his brother."
+   },
+   {
+    "find": "Chapter Thinking",
+    "say": "Look back at Chapters 5 to 7. Tell what each character says or does."
+   },
+   {
+    "find": "Writer",
+    "say": "Show, don’t tell. Write what a character says or does, not just how they feel.",
+    "ask": [
+     {
+      "q": "Do I need quotation marks?",
+      "a": "If someone talks, yes. Put their exact words inside quotation marks, like you learned in week 4."
+     }
+    ]
+   }
+  ]
+ },
+ "teach": {
+  "dropTurnNotes": true,
+  "mods": [
+   {
+    "id": "wgrd",
+    "find": "What Good Readers",
+    "fold": [
+     ":scope > p:not(.g3-do)",
+     ":scope > .key-concept"
+    ],
+    "todo": "Listen to Opti. Then tap the lens you will use today.",
+    "script": "[warmly] Good readers notice how other characters treat a character. It tells you about both of them. For example, if one kid shares her snack with the new kid, and another kid laughs at him, you learn something about all three. Pick one of the two lenses below. Then write in your journal."
+   },
+   {
+    "id": "dol",
+    "find": "Daily Oral",
+    "fold": [],
+    "todo": "Tap the yellow parts. Then pick Sentence A or B and type it the right way.",
+    "script": "Let’s fix a sentence. Look for a noun that ends in y. When a word ends in a consonant and y, change the y to i and add es. For example, one fly, two flies. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way."
+   },
+   {
+    "id": "morph",
+    "find": "Morphology",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. Remember, ful means full of, and less means without. Today you’ll pick the word that means without. For example, joyful means full of joy, and joyless means without any joy. Read both words. Then tap the less word.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "vocab",
+    "find": "Vocabulary",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll meet four new words from Chapters 5, 6 and 7. First, read each sentence and flip its card. Then match each word to its meaning. If you get stuck, think about who is talking. For example, if a coach says, Great hustle! you know hustle is something good to do on a team.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "gram",
+    "find": "Grammar",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll write plural nouns yourself. Check the end of each word first. Words that end in sh add es. Words that end in a consonant and y change the y to i, then add es. For example: one puppy, two puppies. And a few change in the middle.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "spell",
+    "find": "Spelling",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll add endings yourself, and then explain the rule. Look at the first letter of each ending. For example, fine plus est. Est starts with a vowel, so the e drops: finest. Then tell when the e drops and when it stays.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "read",
+    "find": "^\\s*\\S*\\s*Read:",
+    "fold": [],
+    "todo": "Read the question first. Then read Chapters 5, 6 and 7 in your book.",
+    "script": "Today you’ll read Chapters 5, 6 and 7. Read the Pause and Think question first. It’s the part where Furlough sees Despereaux with the princess. Stop there and say your answer out loud. Then keep reading, and watch how each character treats Despereaux."
+   },
+   {
+    "id": "chq",
+    "find": "Chapter Thinking",
+    "fold": [],
+    "todo": "Say your answer to the first question out loud. Then answer the two questions in full sentences.",
+    "script": "Now show what you understood. First, say out loud who sees Despereaux at the king’s feet, and what that mouse does. Then answer the two questions in full sentences. When you compare two characters, use but. For example: My cat loves the bath, but my dog runs away from it."
+   },
+   {
+    "id": "write",
+    "find": "Writer.s Workshop",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen. Then find Seed Ideas on the path below. That’s your step today.",
+    "script": "[warmly] Today you’ll show how other characters treat yours. In this book, the princess is kind to Despereaux, and his own brother runs off to tell on him. Show it, don’t just tell it. For example, instead of, Her sister was mean, try, Her sister grabbed the last cookie and laughed. Now your reader can see it. Watch how Clara does it.",
+    "label": "Opti: today’s goal"
+   }
+  ]
+ },
+ "plate": {
+  "src": "art/desp/desp-god-speed.jpg",
+  "alt": "A painting of a lady on castle steps tying a red scarf to the arm of a knight on a horse",
+  "credit": "God Speed! · Edmund Blair Leighton, 1900 · Public domain",
+  "look": "A lady ties a red scarf on a knight’s arm as he rides away. Long ago, this was a way to show great respect. In Chapter 7, Despereaux tells the princess, “I honor you,” just like the knight in his book."
+ }
+}

@@ -138,3 +138,42 @@ VOCAB_MISS_W6D = {
  "greeting": "It says hello, like Dear Grandma. Which meaning is about saying hello?",
  "closing": "It says goodbye, like Your friend. Which meaning is about saying goodbye?",
  "signature": "It’s your name, written at the very end. Which meaning is about your name?"}
+
+# Week 7 (nonfiction): one word set per article. Day 1 text features, Day 2 communication, Day 3 regions, Day 4 travel guides.
+VOCAB_MISS_W7A = {
+ "heading": "It’s a title, but just for one part of the article. Which meaning fits that?",
+ "caption": "You find it under a picture. Which meaning is about a picture?",
+ "glossary": "It’s at the back of a book, and it tells what words mean. Which meaning fits that?",
+ "diagram": "It’s a drawing with labels and arrows. Which meaning is about a drawing?"}
+VOCAB_MISS_W7B = {
+ "telegraph": "It sent signals along wires in the 1800s. Which meaning is about wires?",
+ "invention": "The telephone was one, and so was email. Which meaning is about something new that someone made?",
+ "scroll": "Long ago, people wrote on it and rolled it up. Which meaning is about rolling up?",
+ "instant": "An email gets there right away. Which meaning is about right away?"}
+VOCAB_MISS_W7C = {
+ "region": "The Midwest is one, and so is the Southwest. Which meaning is about a big part of a country?",
+ "climate": "It tells if a place is usually warm or cold, wet or dry. Which meaning is about weather?",
+ "canyon": "The Grand Canyon is more than a mile deep. Which meaning is about a deep valley?",
+ "desert": "It gets very little rain. Which meaning is about a dry place?"}
+VOCAB_MISS_W7D = {
+ "vivid": "Vivid details paint a picture in your head. Which meaning is about being clear and bright?",
+ "organize": "Headings help put a travel guide in order. Which meaning is about putting things in order?",
+ "located": "A travel guide tells where a place is. Which meaning is about where something is?",
+ "explore": "A travel guide helps you look around a new place. Which meaning is about looking around?"}
+
+# Week 8 (The Tale of Despereaux): Day 1 = Chapters 1-2, Day 2 = Chapters 3-4, Days 3-4 = Chapters 5-7.
+VOCAB_MISS_W8A = {
+ "sickly": "Despereaux coughed and sneezed so often he carried a handkerchief. Which meaning is about being sick?",
+ "ridiculous": "Aunt Florence couldn’t believe a mouse could be that small. Which meaning is about something too strange to believe?",
+ "disappointment": "His mother wanted more babies, and only one lived. Which meaning is about a sad, let-down feeling?",
+ "determined": "The sun was weak, but it still shone through the window. Which meaning is about not giving up?"}
+VOCAB_MISS_W8B = {
+ "scurried": "Merlot went up a chair and hopped onto a table, fast. Which meaning is about running with quick little steps?",
+ "instructed": "Furlough told Despereaux how to move: side to side. Which meaning is about telling someone how to do something?",
+ "brilliant": "Despereaux stared up into the light from the colored windows. Which meaning is about light?",
+ "nearsighted": "The king couldn’t tell a mouse from a bug unless it was right in front of him. Which meaning is about seeing?"}
+VOCAB_MISS_W8C = {
+ "adoringly": "Despereaux has just fallen in love with the princess. Which meaning is about love?",
+ "council": "Lester calls a meeting so the mice can decide something together. Which meaning is about a group that meets?",
+ "velvet": "The Pea says Despereaux’s ears are soft, like this. Which meaning is about something soft?",
+ "honor": "The knight in Despereaux’s book says it to the fair maiden. Which meaning is about great respect?"}

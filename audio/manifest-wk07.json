@@ -1,0 +1,1103 @@
+{
+ "week": 7,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "_note": "ElevenLabs voices for G3 ELA (eleven_v4, one take, no filter). Clara chosen by Bethany Dec 17 2026 after a test line on two voices (flow xMmHAzDA7o671ivVhxmS). Child voices can't be designed from a prompt, so Clara uses an existing library voice.",
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "7.1",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome to week 7! Last week you wrote a friendly letter. This week you’ll write a travel guide, a short guide that helps people visit a place you know. Today’s article is about text features, the tools in a nonfiction book that help you find things fast. Here’s something to think about: when you open a new book, what do you look at first?",
+   "chars": 341,
+   "file": "assets/audio/guide/opti/g3ela-7-1-welcome.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] This week’s first article is about text features. Those are the tools in a nonfiction book that help you find things fast. Good readers use them on purpose. For example, in a book about animals, the heading Snakes tells you that whole part is about snakes. If you only want to read about snakes, you can skip right to it. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 392,
+   "file": "assets/audio/guide/opti/g3ela-7-1-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. This week, watch for commas in dates and places. A comma goes between the day and the year, like December 25, 2026. And a comma goes between a city and its state, like Chicago, Illinois. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 300,
+   "file": "assets/audio/guide/opti/g3ela-7-1-teach-dol.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn the suffix ful. Ful means full of. For example, a joyful puppy is full of joy. It’s so happy! And here’s a spelling tip: as a suffix, ful has just one l. Watch me take one apart. Then you’ll build some.",
+   "chars": 233,
+   "file": "assets/audio/guide/opti/g3ela-7-1-teach-morph.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn four text feature words from today’s article. Here’s a detective tool. When an article says a word is something, the words right after it tell you what it means. For example: a fawn is a baby deer. Right after is, you find the meaning. Watch me try heading.",
+   "chars": 288,
+   "file": "assets/audio/guide/opti/g3ela-7-1-teach-vocab.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll put commas in dates and places. In a date, the comma goes between the day and the year, like April 2, 2027. In a place, it goes between the city and the state, like Provo, Utah. The comma keeps the two parts from running together. Watch Clara and me fix her postcard.",
+   "chars": 292,
+   "file": "assets/audio/guide/opti/g3ela-7-1-teach-gram.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn when to double the last letter. Look at a short word. If it has one short vowel and then one consonant at the end, double that consonant before you add an ending. For example, tap becomes tapping, with two p’s. With one p, it would say taping, like tape! Watch me try three words.",
+   "chars": 311,
+   "file": "assets/audio/guide/opti/g3ela-7-1-teach-spell.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read a true article called Text Features Help Readers. Read the Pause and Think question first. It’s about finding what a hard word means. Stop after the part about the table of contents and the glossary, and say your answer out loud. Then read to the end.",
+   "chars": 269,
+   "file": "assets/audio/guide/opti/g3ela-7-1-teach-read.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud what the whole article is about. Then answer the two questions in full sentences. To tell a difference, use but. For example: A title names the whole book, but a heading names just one part.",
+   "chars": 240,
+   "file": "assets/audio/guide/opti/g3ela-7-1-teach-chq.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] This week, you’ll write a travel guide. A travel guide helps someone visit a place. It has three sections: About the Place, Things to Do and Helpful Tips. Today you’ll pick one place you know really well and plan. For example, if you pick your library, a tip might be: get there early for story time. Watch Clara plan hers.",
+   "chars": 332,
+   "file": "assets/audio/guide/opti/g3ela-7-1-teach-write.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I want to write a travel guide about my neighborhood!",
+   "chars": 53,
+   "file": "assets/audio/guide/demo/g3ela-7-1-ww-1.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "A neighborhood has lots of places in it. A travel guide works best for one place you know really well.",
+   "chars": 102,
+   "file": "assets/audio/guide/demo/g3ela-7-1-ww-2.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Then I’ll pick Lakeside Park. I go there almost every weekend.",
+   "chars": 62,
+   "file": "assets/audio/guide/demo/g3ela-7-1-ww-3.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "First, notes about the place: where it is and what it’s like.",
+   "chars": 61,
+   "file": "assets/audio/guide/demo/g3ela-7-1-ww-4.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Next, the fun things to do there.",
+   "chars": 33,
+   "file": "assets/audio/guide/demo/g3ela-7-1-ww-5.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Last, tips. Things I wish someone had told me before my first visit.",
+   "chars": 68,
+   "file": "assets/audio/guide/demo/g3ela-7-1-ww-6.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demo.clips[6]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three sections, just like a real travel guide. About the Place, Things to Do and Helpful Tips.",
+   "chars": 94,
+   "file": "assets/audio/guide/demo/g3ela-7-1-ww-7.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now plan yours. Pick one place you know well, and write a few notes for each section.",
+   "chars": 85,
+   "file": "assets/audio/guide/demo/g3ela-7-1-ww-end.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What place will you write about?",
+   "chars": 32,
+   "file": "assets/audio/guide/demo/g3ela-7-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. You probably know the best spots already.",
+   "chars": 48,
+   "file": "assets/audio/guide/demo/g3ela-7-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Think about what a first-time visitor should see.",
+   "chars": 55,
+   "file": "assets/audio/guide/demo/g3ela-7-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Fun! Pick the parts of the town you remember best.",
+   "chars": 50,
+   "file": "assets/audio/guide/demo/g3ela-7-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Think of a place you go a lot. You’re already the expert on it.",
+   "chars": 63,
+   "file": "assets/audio/guide/demo/g3ela-7-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demos[0].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a word: helpful. Let’s look at the very end of it.",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-7-1-morph-1.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demos[0].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "See the f, the u and the l at the end? Cover them with your finger. Help is left, and help is a real word.",
+   "chars": 106,
+   "file": "assets/audio/guide/demo/g3ela-7-1-morph-2.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demos[0].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So the word has two parts: the base word help, plus the suffix ful.",
+   "chars": 67,
+   "file": "assets/audio/guide/demo/g3ela-7-1-morph-3.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demos[0].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ful means full of. So helpful means full of help. A helpful friend is full of help. And look: the suffix ful has just one l, even though the word full has two.",
+   "chars": 159,
+   "file": "assets/audio/guide/demo/g3ela-7-1-morph-4.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demos[0].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now try one with me.",
+   "chars": 20,
+   "file": "assets/audio/guide/demo/g3ela-7-1-morph-end.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demos[1].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a word from today’s article: heading. Let’s see what the article tells us.",
+   "chars": 81,
+   "file": "assets/audio/guide/demo/g3ela-7-1-vocab-1.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demos[1].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look right after the word: is a title for one part of the text. When an article says a word is something, it’s telling you what it means.",
+   "chars": 137,
+   "file": "assets/audio/guide/demo/g3ela-7-1-vocab-2.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demos[1].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "And the next sentence tells its job. It tells what that part is about.",
+   "chars": 70,
+   "file": "assets/audio/guide/demo/g3ela-7-1-vocab-3.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demos[1].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So a heading is a title for one part of an article. In a cookbook, the heading Cookies tells you every recipe under it is a cookie.",
+   "chars": 131,
+   "file": "assets/audio/guide/demo/g3ela-7-1-vocab-4.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demos[1].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s the trick. When an article says a word is something, the words right after it often tell what it means. Now try one with me.",
+   "chars": 131,
+   "file": "assets/audio/guide/demo/g3ela-7-1-vocab-end.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demos[2].clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I’m writing a postcard. I wrote where I am and the date at the top. Does it look right?",
+   "chars": 87,
+   "file": "assets/audio/guide/demo/g3ela-7-1-gram-1.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demos[2].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Orlando and Florida are names, so they get capitals. And a comma goes between the city and the state.",
+   "chars": 101,
+   "file": "assets/audio/guide/demo/g3ela-7-1-gram-2.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demos[2].clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "June is a month, so it gets a capital. Then I put a comma between the day and the year.",
+   "chars": 87,
+   "file": "assets/audio/guide/demo/g3ela-7-1-gram-3.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demos[2].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Right. The comma keeps the two numbers apart. Without it, five and twenty twenty six would run together.",
+   "chars": 104,
+   "file": "assets/audio/guide/demo/g3ela-7-1-gram-4.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demos[2].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "A comma goes between a city and its state, and between the day and the year.",
+   "chars": 76,
+   "file": "assets/audio/guide/demo/g3ela-7-1-gram-end.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demos[3].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Hum has one short vowel, the short u, and one last consonant, the m. So I double the m: humming.",
+   "chars": 96,
+   "file": "assets/audio/guide/demo/g3ela-7-1-spell-1.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demos[3].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Red has a short e and ends with one d. Double the d, then add er: redder. It works with er and est, too.",
+   "chars": 104,
+   "file": "assets/audio/guide/demo/g3ela-7-1-spell-2.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demos[3].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Jump ends with two consonants, m and p. That’s not one consonant, so nothing doubles. I just add ing: jumping.",
+   "chars": 110,
+   "file": "assets/audio/guide/demo/g3ela-7-1-spell-3.mp3"
+  },
+  {
+   "lesson": "7.1",
+   "kind": "demo",
+   "key": "demos[3].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at the end of the word. One short vowel, then one consonant? Double it. Anything else? Just add the ending.",
+   "chars": 112,
+   "file": "assets/audio/guide/demo/g3ela-7-1-spell-end.mp3"
+  },
+  {
+   "lesson": "7.2",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, you learned about text features, and you picked a place for your travel guide. Today you’ll read how people sent messages across long distances, from signal fires to email. Here’s something to think about: if you had no phone, how would you send a message to a friend in another state?",
+   "chars": 310,
+   "file": "assets/audio/guide/opti/g3ela-7-2-welcome.mp3"
+  },
+  {
+   "lesson": "7.2",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today’s article tells how sending messages changed over time, from long ago to today. Good readers find the central idea. Sometimes the author hands it to you in one sentence that sums up all the facts. For example, after telling about bikes, cars and trains, an author might write: each one helped people travel farther. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 392,
+   "file": "assets/audio/guide/opti/g3ela-7-2-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "7.2",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. Look for a city and a state. A comma goes between them, like Austin, Texas. And watch the middle of a sentence: when the state isn’t the last word, a comma goes after it too. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 288,
+   "file": "assets/audio/guide/opti/g3ela-7-2-teach-dol.mp3"
+  },
+  {
+   "lesson": "7.2",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Remember, the suffix ful means full of. Today you’ll find the base word inside each ful word. Here’s a trick: cover the ful with your finger. For example, cover the ful in painful, and pain is left. Then match.",
+   "chars": 228,
+   "file": "assets/audio/guide/opti/g3ela-7-2-teach-morph.mp3"
+  },
+  {
+   "lesson": "7.2",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll match four words to their meanings: telegraph, invention, scroll and instant. You’ll see them all in today’s article. Here’s a tip: some words have a smaller word inside. For example, in invention, I hear invent, and to invent is to make something new.",
+   "chars": 277,
+   "file": "assets/audio/guide/opti/g3ela-7-2-teach-vocab.mp3"
+  },
+  {
+   "lesson": "7.2",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Remember where commas go: between the day and the year, and between a city and its state. Today you’ll find whole sentences with every comma right. For example: We swam in Naples, Florida, on June 3, 2025. Count the commas: there are three. Try one with me first.",
+   "chars": 281,
+   "file": "assets/audio/guide/opti/g3ela-7-2-teach-gram.mp3"
+  },
+  {
+   "lesson": "7.2",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Remember, one short vowel plus one last consonant means double it. Today you’ll pick the right spelling. Find the base word first. For example, in fanning, the base word is fan. Short a, one n, so the n doubles: f, a, n, n, i, n, g.",
+   "chars": 250,
+   "file": "assets/audio/guide/opti/g3ela-7-2-teach-spell.mp3"
+  },
+  {
+   "lesson": "7.2",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read a true article called How People Communicate Across Distance. Read the Pause and Think question first. Stop after the part about the telegraph and the telephone, and put three ways of sending messages in order. Then read to the end, and look at the author’s sentence below it.",
+   "chars": 294,
+   "file": "assets/audio/guide/opti/g3ela-7-2-teach-read.mp3"
+  },
+  {
+   "lesson": "7.2",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud what people used long ago to send messages. Then answer the two questions in full sentences. To tell how something helped, try: it let people. For example: The bus let people ride across town.",
+   "chars": 242,
+   "file": "assets/audio/guide/opti/g3ela-7-2-teach-chq.mp3"
+  },
+  {
+   "lesson": "7.2",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today you’ll write the first section of your travel guide: About the Place. Tell where your place is, and what it looks, sounds or feels like. Remember, a visitor has never been there. For example, instead of, the beach is pretty, try, the sand is white and soft, and the waves are loud. Watch Clara paint a picture.",
+   "chars": 325,
+   "file": "assets/audio/guide/opti/g3ela-7-2-teach-write.mp3"
+  },
+  {
+   "lesson": "7.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I wrote my About the Place section. It’s two sentences.",
+   "chars": 55,
+   "file": "assets/audio/guide/demo/g3ela-7-2-ww-1.mp3"
+  },
+  {
+   "lesson": "7.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Nice doesn’t help me picture it. A visitor has never been there. What would they see?",
+   "chars": 85,
+   "file": "assets/audio/guide/demo/g3ela-7-2-ww-2.mp3"
+  },
+  {
+   "lesson": "7.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "It has a big blue lake, with tall oak trees all around it.",
+   "chars": 58,
+   "file": "assets/audio/guide/demo/g3ela-7-2-ww-3.mp3"
+  },
+  {
+   "lesson": "7.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "And a visitor doesn’t know where your house is. Where is the park?",
+   "chars": 66,
+   "file": "assets/audio/guide/demo/g3ela-7-2-ww-4.mp3"
+  },
+  {
+   "lesson": "7.2",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "It’s in Orlando, Florida, just two blocks from my house. Commas go around the state!",
+   "chars": 84,
+   "file": "assets/audio/guide/demo/g3ela-7-2-ww-5.mp3"
+  },
+  {
+   "lesson": "7.2",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "And something you can hear: in the morning, the ducks quack.",
+   "chars": 60,
+   "file": "assets/audio/guide/demo/g3ela-7-2-ww-6.mp3"
+  },
+  {
+   "lesson": "7.2",
+   "kind": "demo",
+   "key": "demo.clips[6]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now a visitor can see it and hear it, and they know where it is. That’s About the Place.",
+   "chars": 88,
+   "file": "assets/audio/guide/demo/g3ela-7-2-ww-7.mp3"
+  },
+  {
+   "lesson": "7.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write where your place is, and what it looks, sounds or feels like.",
+   "chars": 87,
+   "file": "assets/audio/guide/demo/g3ela-7-2-ww-end.mp3"
+  },
+  {
+   "lesson": "7.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What will a visitor notice first at your place?",
+   "chars": 47,
+   "file": "assets/audio/guide/demo/g3ela-7-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "7.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. A color, a size or a shape helps them picture it.",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-7-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "7.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ooh, sounds make a place feel real. Put that in.",
+   "chars": 48,
+   "file": "assets/audio/guide/demo/g3ela-7-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "7.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Fun! Popcorn, flowers, the ocean. Smells are great details.",
+   "chars": 59,
+   "file": "assets/audio/guide/demo/g3ela-7-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "7.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Close your eyes and pretend you’re there. What’s the first thing you notice?",
+   "chars": 76,
+   "file": "assets/audio/guide/demo/g3ela-7-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "7.3",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, you read how people sent messages, and you wrote the first section of your travel guide. Today you’ll travel across the whole United States, one region at a time. Here’s something to think about: if you could visit any place in the country, where would you go?",
+   "chars": 285,
+   "file": "assets/audio/guide/opti/g3ela-7-3-welcome.mp3"
+  },
+  {
+   "lesson": "7.3",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. Look for a city, a state and a date. Commas go between the city and the state, after the state, and between the day and the year. For example: We moved to Austin, Texas, on May 4, 2025. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 299,
+   "file": "assets/audio/guide/opti/g3ela-7-3-teach-dol.mp3"
+  },
+  {
+   "lesson": "7.3",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll find the word that means full of something. Look for the ending ful. Other endings mean other things. For example, in helping, the ing tells it’s going on. In helpful, the ful means full of help. So the ful word is the one you want.",
+   "chars": 257,
+   "file": "assets/audio/guide/opti/g3ela-7-3-teach-morph.mp3"
+  },
+  {
+   "lesson": "7.3",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll match four words about places: region, climate, canyon and desert. You’ll see them in today’s article. Here’s a tip: think of a real place. For example, the Sahara is a huge desert. It’s dry and sandy, with very little rain.",
+   "chars": 249,
+   "file": "assets/audio/guide/opti/g3ela-7-3-teach-vocab.mp3"
+  },
+  {
+   "lesson": "7.3",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Each sentence is missing one comma. Find where it goes. Read it out loud and listen for where a city meets its state, or a day meets its year. For example, in, I was born on June 8 2018, the comma goes after the 8: June 8, 2018.",
+   "chars": 246,
+   "file": "assets/audio/guide/opti/g3ela-7-3-teach-gram.mp3"
+  },
+  {
+   "lesson": "7.3",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll add endings to four words, and then explain the rule. Look at the end of each base word. One short vowel and one consonant? Double it, like fan becomes fanned. Two consonants at the end? Just add it, like fold becomes folded.",
+   "chars": 250,
+   "file": "assets/audio/guide/opti/g3ela-7-3-teach-spell.mp3"
+  },
+  {
+   "lesson": "7.3",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today’s article splits the United States into five parts, with a bold word for each one. Good readers use bold words like headings, to find a fact fast. For example, in a recipe book, you don’t read every page to find pancakes. You look for the heading Breakfast. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 334,
+   "file": "assets/audio/guide/opti/g3ela-7-3-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "7.3",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read a true article called Interesting Places in the United States. Read the Pause and Think question first. Stop after the Midwest, and use the bold words to find the region with the Great Lakes. Then read to the end, and look at the author’s sentence about California.",
+   "chars": 283,
+   "file": "assets/audio/guide/opti/g3ela-7-3-teach-read.mp3"
+  },
+  {
+   "lesson": "7.3",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud the five regions in the article. Then answer the two questions in full sentences. When you use a fact, tell where it came from. For example: The article says the Southwest is dry.",
+   "chars": 229,
+   "file": "assets/audio/guide/opti/g3ela-7-3-teach-chq.mp3"
+  },
+  {
+   "lesson": "7.3",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today you’ll write two sections: Things to Do and Helpful Tips. Name the best things to do. Then give tips, and give each tip a reason. For example, instead of, bring a jacket, try, bring a jacket, because the museum is cold inside. Watch Clara fix her tips.",
+   "chars": 267,
+   "file": "assets/audio/guide/opti/g3ela-7-3-teach-write.mp3"
+  },
+  {
+   "lesson": "7.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Here are my Helpful Tips. Are they helpful?",
+   "chars": 43,
+   "file": "assets/audio/guide/demo/g3ela-7-3-ww-1.mp3"
+  },
+  {
+   "lesson": "7.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Bring what? A visitor won’t know. And a good tip tells why, too.",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-7-3-ww-2.mp3"
+  },
+  {
+   "lesson": "7.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Bring bug spray, because mosquitoes love the lake in the summer.",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-7-3-ww-3.mp3"
+  },
+  {
+   "lesson": "7.3",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "And why the morning?",
+   "chars": 20,
+   "file": "assets/audio/guide/demo/g3ela-7-3-ww-4.mp3"
+  },
+  {
+   "lesson": "7.3",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Because the ducks are hungry then, and the paths aren’t crowded!",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-7-3-ww-5.mp3"
+  },
+  {
+   "lesson": "7.3",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now each tip says what to do and why. A visitor could use these tomorrow.",
+   "chars": 73,
+   "file": "assets/audio/guide/demo/g3ela-7-3-ww-6.mp3"
+  },
+  {
+   "lesson": "7.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write Things to Do, then two Helpful Tips, each with a reason.",
+   "chars": 82,
+   "file": "assets/audio/guide/demo/g3ela-7-3-ww-end.mp3"
+  },
+  {
+   "lesson": "7.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What’s the best thing to do at your place?",
+   "chars": 42,
+   "file": "assets/audio/guide/demo/g3ela-7-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "7.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Tell exactly where, like the tallest slide or the shady trail.",
+   "chars": 69,
+   "file": "assets/audio/guide/demo/g3ela-7-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "7.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Yum! Name the food, so your reader can almost taste it.",
+   "chars": 55,
+   "file": "assets/audio/guide/demo/g3ela-7-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "7.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Tell what they’ll see or learn there.",
+   "chars": 43,
+   "file": "assets/audio/guide/demo/g3ela-7-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "7.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Think about what you do every time you go. Start there.",
+   "chars": 55,
+   "file": "assets/audio/guide/demo/g3ela-7-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "7.4",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, you traveled across the United States and wrote two more sections of your guide. Today you’ll read what makes a travel guide great, and then you’ll publish yours. Here’s something to think about: what would make someone want to visit your place?",
+   "chars": 270,
+   "file": "assets/audio/guide/opti/g3ela-7-4-welcome.mp3"
+  },
+  {
+   "lesson": "7.4",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. It has a city, a state and a date, so count the commas you need: between the city and the state, after the state, and between the day and the year. That’s three. For example: We hiked in Denver, Colorado, on May 2, 2026. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 334,
+   "file": "assets/audio/guide/opti/g3ela-7-4-teach-dol.mp3"
+  },
+  {
+   "lesson": "7.4",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Remember, the suffix ful means full of. Today you’ll find the base word inside four more ful words. Cover the ful with your finger. For example, cover the ful in painful, and pain is left. Then match.",
+   "chars": 218,
+   "file": "assets/audio/guide/opti/g3ela-7-4-teach-morph.mp3"
+  },
+  {
+   "lesson": "7.4",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll match four travel guide words: vivid, organize, located and explore. Then you’ll use two of this week’s words in sentences. Here’s a tip: try the word in a sentence about your own guide. For example: My guide is organized with three headings.",
+   "chars": 267,
+   "file": "assets/audio/guide/opti/g3ela-7-4-teach-vocab.mp3"
+  },
+  {
+   "lesson": "7.4",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Each sentence is missing one comma. Read it out loud and find where the city meets the state, or the day meets the year. For example, in, Mom flew to Eugene Oregon, the comma goes after Eugene: Eugene, Oregon.",
+   "chars": 227,
+   "file": "assets/audio/guide/opti/g3ela-7-4-teach-gram.mp3"
+  },
+  {
+   "lesson": "7.4",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll sort eight words: did the last letter double, or not? Find the base word first. For example, in planned, the base word is plan. Short a, one n, so it doubled. In wanted, the base word is want. Two consonants at the end, so nothing doubled.",
+   "chars": 264,
+   "file": "assets/audio/guide/opti/g3ela-7-4-teach-spell.mp3"
+  },
+  {
+   "lesson": "7.4",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today’s article tells what makes a good travel guide. The author names the parts with First, Second and Third. Good readers find the central idea, then list the parts. For example, a recipe might say: first, mix. Second, bake. Third, let it cool. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 317,
+   "file": "assets/audio/guide/opti/g3ela-7-4-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "7.4",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read a true article called What Is a Travel Guide? Read the Pause and Think question first. Stop after the three parts, and check: does your guide have all three? Then read to the end, and look at the author’s last sentence below it.",
+   "chars": 246,
+   "file": "assets/audio/guide/opti/g3ela-7-4-teach-read.mp3"
+  },
+  {
+   "lesson": "7.4",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud what a travel guide helps people do. Then answer the two questions in full sentences. When you list parts, use first, second and third. For example: First, wash your hands. Second, dry them. Third, hang up the towel.",
+   "chars": 266,
+   "file": "assets/audio/guide/opti/g3ela-7-4-teach-chq.mp3"
+  },
+  {
+   "lesson": "7.4",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today you’ll publish your travel guide! Put all three sections together. Add a title on top that names your place. Check that each section has its heading. Then end with a sentence that makes your reader feel like they’re there. For example: At the beach, you can almost taste the salty air. Watch Clara put hers together.",
+   "chars": 331,
+   "file": "assets/audio/guide/opti/g3ela-7-4-teach-write.mp3"
+  },
+  {
+   "lesson": "7.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I put all three sections together! Is my travel guide ready?",
+   "chars": 60,
+   "file": "assets/audio/guide/demo/g3ela-7-4-ww-1.mp3"
+  },
+  {
+   "lesson": "7.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Almost. The top line is your title. Lakeside Park is the place, but what is this writing?",
+   "chars": 89,
+   "file": "assets/audio/guide/demo/g3ela-7-4-ww-2.mp3"
+  },
+  {
+   "lesson": "7.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "A Visitor’s Guide to Lakeside Park. Now a reader knows it’s a travel guide.",
+   "chars": 75,
+   "file": "assets/audio/guide/demo/g3ela-7-4-ww-3.mp3"
+  },
+  {
+   "lesson": "7.4",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Your headings are all there: About the Place, Things to Do and Helpful Tips. A reader can jump right to the part they want.",
+   "chars": 123,
+   "file": "assets/audio/guide/demo/g3ela-7-4-ww-4.mp3"
+  },
+  {
+   "lesson": "7.4",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "And I’ll end with a sentence that makes my reader feel like they’re already there.",
+   "chars": 82,
+   "file": "assets/audio/guide/demo/g3ela-7-4-ww-5.mp3"
+  },
+  {
+   "lesson": "7.4",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "A title, three headings and a strong ending. Clara’s guide is published!",
+   "chars": 72,
+   "file": "assets/audio/guide/demo/g3ela-7-4-ww-6.mp3"
+  },
+  {
+   "lesson": "7.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Put your whole guide together, add a title and end with a sentence that pulls your reader in.",
+   "chars": 113,
+   "file": "assets/audio/guide/demo/g3ela-7-4-ww-end.mp3"
+  },
+  {
+   "lesson": "7.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Who would you like to read your travel guide?",
+   "chars": 45,
+   "file": "assets/audio/guide/demo/g3ela-7-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "7.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Ask them if they want to go there now!",
+   "chars": 45,
+   "file": "assets/audio/guide/demo/g3ela-7-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "7.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Fun! Maybe you can visit your place together.",
+   "chars": 45,
+   "file": "assets/audio/guide/demo/g3ela-7-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "7.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "So kind. Your guide could help them find a favorite spot.",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-7-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "7.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Think about who has never been to your place. They’re the perfect reader.",
+   "chars": 73,
+   "file": "assets/audio/guide/demo/g3ela-7-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 16388
+}

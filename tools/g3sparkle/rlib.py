@@ -153,13 +153,13 @@ def lens_body(intro, lenses, journal_text, extra=None):
       '<div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin:10px 0;">\n<div class="key-concept-label" style="color:#3D5285;">&#x1F50D; How to Do It</div>\n'
       '<ol style="margin:6px 0 6px 20px;font-size:14px;color:#3A4A6B;line-height:1.8;">\n' + lis + '</ol>\n</div>\n' + journal(journal_text))
 
-def read_body(do_text, pause_html, chapter_label, prompt, deco='📬'):
+def read_body(do_text, pause_html, chapter_label, prompt, deco='📬', book='Flat Stanley'):
     return (do(do_text, 'read') +
       '<div class="pause-columns"><div class="pause-col">\n<div class="socratic-box" style="margin-bottom:0;"><div class="socratic-label">⏸️ Pause &amp; Think</div>\n'
       '<p class="socratic-q">' + pause_html + '</p></div>\n</div></div>\n'
       '<div class="open-book-wrap"><div class="open-book-cover"></div><div class="open-book-spine"></div><div class="open-book-pages-3"></div><div class="open-book-pages-2"></div><div class="open-book-pages-1"></div>\n'
       '<div class="open-book"><div class="open-book-left"><div class="open-book-left-deco">' + deco + '</div></div>\n'
-      '<div class="open-book-right"><div class="open-book-title"><em>Flat Stanley</em></div><div style="height:10px;"></div>\n'
+      '<div class="open-book-right"><div class="open-book-title"><em>' + book + '</em></div><div style="height:10px;"></div>\n'
       '<div class="open-book-chapter" style="font-size:14px;color:#7A88A8;font-style:normal;font-family:\'Nunito\',sans-serif;font-weight:700;">' + chapter_label + '</div>\n'
       '<div class="open-book-prompt" style="margin-top:8px;">' + prompt + '</div></div></div></div>\n')
 
@@ -171,6 +171,7 @@ def chq_body(do_text, say_text, q1, ph1, q2, ph2):
       '<textarea class="journal-box" id="journal-q3" data-label="Q2: %s" placeholder="%s" oninput="autoSave(this,\'dot-q3\');gatherAnswers();" style="min-height:60px;"></textarea>\n' % (re.sub('<[^>]+>', '', q2).replace('"', '&quot;'), ph2))
 
 NARRATIVE = (['Seed Ideas', 'Plan', 'Draft', 'Revise', 'Publish'], 'Your true story, step by step')
+FICTION = (['Seed Ideas', 'Develop', 'Draft', 'Revise', 'Publish'], 'Your made-up story, step by step')
 LETTER = (['Learn the Parts', 'Heading and Greeting', 'Body', 'Closing and Check'], 'Your friendly letter, step by step')
 
 def ww_head(today, step=0, arc=NARRATIVE):
@@ -273,3 +274,37 @@ def fill_game(items, btn='checkMorphFill(this)'):
 def quote_swap(p, new):
     """the header quote under the lesson title (one per page)"""
     p.resub(r'(<div class="[^"]*quote[^"]*">\s*)&ldquo;.*?&rdquo;', lambda m: m.group(1) + '&ldquo;' + new + '&rdquo;')
+
+CHIP_CSS = ('.g3-chips .spotter-word{display:inline-block;border:2px solid #C8DCEE;background:#fff;padding:6px 14px;margin:4px 6px 4px 0;'
+            'border-radius:10px;font-weight:700;}\n')
+
+def chip_rows(p):
+    """multi-word choices in a spotter row (dates, places, whole sentences) show as separate chips"""
+    if '.g3-chips .spotter-word' not in p.s:
+        p.s = p.s.replace('</style>', CHIP_CSS + '</style>', 1)
+
+
+# ── week 8+ (Despereaux): these pages gather with a multi-line var sections = [...] list plus a mini-game tally ──
+SECTIONS8 = ("  var sections = [\n    { title: '🌅 WARM-UP', ids: ['journal-dol'] },\n    { title: '🔤 WORD STUDY', ids: ['journal-swyk'] },\n"
+             "    { title: '📖 CHAPTER THINKING', ids: ['journal-q2', 'journal-q3'] },\n    { title: '✍️ WRITER\\'S WORKSHOP', ids: ['journal-writing'] }\n  ];\n")
+
+def common8(p, checklist):
+    """common() for the Despereaux pages: CPALMS, tap-to-learn DOL, the 5-box gather and the turn-in checklist.
+    The old mini-game tally read page globals (spot1-4, sortPlaced) that the rebuilt games don't all have, so it goes."""
+    from plain_wk01 import DOL_CSS, DOL_JS
+    p.rep('<div class="standards-group-label">Florida B.E.S.T.</div>', '<div class="standards-group-label">CPALMS</div>')
+    if 'function dolHighlight' not in p.s:
+        p.s = p.s.replace('</style>', DOL_CSS + '\n</style>', 1)
+        p.rep('function expandIntro() {', DOL_JS + '\nfunction expandIntro() {')
+    p.resub(r"  var sections = \[.*?\];\n", SECTIONS8.replace('\\', '\\\\'))
+    p.resub(r'(\.rwm-step-label \{[^}]*?color: )#55C8E8', r'\g<1>#1B7A9A')   # 45e22ee (Bethany's PC): readable label color, weeks 8-16
+    p.resub(r"  // Mini-game results\n.*?(?=  var gathered)", '')
+    items = re.findall(r'<div class="turn-in-item" onclick="toggleCheck\(this\)">.*?</div></div>', p.s)
+    assert len(items) == len(checklist), (len(items), len(checklist))
+    for old, new in zip(items, checklist):
+        p.rep(old, re.sub(r'(turn-in-item-text">).*?(</div>)', lambda m: m.group(1) + new + m.group(2), old))
+
+def objectives8(p, objs):
+    """{'Reading:': text, ...} on the lesson's goal lines"""
+    for lab, text in objs.items():
+        p.resub(r'(<strong>' + re.escape(lab) + r'</strong>\s*).*?(?=</span>)', lambda m: m.group(1) + text)
