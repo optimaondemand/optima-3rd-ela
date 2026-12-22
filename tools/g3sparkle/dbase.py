@@ -214,3 +214,23 @@ VOCAB_MISS_W10D = {
  "crooked": "Roscuro’s broken heart heals, but in a lopsided way. Which meaning is about being bent, not straight?",
  "consequence": "The author says every action has one, no matter how small. Which meaning is about what happens because of something you did?",
  "outlaw": "The king declares that all rats are against the law. Which meaning is about being against the law?"}
+VOCAB_MISS_W11A = {
+ "resemble": "Mig’s ears start to look like pieces of cauliflower. Which meaning is about looking like something else?",
+ "unconcerned": "Uncle doesn’t care what Mig wants, and neither did her parents. Which meaning is about not caring?",
+ "billowing": "The tablecloth puffs out behind her father as he walks away. Which meaning is about puffing out in the wind?",
+ "duty": "The author says you must read on. Which meaning is about something you must do?"}
+VOCAB_MISS_W11B = {
+ "horizon": "Mig sees something glowing far away, where the sun is setting. Which meaning is about where the land meets the sky?",
+ "daintily": "The white horse sets its feet down high and careful. Which meaning is about small and careful?",
+ "slumbering": "Seeing the royal family wakes up a need that was asleep inside Mig. Which meaning is about sleeping?",
+ "nonsense": "Uncle thinks Mig’s wish to be a princess is silly. Which meaning is about silly talk?"}
+VOCAB_MISS_W11C = {
+ "innumerable": "The author says Mig got so many clouts they were uncountable. Which meaning is about too many to count?",
+ "possessions": "Uncle says his sheep and his girl are all he has left. Which meaning is about things that belong to someone?",
+ "dour": "Louise never laughs. Ever. Which meaning is about being serious and gloomy?",
+ "sympathy": "The Pea is sorry that Mig’s mother died too. Which meaning is about feeling sorry for someone?"}
+VOCAB_MISS_W11D = {
+ "seamstress": "Mig is supposed to sew, but she sews a cloak to her own dress. Which meaning is about a sewing job?",
+ "reputation": "Everyone knows Cook is good with difficult helpers. Which meaning is about what people think of someone?",
+ "depths": "The smell comes up from the deepest, darkest part of the dungeon. Which meaning is about the deepest parts?",
+ "bungle": "Cook is sure Mig will mess up the job. Which meaning is about doing something badly?"}

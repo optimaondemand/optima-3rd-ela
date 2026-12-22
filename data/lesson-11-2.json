@@ -1,0 +1,564 @@
+{
+ "refresh": 1,
+ "wsprog": 1,
+ "writingFocus": "revise",
+ "carryLids": [
+  "10.2",
+  "10.3",
+  "11.1"
+ ],
+ "carryTitle": "Your draft and your first revision",
+ "connector": "Last time, you met Miggery Sow and her vicious circle, and you added a cause to your story. Today Mig sees something that changes her, and you link your events.",
+ "transcripts": {
+  "welcome": "Welcome back! Last time, you met Miggery Sow and her hard life with Uncle. Today, on her seventh birthday, Mig sees something glowing in the field. Here’s something to watch for: what causes Mig to feel hope for the very first time?"
+ },
+ "glossary": [
+  {
+   "w": "revise",
+   "m": "to make your writing better by changing it"
+  },
+  {
+   "w": "cause",
+   "m": "why something happens"
+  },
+  {
+   "w": "effect",
+   "m": "what happens because of something else"
+  },
+  {
+   "w": "suffix",
+   "m": "a word part added to the end of a word, like ness in sadness"
+  },
+  {
+   "w": "agree",
+   "m": "in grammar, when the verb matches its subject: Mig hopes, the girls hope"
+  },
+  {
+   "w": "possessive",
+   "m": "a word that shows who owns something: Mig’s ears"
+  },
+  {
+   "w": "plural",
+   "m": "a word that means more than one: two hens"
+  },
+  {
+   "w": "clout",
+   "m": "a hard hit, like a smack on the ear"
+  },
+  {
+   "w": "servant",
+   "m": "someone whose job is to work in another person’s house"
+  },
+  {
+   "w": "horizon",
+   "m": "where the land seems to meet the sky"
+  },
+  {
+   "w": "rhymed verse",
+   "m": "a poem where the ends of lines sound alike"
+  }
+ ],
+ "sayWords": [
+  "horizon",
+  "daintily",
+  "slumbering",
+  "nonsense"
+ ],
+ "notes": {
+  "wgrd": "Good readers track cause and effect: why something happens, and what happens because of it.",
+  "vocab": [
+   [
+    "horizon",
+    "the line far away where the land seems to meet the sky"
+   ],
+   [
+    "daintily",
+    "in a small, careful, delicate way"
+   ],
+   [
+    "slumbering",
+    "sleeping, or quietly waiting to wake up"
+   ],
+   [
+    "nonsense",
+    "silly talk that doesn’t make sense"
+   ]
+  ],
+  "wordParts": "The suffix ness turns a describing word into a thing: sad + ness = sadness, the state of being sad.",
+  "grammar": "The verb agrees with its subject. One: the verb usually gets an s (Mig hopes). More than one: no s (the girls hope).",
+  "spelling": "A plural means more than one and has no apostrophe (two cats). A possessive shows who owns something, with ’s (the cat’s bowl)."
+ },
+ "dol": {
+  "a": {
+   "raw": "the dogs barks at the mail carrier on monday",
+   "fixed": "<strong>T</strong>he dogs <strong>bark</strong> at the mail carrier on <strong>M</strong>onday<strong>.</strong>",
+   "why": "The sentence starts with a capital. Dogs is more than one, so the verb has no s: bark. Monday is a day of the week, so it needs a capital. The sentence ends with a period."
+  },
+  "b": {
+   "raw": "our teacher read to us on friday",
+   "fixed": "<strong>O</strong>ur teacher <strong>reads</strong> to us on <strong>F</strong>riday<strong>.</strong>",
+   "why": "The sentence starts with a capital. Teacher is one, so the verb gets an s: reads. Friday is a day of the week, so it needs a capital. The sentence ends with a period."
+  }
+ },
+ "flags": {
+  "journal-q2": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q3": {
+   "quote": false,
+   "count": 2
+  }
+ },
+ "scholar": {
+  "journal-q2": "… and tell what Mig does with her hand when she feels it.",
+  "journal-q3": "… and tell what Uncle puts on his own head."
+ },
+ "virtue": {
+  "name": "kindness",
+  "title": "Kindness Watch: Was it kind?",
+  "items": [
+   {
+    "t": "The Pea waves to Mig and calls out, “Hello!”",
+    "ok": true,
+    "why": "She says hello to a girl she has never met."
+   },
+   {
+    "t": "The Pea gets upset that Mig doesn’t wave back, because she is a princess.",
+    "ok": false,
+    "why": "She thinks Mig should wave just because she’s a princess. That’s not thinking about Mig."
+   },
+   {
+    "t": "Uncle laughs at Mig’s wish to be a princess.",
+    "ok": false,
+    "why": "He makes fun of the thing she hopes for most."
+   }
+  ]
+ },
+ "since": {
+  "reveal": {
+   "11.1": "It’s the royal family! They glitter so brightly that Mig thinks for a moment it’s the sun."
+  }
+ },
+ "predict": {
+  "title": "What will happen next?",
+  "sub": "Make a guess. Next lesson, Opti will show you if you were right.",
+  "q": "In Chapter 28, a soldier knocks on Uncle’s door. Why do you think he comes?",
+  "opts": [
+   "To take the kettle and spoons",
+   "To bring Mig a present",
+   "To ask for directions"
+  ]
+ },
+ "wordgame": {
+  "type": "tower",
+  "title": "Mig’s Wish",
+  "sub": "Mig wishes she could be a princess. Every right answer lights a step up the tower.",
+  "look": "This is a castle tower at night. Tiny stairs zig-zag up the stone wall. You light 8 steps each day this week. On Day 4 you reach the glowing window at the top.",
+  "todo": "Read the question. Tap the answer you think is right. A right answer lights the next step.",
+  "win": "Today’s 8 steps are lit. Come back next lesson to climb higher.",
+  "winWeek": "You reached the glowing window at the top. Gor!",
+  "items": [
+   {
+    "title": "Find the base word",
+    "q": "What is the base word in <b>fondness</b>?",
+    "opts": [
+     "fondn",
+     "fond"
+    ],
+    "a": 1,
+    "why": "fond + ness. Fondness is the state of being fond of something, or liking it.",
+    "miss": {
+     "0": "Fondn isn’t a word. Cover the ness. What’s left?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "What does it mean?",
+    "q": "What does <b>rudeness</b> mean?",
+    "opts": [
+     "being rude",
+     "being polite"
+    ],
+    "a": 0,
+    "why": "rude + ness. Rudeness is the state of being rude.",
+    "miss": {
+     "1": "Cover the ness. Rude is left. Is that rude, or polite?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Pick the word",
+    "q": "Which word means <b>the state of being smooth</b>?",
+    "opts": [
+     "smoothly",
+     "smoothness"
+    ],
+    "a": 1,
+    "why": "smooth + ness = smoothness.",
+    "miss": {
+     "0": "Smoothly ends in ly. That tells how something is done. Which one ends in ness?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Pick the word",
+    "q": "Which word is built on the base word <b>ripe</b>?",
+    "opts": [
+     "ripeness",
+     "ripple"
+    ],
+    "a": 0,
+    "why": "ripe + ness. Ripeness is how ripe a fruit is.",
+    "miss": {
+     "1": "Ripple starts with r, i, p, but ripe isn’t hiding inside it."
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Owner or more than one?",
+    "q": "The nest belongs to the <b>robin</b>. Which is right?",
+    "opts": [
+     "the robins nest",
+     "the robin’s nest"
+    ],
+    "a": 1,
+    "why": "The robin owns the nest, so add an apostrophe and s.",
+    "miss": {
+     "0": "Who owns the nest? The robin. An owner needs an apostrophe."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Owner or more than one?",
+    "q": "There are lots of them. Which is right for more than one <b>pumpkin</b>?",
+    "opts": [
+     "lots of pumpkins",
+     "lots of pumpkin’s"
+    ],
+    "a": 0,
+    "why": "Lots of pumpkins just means more than one. No apostrophe.",
+    "miss": {
+     "1": "The pumpkins don’t own anything. A plural has no apostrophe."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Owner or more than one?",
+    "q": "The leash belongs to the <b>puppy</b>. Which is right?",
+    "opts": [
+     "the puppy’s leash",
+     "the puppys leash"
+    ],
+    "a": 0,
+    "why": "The puppy owns the leash, so add an apostrophe and s.",
+    "miss": {
+     "1": "Who owns the leash? The puppy. An owner needs an apostrophe."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Owner or more than one?",
+    "q": "There are two of them. Which is right for more than one <b>basket</b>?",
+    "opts": [
+     "two basket’s",
+     "two baskets"
+    ],
+    "a": 1,
+    "why": "Two baskets just means more than one. No apostrophe.",
+    "miss": {
+     "0": "The baskets don’t own anything. A plural has no apostrophe."
+    },
+    "s": "spell"
+   }
+  ]
+ },
+ "miss": {
+  "match": {
+   "horizon": "Mig sees something glowing far away, where the sun is setting. Which meaning is about where the land meets the sky?",
+   "daintily": "The white horse sets its feet down high and careful. Which meaning is about small and careful?",
+   "slumbering": "Seeing the royal family wakes up a need that was asleep inside Mig. Which meaning is about sleeping?",
+   "nonsense": "Uncle thinks Mig’s wish to be a princess is silly. Which meaning is about silly talk?"
+  },
+  "morph": {
+   "kindness": "Cover the ness. Kind is left. Which meaning is about being kind?",
+   "fairness": "Cover the ness. Fair is left. Which meaning is about being fair?",
+   "illness": "Cover the ness. Ill is left. Ill means sick. Which meaning is about being sick?",
+   "stillness": "Cover the ness. Still is left. Still means not moving. Which meaning fits?"
+  },
+  "spot": {
+   "gspot1": "Mig is one girl. When the subject is one, the verb usually gets an s.",
+   "gspot2": "Knights is more than one. When the subject is more than one, the verb has no s.",
+   "gspot3": "The princess is one girl. When the subject is one, the verb usually gets an s.",
+   "gspot4": "Uncle is one man. When the subject is one, the verb usually gets an s.",
+   "spell1": "The legs belong to the horse. An owner needs an apostrophe and s.",
+   "spell2": "Two crowns just means more than one. The crowns don’t own anything, so no apostrophe.",
+   "spell3": "The kettle belongs to Uncle. An owner needs an apostrophe and s.",
+   "spell4": "Many knights just means more than one. They don’t own anything here, so no apostrophe."
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which pair of events is linked, so one causes the next?",
+   "opts": [
+    {
+     "t": "Wren made posters. The sky was blue.",
+     "ok": false,
+     "why": "The blue sky didn’t happen because of the posters. Which pair is linked?"
+    },
+    {
+     "t": "Mason tore down the posters, so nobody knew about the garden.",
+     "ok": true,
+     "why": "Yes! Tearing down the posters causes nobody to know. The first event causes the second."
+    },
+    {
+     "t": "Wren ate lunch. Then she had math.",
+     "ok": false,
+     "why": "Those just happen in order. Lunch doesn’t cause math. Which pair is linked?"
+    }
+   ]
+  }
+ ],
+ "demo": {
+  "title": "Clara links her events",
+  "doc": "Mason tore down the posters.\nOn Thursday, the bulldozer came.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "Here are two events from my middle. They just sit there, one after the other."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "Mason tore down the posters.",
+    "say": "What happened because Mason tore them down? In the book, one thing leads to the next. The queen dies, so the king makes soup against the law, so the soldier comes for Mig."
+   },
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "Oh! Because the posters were gone, nobody knew the garden was in danger."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "find": "Mason tore down the posters.",
+    "text": "Mason tore down the posters, so nobody knew the garden was in danger.",
+    "say": "Mason tore down the posters, so nobody knew the garden was in danger."
+   },
+   {
+    "who": "opti",
+    "act": "none",
+    "say": "And because nobody knew, what happens when the bulldozer comes?"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "find": "On Thursday, the bulldozer came.",
+    "text": "So on Thursday, when the bulldozer came, Wren had to face it all alone.",
+    "say": "So on Thursday, when the bulldozer came, Wren had to face it all alone."
+   }
+  ],
+  "end": "Now it’s your turn. Find two events that sit next to each other in your story. Link them, so the first one causes the second.",
+  "ask": {
+   "who": "clara",
+   "q": "Which two events will you link?",
+   "opts": [
+    {
+     "t": "The beginning and the problem",
+     "reply": "Good. What causes the problem to start?"
+    },
+    {
+     "t": "The troublemaker and the worst moment",
+     "reply": "Nice. How does the troublemaker make the worst moment happen?"
+    },
+    {
+     "t": "The worst moment and the ending",
+     "reply": "Ooh. What does the worst moment cause your character to do?"
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Read your middle out loud. After each event, ask: and because of that, what happened?"
+    }
+   ]
+  }
+ },
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My linked events",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My linked events",
+  "min": 40,
+  "items": [
+   "I picked two events next to each other.",
+   "I showed how the first event causes the second.",
+   "I used so, because or because of that."
+  ],
+  "next": "Next time, you’ll add more cause-and-effect words to your story."
+ },
+ "helper": {
+  "idle": "Scroll to any activity, then tap me. I’ll give you a hint about that part.",
+  "spots": [
+   {
+    "find": "Daily Oral",
+    "say": "Find the subject. Is it one, or more than one? Then check the verb."
+   },
+   {
+    "find": "Copywork",
+    "say": "Copy one word at a time. Look back at your book after each word to check it."
+   },
+   {
+    "find": "Mig’s Wish",
+    "say": "Read both choices out loud. You can scroll up to look at today’s rules again."
+   },
+   {
+    "find": "My Word Study Week",
+    "say": "These stars show your first try on each activity. Doing an activity again is great practice, but the stars stay the same."
+   },
+   {
+    "find": "Kindness Watch",
+    "say": "Ask: does this help someone feel cared for, or not?"
+   },
+   {
+    "find": "What Good Readers",
+    "say": "Find what Mig sees. Then find how it makes her feel. The first one causes the second."
+   },
+   {
+    "find": "Poetry",
+    "say": "Say the last word of each line out loud. Which ones sound alike?"
+   },
+   {
+    "find": "Morphology",
+    "say": "Cover the ness. Say the word that’s left. Then add the state of being."
+   },
+   {
+    "find": "Vocabulary",
+    "say": "Read the sentence first. Then flip the card. Does the meaning fit the sentence?"
+   },
+   {
+    "find": "Grammar",
+    "say": "Read the subject first. One, or more than one? Then pick the verb."
+   },
+   {
+    "find": "Spelling",
+    "say": "Ask: does it own something? Then it needs an apostrophe."
+   },
+   {
+    "find": "Read:",
+    "say": "Read the Pause and Think question first. It’s in Chapter 26."
+   },
+   {
+    "find": "What will happen next",
+    "say": "There’s no wrong guess. Think about the law the king made in Chapter 23."
+   },
+   {
+    "find": "Chapter Thinking",
+    "say": "Look back at Chapters 26 and 27. Find the feeling Mig has for the first time."
+   },
+   {
+    "find": "Writer",
+    "say": "After an event, ask: and because of that, what happened?",
+    "ask": [
+     {
+      "q": "Can I add a new sentence?",
+      "a": "Yes! Sometimes you need a new sentence to show what an event caused."
+     }
+    ]
+   }
+  ]
+ },
+ "teach": {
+  "dropTurnNotes": true,
+  "mods": [
+   {
+    "id": "wgrd",
+    "find": "What Good Readers",
+    "fold": [
+     ":scope > p:not(.g3-do)",
+     ":scope > .key-concept"
+    ],
+    "todo": "Listen to Opti. Then tap the lens you will use today.",
+    "script": "[warmly] Today, something causes Mig to change. Watch what she sees on her birthday, and how it makes her feel. For example, you see a rainbow after a gloomy day, and suddenly you feel cheerful. The rainbow is the cause, and the cheerful feeling is the effect. Pick one of the two lenses below. Then write in your journal."
+   },
+   {
+    "id": "dol",
+    "find": "Daily Oral",
+    "fold": [],
+    "todo": "Tap the yellow parts. Then pick Sentence A or B and type it the right way.",
+    "script": "Let’s fix a sentence. Find the subject first, then check the verb. For example: The boys run fast. Boys is more than one, so run has no s. And days of the week start with a capital letter. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way."
+   },
+   {
+    "id": "morph",
+    "find": "Morphology",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. Remember, ness means the state of being. Today you’ll match each ness word to what it means. Here’s a trick: cover the ness, say the word that’s left, then say being in front of it. For example, gladness. Cover the ness: glad. Gladness means being glad.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "vocab",
+    "find": "Vocabulary",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll meet four new words from Chapters 26 and 27. First, read each sentence and flip its card. Then match each word to its meaning. Here’s a tip: picture the scene. For example: The tiny kitten tiptoed across the piano keys. I can picture it stepping softly.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "gram",
+    "find": "Grammar",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll pick the verb that agrees with its subject. Read the subject first. Is it one, or more than one? For example: The bird sings. One bird, so sings gets an s. Then you’ll explain the rule in your own words.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "spell",
+    "find": "Spelling",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll pick the right spelling. Ask: does it show who owns something? Then it gets an apostrophe and s. Does it just mean more than one? Then no apostrophe. For example, the coach’s whistle, but three coaches.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "read",
+    "find": "^\\s*\\S*\\s*Read:",
+    "fold": [],
+    "todo": "Read the question first. Then read Chapters 26 and 27 in your book.",
+    "script": "Today you’ll read Chapters 26 and 27. Read the Pause and Think question first. It’s in Chapter 26, when the royal family rides past Mig in the field. Stop there and say your answer out loud. Then read Chapter 27, when Mig tells Uncle her wish."
+   },
+   {
+    "id": "chq",
+    "find": "Chapter Thinking",
+    "fold": [],
+    "todo": "Say your answer to the first question out loud. Then answer the two questions in full sentences.",
+    "script": "Now show what you understood. First, say out loud what Mig sees in the field. Then answer the two questions in full sentences. When you tell how something changes a character, tell what caused it. For example: The new kitten made Leo smile again, because he had been lonely."
+   },
+   {
+    "id": "write",
+    "find": "Writer.s Workshop",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen. Then find Revise on the path below. That’s your step today.",
+    "script": "[warmly] Last time, you added a cause to one part of your story. Today, you’ll link two events, so the first one causes the second. For example, instead of, It rained. Pebble stayed home, try, It rained so hard that the pond flooded, so Pebble stayed home. Now one event leads to the next. Watch Clara link hers.",
+    "label": "Opti: today’s goal"
+   }
+  ]
+ },
+ "plate": {
+  "src": "art/desp/desp-procession.jpg",
+  "alt": "A painting of a young king in gold clothes riding a white horse, with a crowd of riders behind him",
+  "credit": "Procession of the Youngest King (detail) · Benozzo Gozzoli, 1459 · Palazzo Medici Riccardi, Florence · Public domain",
+  "look": "A royal procession, glittering with gold. Picture Mig in her field as the king, the queen and the Pea ride by, shining so brightly she thinks it’s the sun."
+ }
+}
