@@ -308,3 +308,9 @@ def objectives8(p, objs):
     """{'Reading:': text, ...} on the lesson's goal lines"""
     for lab, text in objs.items():
         p.resub(r'(<strong>' + re.escape(lab) + r'</strong>\s*).*?(?=</span>)', lambda m: m.group(1) + text)
+
+
+def quote_strip(p, text, attr):
+    """Weeks 9+ quote strips aren't always wrapped in &ldquo; (quote_swap can't find them). text and attr are HTML."""
+    p.resub(r'(<div class="quote-strip-text">).*?(</div>)', lambda m: m.group(1) + text + m.group(2))
+    p.resub(r'(<div class="quote-strip-attr">).*?(</div>)', lambda m: m.group(1) + attr + m.group(2))

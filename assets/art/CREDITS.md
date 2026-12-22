@@ -113,3 +113,7 @@ Downloaded from Wikimedia Commons at 900 px wide (smaller originals kept at full
 - `desp/desp-lute.jpg` (8.2): The Lute Player · Orazio Gentileschi, about 1612–1620 · National Gallery of Art · CC0. Wikimedia Commons: File:Orazio Gentileschi, The Lute Player, c. 1612-1620, NGA 46434.jpg
 - `desp/desp-god-speed.jpg` (8.3): God Speed! · Edmund Blair Leighton, 1900 · Public domain. Wikimedia Commons: File:Edmund Blair Leighton - God Speed (1900).jpg
 - `desp/desp-accolade.jpg` (8.4): The Accolade · Edmund Blair Leighton, 1901 · Public domain. Wikimedia Commons: File:Accolade by Edmund Blair Leighton.jpg
+- `desp/desp-syndics.jpg` (9.1): The Syndics of the Drapers’ Guild · Rembrandt, 1662 · Rijksmuseum, Amsterdam · Public domain. Wikimedia Commons: File:Rembrandt - De Staalmeesters- het college van staalmeesters (waardijns) van het Amsterdamse lakenbereidersgilde - Google Art Project.jpg
+- `desp/desp-lacemaker.jpg` (9.2): The Lacemaker · Johannes Vermeer, about 1669–1671 · Louvre, Paris · Public domain. Wikimedia Commons: File:Johannes Vermeer - The lacemaker (c.1669-1671).jpg
+- `desp/desp-prison-stairs.jpg` (9.3): The Drawbridge, from the Imaginary Prisons · Giovanni Battista Piranesi, 1745, printed later · Public domain. Wikimedia Commons: File:Giovanni Battista Piranesi - The Drawbridge, plate VII from the series Carceri d'Invenzione - Google Art Project.jpg
+- `desp/desp-candle.jpg` (9.4): Saint Joseph the Carpenter · Georges de La Tour, about 1642 · Louvre, Paris · Public domain. Wikimedia Commons: File:Georges de La Tour 048.jpg

@@ -1,0 +1,1093 @@
+{
+ "week": 9,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "_note": "ElevenLabs voices for G3 ELA (eleven_v4, one take, no filter). Clara chosen by Bethany Dec 17 2026 after a test line on two voices (flow xMmHAzDA7o671ivVhxmS). Child voices can't be designed from a prompt, so Clara uses an existing library voice.",
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "9.1",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last week, Despereaux fell in love with the Princess Pea, and his father called the Mouse Council. This week, the Council decides what to do with him. Here’s something to watch for: every character wants something. What does each one want?",
+   "chars": 253,
+   "file": "assets/audio/guide/opti/g3ela-9-1-welcome.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] This week, ask one question about every character: what do they want? Then ask: what’s in the way? For example, a puppy wants the cookie on the table, but the table is too high. That’s a want, and something in the way. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 289,
+   "file": "assets/audio/guide/opti/g3ela-9-1-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. This week, watch for words that show who owns something. Add an apostrophe and s to the owner. For example, the bike that belongs to Sam is Sam’s bike. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 265,
+   "file": "assets/audio/guide/opti/g3ela-9-1-teach-dol.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn a new prefix: dis. Dis goes at the front of a word, and it means not, or the opposite. For example, dishonest means not honest. Watch me take one apart. Then you’ll find some base words.",
+   "chars": 217,
+   "file": "assets/audio/guide/opti/g3ela-9-1-teach-morph.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn four words from Chapters 8 and 9. Here’s a detective trick: sometimes an author tells you what a word is not, and then what it is. For example: The water wasn’t warm. It was frigid. It’s not warm, so frigid means very cold. Watch me try commanding.",
+   "chars": 279,
+   "file": "assets/audio/guide/opti/g3ela-9-1-teach-vocab.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn possessive nouns. A possessive noun shows who owns something. You add an apostrophe and s to the owner. For example, the hat that belongs to Mom is Mom’s hat. Watch Clara and me fix her sentence.",
+   "chars": 226,
+   "file": "assets/audio/guide/opti/g3ela-9-1-teach-gram.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn when a y changes to i. Look at the letter before the y. For example, fry. The letter before the y is r, a consonant, so fry plus ed is fried. Watch me add two endings.",
+   "chars": 198,
+   "file": "assets/audio/guide/opti/g3ela-9-1-teach-spell.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read Chapters 8 and 9. Read the Pause and Think question first. It’s in Chapter 8, when the Mouse Council votes. Stop there and say your answer out loud. Then read Chapter 9, where Furlough comes to get his brother.",
+   "chars": 228,
+   "file": "assets/audio/guide/opti/g3ela-9-1-teach-read.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud where the Mouse Council meets, and what they decide. Then answer the two questions in full sentences. When you tell what a character wants, tell what’s in the way too. For example: The cat wants the fish, but the bowl is too high.",
+   "chars": 280,
+   "file": "assets/audio/guide/opti/g3ela-9-1-teach-chq.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Last week you made a character. This week, you’ll give your character a problem. A problem is something your character wants, plus something in the way. Despereaux wants to be with the princess, but the Mouse Council wants him in the dungeon. For example, a turtle who is scared of water wants to visit his friend, but his friend lives across the pond. Let’s see how Clara finds Wren’s problem.",
+   "chars": 403,
+   "file": "assets/audio/guide/opti/g3ela-9-1-teach-write.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Wren loves the school garden. So I wrote: Wren wants to save the school garden.",
+   "chars": 79,
+   "file": "assets/audio/guide/demo/g3ela-9-1-ww-1.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Save it from what? Something has to be in the way. Despereaux wants to be with the princess, but the Mouse Council is in the way.",
+   "chars": 129,
+   "file": "assets/audio/guide/demo/g3ela-9-1-ww-2.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "But the school is going to pave it over for a parking lot!",
+   "chars": 58,
+   "file": "assets/audio/guide/demo/g3ela-9-1-ww-3.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "That’s a real problem. Is there a person who could stop it?",
+   "chars": 59,
+   "file": "assets/audio/guide/demo/g3ela-9-1-ww-4.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "And Principal Ortiz doesn’t believe plants can feel anything.",
+   "chars": 61,
+   "file": "assets/audio/guide/demo/g3ela-9-1-ww-5.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now Wren wants something, and two things are in her way. That’s a story problem.",
+   "chars": 80,
+   "file": "assets/audio/guide/demo/g3ela-9-1-ww-6.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write what your character wants. Then write what stands in the way.",
+   "chars": 87,
+   "file": "assets/audio/guide/demo/g3ela-9-1-ww-end.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What will stand in your character’s way?",
+   "chars": 40,
+   "file": "assets/audio/guide/demo/g3ela-9-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Who is it, and why do they say no?",
+   "chars": 40,
+   "file": "assets/audio/guide/demo/g3ela-9-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Like the Mouse Council’s rules! What rule gets in the way?",
+   "chars": 58,
+   "file": "assets/audio/guide/demo/g3ela-9-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ooh. What is your character afraid of?",
+   "chars": 38,
+   "file": "assets/audio/guide/demo/g3ela-9-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ask: what would make it really hard for my character to get what they want?",
+   "chars": 75,
+   "file": "assets/audio/guide/demo/g3ela-9-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demos[0].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a word: dishonest. Look at the front. See the d, i, s? Cover it with your finger. Honest is left, and honest is a real word.",
+   "chars": 131,
+   "file": "assets/audio/guide/demo/g3ela-9-1-morph-1.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demos[0].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So the word has two parts: the prefix dis, plus the base word honest.",
+   "chars": 69,
+   "file": "assets/audio/guide/demo/g3ela-9-1-morph-2.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demos[0].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Dis means not, or the opposite. Someone who is dishonest is not honest. They don’t tell the truth.",
+   "chars": 98,
+   "file": "assets/audio/guide/demo/g3ela-9-1-morph-3.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demos[0].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now try one with me.",
+   "chars": 20,
+   "file": "assets/audio/guide/demo/g3ela-9-1-morph-end.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demos[1].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a new word: commanding. Furlough says it about the Mouse Council.",
+   "chars": 72,
+   "file": "assets/audio/guide/demo/g3ela-9-1-vocab-1.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demos[1].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "First, Furlough says the Council isn’t asking. So commanding is not asking.",
+   "chars": 75,
+   "file": "assets/audio/guide/demo/g3ela-9-1-vocab-2.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demos[1].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Then he says they’re telling. Telling someone what they must do is giving an order.",
+   "chars": 83,
+   "file": "assets/audio/guide/demo/g3ela-9-1-vocab-3.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demos[1].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So commanding means giving an order that must be followed.",
+   "chars": 58,
+   "file": "assets/audio/guide/demo/g3ela-9-1-vocab-4.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demos[1].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s the trick. Sometimes an author tells you what a word is not, and then what it is. Put those clues together. Now try one with me.",
+   "chars": 135,
+   "file": "assets/audio/guide/demo/g3ela-9-1-vocab-end.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demos[2].clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I wrote about Wren’s garden. Here’s my sentence.",
+   "chars": 48,
+   "file": "assets/audio/guide/demo/g3ela-9-1-gram-1.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demos[2].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Who owns the garden? Wren does. To show that, put an apostrophe before the s.",
+   "chars": 77,
+   "file": "assets/audio/guide/demo/g3ela-9-1-gram-2.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demos[2].clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Wren’s garden. The apostrophe shows the garden is hers.",
+   "chars": 55,
+   "file": "assets/audio/guide/demo/g3ela-9-1-gram-3.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demos[2].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Whose bean plants are they? Grandpa Joe’s. He owns them.",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-9-1-gram-4.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demos[2].clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Grandpa Joe’s bean plants. Now you can tell who owns what.",
+   "chars": 58,
+   "file": "assets/audio/guide/demo/g3ela-9-1-gram-5.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demos[2].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "A possessive noun shows who owns something. Add an apostrophe and s to the owner.",
+   "chars": 81,
+   "file": "assets/audio/guide/demo/g3ela-9-1-gram-end.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demos[3].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s hurry. It ends in y, and the letter before the y is r. That’s a consonant.",
+   "chars": 81,
+   "file": "assets/audio/guide/demo/g3ela-9-1-spell-1.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demos[3].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So the y changes to i, then add ed: hurried.",
+   "chars": 44,
+   "file": "assets/audio/guide/demo/g3ela-9-1-spell-2.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demos[3].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now hurry plus ing.",
+   "chars": 19,
+   "file": "assets/audio/guide/demo/g3ela-9-1-spell-3.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demos[3].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ing starts with i. Two i’s in a row would look strange, so the y stays: hurrying.",
+   "chars": 81,
+   "file": "assets/audio/guide/demo/g3ela-9-1-spell-4.mp3"
+  },
+  {
+   "lesson": "9.1",
+   "kind": "demo",
+   "key": "demos[3].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Consonant and y? Change the y to i. But keep the y before ing, and keep it when a vowel comes before it.",
+   "chars": 104,
+   "file": "assets/audio/guide/demo/g3ela-9-1-spell-end.mp3"
+  },
+  {
+   "lesson": "9.2",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, the Mouse Council voted to send Despereaux to the dungeon. Today he stands in front of every mouse in the castle. Here’s something to watch for: you’ll meet a mouse called the threadmaster. What does he want for Despereaux?",
+   "chars": 248,
+   "file": "assets/audio/guide/opti/g3ela-9-2-welcome.mp3"
+  },
+  {
+   "lesson": "9.2",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today you meet two new characters, the Head Mouse and the threadmaster. Ask what each one wants. They want very different things for Despereaux. For example, at a soccer game, one coach wants her team to win, and the other coach wants his team to win. Same game, different wants. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 350,
+   "file": "assets/audio/guide/opti/g3ela-9-2-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "9.2",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. Look for a word that should show who owns something, and add an apostrophe and s. For example, the backpack that belongs to the girl is the girl’s backpack. And days of the week start with a capital letter. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 320,
+   "file": "assets/audio/guide/opti/g3ela-9-2-teach-dol.mp3"
+  },
+  {
+   "lesson": "9.2",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Remember, dis means not, or the opposite. Today you’ll match each dis word to what it means. Here’s a trick: cover the dis, say the word that’s left, then think of its opposite. For example, disappear. Cover the dis, and you get appear. Disappear is the opposite of appear.",
+   "chars": 291,
+   "file": "assets/audio/guide/opti/g3ela-9-2-teach-morph.mp3"
+  },
+  {
+   "lesson": "9.2",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll meet four new words from Chapters 10 and 11. First, read each sentence and flip its card. Then match each word to its meaning. Here’s a tip: look at what happens right before the word. For example: Lily finished the whole puzzle. She felt proud. Finishing the puzzle tells you why she felt proud.",
+   "chars": 321,
+   "file": "assets/audio/guide/opti/g3ela-9-2-teach-vocab.mp3"
+  },
+  {
+   "lesson": "9.2",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll find the possessive noun in each sentence. Look for the word with an apostrophe and s. Then ask who owns what. For example: The girl’s backpack was red. Girl’s has an apostrophe and s, so the backpack belongs to the girl. Then you’ll explain it in your own words.",
+   "chars": 288,
+   "file": "assets/audio/guide/opti/g3ela-9-2-teach-gram.mp3"
+  },
+  {
+   "lesson": "9.2",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll pick the right spelling when an ending goes on a word that ends in y. Find the letter before the y. For example, pity plus ed. The letter before the y is t, a consonant, so the y changes: pitied.",
+   "chars": 220,
+   "file": "assets/audio/guide/opti/g3ela-9-2-teach-spell.mp3"
+  },
+  {
+   "lesson": "9.2",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read Chapters 10 and 11. Read the Pause and Think question first. It’s at the trial, when the Head Mouse tells Despereaux to say he is sorry. Stop there and say your answer out loud. Then read on, and meet the threadmaster.",
+   "chars": 236,
+   "file": "assets/audio/guide/opti/g3ela-9-2-teach-read.mp3"
+  },
+  {
+   "lesson": "9.2",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud what the Head Mouse asks Despereaux to do. Then answer the two questions in full sentences. When something surprises you, tell why. For example: It was surprising, because the quiet kid gave the loudest speech.",
+   "chars": 260,
+   "file": "assets/audio/guide/opti/g3ela-9-2-teach-chq.mp3"
+  },
+  {
+   "lesson": "9.2",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Last time, you gave your character a problem. Today you’ll decide who helps, and who makes it harder. Almost every mouse turns against Despereaux, but the threadmaster whispers, be brave. For example, a turtle who is scared of water might get help from a friendly duck, and get teased by a crab. Watch Clara add a helper and a troublemaker.",
+   "chars": 349,
+   "file": "assets/audio/guide/opti/g3ela-9-2-teach-write.mp3"
+  },
+  {
+   "lesson": "9.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Wren needs help to save the garden. So I wrote: Grandpa Joe helps Wren.",
+   "chars": 71,
+   "file": "assets/audio/guide/demo/g3ela-9-2-ww-1.mp3"
+  },
+  {
+   "lesson": "9.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "How does he help? Show what he does. In the book, the threadmaster helps Despereaux by whispering, be brave for the princess.",
+   "chars": 125,
+   "file": "assets/audio/guide/demo/g3ela-9-2-ww-2.mp3"
+  },
+  {
+   "lesson": "9.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Grandpa Joe helps Wren make posters that say Save Our Garden.",
+   "chars": 61,
+   "file": "assets/audio/guide/demo/g3ela-9-2-ww-3.mp3"
+  },
+  {
+   "lesson": "9.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now I can see it. Who makes things harder, the way the crowd of mice did for Despereaux?",
+   "chars": 88,
+   "file": "assets/audio/guide/demo/g3ela-9-2-ww-4.mp3"
+  },
+  {
+   "lesson": "9.2",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "But Mason tears the posters down and tells everyone she’s weird.",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-9-2-ww-5.mp3"
+  },
+  {
+   "lesson": "9.2",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "A helper, and someone who makes it harder. Now the middle of your story has some trouble in it.",
+   "chars": 95,
+   "file": "assets/audio/guide/demo/g3ela-9-2-ww-6.mp3"
+  },
+  {
+   "lesson": "9.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write who helps your character and what they do. Then write who makes it harder.",
+   "chars": 100,
+   "file": "assets/audio/guide/demo/g3ela-9-2-ww-end.mp3"
+  },
+  {
+   "lesson": "9.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Who will make things harder for your character?",
+   "chars": 47,
+   "file": "assets/audio/guide/demo/g3ela-9-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "9.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Okay. What does the bully do that makes the problem worse?",
+   "chars": 58,
+   "file": "assets/audio/guide/demo/g3ela-9-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "9.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Like the Head Mouse! What rule does the grown-up use?",
+   "chars": 53,
+   "file": "assets/audio/guide/demo/g3ela-9-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "9.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ooh, like Furlough. That will surprise your reader.",
+   "chars": 51,
+   "file": "assets/audio/guide/demo/g3ela-9-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "9.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Think about who wants something different from your character. That person can make it harder.",
+   "chars": 94,
+   "file": "assets/audio/guide/demo/g3ela-9-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "9.3",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, Despereaux said no to the whole Mouse Council, and the threadmaster tied a red thread around his neck. Today two hooded mice lead him away. Here’s something to watch for: Despereaux wants help from his family. Does he get it?",
+   "chars": 250,
+   "file": "assets/audio/guide/opti/g3ela-9-3-welcome.mp3"
+  },
+  {
+   "lesson": "9.3",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today, keep asking what Despereaux wants. Then watch closely: does he get it? For example, a boy wants a turn on the swing, so he asks nicely, but the other kid just keeps swinging. He wanted something, and he didn’t get it. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 295,
+   "file": "assets/audio/guide/opti/g3ela-9-3-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "9.3",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. Look for two names that should show who owns something. Each one needs a capital letter, and an apostrophe and s. For example, the coat that belongs to Ben is Ben’s coat. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 284,
+   "file": "assets/audio/guide/opti/g3ela-9-3-teach-dol.mp3"
+  },
+  {
+   "lesson": "9.3",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Some words start with d, i, s, but dis isn’t a prefix there. Cover the dis. If a real word is left, it’s the prefix. For example, disco. Cover the dis, and you get co. That’s not a word, so disco doesn’t have the prefix dis.",
+   "chars": 242,
+   "file": "assets/audio/guide/opti/g3ela-9-3-teach-morph.mp3"
+  },
+  {
+   "lesson": "9.3",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll meet four new words from Chapters 12 and 13. First, read each sentence and flip its card. Then match each word to its meaning. One of them, perfidy, is a word the author asks you about, right in the book! If you get stuck, think about what is happening to Despereaux right then.",
+   "chars": 303,
+   "file": "assets/audio/guide/opti/g3ela-9-3-teach-vocab.mp3"
+  },
+  {
+   "lesson": "9.3",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Each row has the same words written two ways. Tap the one that shows who owns something the right way. Look for the apostrophe before the s. For example, a bike that belongs to Grandpa is Grandpa’s bike.",
+   "chars": 221,
+   "file": "assets/audio/guide/opti/g3ela-9-3-teach-gram.mp3"
+  },
+  {
+   "lesson": "9.3",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll add endings to words that end in y, and then explain the rule. For example, busy plus ly. The letter before the y is s, a consonant, so the y changes to i: busily. And remember, the y always stays before ing.",
+   "chars": 233,
+   "file": "assets/audio/guide/opti/g3ela-9-3-teach-spell.mp3"
+  },
+  {
+   "lesson": "9.3",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read Chapters 12 and 13. Read the Pause and Think question first. It’s in Chapter 13, when Despereaux finds out who is under one of the hoods. Stop there and say your answer out loud. Then read to the end of the chapter.",
+   "chars": 233,
+   "file": "assets/audio/guide/opti/g3ela-9-3-teach-read.mp3"
+  },
+  {
+   "lesson": "9.3",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud how Despereaux’s mother says goodbye. Then answer the two questions in full sentences. When you name characters, tell what each one does. For example: Kim passed the ball, and Leo kicked it into the goal.",
+   "chars": 254,
+   "file": "assets/audio/guide/opti/g3ela-9-3-teach-chq.mp3"
+  },
+  {
+   "lesson": "9.3",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today you’ll plan the moment when everything goes wrong. In the book, Despereaux finds out his own brother is one of the guards taking him to the dungeon. Nobody saw that coming. For example, a turtle who is scared of water might be sitting on a log, and the log starts to float away. Watch Clara plan Wren’s worst moment.",
+   "chars": 331,
+   "file": "assets/audio/guide/opti/g3ela-9-3-teach-write.mp3"
+  },
+  {
+   "lesson": "9.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I need the moment when everything goes wrong. I wrote: Then something bad happens.",
+   "chars": 82,
+   "file": "assets/audio/guide/demo/g3ela-9-3-ww-1.mp3"
+  },
+  {
+   "lesson": "9.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "What exactly happens? Make it a surprise. In the book, Despereaux finds out his own brother is one of the guards.",
+   "chars": 113,
+   "file": "assets/audio/guide/demo/g3ela-9-3-ww-2.mp3"
+  },
+  {
+   "lesson": "9.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "On Thursday, a day early, a bulldozer rumbles up to the garden.",
+   "chars": 63,
+   "file": "assets/audio/guide/demo/g3ela-9-3-ww-3.mp3"
+  },
+  {
+   "lesson": "9.3",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Oh no! Nobody was ready. What does Wren do? How does she feel?",
+   "chars": 62,
+   "file": "assets/audio/guide/demo/g3ela-9-3-ww-4.mp3"
+  },
+  {
+   "lesson": "9.3",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Wren runs out and stands in front of the tomato plants, all alone. Her heart pounds.",
+   "chars": 84,
+   "file": "assets/audio/guide/demo/g3ela-9-3-ww-5.mp3"
+  },
+  {
+   "lesson": "9.3",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "That’s the moment everything goes wrong. Readers will hold their breath to see what happens next.",
+   "chars": 97,
+   "file": "assets/audio/guide/demo/g3ela-9-3-ww-6.mp3"
+  },
+  {
+   "lesson": "9.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write the moment when everything goes wrong for your character. Tell what happens and how they feel.",
+   "chars": 120,
+   "file": "assets/audio/guide/demo/g3ela-9-3-ww-end.mp3"
+  },
+  {
+   "lesson": "9.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "How will your character feel in the worst moment?",
+   "chars": 49,
+   "file": "assets/audio/guide/demo/g3ela-9-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "9.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Show it with their body, like Wren’s pounding heart.",
+   "chars": 52,
+   "file": "assets/audio/guide/demo/g3ela-9-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "9.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Like Despereaux at the top of the dungeon stairs. Who just left them?",
+   "chars": 69,
+   "file": "assets/audio/guide/demo/g3ela-9-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "9.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Okay. What does your character do with their hands, or their voice?",
+   "chars": 67,
+   "file": "assets/audio/guide/demo/g3ela-9-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "9.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Picture the moment. What would you feel if it happened to you?",
+   "chars": 62,
+   "file": "assets/audio/guide/demo/g3ela-9-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "9.4",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, Despereaux was pushed down the stairs into the dungeon. Today he is alone in the dark, and then he meets someone new. Here’s something to watch for: what does this new character want from Despereaux?",
+   "chars": 224,
+   "file": "assets/audio/guide/opti/g3ela-9-4-welcome.mp3"
+  },
+  {
+   "lesson": "9.4",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today you meet Gregory the jailer. He wants something from Despereaux, and Despereaux wants something from him. When two characters each want something, they can make a deal. For example, you trade your apple for your friend’s cookie, and you each get what you want. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 337,
+   "file": "assets/audio/guide/opti/g3ela-9-4-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "9.4",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. Look for a word that should show who owns something. Add an apostrophe and s to the owner. For example, the cape that belongs to the queen is the queen’s cape. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 273,
+   "file": "assets/audio/guide/opti/g3ela-9-4-teach-dol.mp3"
+  },
+  {
+   "lesson": "9.4",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll build dis words yourself. Read what each word means, then put dis on the front. For example: to not like. Dis plus like is dislike.",
+   "chars": 156,
+   "file": "assets/audio/guide/opti/g3ela-9-4-teach-morph.mp3"
+  },
+  {
+   "lesson": "9.4",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll match this week’s words to their meanings. Then you’ll use two of them in sentences about Despereaux. Here’s a tip: say your sentence out loud first, then write it. For example, if the word is gloomy: The dungeon was dark and gloomy.",
+   "chars": 258,
+   "file": "assets/audio/guide/opti/g3ela-9-4-teach-vocab.mp3"
+  },
+  {
+   "lesson": "9.4",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. In each sentence, one word should show who owns something, but its apostrophe is missing. Find it. Ask: does this word own the next thing? For example: My sisters bike is blue. The bike belongs to my sister, so it should be sister’s.",
+   "chars": 251,
+   "file": "assets/audio/guide/opti/g3ela-9-4-teach-gram.mp3"
+  },
+  {
+   "lesson": "9.4",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll sort eight words: did the y change to i, or did it stay? Find the base word first. For example, denied. Take off the ed, and you get deny. The letter before the y is n, a consonant, so the y changed.",
+   "chars": 224,
+   "file": "assets/audio/guide/opti/g3ela-9-4-teach-spell.mp3"
+  },
+  {
+   "lesson": "9.4",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read Chapters 14 and 15, the end of Book the First. Read the Pause and Think question first. It’s at the very end of Chapter 14, when a loud voice speaks in the dark. Stop there and say your answer out loud. Then read Chapter 15 and meet Gregory.",
+   "chars": 259,
+   "file": "assets/audio/guide/opti/g3ela-9-4-teach-read.mp3"
+  },
+  {
+   "lesson": "9.4",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud what Despereaux does to be brave in the dark. Then answer the two questions in full sentences. When you tell how a character changed, tell what they were like before, and what they’re like now. For example: At first, Sam was afraid of the pool. Now he jumps off the diving board.",
+   "chars": 329,
+   "file": "assets/audio/guide/opti/g3ela-9-4-teach-chq.mp3"
+  },
+  {
+   "lesson": "9.4",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today you’ll put your whole story plan together: a beginning, a middle and an end. The end is where your character solves the problem. In the dungeon, Despereaux saves himself by telling Gregory a story. For example, the turtle who is scared of water might finally paddle across the pond to reach his friend. Watch Clara decide how Wren’s story ends.",
+   "chars": 359,
+   "file": "assets/audio/guide/opti/g3ela-9-4-teach-write.mp3"
+  },
+  {
+   "lesson": "9.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Here’s my plan so far. I have a beginning and a middle, but no end yet.",
+   "chars": 71,
+   "file": "assets/audio/guide/demo/g3ela-9-4-ww-1.mp3"
+  },
+  {
+   "lesson": "9.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "How does Wren solve the problem? It’s best when she does it herself. Despereaux saves himself by telling Gregory a story.",
+   "chars": 121,
+   "file": "assets/audio/guide/demo/g3ela-9-4-ww-2.mp3"
+  },
+  {
+   "lesson": "9.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Wren tells the driver what the tomato plants are saying. Kids run out to help, even Mason.",
+   "chars": 90,
+   "file": "assets/audio/guide/demo/g3ela-9-4-ww-3.mp3"
+  },
+  {
+   "lesson": "9.4",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "And then what happens to the garden?",
+   "chars": 36,
+   "file": "assets/audio/guide/demo/g3ela-9-4-ww-4.mp3"
+  },
+  {
+   "lesson": "9.4",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Principal Ortiz decides the garden can stay.",
+   "chars": 44,
+   "file": "assets/audio/guide/demo/g3ela-9-4-ww-5.mp3"
+  },
+  {
+   "lesson": "9.4",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Wren solves the problem herself, using the thing that makes her different. That’s a strong ending.",
+   "chars": 98,
+   "file": "assets/audio/guide/demo/g3ela-9-4-ww-6.mp3"
+  },
+  {
+   "lesson": "9.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write your story plan: a beginning, a middle, and an end where your character solves the problem.",
+   "chars": 117,
+   "file": "assets/audio/guide/demo/g3ela-9-4-ww-end.mp3"
+  },
+  {
+   "lesson": "9.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "How will your character solve the problem?",
+   "chars": 42,
+   "file": "assets/audio/guide/demo/g3ela-9-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "9.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Like Wren hearing the plants! That makes a great ending.",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-9-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "9.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Just make sure your character does the most important part.",
+   "chars": 65,
+   "file": "assets/audio/guide/demo/g3ela-9-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "9.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Like Despereaux telling a story in the dark.",
+   "chars": 44,
+   "file": "assets/audio/guide/demo/g3ela-9-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "9.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ask: what can my character do that nobody else can?",
+   "chars": 51,
+   "file": "assets/audio/guide/demo/g3ela-9-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 15748
+}

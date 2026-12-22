@@ -177,3 +177,20 @@ VOCAB_MISS_W8C = {
  "council": "Lester calls a meeting so the mice can decide something together. Which meaning is about a group that meets?",
  "velvet": "The Pea says Despereaux’s ears are soft, like this. Which meaning is about something soft?",
  "honor": "The knight in Despereaux’s book says it to the fair maiden. Which meaning is about great respect?"}
+
+# Week 9 (The Tale of Despereaux): Day 1 = Ch. 8-9, Day 2 = Ch. 10-11, Days 3-4 = Ch. 12-13 words.
+VOCAB_MISS_W9A = {
+ "commanding": "Furlough says the Council isn’t asking, they’re telling. Which meaning is about an order?",
+ "endangers": "The Head Mouse says humans can’t be trusted, so sitting with them is risky for every mouse. Which meaning is about danger?",
+ "assurance": "Despereaux wants to know his love will come to a good end. Which meaning is about a promise that things will be okay?",
+ "drooping": "The mice listen with their ears flat and their whiskers hanging. Which meaning is about hanging down?"}
+VOCAB_MISS_W9B = {
+ "renounce": "The Head Mouse tells Despereaux to say he is sorry. Which meaning is about saying you give something up?",
+ "civilized": "The Head Mouse wants the trial to be orderly. Which meaning is about calm and polite?",
+ "defiance": "Despereaux has just said no to the whole Mouse Council. Which meaning is about standing up against someone?",
+ "appreciate": "The threadmaster says thank you first. Which meaning is about being thankful?"}
+VOCAB_MISS_W9C = {
+ "farewell": "Adieu is what Antoinette shouts as her son is led away. Which meaning is about saying goodbye?",
+ "unbearable": "Despereaux can’t stand not telling the princess what happened to him. Which meaning is about something too hard to stand?",
+ "perfidy": "His own brother is taking him to the dungeon. Which meaning is about turning against someone who trusts you?",
+ "trembling": "Despereaux tries hard not to shake in front of his mother. Which meaning is about shaking?"}
