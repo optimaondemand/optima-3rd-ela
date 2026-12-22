@@ -75,3 +75,33 @@ AI-generated for Optima Academy Online on Nov 15 2026 (ElevenLabs Flows, model g
 - ext-edward-holbein.jpg — Edward VI as a Child, Hans Holbein the Younger, about 1538 (National Gallery of Art). Public domain (Wikimedia Commons, Google Art Project).
 - ext-godspeed-leighton.jpg — God Speed!, Edmund Blair Leighton, 1900. Public domain (Wikimedia Commons, "Leighton-God Speed!.jpg").
 - ext-reader-fragonard.jpg — A Young Girl Reading, Jean-Honoré Fragonard, about 1769 (National Gallery of Art). Public domain (Wikimedia Commons, "Fragonard, The Reader.jpg").
+
+## Week 1 (Flat Stanley) — assets/art/stanley/
+- stanley-office-board.jpg — Office Board, John F. Peto, 1885 (The Metropolitan Museum of Art). Public domain / CC0 (Wikimedia Commons, "Office Board MET DT2061.jpg"). Resized to 900 px wide.
+
+## Companions
+- companions/clara.jpg, clara-face.jpg: Clara, the 3rd-grade writer in Writer's Workshop. Original illustration made by Bethany Birchum (OAO) with ChatGPT image generation, Dec 2026.
+
+## Semester Refresh 1 plates, weeks 2–6 (Dec 21 2026)
+Downloaded from Wikimedia Commons at 900 px wide (smaller originals kept at full size). Captions live in `tools/g3sparkle/plates_s1.py`.
+
+- `stanley/stanley-bedroom.jpg` (2.1): The Bedroom · Vincent van Gogh, 1889 · Art Institute of Chicago · Public domain. Wikimedia Commons: File:Vincent van Gogh - The Bedroom - Google Art Project.jpg
+- `stanley/stanley-tailor.jpg` (2.2): The Tailor · Giovanni Battista Moroni, about 1565–1570 · National Gallery, London · Public domain. Wikimedia Commons: File:Giovanni Battista Moroni - The Tailor ('Il Tagliapanni') - Google Art Project.jpg
+- `stanley/stanley-rainy-street.jpg` (2.3): Paris Street; Rainy Day · Gustave Caillebotte, 1877 · Art Institute of Chicago · Public domain. Wikimedia Commons: File:Gustave Caillebotte - Paris Street; Rainy Day - Google Art Project.jpg
+- `stanley/stanley-letter-rack.jpg` (2.4): Old Souvenirs · John F. Peto, about 1881 · The Metropolitan Museum of Art · CC0. Wikimedia Commons: File:Old Souvenirs MET DT11456.jpg
+- `stanley/stanley-kite.jpg` (3.1): The Kite · Francisco de Goya, about 1777–1778 · Museo del Prado, Madrid · Public domain. Wikimedia Commons: File:La cometa.jpg
+- `stanley/stanley-louvre-gallery.jpg` (3.2): Gallery of the Louvre · Samuel F. B. Morse, 1831–1833 · Terra Foundation for American Art · Public domain. Wikimedia Commons: File:Gallery of the Louvre 1831-33 Samuel Morse.jpg
+- `stanley/stanley-bicycle.jpg` (3.3): Woman Cyclist (My Daughter) · Franz Simm, about 1896 · Public domain. Wikimedia Commons: File:Franz Simm - Radfahrerin (Meine Tochter).png
+- `stanley/stanley-chocolate.jpg` (3.4): The Chocolate Girl · Jean-Étienne Liotard, about 1744–1745 · Gemäldegalerie Alte Meister, Dresden · Public domain. Wikimedia Commons: File:Jean-Etienne Liotard - The Chocolate Girl - Google Art Project.jpg
+- `stanley/stanley-pony-express.jpg` (4.1): The Coming and Going of the Pony Express · Frederic Remington, 1900 · Public domain. Wikimedia Commons: File:Remington Coming and Going of the Pony Express.jpg
+- `stanley/stanley-map-1867.jpg` (4.2): Map of the United States · Samuel Augustus Mitchell, 1867 · Public domain. Wikimedia Commons: File:1867 Mitchell Map of the United States - Geographicus - UnitedStates-mitchell-1867.jpg
+- `stanley/stanley-peale-museum.jpg` (4.3): The Artist in His Museum · Charles Willson Peale, 1822 · Pennsylvania Academy of the Fine Arts · Public domain. Wikimedia Commons: File:C W Peale - The Artist in His Museum.jpg
+- `stanley/stanley-girl-reading.jpg` (4.4): Young Girl Reading · Jean-Honoré Fragonard, about 1769 · National Gallery of Art · CC0. Wikimedia Commons: File:Jean Honoré Fragonard, Young Girl Reading, c. 1769, NGA 46303.jpg
+- `stanley/stanley-bookshelves.jpg` (5.1): Bookshelves · Giuseppe Maria Crespi, about 1725 · Museo internazionale e biblioteca della musica, Bologna · Public domain. Wikimedia Commons: File:Giuseppe Maria Crespi - Bookshelves - WGA05755.jpg
+- `stanley/stanley-breakfast-birch.jpg` (5.2): Breakfast under the Big Birch · Carl Larsson, 1896 · Public domain. Wikimedia Commons: File:Frukost under stora björken av Carl Larsson 1896.jpg
+- `stanley/stanley-grande-galerie.jpg` (5.3): Project for the Grande Galerie of the Louvre · Hubert Robert, 1796 · Musée du Louvre · Public domain. Wikimedia Commons: File:Hubert Robert - Die Grand Galerie des Louvre.jpg
+- `stanley/stanley-snap-the-whip.jpg` (5.4): Snap the Whip · Winslow Homer, 1872 · Butler Institute of American Art · Public domain. Wikimedia Commons: File:Winslow Homer - Snap the Whip (Butler Institute of American Art).jpg
+- `nonfic/nonfic-geographer.jpg` (6.1): The Geographer · Johannes Vermeer, about 1669 · Städel Museum, Frankfurt · Public domain. Wikimedia Commons: File:Johannes Vermeer - The Geographer - Google Art Project.jpg
+- `nonfic/nonfic-mail-coach.jpg` (6.2): Mail Coaches on the Road: the Louth-London Royal Mail · Charles Cooper Henderson, about 1820–1830 · Public domain. Wikimedia Commons: File:Charles Cooper Henderson - Mail Coaches on the Road- the Louth-London Royal Mail progressing at Speed - Google Art Project.jpg
+- `nonfic/nonfic-florida-postcard.jpg` (6.3): “Greetings from Florida” postcard · about 1910 · State Library and Archives of Florida · Public domain. Wikimedia Commons: File:"Greetings from Florida - Kumquats Baby Alligators and Orange Blossoms" (11403252864).jpg
+- `nonfic/nonfic-lady-writing.jpg` (6.4): A Lady Writing · Johannes Vermeer, about 1665 · National Gallery of Art · Public domain. Wikimedia Commons: File:Johannes Vermeer - A Lady Writing - Google Art Project.jpg

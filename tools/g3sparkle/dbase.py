@@ -1,0 +1,140 @@
+"""Week-level DATA shared by the refreshed lessons of a week: copied from that week's Day 1 DATA so the
+glossary, journal notes and helper stay the same all week."""
+import io, json, os
+REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
+
+def day1(week):
+    return json.load(io.open(os.path.join(REPO, 'data', 'lesson-%d-1.json' % week), encoding='utf-8'))
+
+def write(name, D):
+    p = os.path.join(REPO, 'data', name)
+    from plates_s1 import PLATES   # Semester Refresh 1 plates, weeks 2-6 (kept on every rerun)
+    k = name.replace('lesson-', '').replace('.json', '')
+    if k in PLATES and 'plate' not in D: D = dict(D, plate=PLATES[k])
+    io.open(p, 'w', encoding='utf-8').write(json.dumps(D, ensure_ascii=False, indent=1))
+    n = sum(len(m.get('script', '')) for m in D.get('teach', {}).get('mods', [])) + len(D.get('transcripts', {}).get('welcome', ''))
+    for d in [D.get('demo')] + D.get('demos', []):
+        if d: n += sum(len(m.get('say', '')) for m in d['moves']) + len(d.get('end', '')) + (len(d['ask']['q']) + sum(len(o['reply']) for o in d['ask']['opts']) if d.get('ask') else 0)
+    print('wrote', p, '· scripts:', n, 'characters')
+
+def mod(id, find, script, todo, label=None, fold=None):
+    m = {"id": id, "find": find, "fold": fold or [], "todo": todo, "script": script}
+    if label: m["label"] = label
+    return m
+
+def mail(items):
+    for k, it in enumerate(items): it["s"] = "morph" if k < 4 else "spell"
+    return items
+
+# Reasons for wrong taps on the vocabulary Quick Match (same four words all of week 1)
+VOCAB_MISS_W1 = {
+ "bulletin": "Bulletin goes with board. Which meaning is about a board where people leave messages?",
+ "examined": "Think about what Dr. Dan did to Stanley in his office. Which meaning fits that?",
+ "enormous": "The board was big enough to lie across a whole bed. Which meaning is about size?",
+ "marvel": "Dr. Dan couldn’t explain a flat boy, and he was amazed. Which meaning is about that feeling?"}
+
+# Week 2: Days 1-2 use four Chapter 1 words; Days 3-4 use four Chapter 2 words.
+VOCAB_MISS_W2A = {
+ "cheerfully": "Stanley wasn’t hurt, and he sounded happy under the board. Which meaning is about a happy way?",
+ "politeness": "The Lambchops like careful speech. Which meaning is about good manners?",
+ "measurements": "The nurse found out Stanley was four feet tall. Which meaning is about size?",
+ "altered": "A tailor works on clothes so they fit. Which meaning is about changing something?"}
+VOCAB_MISS_W2B = {
+ "grating": "Mrs. Lambchop’s ring slipped between metal bars over a hole. Which meaning is about bars?",
+ "envelope": "Stanley was mailed in one. Which meaning is about mailing?",
+ "valuable": "Thomas wrote it on Stanley’s envelope so people would be careful. Which meaning is about being worth a lot?",
+ "limber": "Stanley’s envelope was folded, and he straightened right up. Which meaning is about bending easily?"}
+
+
+def check_mail(D, week, day, pages):
+    """Word-game rules (skill: 8 items, none repeated in the week, none an answer on the page). Every bold target
+    word and every right answer must be new this week, must not show up on any of the week's pages, and must not
+    be an example in any script or demo. pages: the week's pristine files."""
+    import re, html as H, glob
+    def words(t): return set(re.findall(r"[a-z]+", H.unescape(re.sub(r'<[^>]+>', ' ', t)).lower()))
+    def targets(D):
+        out = set()
+        for it in D["wordgame"]["items"]:
+            out |= set(w for w in re.findall(r'<b>([^<]+)</b>', it["q"]) for w in [w.lower()] if len(w) > 2)
+            r = it["opts"][it["a"]].strip().lower()
+            if re.fullmatch(r"[a-z]+", r): out.add(r)   # a one-word right answer is a target too
+        return out
+    mine = targets(D)
+    assert len(D["wordgame"]["items"]) == 8, 'need 8 word-game items'
+    for k in range(1, 5):
+        if k == day: continue
+        f = os.path.join(REPO, 'data', 'lesson-%d-%d.json' % (week, k))
+        if os.path.exists(f):
+            other = targets(json.load(io.open(f, encoding='utf-8')))
+            assert not (mine & other), 'word game repeats day %d: %s' % (k, sorted(mine & other))
+    def answers(pg):
+        """the words a student taps, types or sorts in the page's own games"""
+        out = set()
+        for pat in (r'data-answer="([^"]+)"', r'<span class="sort-chip"[^>]*>([^<]+)<', r'class="match-item is-word"[^>]*>([^<]+)<',
+                    r'class="spotter-word"[^>]*>([^<]+)<', r'class="ladder-word"[^>]*>([^<]+)<', r'class="fillin-item">[^<]*<em>([^<]+)</em>',
+                    r'class="spell-word[^"]*"[^>]*>([^<]+)<'):
+            for m in re.findall(pat, pg): out |= set(re.findall(r"[a-z]+", H.unescape(m).lower()))
+        m = re.search(r'var\s+(?:DICE|SPELL_DICE|diceWords)\w*\s*=\s*\[(.*?)\]', pg, re.S)
+        if m: out |= set(re.findall(r"[a-z]+", m.group(1).lower()))
+        return out
+    seen = set()
+    for f in pages: seen |= answers(io.open(f, encoding='utf-8').read())
+    ex = json.dumps([D.get("demo", {}).get("doc"), [d.get("doc") for d in D.get("demos", [])],
+                     [[o.get("t") for o in g.get("opts", [])] + [i if isinstance(i, str) else i.get("t") for i in g.get("items", [])] for g in D.get("guess", [])]], ensure_ascii=False)
+    seen |= set(w for w in words(ex) if len(w) > 2)   # little words (so, we) turn up in any example sentence
+    hit = sorted(w for w in mine if w in seen)
+    assert not hit, 'word-game answers that are game answers on a week %d page or examples in a demo or guess: %s' % (week, hit)
+    print('word game ok:', ', '.join(sorted(mine)))
+
+# Week 3: one word set per chapter. Day 1 = Chapter 3, Day 2 = Chapter 4, Days 3-4 = Chapter 5.
+VOCAB_MISS_W3A = {
+ "jealous": "Arthur piled books on himself to get flat like Stanley. Which meaning is about wanting what someone else has?",
+ "spool": "Stanley borrowed it so Arthur could fly him. Which meaning is about holding string?",
+ "breeze": "It was a windy day, and Stanley turned to meet it. Which meaning is about wind?",
+ "cross": "Stanley wouldn’t even speak to his brother. Which meaning is about being angry?"}
+VOCAB_MISS_W3B = {
+ "museum": "Mr. Dart is the director of the Famous Museum of Art. Which meaning is about a place where paintings are kept?",
+ "sneak": "The thieves came in through a secret trapdoor so no one would see. Which meaning is about moving quietly?",
+ "frightened": "Stanley heard the thieves talk about what they’d do if they were caught. Which meaning is about being scared?",
+ "disguise": "Mr. Dart gave Stanley a dress, a hat and a wig so he’d look like a painting. Which meaning is about looking like someone else?"}
+VOCAB_MISS_W3C = {
+ "gloomy": "Mr. Dart was gloomy because paintings kept getting stolen. Which meaning is about feeling sad?",
+ "brave": "Stanley kept his sad feelings to himself so his parents wouldn’t worry. Which meaning is about facing something hard?",
+ "pump": "Arthur used one to blow Stanley back up. Which meaning is about pushing air?",
+ "celebrate": "The Lambchops made hot chocolate when Stanley was round again. Which meaning is about a happy party?"}
+
+# Week 4: one word set all week (mail words).
+VOCAB_MISS_W4 = {
+ "insurance": "The Lambchops paid extra in case something went wrong in the mail. Which meaning is about being paid back if something gets lost?",
+ "expensive": "Mailing Stanley cost less than a ticket, because a ticket cost so much. Which meaning is about money?",
+ "airmail": "Air is in the word. Which meaning is about mail that flies?",
+ "postcard": "It has a picture on the front, and you mail it with no envelope. Which meaning fits that?"}
+
+# Week 5: review words, one from each of weeks 1-4.
+VOCAB_MISS_W5 = {
+ "marvel": "Dr. Dan had never seen a flat boy before. Which meaning is about being amazed?",
+ "measurements": "The nurse found out how tall and wide Stanley was. Which meaning is about size?",
+ "jealous": "Arthur piled books on himself to be flat like Stanley. Which meaning is about wanting what someone else has?",
+ "expensive": "Mailing Stanley cost less than a ticket. Which meaning is about money?"}
+
+# Week 6 (nonfiction): one word set per article. Day 1 maps, Day 2 mail, Day 3 postcards, Day 4 letter parts.
+VOCAB_MISS_W6A = {
+ "scale": "One inch on the map can stand for one mile. Which meaning is about how far apart places are?",
+ "compass rose": "It shows the four directions. Which meaning is about north, south, east and west?",
+ "key": "On a map, the key tells what the little pictures mean. Which meaning fits that?",
+ "symbol": "A tiny tree can stand for a park. Which meaning is about standing for something?"}
+VOCAB_MISS_W6B = {
+ "carrier": "This person picks up your letter and brings mail to your door. Which meaning is about a person’s job?",
+ "sort": "Machines put the letters into groups by ZIP code. Which meaning is about putting things into groups?",
+ "ZIP code": "It’s a number on the envelope that tells where the letter is going. Which meaning is about a number?",
+ "deliver": "The carrier brings the letter to the right mailbox. Which meaning is about bringing something?"}
+VOCAB_MISS_W6C = {
+ "souvenir": "People buy postcards on trips to remember where they went. Which meaning is about remembering a place?",
+ "collect": "Some people kept lots of postcards, like trading cards. Which meaning is about saving many of one kind of thing?",
+ "popular": "Picture postcards were liked by lots and lots of people. Which meaning is about being liked by many people?",
+ "message": "The back of a postcard has a few lines for you to write. Which meaning is about words you send?"}
+VOCAB_MISS_W6D = {
+ "heading": "It goes at the very top, with your address and the date. Which meaning fits the top of a letter?",
+ "greeting": "It says hello, like Dear Grandma. Which meaning is about saying hello?",
+ "closing": "It says goodbye, like Your friend. Which meaning is about saying goodbye?",
+ "signature": "It’s your name, written at the very end. Which meaning is about your name?"}

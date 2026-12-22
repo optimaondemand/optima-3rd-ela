@@ -43,5 +43,7 @@
 .os-on .rwm-box.os-closed > :not(.rwm-header) { display: none !important; }
 .os-on .rwm-box.os-act > .rwm-header { display: flex; align-items: center; gap: 8px; }
 .os-on .rwm-box.os-closed > .rwm-header { margin-bottom: 0; }
+/* Manners/Courage Watch is its own step (v7.7, Dec 17 2026) but has no .activity-body: when closed, keep only its head (Dec 17, week 2 check) */
+.os-on .g3-virtue.os-closed > :not(.g3-virtue-head) { display: none !important; }
 .os-on .rwm-box .os-rwm-mini { font-size: .92em; padding: 10px 14px; margin-bottom: 12px; opacity: .92; }
 .os-on .rwm-box .os-bar { margin-top: 14px; }

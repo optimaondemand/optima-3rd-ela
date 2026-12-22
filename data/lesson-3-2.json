@@ -1,0 +1,596 @@
+{
+ "refresh": 1,
+ "wsprog": 1,
+ "writingFocus": "draft",
+ "carryLids": [
+  "2.2",
+  "3.1"
+ ],
+ "connector": "Last time, Stanley was Arthur’s kite, and you wrote the beginning of your story. Today Stanley helps catch some thieves, and you’ll write your middle.",
+ "transcripts": {
+  "welcome": "Welcome back! Last time, Stanley flew as Arthur’s kite, and it didn’t end well. Today Stanley visits the Famous Museum, and he has a big idea. Here’s something to watch for: Stanley’s feelings change a lot in this chapter. What happens each time to change them?"
+ },
+ "glossary": [
+  {
+   "w": "event",
+   "m": "something that happens in a story"
+  },
+  {
+   "w": "prefix",
+   "m": "a word part added to the front of a word, like un in unhappy"
+  },
+  {
+   "w": "subject",
+   "m": "the part of a sentence that tells who or what"
+  },
+  {
+   "w": "predicate",
+   "m": "the part of a sentence that tells what the subject did"
+  },
+  {
+   "w": "silent e",
+   "m": "an e at the end of a word that you don’t say, but it makes the vowel say its name"
+  },
+  {
+   "w": "draft",
+   "m": "the first time you write your story in sentences"
+  },
+  {
+   "w": "encyclopedia",
+   "m": "a set of big books full of facts"
+  },
+  {
+   "w": "thief",
+   "m": "someone who steals; more than one are thieves"
+  },
+  {
+   "w": "shepherdess",
+   "m": "a girl or woman who takes care of sheep"
+  }
+ ],
+ "sayWords": [
+  "museum",
+  "sneak",
+  "frightened",
+  "disguise"
+ ],
+ "notes": {
+  "wgrd": "Good readers notice how an event (something that happens) changes how a character feels or acts.",
+  "vocab": [
+   [
+    "museum",
+    "a building where art or important things are kept for people to see"
+   ],
+   [
+    "sneak",
+    "to move quietly so no one notices you"
+   ],
+   [
+    "frightened",
+    "very scared"
+   ],
+   [
+    "disguise",
+    "clothes that make you look like someone else"
+   ]
+  ],
+  "wordParts": "The prefix un means not. Put it on the front of a word: un + lock = unlock.",
+  "grammar": "Every sentence has two parts. The subject tells who or what (My cat). The predicate tells what the subject did (slept in the sun).",
+  "spelling": "A silent e at the end makes the vowel say its name (plane). With no silent e, a consonant closes the vowel in, so it’s short (plan)."
+ },
+ "dol": {
+  "a": {
+   "raw": "you will wear this dress said mr dart",
+   "fixed": "<strong>“Y</strong>ou will wear this dress<strong>,”</strong> said <strong>M</strong>r<strong>.</strong> <strong>D</strong>art<strong>.</strong>",
+   "why": "His words go inside quotation marks, with a comma inside the closing mark. You starts with a capital. Mr. needs a period, and Dart is a name."
+  },
+  "b": {
+   "raw": "i want my cowboy suit said stanley",
+   "fixed": "<strong>“I</strong> want my cowboy suit<strong>,”</strong> said <strong>S</strong>tanley<strong>.</strong>",
+   "why": "His words go inside quotation marks, with a comma inside the closing mark. I is always a capital, and Stanley is a name."
+  }
+ },
+ "flags": {
+  "journal-q2": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q3": {
+   "quote": false,
+   "count": 2
+  }
+ },
+ "scholar": {
+  "journal-q2": "… and tell which part of the plan was Mr. Dart’s idea.",
+  "journal-q3": "… and tell what might have happened if Stanley had stayed quiet."
+ },
+ "virtue": {
+  "name": "good manners",
+  "title": "Manners Watch: Did they use good manners?",
+  "items": [
+   {
+    "t": "Mr. Dart asks Mrs. Lambchop for permission before Stanley helps.",
+    "ok": true,
+    "why": "He checks with Stanley’s mom first. That’s polite and respectful."
+   },
+   {
+    "t": "Stanley puts on the shepherdess dress, even though he doesn’t like it.",
+    "ok": true,
+    "why": "He was a good sport. He didn’t whine. He did what the plan needed."
+   },
+   {
+    "t": "The thieves sneak in through a trapdoor at night.",
+    "ok": false,
+    "why": "Sneaking in to steal paintings isn’t good manners. It’s against the law!"
+   }
+  ]
+ },
+ "since": {
+  "reveal": {
+   "3.1": "Yes! Stanley hides in an empty picture frame, dressed up as a shepherdess, so he looks like a painting."
+  }
+ },
+ "predict": {
+  "title": "What will happen next?",
+  "sub": "Make a guess. Next lesson, Opti will show you if you were right.",
+  "q": "In Chapter 5, Stanley gets tired of being flat. What do you think will happen?",
+  "opts": [
+   "Someone finds a way to make him round again",
+   "He stays flat forever",
+   "He gets even flatter"
+  ]
+ },
+ "wordgame": {
+  "type": "mail",
+  "title": "Mail Stanley",
+  "sub": "Stanley gets a letter! Every right answer adds a stamp to the envelope.",
+  "todo": "Read the question. Tap the answer you think is right. A right answer adds a stamp to Stanley’s envelope.",
+  "win": "Today’s 8 stamps are on. Come back next lesson to add more.",
+  "winWeek": "The envelope is full of stamps. Stanley’s letter is on its way!",
+  "items": [
+   {
+    "title": "Find the base word",
+    "q": "What is the base word in <b>unpack</b>?",
+    "opts": [
+     "unp",
+     "pack"
+    ],
+    "a": 1,
+    "why": "un + pack. Unpack means take things out.",
+    "miss": {
+     "0": "Unp isn’t a word. Cover the un at the front. What’s left?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "What does it mean?",
+    "q": "What does <b>untrue</b> mean?",
+    "opts": [
+     "not true",
+     "true again"
+    ],
+    "a": 0,
+    "why": "un + true. Un means not.",
+    "miss": {
+     "1": "Re means again. Un means something else. Think of unsafe: not safe."
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Pick the word",
+    "q": "Which word means <b>not well</b>?",
+    "opts": [
+     "rewell",
+     "unwell"
+    ],
+    "a": 1,
+    "why": "un + well. Unwell means sick.",
+    "miss": {
+     "0": "Re means again. Which prefix means not?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Pick the word",
+    "q": "Which word is built on the base word <b>zip</b>?",
+    "opts": [
+     "unzip",
+     "zippy"
+    ],
+    "a": 0,
+    "why": "un + zip. Unzip means open the zipper.",
+    "miss": {
+     "1": "Zippy has zip in it, but it has no prefix at the front. Which word starts with un?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Short or long?",
+    "q": "Which word has a long o that says its name?",
+    "opts": [
+     "rob",
+     "robe"
+    ],
+    "a": 1,
+    "why": "Robe has a silent e, so the o says its name.",
+    "miss": {
+     "0": "Rob has no silent e. The b closes in the o, so it’s short."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "CVC or CVCe?",
+    "q": "Which word is CVCe?",
+    "opts": [
+     "cute",
+     "cut"
+    ],
+    "a": 0,
+    "why": "Cute ends with a silent e, so the u says its name.",
+    "miss": {
+     "1": "Cut ends with t. The t closes in the u, so it’s short. That’s CVC."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Open syllable",
+    "q": "Which word ends with the vowel, so the vowel says its name?",
+    "opts": [
+     "got",
+     "go"
+    ],
+    "a": 1,
+    "why": "Go ends with o, so the o says its name. That’s an open syllable.",
+    "miss": {
+     "0": "Got ends with t. The t closes in the o, so it’s short."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "What did the e do?",
+    "q": "<b>pin</b> becomes <b>pine</b>. What did the silent e do?",
+    "opts": [
+     "It made no change.",
+     "It made the i say its name."
+    ],
+    "a": 1,
+    "why": "Pin has a short i. Add a silent e, and pine says its name: eye.",
+    "miss": {
+     "0": "Say pin, then pine. Listen to the i. Did it change?"
+    },
+    "s": "spell"
+   }
+  ]
+ },
+ "miss": {
+  "match": {
+   "museum": "Mr. Dart is the director of the Famous Museum of Art. Which meaning is about a place where paintings are kept?",
+   "sneak": "The thieves came in through a secret trapdoor so no one would see. Which meaning is about moving quietly?",
+   "frightened": "Stanley heard the thieves talk about what they’d do if they were caught. Which meaning is about being scared?",
+   "disguise": "Mr. Dart gave Stanley a dress, a hat and a wig so he’d look like a painting. Which meaning is about looking like someone else?"
+  },
+  "morph": {
+   "uncover": "Cover the un in uncover. Cover is left. What do you do when you take a cover off?",
+   "unaware": "Cover the un in unaware. Aware means knowing. So what does un do to it?",
+   "unfold": "Cover the un in unfold. Fold is left. What’s the opposite of folding?",
+   "unsafe": "Cover the un in unsafe. Safe is left. Un means not, so what does unsafe mean?"
+  },
+  "spot": {
+   "gspot1": "That word doesn’t tell who. Ask: who stared at the sheep girl?",
+   "gspot2": "That word doesn’t tell who. Ask: who came up through the trapdoor?",
+   "gspot3": "That word doesn’t tell who. Ask: who shouted for the police?",
+   "gspot4": "That word doesn’t tell who. Ask: who rushed into the main hall?",
+   "frog": "Frog has a short o, closed in by the g. Look for a silent e at the end of a word.",
+   "step": "Step has a short e, closed in by the p. Look for a silent e at the end of a word.",
+   "chin": "Chin has a short i, closed in by the n. Look for a silent e at the end of a word.",
+   "mud": "Mud has a short u, closed in by the d. Which word ends with a silent e?",
+   "crab": "Crab has a short a, closed in by the b. Which word ends with a silent e?",
+   "fish": "Fish has a short i, closed in by the sh. Which word ends with a silent e?",
+   "nest": "Nest has a short e, closed in by the st. Look for the word with a silent e.",
+   "clap": "Clap has a short a, closed in by the p. Look for the word with a silent e.",
+   "dot": "Dot has a short o, closed in by the t. Look for the word with a silent e.",
+   "grin": "Grin has a short i, closed in by the n. Which word ends with a silent e?",
+   "shop": "Shop has a short o, closed in by the p. Which word ends with a silent e?",
+   "bus": "Bus has a short u, closed in by the s. Which word ends with a silent e?"
+  }
+ },
+ "guess": [
+  {
+   "id": "gram",
+   "reveal": "#gramNotice",
+   "q": "The big truck rumbled down the street. Which part is the subject?",
+   "opts": [
+    {
+     "t": "The big truck",
+     "ok": true,
+     "why": "Yes! The big truck is what the sentence is about."
+    },
+    {
+     "t": "rumbled down the street",
+     "ok": false,
+     "why": "That tells what the truck did. That’s the predicate. Which part tells who or what?"
+    }
+   ]
+  },
+  {
+   "id": "ww",
+   "kind": "order",
+   "q": "What happened first in Clara’s middle? Tap the sentences in order.",
+   "items": [
+    "First, I bent down to look closer.",
+    "Next, I saw that one wing was sticking out funny.",
+    "Then I ran inside to get my mom."
+   ],
+   "shuffle": [
+    2,
+    0,
+    1
+   ],
+   "miss": "Not that one yet. What did Clara have to do before that?",
+   "done": "That’s Clara’s middle in order: First, Next, Then."
+  }
+ ],
+ "demo": {
+  "title": "Clara writes her middle",
+  "doc": "I bent down to look closer.\nI ran inside to get my mom.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "Opti, I’m stuck. My middle only has two sentences, and it feels like something is missing."
+   },
+   {
+    "who": "opti",
+    "act": "none",
+    "say": "Let’s look at your story map. What did you notice about the bird before you ran inside?"
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "find": "I bent down to look closer.",
+    "text": "\nI saw that one wing was sticking out funny.",
+    "say": "Oh! I saw that one wing was sticking out funny. That’s why I went to get my mom."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "one wing was sticking out funny",
+    "say": "That’s the missing piece. Without it, your reader doesn’t know why you ran inside."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "find": "I bent down",
+    "text": "First, I bent down",
+    "say": "Now I’ll add time-order words. First, I bent down to look closer."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "find": "I saw that",
+    "text": "Next, I saw that",
+    "say": "Next, I saw that one wing was sticking out funny."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "find": "I ran inside",
+    "text": "Then I ran inside",
+    "say": "Then I ran inside to get my mom."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "Then I ran inside",
+    "say": "Now each event leads to the next one, just like Stanley’s plan in Chapter 4. Your reader can follow every step."
+   }
+  ],
+  "end": "Now it’s your turn. Write the middle of your story in 3 to 5 sentences. Use time-order words like First, Next and Then.",
+  "ask": {
+   "who": "clara",
+   "q": "When you get stuck, what will you look at?",
+   "opts": [
+    {
+     "t": "My story map",
+     "reply": "Good plan. That’s what helped me find my missing piece."
+    },
+    {
+     "t": "My beginning",
+     "reply": "Smart. Ask yourself, what happened right after that?"
+    },
+    {
+     "t": "Clara’s middle",
+     "reply": "Sure! Look at how mine goes in order. Then write yours."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Try telling your middle out loud first. Then write down what you said."
+    }
+   ]
+  }
+ },
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My middle",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My middle",
+  "min": 35,
+  "items": [
+   "My middle tells what happened after my beginning.",
+   "My events are in the order they happened.",
+   "I used time-order words like First, Next and Then."
+  ],
+  "next": "Next time, you’ll slow down at the most important part of your story."
+ },
+ "helper": {
+  "idle": "Scroll to any activity, then tap me. I’ll give you a hint about that part.",
+  "spots": [
+   {
+    "find": "What Good Readers",
+    "say": "An event is something that happens. Find one, then ask: how did the character feel right after?",
+    "ask": [
+     {
+      "q": "What counts as an event?",
+      "a": "Anything that happens. Stanley gets stuck in a tree. That’s an event."
+     }
+    ]
+   },
+   {
+    "find": "Daily Oral",
+    "say": "Look at the correct sentence. When you talk to someone by name, a comma goes before the name."
+   },
+   {
+    "find": "Mail Stanley",
+    "say": "Read both choices out loud. Which one sounds right? You can scroll up to look at today’s rules again."
+   },
+   {
+    "find": "My Word Study Week",
+    "say": "These stars show your first try on each activity. Doing an activity again is great practice, but the stars stay the same."
+   },
+   {
+    "find": "Manners Watch",
+    "say": "Think about what the Lambchops say about good manners. Did the person speak or act politely?"
+   },
+   {
+    "find": "Poetry",
+    "say": "Read it once to know the words. Then read it again, slowly, like you’re holding very still."
+   },
+   {
+    "find": "Morphology",
+    "say": "Cover the un with your finger. Say the word that’s left. Then say its opposite."
+   },
+   {
+    "find": "Vocabulary",
+    "say": "Flip each card and say the word in a sentence. Then play the match."
+   },
+   {
+    "find": "Grammar",
+    "say": "Ask: who or what is this sentence about? Tap that word.",
+    "ask": [
+     {
+      "q": "Is the subject always the first word?",
+      "a": "Often, but not always. Ask who or what the sentence is about, and tap that word."
+     }
+    ]
+   },
+   {
+    "find": "Spelling",
+    "say": "Say each word slowly. Then look at the end. The word with a silent e has the vowel that says its name."
+   },
+   {
+    "find": "Read:",
+    "say": "Read the Pause and Think question first. Watch how Stanley’s feelings change."
+   },
+   {
+    "find": "What will happen next",
+    "say": "There’s no wrong guess. Think about how Stanley might feel after being famous for a while."
+   },
+   {
+    "find": "Chapter Thinking",
+    "say": "Tell the plan in order, one step at a time. Start with First."
+   },
+   {
+    "find": "Writer",
+    "say": "Read your beginning again. Then ask: what happened right after that?",
+    "ask": [
+     {
+      "q": "How long should my middle be?",
+      "a": "3 to 5 sentences. Each one should tell one thing that happened, in order."
+     }
+    ]
+   }
+  ]
+ },
+ "teach": {
+  "dropTurnNotes": true,
+  "mods": [
+   {
+    "id": "wgrd",
+    "find": "What Good Readers",
+    "fold": [
+     ":scope > p:not(.g3-do)",
+     ":scope > .key-concept"
+    ],
+    "todo": "Listen to Opti. Then tap the lens you will use today.",
+    "script": "[warmly] Good readers notice how an event changes a character. In this chapter, Stanley’s feelings change again and again, and each time, something happens first. For example, if your team loses a game, you might feel grumpy, and you might go straight to your room. The loss is the event. Pick one of the two lenses below. Then write about one event in your journal."
+   },
+   {
+    "id": "dol",
+    "find": "Daily Oral",
+    "fold": [],
+    "todo": "Tap the yellow parts. Then pick Sentence A or B and type it the right way.",
+    "script": "Let’s fix a sentence. In the correct one, Stanley is talking, so his words go inside quotation marks. His words start with I, and I is always a capital letter. His words end with a comma inside the closing mark, because the sentence keeps going: said Stanley. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way."
+   },
+   {
+    "id": "morph",
+    "find": "Morphology",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. Remember, the prefix un means not. It turns a word into its opposite. For example, untidy means not tidy. Today you’ll match each un word to what it means. Here’s a trick: cover the un, say the word that’s left, then say its opposite.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "vocab",
+    "find": "Vocabulary",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll meet four new words from Chapter 4: museum, sneak, frightened and disguise. First, say each word and flip its card. Then match each word to its meaning. If you get stuck, think about the story. For example, the thieves came in at night through a secret door. So what kind of thieves were they?",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "gram",
+    "find": "Grammar",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. Remember, the subject tells who or what, and the predicate tells what they did. Today you’ll find the subject in each sentence. Here’s a trick: ask, who did it? For example: Grandma baked cookies. Who baked cookies? Grandma. So Grandma is the subject.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "spell",
+    "find": "Spelling",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. Remember, a silent e at the end makes the vowel say its name. For example, in bike, the e is silent, and the i says its name: eye. Today you’re a sound detective. Say all four words in a row, and find the one where the vowel says its name.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "read",
+    "find": "^\\s*\\S*\\s*Read:",
+    "fold": [],
+    "todo": "Read the question first. Then read all of Chapter 4 in your book.",
+    "script": "Today you’ll read Chapter 4, called The Museum Thieves. Read the Pause and Think question first. It’s the part where Mr. Dart shows Stanley his disguise. Stop there and say your answer out loud. Then keep reading, and notice the order things happen in."
+   },
+   {
+    "id": "chq",
+    "find": "Chapter Thinking",
+    "fold": [],
+    "todo": "Say your answer to the first question out loud. Then answer the two questions in full sentences.",
+    "script": "Now show what you understood. First, say out loud what the problem is at the museum. Then answer the two questions in full sentences. When you tell a plan, tell it in order. For example: First, we packed the car. Next, we drove to the lake. Then we set up the tent."
+   },
+   {
+    "id": "write",
+    "find": "Writer.s Workshop",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen. Then find Draft on the path below. That’s your step today.",
+    "script": "[warmly] Last time, you wrote your beginning. Today you’ll write the middle, in order. The middle tells what happened next, step by step. For example: First, I grabbed my skates. Next, I wobbled onto the ice. Then I fell right down. When each step leads to the next one, your reader never gets lost. Watch what Clara does when she gets stuck.",
+    "label": "Opti: today’s goal"
+   }
+  ]
+ },
+ "plate": {
+  "src": "art/stanley/stanley-louvre-gallery.jpg",
+  "alt": "A painting of a big museum room with paintings covering the walls and people copying them",
+  "credit": "Gallery of the Louvre · Samuel F. B. Morse, 1831–1833 · Terra Foundation for American Art · Public domain",
+  "look": "A painting of a room in the Louvre, a famous art museum in Paris, with paintings from floor to ceiling. The man who painted it, Samuel Morse, also helped invent the telegraph. In Chapter 4, Stanley helps catch thieves at the Famous Museum of Art."
+ }
+}

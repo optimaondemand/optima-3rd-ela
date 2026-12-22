@@ -1,0 +1,536 @@
+{
+ "refresh": 1,
+ "mic": 1,
+ "wsprog": 1,
+ "writingFocus": "seed ideas",
+ "connector": "Last time, the bulletin board fell on Stanley in the night, and he woke up flat. Today you’ll read all of Chapter 1 and find out what the Lambchops do about it.",
+ "transcripts": {
+  "welcome": "Welcome back! Last time, the bulletin board fell on Stanley, and he woke up flat. Today you’ll read the rest of Chapter 1 and find out what the Lambchops do about it. Here’s something to think about while you read: if you woke up flat, what would you want to do first?"
+ },
+ "glossary": [
+  {
+   "w": "preview",
+   "m": "to look over a book before you read it, to find clues"
+  },
+  {
+   "w": "base word",
+   "m": "a word that means something all by itself, like play in replay"
+  },
+  {
+   "w": "closed syllable",
+   "m": "a word part that ends with a consonant, so the vowel says its short sound, like cat"
+  },
+  {
+   "w": "personal narrative",
+   "m": "a true story from your own life"
+  },
+  {
+   "w": "small moment",
+   "m": "one short time in your life: one day, one place, one feeling"
+  },
+  {
+   "w": "subject",
+   "m": "who or what a sentence is about"
+  }
+ ],
+ "sayWords": [
+  "bulletin",
+  "examined",
+  "enormous",
+  "marvel"
+ ],
+ "notes": {
+  "wgrd": "Good readers preview a book before they read it. They look at the cover, the chapter titles and the pictures for clues.",
+  "vocab": [
+   [
+    "bulletin",
+    "a board where you pin up messages and pictures"
+   ],
+   [
+    "examined",
+    "looked at very carefully, especially by a doctor"
+   ],
+   [
+    "enormous",
+    "very, very big"
+   ],
+   [
+    "marvel",
+    "to be amazed or surprised by something"
+   ]
+  ],
+  "wordParts": "A base word means something all by itself. Parts can be added to the front or the end: play, playing, replay.",
+  "grammar": "A complete sentence has two parts: who or what (the subject) and what happened. “Stanley felt fine.” is complete.",
+  "spelling": "A closed syllable ends with a consonant, so the vowel says its short sound: flat, jump, desk."
+ },
+ "dol": {
+  "a": {
+   "raw": "oh no said mrs lambchop",
+   "fixed": "<strong>“O</strong>h no<strong>!”</strong> said <strong>M</strong>rs<strong>.</strong> <strong>L</strong>ambchop<strong>.</strong>",
+   "why": "The words she says go inside quotation marks, and the exclamation point goes inside too. Mrs. needs a period. Names start with capitals."
+  },
+  "b": {
+   "raw": "hooray yelled arthur",
+   "fixed": "<strong>“H</strong>ooray<strong>!”</strong> yelled <strong>A</strong>rthur<strong>.</strong>",
+   "why": "The word Arthur yells goes inside quotation marks, with the exclamation point inside. Arthur is a name, so it gets a capital."
+  }
+ },
+ "flags": {
+  "journal-q2": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q3": {
+   "quote": false,
+   "count": 1
+  }
+ },
+ "scholar": {
+  "journal-q2": "… and tell how the family found out.",
+  "journal-q3": "… and tell what Stanley says to Dr. Dan."
+ },
+ "virtue": {
+  "name": "good manners",
+  "title": "Manners Watch: Did they use good manners?",
+  "items": [
+   {
+    "t": "Dr. Dan asks Stanley, “How do you feel? Does it hurt very much?”",
+    "ok": true,
+    "why": "He asks kindly and cares how Stanley feels."
+   },
+   {
+    "t": "Stanley answers Dr. Dan and tells him how he feels.",
+    "ok": true,
+    "why": "He answers the doctor’s question clearly and politely."
+   },
+   {
+    "t": "Mr. Lambchop says, “Darndest thing I’ve ever seen.”",
+    "ok": false,
+    "why": "The Lambchops like careful speech, but darndest isn’t very careful! Even Mr. Lambchop slips."
+   }
+  ]
+ },
+ "since": {
+  "reveal": {
+   "1.1": "After they lift the board, Mrs. Lambchop says they will all have breakfast. Then she will take Stanley to see Dr. Dan."
+  }
+ },
+ "wordgame": {
+  "type": "mail",
+  "title": "Mail Stanley",
+  "sub": "Stanley gets a letter! Every right answer adds a stamp to the envelope.",
+  "todo": "Read the question. Tap the answer you think is right. A right answer adds a stamp to Stanley’s envelope.",
+  "win": "Today’s 8 stamps are on. Come back next lesson to add more.",
+  "winWeek": "The envelope is full of stamps. Stanley’s letter is on its way!",
+  "items": [
+   {
+    "title": "Find the base word",
+    "q": "What is the base word in <b>kicked</b>?",
+    "opts": [
+     "kick",
+     "ked"
+    ],
+    "a": 0,
+    "why": "kick + ed. Kick means something all by itself.",
+    "miss": {
+     "1": "ked is not a word. Take off the ending."
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Find the base word",
+    "q": "What is the base word in <b>untie</b>?",
+    "opts": [
+     "un",
+     "tie"
+    ],
+    "a": 1,
+    "why": "un + tie. Tie is the base word.",
+    "miss": {
+     "0": "un is a part added to the front. Which part is a whole word?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Find the base word",
+    "q": "What is the base word in <b>reread</b>?",
+    "opts": [
+     "read",
+     "rere"
+    ],
+    "a": 0,
+    "why": "re + read. Read means something all by itself.",
+    "miss": {
+     "1": "rere is not a word. Cover the re at the front."
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Pick the word",
+    "q": "Which word is built on the base word <b>fold</b>?",
+    "opts": [
+     "unfold",
+     "fond"
+    ],
+    "a": 0,
+    "why": "un + fold. Fold is hiding inside.",
+    "miss": {
+     "1": "Fond starts the same way, but it is a different word."
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Closed or not?",
+    "q": "Which word has a short vowel closed in by a consonant?",
+    "opts": [
+     "pin",
+     "pine"
+    ],
+    "a": 0,
+    "why": "In pin, the n closes in the i, so it says its short sound.",
+    "miss": {
+     "1": "Pine has a silent e, so the i says its name. Try the other one."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Closed or not?",
+    "q": "Which word is a closed syllable?",
+    "opts": [
+     "tube",
+     "tub"
+    ],
+    "a": 1,
+    "why": "Tub ends with the consonant b, and the u is short.",
+    "miss": {
+     "0": "Tube has a silent e, so the u says its name."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Closed or not?",
+    "q": "Which word does <b>not</b> have a closed syllable?",
+    "opts": [
+     "hide",
+     "hid"
+    ],
+    "a": 0,
+    "why": "Hide has a silent e, so the i says its name. It is not closed.",
+    "miss": {
+     "1": "Hid ends with d, and the i is short. It is closed."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Put it together",
+    "q": "In <b>wished</b>, what is the base word, and is it closed?",
+    "opts": [
+     "wish, and it is closed",
+     "wishe, and it is not closed"
+    ],
+    "a": 0,
+    "why": "wish + ed. The sh closes in the i, so it is short.",
+    "miss": {
+     "1": "Wishe is not a word. Take off the ending first."
+    },
+    "s": "spell"
+   }
+  ]
+ },
+ "miss": {
+  "match": {
+   "bulletin": "Bulletin goes with board. Which meaning is about a board where people leave messages?",
+   "examined": "Think about what Dr. Dan did to Stanley in his office. Which meaning fits that?",
+   "enormous": "The board was big enough to lie across a whole bed. Which meaning is about size?",
+   "marvel": "Dr. Dan couldn’t explain a flat boy, and he was amazed. Which meaning is about that feeling?"
+  },
+  "morph": {
+   "playing": "Cover the ing at the end of playing. What real word is left?",
+   "unhappy": "Cover the un at the front of unhappy. What real word is left?",
+   "jumping": "Cover the ing at the end of jumping. What real word is left?",
+   "redo": "Cover the re at the front of redo. What word is left?"
+  },
+  "spot": {
+   "Stanley was half an inch thick.": "That one has who (Stanley) and what happened (was half an inch thick). It’s whole. Tap the other one.",
+   "The doctor examined Stanley.": "That one has who (the doctor) and what happened (examined Stanley). It’s whole. Tap the other one.",
+   "Stanley flew like a kite.": "That one has who (Stanley) and what happened (flew like a kite). It’s whole. Tap the other one.",
+   "Arthur laughed at the flat boy.": "That one has who (Arthur) and what happened (laughed). It’s whole. Tap the other one.",
+   "bed": "Bed has a short e, like egg. Listen for the short a in flat.",
+   "hop": "Hop has a short o, like octopus. Listen for the short a in flat.",
+   "jump": "Jump has a short u, like up. Listen for the short a in flat.",
+   "desk": "Desk has a short e, like egg. Listen for the short i in slid.",
+   "stamp": "Stamp has a short a, like apple. Listen for the short i in slid.",
+   "shut": "Shut has a short u, like up. Listen for the short i in slid.",
+   "help": "Help has a short e, like egg. Listen for the short o in plop.",
+   "stump": "Stump has a short u, like up. Listen for the short o in plop.",
+   "trip": "Trip has a short i, like itch. Listen for the short o in plop.",
+   "lost": "Lost has a short o, like octopus. Listen for the short u in bump.",
+   "shelf": "Shelf has a short e, like egg. Listen for the short u in bump.",
+   "hint": "Hint has a short i, like itch. Listen for the short u in bump."
+  }
+ },
+ "guess": [
+  {
+   "id": "gram",
+   "reveal": "#gramNotice",
+   "q": "Which one is a whole sentence?",
+   "opts": [
+    {
+     "t": "Stanley felt tickly.",
+     "ok": true,
+     "why": "Yes! It tells who (Stanley) and what happened (felt tickly)."
+    },
+    {
+     "t": "Under the big board.",
+     "ok": false,
+     "why": "It tells where, but not who or what happened. We’re left waiting."
+    }
+   ]
+  },
+  {
+   "id": "ww",
+   "kind": "order",
+   "q": "What happened first in Clara’s story? Tap the parts in order.",
+   "items": [
+    "I opened the screen door and almost stepped on something.",
+    "I saw a tiny brown bird on the welcome mat. It was shaking.",
+    "I ran inside to get my mom."
+   ],
+   "shuffle": [
+    1,
+    2,
+    0
+   ],
+   "miss": "Not that one yet. What did Clara do before that?",
+   "done": "That’s Clara’s story in order: first, next, last."
+  }
+ ],
+ "demo": {
+  "title": "Clara tells her story",
+  "doc": "The morning I found a baby bird",
+  "moves": [
+   {
+    "who": "opti",
+    "act": "none",
+    "say": "Clara, before you write, can you tell us your story out loud?"
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "text": "\nFirst: I opened the screen door and almost stepped on something.",
+    "say": "Okay! First, I opened the screen door and almost stepped on something."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "text": "\nNext: a tiny brown bird was on the welcome mat. It was shaking.",
+    "say": "Next, I looked down. A tiny brown bird was sitting on the welcome mat, and it was shaking."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "text": "\nLast: I ran inside to get my mom.",
+    "say": "Last, I ran inside to get my mom."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "First",
+    "say": "Did you hear that? Clara told her story in three parts: first, next and last. Telling it out loud first helps you find the order before you write."
+   }
+  ],
+  "end": "Now it’s your turn. Tell your moment out loud in three parts. Then write one sentence about what happened first.",
+  "ask": {
+   "who": "clara",
+   "q": "When you tell your story, what will you say first?",
+   "opts": [
+    {
+     "t": "Where I was",
+     "reply": "Good idea! Then your reader can picture where you were."
+    },
+    {
+     "t": "What I saw first",
+     "reply": "Nice. That’s how I started mine. I saw the bird!"
+    },
+    {
+     "t": "What I heard first",
+     "reply": "Ooh, a sound is a great way to start."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "That’s okay. Close your eyes and picture the start. What’s the first thing you see?"
+    }
+   ],
+   "clip": "assets/audio/guide/demo/g3ela-1-2-ww-ask.mp3",
+   "clips": [
+    "assets/audio/guide/demo/g3ela-1-2-ww-reply-1.mp3",
+    "assets/audio/guide/demo/g3ela-1-2-ww-reply-2.mp3",
+    "assets/audio/guide/demo/g3ela-1-2-ww-reply-3.mp3",
+    "assets/audio/guide/demo/g3ela-1-2-ww-reply-4.mp3"
+   ]
+  },
+  "clips": [
+   "assets/audio/guide/demo/g3ela-1-2-ww-1.mp3",
+   "assets/audio/guide/demo/g3ela-1-2-ww-2.mp3",
+   "assets/audio/guide/demo/g3ela-1-2-ww-3.mp3",
+   "assets/audio/guide/demo/g3ela-1-2-ww-4.mp3",
+   "assets/audio/guide/demo/g3ela-1-2-ww-5.mp3"
+  ],
+  "endClip": "assets/audio/guide/demo/g3ela-1-2-ww-end.mp3"
+ },
+ "record": {
+  "host": ".g3-record-host",
+  "title": "Tell your story",
+  "sub": "Hear yourself tell it. Your recording stays on this computer.",
+  "todo": "Tap Record. Tell your moment in three parts: first, next, last. Tap Stop. Then tap Play to hear yourself."
+ },
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "What happened first",
+  "glasses": [],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "What happened first",
+  "min": 8,
+  "items": [
+   "I told my story out loud in three parts.",
+   "I wrote one sentence about what happened first.",
+   "My sentence starts with I."
+  ],
+  "next": "Next time, you’ll add details you saw, heard and felt."
+ },
+ "helper": {
+  "idle": "Scroll to any activity, then tap me. I’ll give you a hint about that part.",
+  "spots": [
+   {
+    "find": "Daily Oral",
+    "say": "Look at the correct sentence first. Then find the same spots in your sentence: names, Mrs., and the words someone says.",
+    "ask": [
+     {
+      "q": "Where do quotation marks go?",
+      "a": "Around the exact words a person says, like a little hug around them."
+     }
+    ]
+   },
+   {
+    "find": "Morphology",
+    "say": "Cover the ending or the beginning with your finger. What word is left? That’s the base word.",
+    "ask": [
+     {
+      "q": "Is an ending like -ing a base word?",
+      "a": "No. An ending can’t stand alone. A base word means something all by itself."
+     }
+    ]
+   },
+   {
+    "find": "Grammar",
+    "say": "Ask two questions about each word group: Who or what? What happened? If it answers both, it’s a sentence."
+   },
+   {
+    "find": "Spelling",
+    "say": "Say the word slowly. Does the vowel say its name, or a short, quick sound? Is there a consonant right after it?"
+   },
+   {
+    "find": "What Good Readers",
+    "say": "Read the chapter title. Then finish this question: I wonder why…"
+   },
+   {
+    "find": "Vocabulary",
+    "say": "Say the word in a sentence from the story. Then ask yourself what it means there."
+   },
+   {
+    "find": "Read:",
+    "say": "Read the Pause and Think question before you start, so you know where to stop."
+   },
+   {
+    "find": "Chapter Thinking",
+    "say": "Start your answer with words from the question. For example: The problem in Chapter 1 is…"
+   },
+   {
+    "find": "Writer",
+    "say": "Close your eyes and picture your moment. What happened first? Say it out loud, then type it."
+   }
+  ]
+ },
+ "teach": {
+  "dropTurnNotes": true,
+  "mods": [
+   {
+    "id": "wgrd",
+    "find": "What Good Readers",
+    "fold": [
+     ":scope > p:not(.g3-do)",
+     ":scope > .key-concept",
+     ":scope > .socratic-box"
+    ],
+    "todo": "Listen to Opti. Then tap the lens you will use today.",
+    "script": "[warmly] Good readers ask questions before they read. Then they read to find the answers. For example, the title of Chapter 1 is The Big Bulletin Board. I wonder, what happens with that board? That’s a question I can read to answer. Pick one of the two lenses below. Then write your own question in your journal."
+   },
+   {
+    "id": "dol",
+    "find": "Daily Oral",
+    "fold": [],
+    "todo": "Tap the yellow parts. Then pick Sentence A or B and type it the right way.",
+    "script": "Let’s fix a sentence. In the correct one, Arthur is shouting, so his exact words go inside quotation marks. The exclamation point goes inside the closing mark, because it belongs to his words. And He ran is a whole sentence: who, and what happened. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way."
+   },
+   {
+    "id": "morph",
+    "find": "Morphology",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. Remember, a base word makes sense all by itself. For example, take the ing off singing, and sing is left. Sing is the base word. Today you’ll match each long word to the base word hiding inside it.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "vocab",
+    "find": "Vocabulary",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll match our four words to their meanings: bulletin, examined, enormous and marvel. If you get stuck, say the word in a sentence from the story. For example, say: Dr. Dan examined Stanley. Then ask yourself, what did Dr. Dan do?",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "gram",
+    "find": "Grammar",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. Remember, a whole sentence tells who or what, and what happened. Today you’ll find word groups that are missing a part. For example: Under the table. That tells where, but not who or what happened. So it isn’t a whole sentence yet.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "spell",
+    "find": "Spelling",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. Remember, in a closed syllable, a consonant closes the vowel in, so the vowel sounds short. For example, in cat, the t closes in the a. Today you’re a sound detective. Say all four words in a row, and listen for the vowel sound that matches.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "read",
+    "find": "^\\s*\\S*\\s*Read:",
+    "fold": [],
+    "todo": "Read the question first. Then read all of Chapter 1 in your book.",
+    "script": "Today you’ll read all of Chapter 1. Read the Pause and Think question first, so you know where to stop. It’s the part where Dr. Dan says he’ll keep an eye on Stanley. Stop there and say your answer out loud. Then keep reading to the end of the chapter, where the nurse measures Stanley."
+   },
+   {
+    "id": "chq",
+    "find": "Chapter Thinking",
+    "fold": [],
+    "todo": "Say your answer to the first question out loud. Then answer the two questions in full sentences.",
+    "script": "Now show what you understood. First, say out loud where Chapter 1 happens. Name two places. Then answer the two questions in full sentences. A full sentence with a detail sounds like this: Stanley’s mom took him to see a doctor. That’s a detail from the book. Use details like that in your answers."
+   },
+   {
+    "id": "write",
+    "find": "Writer.s Workshop",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen. Then find Seed Ideas on the path below. That’s your step today.",
+    "script": "[warmly] Last time, you picked one small moment. Today you’ll tell it out loud before you write it. Writers do this because talking helps you find the order. For example, Clara will tell her bird story in three parts: what happened first, next and last. After you tell yours, you’ll write one sentence about the very first thing that happened.",
+    "label": "Opti: today’s goal"
+   }
+  ]
+ }
+}

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Optima Academy Online — Lesson 2.3: Flat Stanley (Being Flat)</title>
+<title>Optima Academy Online — Lesson 2.3: Flat Stanley (Being Flat) (Sparkle)</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Nunito:wght@400;600;700;800;900&display=swap');
 
@@ -1890,10 +1890,629 @@ body {
 .standards-codes{font-size:13px;color:rgba(255,255,255,.75);line-height:1.6;}
 .standards-codes .fl-code{color:#80CBC4;font-weight:700;}
 .footer-standards{font-size:10px;color:rgba(255,255,255,.35);margin-top:6px;letter-spacing:.3px;}
+.dol-model-label{font-size:12px;color:#34B76F;text-transform:uppercase;letter-spacing:.6px;font-weight:800;margin-bottom:6px}
+.dol-fix-label{font-size:12px;color:#B8860B;text-transform:uppercase;letter-spacing:.6px;font-weight:800;margin-bottom:6px;margin-top:16px}
+.dol-sentence-wrap{background:#fff;border:1.5px solid #E2E8F4;border-radius:10px;padding:12px 16px;font-size:17px;color:#2A0A4A;line-height:1.8;font-family:'Lora',Georgia,serif}
+.dol-highlight-word{display:inline;padding:2px 4px;border-radius:4px;cursor:pointer;transition:background .15s;border:1.5px solid transparent}
+.dol-highlight-word:hover{background:#EAF8FD}
+.dol-highlight-word.highlighted{background:#E3F8ED;border-color:#34B76F;font-weight:700}
+.dol-hint{font-size:14px;color:#7A88A8;font-style:italic;margin-top:8px}
 </style>
 <style>
 .decode-steps{margin:14px 0}.decode-step{display:flex;gap:14px;margin-bottom:16px;align-items:flex-start}.decode-step:last-child{margin-bottom:0}.decode-step-num{width:36px;height:36px;border-radius:50%;color:#fff;font-size:18px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0}.decode-step-content{flex:1}.decode-step-title{font-size:16px;font-weight:800;color:#0E1C42;margin-bottom:4px}.decode-step-text{font-size:15px;color:#3A4A6B;line-height:1.6;margin-bottom:8px}.decode-sentence{background:#FFF8F0;border:2px solid #F5E6C8;border-left:4px solid #C7922C;border-radius:10px;padding:12px 16px;font-family:"Lora",Georgia,serif;font-size:16px;color:#0E1C42;line-height:1.6;font-style:italic;margin-bottom:10px}.decode-word-parts{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0}.decode-part{display:inline-flex;padding:6px 14px;border-radius:8px;font-family:"Lora",Georgia,serif;font-size:16px;font-weight:700}.decode-part-root{background:#F0E8FF;color:#8B6FC0;border:1.5px solid #D8CCF0}.decode-part-affix{background:#EAF8FD;color:#1A6B8E;border:1.5px solid #D6F2FB}.decode-part-plus{color:#B0B8CC;font-size:12px;font-weight:800}.decode-reveal{display:none;background:#E3F8ED;border:2px solid #B8E8CF;border-left:4px solid #34B76F;border-radius:10px;padding:12px 16px;font-size:15px;color:#0E1C42;line-height:1.5;margin-top:8px}.decode-reveal.show{display:block}.vocab-decode-item{margin-bottom:14px}.fluency-passage{background:linear-gradient(135deg,#FFF8F0 0%,#FFF3DC 100%);border:2px solid #F5E6C8;border-left:6px solid #C7922C;border-radius:14px;padding:20px 24px;margin-bottom:16px;font-family:"Lora",Georgia,serif;font-size:17px;color:#0E1C42;line-height:1.85;font-style:italic}.textbox-prompt{font-size:15px;color:#3A4A6B;line-height:1.6;margin-bottom:8px;padding:10px 14px;background:#FAFBFF;border:1.5px solid #E2E8F4;border-radius:10px}
 </style>
+<script type="application/json" id="oao-lesson">
+{"grade": 3, "subject": "ela", "book": "stanley", "week": 2, "day": 3, "bookTitle": "Flat Stanley", "chapters": "Ch. 2"}
+</script>
+<script type="application/json" id="oao-data">
+{
+ "refresh": 1,
+ "wsprog": 1,
+ "writingFocus": "plan",
+ "carryLids": [
+  "2.1",
+  "2.2"
+ ],
+ "connector": "You’ve read Chapter 1 twice. Today Stanley gets used to being flat, and Chapter 2 brings a new setting and a new problem.",
+ "transcripts": {
+  "welcome": "Welcome back! Today you’ll read Chapter 2, called Being Flat. Stanley is getting used to his new shape. Here’s something to look for: in Chapter 1, being flat was the problem. In Chapter 2, can being flat help solve a problem?"
+ },
+ "glossary": [
+  {
+   "w": "character",
+   "m": "a person or animal in a story"
+  },
+  {
+   "w": "setting",
+   "m": "where and when a story happens"
+  },
+  {
+   "w": "problem",
+   "m": "what goes wrong in a story"
+  },
+  {
+   "w": "prefix",
+   "m": "a word part added to the front of a word, like re in redo"
+  },
+  {
+   "w": "noun",
+   "m": "a word that names a person, place or thing"
+  },
+  {
+   "w": "verb",
+   "m": "a word that shows what happened"
+  },
+  {
+   "w": "story map",
+   "m": "a plan that shows a story’s beginning, middle and end"
+  },
+  {
+   "w": "tailor",
+   "m": "a person who sews clothes and makes them fit"
+  },
+  {
+   "w": "heart of a story",
+   "m": "the most important part, where the biggest feeling is"
+  }
+ ],
+ "sayWords": [
+  "grating",
+  "envelope",
+  "valuable",
+  "limber"
+ ],
+ "notes": {
+  "wgrd": "Good readers find the characters (who is in the story), the setting (where and when it happens) and the problem (what goes wrong).",
+  "vocab": [
+   [
+    "grating",
+    "metal bars that cover a hole"
+   ],
+   [
+    "envelope",
+    "a paper cover for mailing letters"
+   ],
+   [
+    "valuable",
+    "worth a lot, or very important"
+   ],
+   [
+    "limber",
+    "able to bend and move easily"
+   ]
+  ],
+  "wordParts": "The prefix re means again. Put it on the front of a word: re + tell = retell, tell again.",
+  "grammar": "A noun names a person, place or thing (girl, park, kite). A verb shows what happened (ran, laughed, flew).",
+  "spelling": "CVC words have a short vowel (hop). CVCe words have a silent e that makes the vowel say its name (hope). An open syllable ends with the vowel, so it says its name (go)."
+ },
+ "dol": {
+  "a": {
+   "raw": "i found the ring shouted stanley",
+   "fixed": "<strong>“I</strong> found the ring<strong>!”</strong> shouted <strong>S</strong>tanley<strong>.</strong>",
+   "why": "His words go inside quotation marks. He’s shouting, so an exclamation point goes inside the closing mark. I and Stanley both need capitals."
+  },
+  "b": {
+   "raw": "please be careful said mrs lambchop",
+   "fixed": "<strong>“P</strong>lease be careful<strong>,”</strong> said <strong>M</strong>rs<strong>.</strong> <strong>L</strong>ambchop<strong>.</strong>",
+   "why": "Her words go inside quotation marks, with a comma inside the closing mark. Mrs. needs a period, and Lambchop is a name."
+  }
+ },
+ "hints": {
+  "fill1": {
+   "h1": "Cover the re at the front of repack. What word is left?",
+   "why": "re + pack. Repack means pack again."
+  },
+  "fill2": {
+   "h1": "Cover the re at the front of restart. What word is left?",
+   "why": "re + start. Restart means start again."
+  },
+  "fill3": {
+   "h1": "Cover the re at the front of reload. What word is left?",
+   "why": "re + load. Reload means load again."
+  },
+  "fill4": {
+   "h1": "Cover the re at the front of resend. What word is left?",
+   "why": "re + send. Resend means send again."
+  },
+  "vcloze1": {
+   "h1": "Which word means metal bars that cover a hole?",
+   "why": "A drain has a grating: metal bars over the hole."
+  },
+  "vcloze2": {
+   "h1": "Which word means a paper cover for mailing?",
+   "why": "You put a letter in an envelope before you mail it."
+  },
+  "vcloze3": {
+   "h1": "Which word means worth a lot?",
+   "why": "Grandma keeps it safe because it’s valuable: worth a lot."
+  },
+  "vcloze4": {
+   "h1": "Which word means able to bend easily?",
+   "why": "Cats curl up in tiny boxes because they’re limber: they bend easily."
+  },
+  "gfill1": {
+   "h1": "Can you put the in front of it? The envelope.",
+   "why": "Envelope names a thing, so it’s a noun."
+  },
+  "gfill2": {
+   "h1": "Can someone do it? Stanley slid.",
+   "why": "Slid shows what happened, so it’s a verb."
+  },
+  "gfill3": {
+   "h1": "Can you put the in front of it? The doctor.",
+   "why": "Doctor names a person, so it’s a noun."
+  },
+  "gfill4": {
+   "h1": "Can someone do it? The nurse measured.",
+   "why": "Measured shows what happened, so it’s a verb."
+  }
+ },
+ "flags": {
+  "journal-q2": {
+   "quote": false,
+   "count": 3
+  },
+  "journal-q3": {
+   "quote": false,
+   "count": 1
+  }
+ },
+ "scholar": {
+  "journal-q2": "… and tell what the policemen say when they understand.",
+  "journal-q3": "… and tell what you would pack in your own envelope."
+ },
+ "virtue": {
+  "name": "good manners",
+  "title": "Manners Watch: Did they use good manners?",
+  "items": [
+   {
+    "t": "A policeman calls Mrs. Lambchop a cuckoo.",
+    "ok": false,
+    "why": "That’s a rude remark. Mrs. Lambchop says people should think twice before saying rude things."
+   },
+   {
+    "t": "The policemen say they’re sorry for being rude.",
+    "ok": true,
+    "why": "Saying sorry when you’re wrong is good manners."
+   },
+   {
+    "t": "Stanley sees his mother crying and says he has an idea to help.",
+    "ok": true,
+    "why": "He notices she’s upset and helps right away. That’s kind."
+   }
+  ]
+ },
+ "since": {
+  "reveal": {
+   "2.2": "Being flat turns out to be fun and helpful! Stanley can slide under closed doors, and in Chapter 2 he helps his mother get her ring back."
+  }
+ },
+ "pinup": {
+  "title": "Pin It Up",
+  "sub": "Put the lost ring part of Chapter 2 on the Lambchops’ bulletin board, in order.",
+  "todo": "Tap the event that happened first. Then tap the next one. Pin all five on the board in order.",
+  "events": [
+   "Mrs. Lambchop’s ring rolls down between the bars of a grating.",
+   "Stanley ties shoelaces together to make one long lace.",
+   "Mrs. Lambchop lowers Stanley into the deep, dark shaft.",
+   "Two policemen make rude remarks about Mrs. Lambchop.",
+   "Stanley shouts “Hooray!” He has found the ring."
+  ],
+  "hints": [
+   "What fell first, before anyone had an idea?",
+   "What did Stanley make so his mother could hold on to him?",
+   "Once the lace was ready, where did Stanley go?",
+   "Who walked by while Mrs. Lambchop held the lace?",
+   "What did Stanley shout down in the shaft?"
+  ],
+  "done": "All five are pinned up in order. That’s how Stanley saved the ring!"
+ },
+ "wordgame": {
+  "type": "mail",
+  "title": "Mail Stanley",
+  "sub": "Stanley gets a letter! Every right answer adds a stamp to the envelope.",
+  "todo": "Read the question. Tap the answer you think is right. A right answer adds a stamp to Stanley’s envelope.",
+  "win": "Today’s 8 stamps are on. Come back next lesson to add more.",
+  "winWeek": "The envelope is full of stamps. Stanley’s letter is on its way!",
+  "items": [
+   {
+    "title": "Find the base word",
+    "q": "What is the base word in <b>reprint</b>?",
+    "opts": [
+     "rep",
+     "print"
+    ],
+    "a": 1,
+    "why": "re + print. Reprint means print again.",
+    "miss": {
+     "0": "Rep isn’t the base word. Cover the re. What’s the whole word after it?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "What does it mean?",
+    "q": "What does <b>refreeze</b> mean?",
+    "opts": [
+     "freeze again",
+     "not freeze"
+    ],
+    "a": 0,
+    "why": "re + freeze. Re means again.",
+    "miss": {
+     "1": "Un means not. Re means again."
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Pick the word",
+    "q": "Which word means <b>trace again</b>?",
+    "opts": [
+     "retrace",
+     "untrace"
+    ],
+    "a": 0,
+    "why": "re + trace. Re means again.",
+    "miss": {
+     "1": "Un means not. Which prefix means again?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Pick the word",
+    "q": "Which word is built on the base word <b>mix</b>?",
+    "opts": [
+     "remix",
+     "mist"
+    ],
+    "a": 0,
+    "why": "re + mix. Remix means mix again.",
+    "miss": {
+     "1": "Mist starts with m and i, but mix isn’t hiding inside it."
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Short or long?",
+    "q": "Which word has a long i that says its name?",
+    "opts": [
+     "spin",
+     "spine"
+    ],
+    "a": 1,
+    "why": "Spine has a silent e, so the i says its name.",
+    "miss": {
+     "0": "In spin, the n closes in the i, so it’s short. Which word ends with a silent e?"
+    },
+    "s": "spell"
+   },
+   {
+    "title": "CVC or CVCe?",
+    "q": "Which word is CVC, with a short vowel?",
+    "opts": [
+     "rat",
+     "rate"
+    ],
+    "a": 0,
+    "why": "R, a, t: consonant, vowel, consonant. The a is short.",
+    "miss": {
+     "1": "Rate has a silent e, so the a says its name. That’s CVCe."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Open syllable",
+    "q": "Which word ends with the vowel, so the vowel says its name?",
+    "opts": [
+     "so",
+     "sob"
+    ],
+    "a": 0,
+    "why": "So ends with o, so the o says its name. That’s an open syllable.",
+    "miss": {
+     "1": "Sob ends with b. The b closes in the o, so it’s short."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Climb one rung",
+    "q": "Add a silent e to <b>cod</b>. What word do you get?",
+    "opts": [
+     "coded",
+     "code"
+    ],
+    "a": 1,
+    "why": "cod + e = code. Now the o says its name.",
+    "miss": {
+     "0": "That adds two letters. Just add one silent e at the end."
+    },
+    "s": "spell"
+   }
+  ]
+ },
+ "miss": {},
+ "guess": [
+  {
+   "id": "gram",
+   "reveal": "#gramNotice",
+   "q": "Which word is a noun?",
+   "opts": [
+    {
+     "t": "lamp",
+     "ok": true,
+     "why": "Yes! The lamp works. Lamp names a thing, so it’s a noun."
+    },
+    {
+     "t": "jumped",
+     "ok": false,
+     "why": "Try it: the jumped. That doesn’t work. Jumped shows what happened, so it’s a verb."
+    }
+   ]
+  },
+  {
+   "id": "ww",
+   "q": "Which part is the heart of Clara’s story?",
+   "opts": [
+    {
+     "t": "I pushed open the screen door.",
+     "ok": false,
+     "why": "That’s how it starts, but nothing big has happened yet. Where is Clara’s biggest feeling?"
+    },
+    {
+     "t": "A tiny bird was shaking on the mat, and my heart jumped.",
+     "ok": true,
+     "why": "Yes! That’s where Clara’s biggest feeling is. That makes it the heart."
+    },
+    {
+     "t": "We drove to the wildlife center.",
+     "ok": false,
+     "why": "That’s how it ends. It matters, but the biggest feeling came earlier. When did her heart jump?"
+    }
+   ]
+  }
+ ],
+ "demo": {
+  "title": "Clara finds her heart",
+  "doc": "First, I push open the screen door.\nNext, I see a tiny bird shaking on the mat.\nThen Mom and I put it in a shoebox.\nFinally, we drive to the wildlife center.",
+  "moves": [
+   {
+    "who": "opti",
+    "act": "none",
+    "say": "Clara, read your events. Which part matters most to you?"
+   },
+   {
+    "who": "clara",
+    "act": "highlight",
+    "find": "I see a tiny bird shaking on the mat",
+    "say": "This one. When I saw the bird shaking, my heart jumped."
+   },
+   {
+    "who": "opti",
+    "act": "none",
+    "say": "Why that part, and not the drive to the wildlife center?"
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "find": "shaking on the mat.",
+    "text": " ⭐ heart: I felt scared for it.",
+    "say": "Because that’s when I felt the most. I was scared for it. I didn’t know if it was hurt."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "⭐ heart",
+    "say": "That’s the heart of your story. It’s the part with the biggest feeling. When Clara writes her draft, she’ll slow down there and tell more."
+   }
+  ],
+  "end": "Now it’s your turn. Read your events. Find the part with your biggest feeling. Then write how you felt.",
+  "ask": {
+   "who": "clara",
+   "q": "What was your biggest feeling in your moment?",
+   "opts": [
+    {
+     "t": "Happy or excited",
+     "reply": "Ooh! That’s a great heart. Write what made you so happy."
+    },
+    {
+     "t": "Scared or worried",
+     "reply": "Me too. Scared feelings make a strong heart."
+    },
+    {
+     "t": "Surprised",
+     "reply": "Surprises are the best! Write what surprised you."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Close your eyes and picture each part. Which part makes your tummy flip?"
+    }
+   ],
+   "clip": "assets/audio/guide/demo/g3ela-2-3-ww-ask.mp3",
+   "clips": [
+    "assets/audio/guide/demo/g3ela-2-3-ww-reply-1.mp3",
+    "assets/audio/guide/demo/g3ela-2-3-ww-reply-2.mp3",
+    "assets/audio/guide/demo/g3ela-2-3-ww-reply-3.mp3",
+    "assets/audio/guide/demo/g3ela-2-3-ww-reply-4.mp3"
+   ]
+  },
+  "clips": [
+   "assets/audio/guide/demo/g3ela-2-3-ww-1.mp3",
+   "assets/audio/guide/demo/g3ela-2-3-ww-2.mp3",
+   "assets/audio/guide/demo/g3ela-2-3-ww-3.mp3",
+   "assets/audio/guide/demo/g3ela-2-3-ww-4.mp3",
+   "assets/audio/guide/demo/g3ela-2-3-ww-5.mp3"
+  ],
+  "endClip": "assets/audio/guide/demo/g3ela-2-3-ww-end.mp3"
+ },
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "The heart of my story",
+  "glasses": [],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "The heart of my story",
+  "min": 25,
+  "items": [
+   "I wrote the most important part of my story.",
+   "I wrote how I felt at that part.",
+   "My heart part is one of my events."
+  ],
+  "next": "Next time, you’ll check your whole plan before you start writing."
+ },
+ "helper": {
+  "idle": "Scroll to any activity, then tap me. I’ll give you a hint about that part.",
+  "spots": [
+   {
+    "find": "Copywork",
+    "say": "Copy one word at a time. Look back at your book after each word to check it."
+   },
+   {
+    "find": "Mail Stanley",
+    "say": "Read both choices out loud. Which one sounds right? You can scroll up to look at today’s rules again."
+   },
+   {
+    "find": "My Word Study Week",
+    "say": "These stars show your first try on each activity. Doing an activity again is great practice, but the stars stay the same."
+   },
+   {
+    "find": "Manners Watch",
+    "say": "Think about what the Lambchops say about careful speech. Did the person speak or act politely?"
+   },
+   {
+    "find": "Daily Oral",
+    "say": "Look at the correct sentence. Stanley’s words end with a comma inside the closing mark. When someone shouts, use an exclamation point instead."
+   },
+   {
+    "find": "Morphology",
+    "say": "Cover the r and the e with your finger. The word that’s left is the base word."
+   },
+   {
+    "find": "Vocabulary",
+    "say": "Read the meanings in the box first. Then read each sentence and try each word in the blank."
+   },
+   {
+    "find": "Grammar",
+    "say": "Put the in front of the word. If it works, it’s a noun. If someone can do it, it’s a verb."
+   },
+   {
+    "find": "Spelling",
+    "say": "Read the change on the rung. Change just that one letter. Then say the new word out loud."
+   },
+   {
+    "find": "What Good Readers",
+    "say": "Think about where Stanley goes in Chapter 2. Is it the same place as Chapter 1?"
+   },
+   {
+    "find": "Read:",
+    "say": "Read the Pause and Think question first. Stop when the ring falls."
+   },
+   {
+    "find": "Pin It Up",
+    "say": "Start with what fell. What did Stanley do to help? Who walked by?"
+   },
+   {
+    "find": "Chapter Thinking",
+    "say": "Use time-order words in your first answer: First, Next, Then, Finally."
+   },
+   {
+    "find": "Writer",
+    "say": "Read your events. Which one makes you feel the most? That’s your heart.",
+    "ask": [
+     {
+      "q": "Can the heart be the beginning?",
+      "a": "Yes, if that’s where your biggest feeling is. For most stories, it’s in the middle."
+     }
+    ]
+   }
+  ]
+ },
+ "teach": {
+  "dropTurnNotes": true,
+  "mods": [
+   {
+    "id": "dol",
+    "find": "Daily Oral",
+    "fold": [],
+    "todo": "Tap the yellow parts. Then pick Sentence A or B and type it the right way.",
+    "script": "Let’s fix a sentence. In the correct one, Stanley is talking, so his words go inside quotation marks. His words end with a comma, because the sentence keeps going: Stanley told his mother. If someone shouts, use an exclamation point instead. For example: “Watch out!” yelled Dad. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way."
+   },
+   {
+    "id": "morph",
+    "find": "Morphology",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. Remember, the prefix re means again. Today you’ll cover the re and type the base word. For example, in rename, cover the r and the e. Name is left. So name is the base word, and rename means name again.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "vocab",
+    "find": "Vocabulary",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll meet four new words from Chapter 2: grating, envelope, valuable and limber. Read each meaning first. Then put each word in a sentence where it makes sense. For example, a grating is metal bars over a hole. So a sentence about a drain might need grating.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "gram",
+    "find": "Grammar",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll decide if each word is a noun or a verb. Here’s a test. Put the in front of the word. The pencil works, so pencil is a noun. The painted doesn’t work. Painted shows what happened, so it’s a verb.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "spell",
+    "find": "Spelling",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll climb a word ladder. Each rung changes one letter. Listen to what happens when a silent e comes and goes. For example, pal has a short a. Add an e, and pale says its name: ay. Take the e away, and you’re back to pal.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "wgrd",
+    "find": "What Good Readers",
+    "fold": [
+     ":scope > p:not(.g3-do)",
+     ":scope > .key-concept"
+    ],
+    "todo": "Listen to Opti. Then tap the lens you will use today.",
+    "script": "[warmly] Good readers notice when a story moves. A new chapter can bring a new setting and a new problem. For example, in Chapter 1, the problem happens in Stanley’s bedroom. In Chapter 2, watch for where Stanley goes, and who has the problem this time. Pick one of the two lenses below. Then write the new problem in your journal."
+   },
+   {
+    "id": "read",
+    "find": "^\\s*\\S*\\s*Read:",
+    "fold": [],
+    "todo": "Read the question first. Then read all of Chapter 2 in your book.",
+    "script": "Today you’ll read all of Chapter 2. Read the Pause and Think question first. It’s the part where Mrs. Lambchop’s ring falls through the grating. Stop there and say your answer out loud. Then read to the end of the chapter, after Stanley comes home."
+   },
+   {
+    "id": "chq",
+    "find": "Chapter Thinking",
+    "fold": [],
+    "todo": "Say your answer to the first question out loud. Then answer the two questions in full sentences.",
+    "script": "Now show what you understood. First, say two things Stanley can do now that he’s flat. Then answer the two questions in full sentences. Tell the ring part in order, with time-order words. For example: First, I lost my shoe. Next, I looked under the bed. Finally, I found it. Then tell what you think about the envelope, and why."
+   },
+   {
+    "id": "write",
+    "find": "Writer.s Workshop",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen. Then find Plan on the path below. That’s your step today.",
+    "script": "[warmly] Today you’ll find the heart of your story. The heart is the most important part. It’s where you had your biggest feeling. For example, in a story about a soccer game, the heart might be the second you kicked the winning goal. Your stomach flipped! That’s the part your reader will remember most. Let’s see how Clara finds hers.",
+    "label": "Opti: today’s goal"
+   }
+  ]
+ },
+ "plate": {
+  "src": "art/stanley/stanley-rainy-street.jpg",
+  "alt": "A painting of people with umbrellas walking on wide city sidewalks on a rainy day",
+  "credit": "Paris Street; Rainy Day · Gustave Caillebotte, 1877 · Art Institute of Chicago · Public domain",
+  "look": "A painting of a busy city street in Paris, France, on a rainy day. Look at the wide sidewalks. In Chapter 2, Mrs. Lambchop’s ring rolls across a sidewalk and down a grating."
+ }
+}
+</script>
 </head>
 <body><div id="pageTop"></div><canvas id="confettiCanvas" style="position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:9999;"></canvas>
 <button id="backToTop" class="back-to-top" title="Back to top">↑</button>
@@ -2121,7 +2740,7 @@ body {
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.3.R.1.1</span> · <span class="fl-code">ELA.3.C.1.2</span> · <span class="fl-code">ELA.3.F.1.3</span> · <span class="fl-code">ELA.3.F.1.4</span> · <span class="fl-code">ELA.3.V.1.2</span> · <span class="fl-code">ELA.3.C.3.1</span></div>
     </div>
   </div>
@@ -2182,34 +2801,33 @@ body {
 </div>
 
 <div class="activity bl-cyan">
-<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">1</div><div style="flex:1;"><div class="activity-title">✏️ Daily Oral Language</div><div class="activity-sub">Study the model, then fix the sentence.</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">1</div><div style="flex:1;"><div class="activity-title">✏️ Daily Oral Language</div><div class="activity-sub">Study the model. Then fix a sentence.</div></div></div>
 <div class="activity-body">
-<p>First, read the <strong>model sentence</strong> carefully. Notice what the author does right. Then, fix the <strong>second sentence</strong> using the same skills.</p>
-<div class="task-box" style="background:#E3F8ED;border-color:#B8E8CF;">
-<div class="task-label" style="color:#34B76F;">✅ Model Sentence — Study What's Right</div>
-<div class="task-sentence" style="border-left-color:#34B76F;">&ldquo;I have an idea,&rdquo; Stanley said. He took the laces out of his shoes and tied them all together.</div>
-<p style="font-size:14px;color:#3A4A6B;line-height:1.6;margin-top:8px;">Notice: The dialogue comma goes inside the quotation mark. The second sentence starts with a capital <em>He</em> and tells two clear actions connected by <em>and</em>.</p>
-</div>
+<p class="g3-do" data-say="dol"><b>What to do:</b> Tap the highlighted parts of the correct sentence to see why they are right. Then choose Sentence A or Sentence B, and type it the right way in the box.</p>
 <div class="task-box">
-<div class="task-label" style="color:#c7627e;">🔧 Fix-It Sentence — Now You Try</div>
-<div class="task-sentence" style="border-left-color:#c7627e;">lower me stanley said to his mother and i will look for the ring down in the dark shaft</div>
+<div class="dol-model-label">&#9989; The correct sentence</div>
+<div class="dol-sentence-wrap" id="dolModel" style="border-left:4px solid #34B76F;"><span class="dol-highlight-word" onclick="dolHighlight(this,'An opening quotation mark, then a capital letter to start the spoken words. I is always a capital.')">&ldquo;I</span> can reach <span class="dol-highlight-word" onclick="dolHighlight(this,'A comma ends the spoken words, INSIDE the closing quotation mark, because the sentence keeps going.')">it,&rdquo;</span> <span class="dol-highlight-word" onclick="dolHighlight(this,'A name, so it starts with a capital letter.')">Stanley</span> told his <span class="dol-highlight-word" onclick="dolHighlight(this,'The whole sentence is finished, so it ends with a period.')">mother.</span></div>
+<div id="dolExplain" style="min-height:24px;margin-top:6px;font-size:15px;color:#1B7A4E;font-weight:700;"></div>
+<div class="dol-fix-label">🔧 Now fix this one</div>
+<div class="dol-sentence-wrap" style="border-left:4px solid #B8860B;">i found the ring shouted stanley</div>
+<div class="dol-hint">Use the correct sentence to help you.</div>
 <div class="journal-label">📓 Write the corrected sentence <span class="saved-dot" id="dot-dol"></span></div>
 <textarea class="journal-box" id="journal-dol" data-label="DOL: Corrected sentence" placeholder="Write the corrected sentence here..." oninput="autoSave(this,'dot-dol')" style="min-height:70px;"></textarea>
 <button class="dol-check-btn" onclick="document.getElementById('dolAns').classList.toggle('show')">🔍 Check My Work</button>
 <div class="dol-answer" id="dolAns">
 <p style="margin-bottom:8px;"><strong>Corrected:</strong></p>
-<p><strong>&ldquo;Lower</strong> me<strong>,&rdquo;</strong> <strong>Stanley</strong> said to his mother<strong>,</strong> <strong>&ldquo;and</strong> I will look for the ring down in the dark shaft<strong>.&rdquo;</strong></p>
+<p><strong>&ldquo;I</strong> found the ring<strong>!&rdquo;</strong> shouted <strong>S</strong>tanley<strong>.</strong></p>
 </div></div>
 </div></div>
 <div class="activity bl-rose">
-<div class="activity-head"><div class="activity-num" style="background:#c7627e;">2</div><div style="flex:1;"><div class="activity-title">🪶 Copywork</div><div class="activity-sub">Best handwriting &mdash; and a close look at how it is built</div></div></div>
-<div class="activity-body"><div class="copywork-box">
-<div class="copywork-label">📜 From the novel</div>
-<div class="copywork-text">&ldquo;I have an idea,&rdquo; Stanley said. He took the laces out of his shoes and tied them all together to make one long lace.</div>
-<!-- copywork-directive -->
-<div class="copywork-instruction" style="margin-bottom:10px;"><strong>&#x270D;&#xFE0F; Copy it out by hand, in your best handwriting.</strong> Neat letters, correct punctuation, no rushing. The copying is what gives you time to see what the sentence is doing.</div>
-<div class="copywork-instruction"><strong>&#x1F440; While you copy, think about this:</strong> Notice how the author shows Stanley being clever through his actions. The comma goes inside the quotation marks.</div>
-</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#c7627e;">2</div><div style="flex:1;"><div class="activity-title">🪶 Copywork</div><div class="activity-sub">Your best handwriting</div></div></div>
+<div class="activity-body">
+<p class="g3-do"><b>What to do:</b> Find the sentence in your book. Copy it into your journal in your best handwriting.</p>
+<div class="task-box"><div class="task-label">📖 Find it in your book</div><div class="task-sentence">Open your book to Chapter 2. Find where Mrs. Lambchop’s ring falls. A few lines later, Stanley says he has an idea. Find that sentence.</div></div>
+<div class="callout callout-info g3-journal"><span class="callout-icon">📓</span><p><strong>In your journal:</strong> Copy the whole sentence. Look closely at where the comma and the quotation marks go, and put yours in the same spots.</p></div>
+<div class="callout callout-info g3-sayit"><span class="callout-icon">🗣️</span><p><strong>Say it out loud:</strong> What is Stanley’s idea? Say it in your own words.</p></div>
+
+</div></div>
 <div class="tab-next-wrap">
 <p class="tab-transition-voice">Your mind is warmed up! Let&rsquo;s sharpen your word skills.</p>
 <button class="tab-next-btn" onclick="switchTab('words')">Continue to 🔤 Word Study →</button>
@@ -2217,20 +2835,16 @@ body {
 <div class="tab-panel" id="tab-words">
 <!-- MORPHOLOGY -->
 <div class="activity bl-purple">
-<div class="activity-head"><div class="activity-num" style="background:#8B6FC0;">1</div><div style="flex:1;"><div class="activity-title">🌱 Morphology: Prefix re- means again</div><div class="activity-sub">Use / Apply the skill</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#8B6FC0;">1</div><div style="flex:1;"><div class="activity-title">🌱 Morphology: The prefix re</div><div class="activity-sub">Type the base word</div></div></div>
 <div class="activity-body">
-<!-- morph-notice-first -->
-<div class="callout callout-info" style="margin-bottom:14px;"><span class="callout-icon">&#x1F9E9;</span><p>Before you start: say what that front chunk does from memory. Then use the examples to check yourself.</p></div>
-<div class="key-concept"><div class="key-concept-label">📌 Examples</div>
-<p><strong>re- + read = reread</strong> &mdash; prefix <em>re-</em> means <em>again</em></p>
-<p><strong>re- + tell = retell</strong> &mdash; tell again</p>
-</div>
-<div class="callout callout-info"><span class="callout-icon">🧩</span><p><strong>Practice: Find the Base Word!</strong></p></div>
+<p class="g3-do"><b>What to do:</b> Tap Opti: today’s goal and listen.</p>
+<h3 class="chapter-section-title g3-seed-title">Your turn: find the base word</h3>
+<p class="g3-ww-say">Cover the <b>re</b>. Type the base word in each box. Then tap <b>Check My Answers</b>.</p>
 <div class="fillin-game" id="fillinGame">
-<div class="fillin-item">The base word in <em>reread</em> is <input class="fillin-input" id="fill1" data-answer="read" maxlength="12" placeholder="______">.</div>
-<div class="fillin-item">The base word in <em>retell</em> is <input class="fillin-input" id="fill2" data-answer="tell" maxlength="12" placeholder="______">.</div>
-<div class="fillin-item">The base word in <em>replay</em> is <input class="fillin-input" id="fill3" data-answer="play" maxlength="12" placeholder="______">.</div>
-<div class="fillin-item">The base word in <em>rebuild</em> is <input class="fillin-input" id="fill4" data-answer="build" maxlength="12" placeholder="______">.</div>
+<div class="fillin-item">The base word in <em>repack</em> is <input class="fillin-input" id="fill1" data-answer="pack" maxlength="12" placeholder="______">.</div>
+<div class="fillin-item">The base word in <em>restart</em> is <input class="fillin-input" id="fill2" data-answer="start" maxlength="12" placeholder="______">.</div>
+<div class="fillin-item">The base word in <em>reload</em> is <input class="fillin-input" id="fill3" data-answer="load" maxlength="12" placeholder="______">.</div>
+<div class="fillin-item">The base word in <em>resend</em> is <input class="fillin-input" id="fill4" data-answer="send" maxlength="12" placeholder="______">.</div>
 <button class="fillin-check-btn" onclick="checkMorphFill(this)">Check My Answers</button>
 <div class="fillin-feedback">🌱 All correct!</div></div>
 <script>
@@ -2239,103 +2853,88 @@ function checkMorphFill(btn){var g=btn.closest('.fillin-game');var all=true;g.qu
 </div></div>
 <!-- VOCABULARY -->
 <div class="activity bl-cyan">
-<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">2</div><div style="flex:1;"><div class="activity-title">🔤 Vocabulary: Words in Context</div><div class="activity-sub">Fill in the missing word</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">2</div><div style="flex:1;"><div class="activity-title">🔤 Vocabulary</div><div class="activity-sub">Four new words from Chapter 2</div></div></div>
 <div class="activity-body">
-<p>Each sentence below is missing one of this week's words. Use the word bank to fill it in.</p>
-<div class="callout callout-info"><span class="callout-icon">📚</span><p><strong>Word bank:</strong> <strong>grating</strong> &middot; <strong>envelope</strong> &middot; <strong>valuable</strong> &middot; <strong>limber</strong></p></div>
+<p class="g3-do"><b>What to do:</b> Tap Opti: today’s goal and listen.</p>
+<h3 class="chapter-section-title g3-seed-title">Meet the new words</h3>
+<p class="g3-ww-say">Read each word and what it means. You’ll find all four in Chapter 2 today.</p>
+<div class="callout callout-info"><span class="callout-icon">📚</span><p><strong>grating</strong>: metal bars that cover a hole<br><strong>envelope</strong>: a paper cover for mailing letters<br><strong>valuable</strong>: worth a lot, or very important<br><strong>limber</strong>: able to bend and move easily</p></div>
+<h3 class="chapter-section-title g3-seed-title">Your turn: finish each sentence</h3>
+<p class="g3-ww-say">Read each sentence. Type the word that fits. Then tap <b>Check My Work</b>.</p>
 <div class="fillin-game" id="vocabClozeGame">
-<div class="fillin-item" style="font-family:Lora,Georgia,serif;font-style:italic;">Stanley slid his arm under the <input class="fillin-input" id="vcloze1" data-answer="grating" maxlength="12" placeholder="______"> to reach the lost ring.</div>
-<div class="fillin-item" style="font-family:Lora,Georgia,serif;font-style:italic;">Mr. Lambchop brought home a large brown <input class="fillin-input" id="vcloze2" data-answer="envelope" maxlength="12" placeholder="______"> so they could mail Stanley to California.</div>
-<div class="fillin-item" style="font-family:Lora,Georgia,serif;font-style:italic;">The ring was very <input class="fillin-input" id="vcloze3" data-answer="valuable" maxlength="10" placeholder="______"> to the Lambchop family.</div>
-<div class="fillin-item" style="font-family:Lora,Georgia,serif;font-style:italic;">Being flat made Stanley just <input class="fillin-input" id="vcloze4" data-answer="limber" maxlength="10" placeholder="______"> enough to fit through small spaces.</div>
+<div class="fillin-item">Our ball rolled between the metal bars of the <input class="fillin-input" id="vcloze1" data-answer="grating" maxlength="12" placeholder="______"> over the drain.</div>
+<div class="fillin-item">I put my letter in an <input class="fillin-input" id="vcloze2" data-answer="envelope" maxlength="12" placeholder="______"> and wrote the address on the front.</div>
+<div class="fillin-item">Grandma’s old ring is <input class="fillin-input" id="vcloze3" data-answer="valuable" maxlength="10" placeholder="______">, so she keeps it in a safe place.</div>
+<div class="fillin-item">Cats are so <input class="fillin-input" id="vcloze4" data-answer="limber" maxlength="10" placeholder="______"> that they can curl up in a tiny box.</div>
 <button class="fillin-check-btn" onclick="checkVocabCloze()">Check My Work</button>
 <div class="fillin-feedback" id="vocabClozeFeedback">📖 All correct!</div>
 </div>
 </div></div>
 <!-- GRAMMAR -->
 <div class="activity bl-gold">
-<div class="activity-head"><div class="activity-num" style="background:#C7922C;">3</div><div style="flex:1;"><div class="activity-title">✏️ Grammar: Nouns and verbs</div><div class="activity-sub">Day 3: Apply &mdash; build the answer yourself.</div>
+<div class="activity-head"><div class="activity-num" style="background:#C7922C;">3</div><div style="flex:1;"><div class="activity-title">✏️ Grammar: Nouns and verbs</div><div class="activity-sub">Words that name, words that show what happened</div>
 <!-- grammar-level -->
 <div style="margin-top:6px;"><span style="display:inline-block;background:#EAF7FC;color:#2A7E99;border:1px solid #55C8E8;border-radius:999px;padding:3px 10px;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;">🔍 Grammar Level: Word Watcher</span></div></div></div>
-<div class="activity-body"><!-- grammar-notice-first -->
-<div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin:0 0 14px;">
-<div class="key-concept-label" style="color:#3D5285;">&#x1F50E; What do you notice?</div>
-<p>Look at the words marked in this sentence. They are doing two different jobs.</p>
-</div>
-
-<div class="task-box" style="background:#FFF8E8;border-color:#F5E6C8;"><div class="task-label" style="color:#C7922C;">👀 Look</div>
-<div class="task-sentence"><strong>Stanley</strong> (noun) <strong>was</strong> (verb) not hurt.</div>
-</div>
-
-<div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">&#x1F4AD;</span><p><strong>Think it through.</strong></p>
-<ol style="margin:6px 0 0 20px;font-size:15px;color:#3A4A6B;line-height:1.8;">
-<li>Which words name a person, place, or thing?</li>
-<li>Which words tell you something happening?</li>
-<li>Could a sentence work with only one kind and not the other? Try it in your head.</li>
-</ol></div>
-<button class="dol-check-btn" onclick="document.getElementById('gramNotice').classList.toggle('show')">&#x1F50D; Now check your thinking</button>
-<div class="dol-answer" id="gramNotice">
-<p><strong>Remember the Rule:</strong> <strong>Nouns</strong> name people, places, things, or ideas. <strong>Verbs</strong> show what someone does or how something is. Tip: ask &ldquo;Can I do this?&rdquo; &rarr; verb. &ldquo;Can I touch, see, or name this?&rdquo; &rarr; noun.</p>
-<p>Noun: <em>Stanley</em> names a person. Verb: <em>was</em> tells you how he was.</p>
-</div>
-<div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">🎯</span><p><strong>Your turn.</strong> Type <strong>noun</strong> or <strong>verb</strong> for each word.</p></div>
-<div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">&#x1F4DA;</span><p><strong>Word bank:</strong> <strong>noun</strong> &middot; <strong>verb</strong></p><p style="font-size:13px;color:#7A88A8;margin-top:4px;">Every answer below comes from this list. Some may be used more than once.</p></div>
+<div class="activity-body">
+<p class="g3-do"><b>What to do:</b> Tap Opti: today’s goal and listen.</p>
+<h3 class="chapter-section-title g3-seed-title">Try one together</h3>
+<p class="g3-ww-say">Read the sentence. Then tap your answer.</p>
+<div class="g3-guess-host" data-guess="gram"></div>
+<div class="dol-answer" id="gramNotice"><p><strong>Remember:</strong> A <strong>noun</strong> names a person, place or thing. A <strong>verb</strong> shows what happened. Here’s a test: can you put <em>the</em> in front of it? <em>The lamp</em> works, so lamp is a noun.</p></div>
+<h3 class="chapter-section-title g3-seed-title">Your turn: noun or verb?</h3>
+<p class="g3-ww-say">Type <b>noun</b> or <b>verb</b> in each box. Then tap <b>Check My Answers</b>.</p>
 <div class="fillin-game" id="gramFill">
 <div class="fillin-item"><em>envelope</em> is a <input class="fillin-input" id="gfill1" data-answer="noun" maxlength="18" placeholder="______"> <span style="color:#7A88A8;font-size:12px;">(noun or verb)</span></div>
 <div class="fillin-item"><em>slid</em> is a <input class="fillin-input" id="gfill2" data-answer="verb" maxlength="18" placeholder="______"></div>
 <div class="fillin-item"><em>doctor</em> is a <input class="fillin-input" id="gfill3" data-answer="noun" maxlength="18" placeholder="______"></div>
 <div class="fillin-item"><em>measured</em> is a <input class="fillin-input" id="gfill4" data-answer="verb" maxlength="18" placeholder="______"></div>
 <button class="fillin-check-btn" onclick="gramFillCheck('gramFill')">Check My Answers</button>
-<div class="fillin-feedback" id="gramFill-fb">🌱 All correct!</div></div>
-<div class="swyk"><div class="swyk-label">🪶 Show What You Know</div>
-<div class="swyk-prompt">Write one sentence about Chapter 2, then label one noun and one verb in it.</div>
-<div class="journal-label">📓 Your answer <span class="saved-dot" id="dot-grammar"></span></div>
-<textarea class="journal-box" id="journal-grammar" data-label="Grammar response" placeholder="I noticed that..." oninput="autoSave(this,'dot-grammar')"></textarea></div>
+<div class="fillin-feedback" id="gramFill-fb">🌱 All correct!</div></div><div class="callout callout-info g3-journal"><span class="callout-icon">📓</span><p><strong>In your journal:</strong> Write one sentence about Chapter 2. Then write one noun and one verb from your sentence.</p></div>
 
 </div>
 </div>
 <!-- SPELLING -->
 <div class="activity bl-navy">
-<div class="activity-head"><div class="activity-num" style="background:#0E1C42;">4</div><div style="flex:1;"><div class="activity-title">🔠 Spelling: CVC, CVCe, open/closed syllable review</div><div class="activity-sub">Apply the pattern &mdash; climb the ladder.</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#0E1C42;">4</div><div style="flex:1;"><div class="activity-title">🔠 Spelling: Vowel patterns</div><div class="activity-sub">Climb the word ladder</div></div></div>
 <div class="activity-body">
-<!-- spell-notice-first -->
-<div class="callout callout-info" style="margin-bottom:14px;"><span class="callout-icon">&#x1F5C2;&#xFE0F;</span><p>Before you start: group the words yourself, then check against the columns.</p></div>
-<div class="callout callout-gold" style="margin-bottom:14px;background:#FFF8E8;border:2px solid #F5E6C8;border-left:5px solid #C7922C;border-radius:10px;padding:14px 18px;"><span class="callout-icon">📖</span><p style="font-size:15px;color:#0E1C42;line-height:1.6;"><strong>Spelling Patterns This Week:</strong> We are reviewing <strong>CVC</strong> (consonant-vowel-consonant, like <em>flat</em>), <strong>CVCe</strong> (consonant-vowel-consonant-silent <em>e</em>, like <em>name</em>), and <strong>open/closed syllables</strong>. A closed syllable has a short vowel; an open syllable or CVCe word has a long vowel.</p></div>
-
-<div class="callout callout-info"><span class="callout-icon">🪜</span><p><strong>Word Ladder!</strong> One letter changes at a time &mdash; and listen to what the silent e does on the way up and back down. Read the change, say the new word in your head, <em>then</em> tap the rung to check.</p></div>
+<p class="g3-do"><b>What to do:</b> Tap Opti: today’s goal and listen.</p>
+<h3 class="chapter-section-title g3-seed-title">Your turn: climb the word ladder</h3>
+<p class="g3-ww-say">Read the change. Say the new word in your head. Then tap the rung to check.</p>
 <div id="ladderGame" style="margin:14px 0;">
-<div style="background:#E3F8ED;border:2px solid #34B76F;border-radius:10px;padding:12px;text-align:center;font-size:24px;font-weight:700;color:#0E1C42;margin-bottom:8px;">tap</div>
+<div style="background:#E3F8ED;border:2px solid #34B76F;border-radius:10px;padding:12px;text-align:center;font-size:24px;font-weight:700;color:#0E1C42;margin-bottom:8px;">bit</div>
 <div style="text-align:center;color:#7A88A8;font-size:18px;line-height:1;">&darr;</div>
-<div class="ladder-rung" onclick="ladderTap(this)" data-word="tape" style="background:#FAFBFF;border:2px solid #C8DCEE;border-radius:10px;padding:12px;text-align:center;cursor:pointer;margin-bottom:8px;transition:all 0.3s;">
+<div class="ladder-rung" onclick="ladderTap(this)" data-word="bite" style="background:#FAFBFF;border:2px solid #C8DCEE;border-radius:10px;padding:12px;text-align:center;cursor:pointer;margin-bottom:8px;transition:all 0.3s;">
 <div class="lr-word" style="font-size:22px;font-weight:700;color:#0E1C42;">?</div>
-<div style="font-size:13px;color:#3A4A6B;margin-top:4px;">add a silent <em>e</em></div></div>
+<div style="font-size:15px;color:#3A4A6B;margin-top:4px;">add a silent <em>e</em></div></div>
 <div style="text-align:center;color:#7A88A8;font-size:18px;line-height:1;">&darr;</div>
-<div class="ladder-rung" onclick="ladderTap(this)" data-word="cape" style="background:#FAFBFF;border:2px solid #C8DCEE;border-radius:10px;padding:12px;text-align:center;cursor:pointer;margin-bottom:8px;transition:all 0.3s;">
+<div class="ladder-rung" onclick="ladderTap(this)" data-word="kite" style="background:#FAFBFF;border:2px solid #C8DCEE;border-radius:10px;padding:12px;text-align:center;cursor:pointer;margin-bottom:8px;transition:all 0.3s;">
 <div class="lr-word" style="font-size:22px;font-weight:700;color:#0E1C42;">?</div>
-<div style="font-size:13px;color:#3A4A6B;margin-top:4px;">change the <em>t</em> to <em>c</em></div></div>
+<div style="font-size:15px;color:#3A4A6B;margin-top:4px;">change the <em>b</em> to <em>k</em></div></div>
 <div style="text-align:center;color:#7A88A8;font-size:18px;line-height:1;">&darr;</div>
-<div class="ladder-rung" onclick="ladderTap(this)" data-word="gape" style="background:#FAFBFF;border:2px solid #C8DCEE;border-radius:10px;padding:12px;text-align:center;cursor:pointer;margin-bottom:8px;transition:all 0.3s;">
+<div class="ladder-rung" onclick="ladderTap(this)" data-word="kit" style="background:#FAFBFF;border:2px solid #C8DCEE;border-radius:10px;padding:12px;text-align:center;cursor:pointer;margin-bottom:8px;transition:all 0.3s;">
 <div class="lr-word" style="font-size:22px;font-weight:700;color:#0E1C42;">?</div>
-<div style="font-size:13px;color:#3A4A6B;margin-top:4px;">change the <em>c</em> to <em>g</em></div></div>
+<div style="font-size:15px;color:#3A4A6B;margin-top:4px;">take the silent <em>e</em> away</div></div>
 <div style="text-align:center;color:#7A88A8;font-size:18px;line-height:1;">&darr;</div>
-<div class="ladder-rung" onclick="ladderTap(this)" data-word="gap" style="background:#FAFBFF;border:2px solid #C8DCEE;border-radius:10px;padding:12px;text-align:center;cursor:pointer;margin-bottom:8px;transition:all 0.3s;">
+<div class="ladder-rung" onclick="ladderTap(this)" data-word="kid" style="background:#FAFBFF;border:2px solid #C8DCEE;border-radius:10px;padding:12px;text-align:center;cursor:pointer;margin-bottom:8px;transition:all 0.3s;">
 <div class="lr-word" style="font-size:22px;font-weight:700;color:#0E1C42;">?</div>
-<div style="font-size:13px;color:#3A4A6B;margin-top:4px;">take the silent <em>e</em> away</div></div>
+<div style="font-size:15px;color:#3A4A6B;margin-top:4px;">change the <em>t</em> to <em>d</em></div></div>
 <div style="text-align:center;color:#7A88A8;font-size:18px;line-height:1;">&darr;</div>
-<div class="ladder-rung" onclick="ladderTap(this)" data-word="map" style="background:#FAFBFF;border:2px solid #C8DCEE;border-radius:10px;padding:12px;text-align:center;cursor:pointer;margin-bottom:8px;transition:all 0.3s;">
+<div class="ladder-rung" onclick="ladderTap(this)" data-word="lid" style="background:#FAFBFF;border:2px solid #C8DCEE;border-radius:10px;padding:12px;text-align:center;cursor:pointer;margin-bottom:8px;transition:all 0.3s;">
 <div class="lr-word" style="font-size:22px;font-weight:700;color:#0E1C42;">?</div>
-<div style="font-size:13px;color:#3A4A6B;margin-top:4px;">change the <em>g</em> to <em>m</em></div></div>
+<div style="font-size:15px;color:#3A4A6B;margin-top:4px;">change the <em>k</em> to <em>l</em></div></div>
+
 </div>
-<div class="sort-score" id="ladderScore"></div>
 <script>
 function ladderTap(el){if(el.dataset.done)return;el.dataset.done="1";el.querySelector(".lr-word").textContent=el.dataset.word;el.style.background="#E3F8ED";el.style.borderColor="#34B76F";el.style.cursor="default";var all=document.querySelectorAll(".ladder-rung"),d=document.querySelectorAll(".ladder-rung[data-done]");var sc=document.getElementById("ladderScore");if(!sc)return;sc.textContent=d.length===all.length?"Top of the ladder! One small change at a time.":d.length+"/"+all.length+" rungs climbed";}
 </script>
-
-
+<h3 class="chapter-section-title g3-seed-title">Show what you know</h3>
+<p class="g3-ww-say">Type your answer in the box.</p>
 <div class="swyk"><div class="swyk-label">🪶 Show What You Know</div>
-<div class="swyk-prompt">Explain the difference between a closed syllable and an open syllable in your own words. Write two example words.</div>
+<div class="swyk-prompt">How is a CVC word different from a CVCe word? Write one example of each.</div>
 <div class="journal-label">📓 Your answer <span class="saved-dot" id="dot-swyk"></span></div>
-<textarea class="journal-box" id="journal-swyk" data-label="SWYK: CVC, CVCe, open/closed syllable review" placeholder="The pattern is..." oninput="autoSave(this,'dot-swyk')"></textarea></div>
+<textarea class="journal-box" id="journal-swyk" data-label="SWYK: How is a CVC word different from a CVCe word? Write one example of each." placeholder="A CVC word ... A CVCe word ... For example, ..." oninput="autoSave(this,'dot-swyk');gatherAnswers();"></textarea>
+</div>
+
 </div></div>
 <div class="tab-next-wrap">
 <p class="tab-transition-voice">Words sharpened! Time to open the book.</p>
@@ -2355,71 +2954,43 @@ function ladderTap(el){if(el.dataset.done)return;el.dataset.done="1";el.querySel
 </div>
 <div class="tracker-chapter-label">📍 You are here: <strong>Chapter 2 &mdash; Being Flat</strong></div></div>
 <div class="activity bl-purple">
-<div class="activity-head"><div class="activity-num" style="background:#8B6FC0;">📚</div><div style="flex:1;"><div class="activity-title">📚 What Good Readers Do</div><div class="activity-sub">Identify characters, setting, and problem.</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#8B6FC0;">📚</div><div style="flex:1;"><div class="activity-title">📚 What Good Readers Do</div><div class="activity-sub">New places, new problems</div></div></div>
 <div class="activity-body">
-<p>This week you are learning to <strong>identify the characters, setting, and problem</strong> in a story. Today, as you read Chapter 2, use these steps:</p>
-<ol style="margin:10px 0 10px 20px;font-size:15px;color:#3A4A6B;line-height:1.8;">
-<li><strong>Characters:</strong> Who is in this chapter? Are there any new characters? Write their names and what they do.</li>
-<li><strong>Setting:</strong> Where does this chapter happen? Does Stanley go anywhere new? Describe the place.</li>
-<li><strong>Problem:</strong> What challenges does Stanley face in Chapter 2? Does being flat cause any new problems &mdash; or does it help?</li>
-</ol>
-<p style="font-size:15px;color:#3A4A6B;">Use these three questions as you read. Write your answers below.</p>
+<p class="g3-do" data-say="lens"><b>What to do:</b> Read the two lenses. Tap the one you will use today.</p>
+<p>Good readers notice when the setting or the problem changes. A new chapter can bring a new place and a new problem.</p>
 <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin:10px 0;">
 <div class="key-concept-label" style="color:#3D5285;">&#x1F50D; How to Do It</div>
 <ol style="margin:6px 0 6px 20px;font-size:14px;color:#3A4A6B;line-height:1.8;">
-<li><strong>Characters:</strong> Who is in the story? Write down their names and one detail about each person.</li>
-<li><strong>Setting:</strong> Where and when does the story take place? Look for clues like room names, times of day, or descriptions.</li>
-<li><strong>Problem:</strong> What goes wrong, or what challenge does the main character face?</li>
+<li><strong>Setting clue:</strong> Where does Stanley go in Chapter 2? Find one new place.</li>
+<li><strong>Problem clue:</strong> What goes wrong in Chapter 2? Who has the problem this time?</li>
 </ol>
 </div>
-<div class="journal-label">📓 Your thoughts <span class="saved-dot" id="dot-wgrd"></span></div>
-<textarea class="journal-box" id="journal-wgrd" data-label="What Good Readers Do" placeholder="I noticed..." oninput="autoSave(this,'dot-wgrd')"></textarea>
+<div class="callout callout-info g3-journal"><span class="callout-icon">📓</span><p><strong>In your journal:</strong> Write the new problem in Chapter 2, and who has it.</p></div>
+
 </div></div>
 <div class="activity bl-cyan">
-<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">1</div><div style="flex:1;"><div class="activity-title">📕 Read: Chapter 2</div><div class="activity-sub">Read carefully. Take your time.</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">1</div><div style="flex:1;"><div class="activity-title">📕 Read: Chapter 2</div><div class="activity-sub">Being Flat</div></div></div>
 <div class="activity-body">
-<p>Read Chapter 2. Stanley discovers the advantages and disadvantages of being flat.</p>
-<!-- pause-before-reading -->
-<div class="callout callout-info" style="margin-bottom:14px;"><span class="callout-icon">&#x23F8;&#xFE0F;</span><p><strong>Read these first.</strong> Look them over before you open your book, then stop and answer each one when you reach that part.</p></div>
+<p class="g3-do" data-say="read"><b>What to do:</b> Read the Pause and Think question first. Then read all of Chapter 2 in your book. Stop at the question and say your answer out loud.</p>
 <div class="pause-columns"><div class="pause-col">
 <div class="socratic-box" style="margin-bottom:0;"><div class="socratic-label">⏸️ Pause &amp; Think</div>
-<p class="socratic-q"><strong>Stop when the ring rolls between the bars of the grating and Mrs. Lambchop begins to cry.</strong> A new <strong>problem</strong> has just appeared. Who has the problem this time, and how is it different from the problem in Chapter 1?</p></div>
-<div class="journal-label">📓 Your response <span class="saved-dot" id="dot-pause1"></span></div>
-<textarea class="journal-box" id="journal-pause1" data-label="Pause &amp; Think" placeholder="I think..." oninput="autoSave(this,'dot-pause1')"></textarea>
+<p class="socratic-q"><strong>Stop when Mrs. Lambchop’s ring falls through the grating and she begins to cry.</strong> There’s a new problem! Who has the problem this time? How is it different from the problem in Chapter 1? Say it out loud.</p></div>
 </div></div>
-
 <div class="open-book-wrap"><div class="open-book-cover"></div><div class="open-book-spine"></div><div class="open-book-pages-3"></div><div class="open-book-pages-2"></div><div class="open-book-pages-1"></div>
 <div class="open-book"><div class="open-book-left"><div class="open-book-left-deco">📬</div></div>
 <div class="open-book-right"><div class="open-book-title"><em>Flat Stanley</em></div><div style="height:10px;"></div>
 <div class="open-book-chapter" style="font-size:14px;color:#7A88A8;font-style:normal;font-family:'Nunito',sans-serif;font-weight:700;">Chapter 2</div>
-<div class="open-book-prompt" style="margin-top:8px;">Open your book to the chapter listed above. Read at your own pace, and the Pause &amp; Think prompts above are your stopping points.</div></div></div></div>
+<div class="open-book-prompt" style="margin-top:8px;">Open your book to Chapter 2. Read the whole chapter. It ends after Stanley comes home from California.</div></div></div></div>
+<h3 class="chapter-section-title g3-seed-title">Read like a writer</h3>
+<p class="g3-ww-say">Read the author’s sentence. Answer the two questions out loud. Then write your own.</p>
+<div class="task-box"><div class="task-label">📖 The author’s sentence</div><div class="task-sentence">&ldquo;Being flat could also be helpful, Stanley found.&rdquo;</div></div>
+<div class="callout callout-info g3-sayit"><span class="callout-icon">🗣️</span><p><strong>Say it out loud:</strong> What is Stanley finding out about being flat?</p></div>
+<p>Try it the other way: <em>Stanley found that being flat could also be helpful.</em> The author put <strong>Stanley found</strong> at the end instead. So you hear the surprise first: being flat can help!</p>
+<div class="callout callout-info g3-sayit"><span class="callout-icon">🗣️</span><p><strong>Say it out loud:</strong> Why do you think the author saved <em>Stanley found</em> for the end?</p></div>
+<div class="callout callout-info g3-journal"><span class="callout-icon">📓</span><p><strong>In your journal:</strong> Write your own sentence like the author’s. Something about you could also be something surprising. For example: <em>Rainy days could also be fun, Maya found.</em></p></div>
+
 </div></div>
-<div class="rwm-box">
-<div class="rwm-header">📖 RWM — Read like a Reader, Read like a Writer, Mimic</div>
-<div class="rwm-sentence">&ldquo;Being flat could also be helpful, Stanley found.&rdquo;</div>
-<div class="rwm-step">
-<div class="rwm-step-label">📖 Read like a Reader</div>
-<div class="rwm-step-text">Stanley just used his flatness to help his mom find her ring. What does this sentence tell you about how Stanley is starting to feel about being flat?</div>
-<div class="textbox-prompt">Write 1 sentence: What is Stanley discovering?</div>
-<div class="journal-label">📓 Your response <span class="saved-dot" id="dot-rwm-reader"></span></div>
-<textarea class="journal-box" id="journal-rwm-reader" data-label="RWM — Read like a Reader" placeholder="Stanley is discovering that..." oninput="autoSave(this,'dot-rwm-reader');gatherAnswers();"></textarea>
-</div>
-<div class="rwm-step">
-<div class="rwm-step-label">✏️ Read like a Writer</div>
-<div class="rwm-step-text">The author put <strong>&ldquo;Stanley found&rdquo;</strong> at the END of the sentence instead of the beginning. Try reading it the other way: <em>&ldquo;Stanley found that being flat could also be helpful.&rdquo;</em> Can you feel the difference?</div>
-<div class="textbox-prompt">Write 1 sentence: Why do you think the author saved those words for the end?</div>
-<div class="journal-label">📓 Your response <span class="saved-dot" id="dot-rwm-writer"></span></div>
-<textarea class="journal-box" id="journal-rwm-writer" data-label="RWM — Read like a Writer" placeholder="I think the author put &quot;Stanley found&quot; at the end because..." oninput="autoSave(this,'dot-rwm-writer');gatherAnswers();"></textarea>
-</div>
-<div class="rwm-step">
-<div class="rwm-step-label">🖊️ Mimic</div>
-<div class="rwm-step-text">Now you try the same pattern! Think of something about yourself that surprised you &mdash; something you thought was just one thing, but turned out to be something else too.</div>
-<div class="rwm-frame">Sentence frame: [Something about you] could also be [adjective], [your name] found.</div>
-<div class="textbox-prompt">Write your own sentence using the same pattern as the author.</div>
-<div class="journal-label">📓 Your sentence <span class="saved-dot" id="dot-rwm-mimic"></span></div>
-<textarea class="journal-box" id="journal-rwm-mimic" data-label="RWM — Mimic" placeholder="Write your sentence here..." oninput="autoSave(this,'dot-rwm-mimic');gatherAnswers();"></textarea>
-</div>
-</div>
+
 <div class="tab-next-wrap">
 <p class="tab-transition-voice">You&rsquo;ve read and thought carefully. Time to show what you know!</p>
 <button class="tab-next-btn" onclick="switchTab('assignment')">Continue to 📬 Assignment →</button>
@@ -2428,57 +2999,43 @@ function ladderTap(el){if(el.dataset.done)return;el.dataset.done="1";el.querySel
 <div class="callout callout-info" style="margin-bottom:20px;"><span class="callout-icon">📬</span>
 <p>Answer the comprehension questions below in complete sentences. When done, scroll down to copy or download all your work.</p></div>
 <div class="activity bl-cyan">
-<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">📖</div><div style="flex:1;"><div class="activity-title">Reading Comprehension</div><div class="activity-sub">Answer in complete sentences. Use evidence from the text.</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">📖</div><div style="flex:1;"><div class="activity-title">📖 Chapter Thinking</div><div class="activity-sub">Answer in full sentences. Use details from the book.</div></div></div>
 <div class="activity-body">
-<div class="q-block"><div class="q-text"><span class="q-num">1</span>Name two things Stanley can do now that he is flat. Use details from the chapter.</div></div>
-<textarea class="journal-box" id="journal-q1" data-label="Q1: Name two things Stanley can do now that he is flat. Use deta" placeholder="Now that Stanley is flat, he can..." oninput="autoSave(this,'dot-q1');gatherAnswers();" style="min-height:60px;"></textarea>
-<div class="q-block"><div class="q-text"><span class="q-num">2</span>How does Stanley help Mrs. Lambchop find her ring? Retell the events in order.</div></div>
-<textarea class="journal-box" id="journal-q2" data-label="Q2: How does Stanley help Mrs. Lambchop find her ring? Retell th" placeholder="First, the ring... Then Stanley..." oninput="autoSave(this,'dot-q2');gatherAnswers();" style="min-height:60px;"></textarea>
-<div class="q-block"><div class="q-text"><span class="q-num">3</span>At the end of Chapter 2, Stanley gets mailed to California. Do you think this is a good idea? Why or why not?</div></div>
-<textarea class="journal-box" id="journal-q3" data-label="Q3: At the end of Chapter 2, Stanley gets mailed to California. " placeholder="I think mailing Stanley is... because..." oninput="autoSave(this,'dot-q3');gatherAnswers();" style="min-height:60px;"></textarea>
+<p class="g3-do" data-say="chq"><b>What to do:</b> Say your answer to the first question out loud. Then answer the two questions in full sentences. Use details from the book.</p>
+<div class="callout callout-info g3-sayit"><span class="callout-icon">🗣️</span><p><strong>Say it out loud:</strong> Name two things Stanley can do now that he is flat.</p></div>
+<div class="q-block"><div class="q-text"><span class="q-num">1</span>How does Stanley help his mother get her ring back? Tell the events in order.</div></div>
+<textarea class="journal-box" id="journal-q2" data-label="Q1: How does Stanley help his mother get her ring back? Tell the events in order." placeholder="First, ... Next, ... Then, ... Finally, ..." oninput="autoSave(this,'dot-q2');gatherAnswers();" style="min-height:60px;"></textarea>
+<div class="q-block"><div class="q-text"><span class="q-num">2</span>At the end of Chapter 2, Stanley gets mailed to California. Do you think that was a good idea? Why or why not?</div></div>
+<textarea class="journal-box" id="journal-q3" data-label="Q2: At the end of Chapter 2, Stanley gets mailed to California. Do you think that was a good idea? Why or why not?" placeholder="I think it was ... because ..." oninput="autoSave(this,'dot-q3');gatherAnswers();" style="min-height:60px;"></textarea>
+
 </div></div>
 <div class="activity bl-gold" style="margin-top:18px;" id="writers-workshop">
 <div class="activity-head" style="background:linear-gradient(135deg,#FFF8E8,#FFF3DC);border-bottom-color:#F5E6C8;">
 <div class="activity-num" style="background:#C7922C;">✍️</div><div style="flex:1;">
-<div class="activity-title">Writer&rsquo;s Workshop: Week 2 &middot; DRAFT</div>
-<div class="activity-sub">Draft your beginning</div></div></div>
+<div class="activity-title">Writer&rsquo;s Workshop: Week 2 &middot; Plan</div>
+<div class="activity-sub">Find the heart of your story</div></div></div>
 <div class="activity-body">
-<div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-<span style="background:#E8F1E8;color:#4A7C2E;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Seed Ideas</span>
-<span style="background:#E8F1E8;color:#4A7C2E;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Plan</span>
-<span style="background:#C7922C;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">★ Draft</span>
-<span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Add Craft</span>
-<span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Revise & Edit</span>
-<span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Publish</span>
+<p class="g3-do" data-say="ww"><b>What to do:</b> Tap Opti: today’s goal and listen. Then find Plan on the path below. That’s your step today.</p>
+<p class="g3-ww-today">Today: <strong>find the heart of your story</strong></p><p class="g3-arc-k">Your true story, step by step</p><ol class="g3-arc"><li class="done">Seed Ideas</li><li class="now">Plan</li><li>Draft</li><li>Revise</li><li>Publish</li></ol>
+<h3 class="chapter-section-title g3-seed-title">Your plan so far</h3>
+<p class="g3-ww-say">Here’s your map and your events in order. Don’t see them? That’s okay. Think about your events now.</p>
+<div class="g3-carry-host"></div>
+<h3 class="chapter-section-title g3-seed-title">Clara finds her heart</h3>
+<p class="g3-ww-say">Tap <b>Play</b>. Watch Clara pick the most important part of her story. Then answer Clara’s question.</p>
+<div class="g3-demo-host"></div>
+<h3 class="chapter-section-title g3-seed-title">Try it together: find Clara’s heart</h3>
+<p class="g3-ww-say">Read all three parts. Then tap your answer.</p>
+<div class="g3-guess-host" data-guess="ww"></div>
+<h3 class="chapter-section-title g3-seed-title">Your turn: find your heart</h3>
+<p class="g3-ww-say">Type the most important part of your story. Then type how you felt at that moment.</p>
+<div class="g3-wbox">
+<div class="journal-label">📓 The heart of my story <span class="saved-dot" id="dot-writing"></span></div>
+<textarea class="journal-box" id="journal-writing" data-label="The heart of my story" placeholder="The heart of my story is when ...&#10;I felt ... because ..." oninput="autoSave(this,'dot-writing');gatherAnswers();" style="min-height:120px;"></textarea>
 </div>
-<div class="callout callout-info" style="margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> Today: <strong>DRAFT.</strong> Write the beginning of your personal narrative. Start right in the moment!</p></div>
-<div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-<div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Meet Clara, our example writer</div>
-<p style="font-size:14px;">Clara is a 3rd grader just like you. Watch how she works through today&rsquo;s writing step.</p>
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
-<div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;"><div style="font-size:11px;color:#C7627E;font-weight:700;">BEFORE</div><div style="font-style:italic;font-size:13px;margin-top:4px;">Beginning note: Pushed open screen door. Saw the bird.</div></div>
-<div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;"><div style="font-size:11px;color:#4A7C2E;font-weight:700;">AFTER</div><div style="font-style:italic;font-size:13px;margin-top:4px;">Clara&rsquo;s draft beginning: &ldquo;Saturday morning, I pushed open the screen door to let the dog out. I almost stepped on something small and brown. A tiny bird was sitting right on our welcome mat, looking up at me with shiny black eyes.&rdquo;</div></div>
-</div>
-<p style="margin-top:10px;font-size:13px;color:#3A4A6B;"><strong>Notice:</strong> Clara started with a specific time (Saturday morning) and a specific action (let the dog out). She used details: small and brown, welcome mat, shiny black eyes.</p>
-</div>
-<div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-<div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Strong Beginning Leads</div>
-<p style="font-size:13px;color:#3D5285;margin-bottom:8px;"><strong>Clara&rsquo;s example (filled):</strong></p>
-<div style="background:#FFF;border:1px solid #C8DCEE;border-radius:6px;padding:10px;font-size:13px;font-style:italic;">Clara tried an ACTION lead: &ldquo;I pushed open the screen door...&rdquo;</div>
-<p style="margin-top:12px;font-size:13px;color:#3D5285;"><strong>Your turn:</strong></p>
-<div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:14px;margin-top:8px;font-size:13px;">Try writing your beginning two different ways. Pick the one that sounds best.</div>
-</div>
-<div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-<div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-<p style="font-size:13px;margin-bottom:6px;">Stuck? Try one of these:</p>
-<ul style="margin:0 0 0 18px;font-size:14px;">
-<li style="margin-bottom:4px;">Action: &ldquo;I ___ when ___.&rdquo;</li>
-<li style="margin-bottom:4px;">Setting: &ldquo;It was ___ and I was ___.&rdquo;</li>
-<li style="margin-bottom:4px;">Dialogue: &ldquo;&lsquo;___!&rsquo; I said.&rdquo;</li>
-</ul></div>
-<div class="callout callout-info" style="background:#E8F1E8;border-color:#A8C8A8;margin:0 0 10px 0;padding:10px 14px;"><span class="callout-icon">📝</span><p style="font-size:14px;"><strong>Now you try.</strong> Use what Clara showed you. Borrow a sentence frame if you want.</p></div>
-<div class="textbox-prompt">Write the beginning of your personal narrative (3&ndash;4 sentences). Start right in the moment!</div>
-<textarea class="journal-box" id="journal-wp" data-label="Writer's Workshop: Draft" placeholder="My writing..." oninput="autoSave(this,'dot-wp');gatherAnswers();" style="min-height:100px;"></textarea>
+<h3 class="chapter-section-title g3-seed-title">Check your work</h3>
+<p class="g3-ww-say">Tap each line that is true for your writing.</p>
+<div class="g3-wwcheck-host"></div>
+
 </div></div>
 <div class="gathered-card"><div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
 <div class="gathered-body"><p class="gathered-intro">Everything you typed is gathered below.</p>
@@ -2490,10 +3047,10 @@ function ladderTap(el){if(el.dataset.done)return;el.dataset.done="1";el.querySel
 <div class="turn-in-header"><div class="turn-in-header-icon">📬</div><div><div class="turn-in-header-label">Ready to Submit?</div><div class="turn-in-header-title">Before You Turn In</div></div></div>
 <div class="turn-in-body"><p class="turn-in-intro">Check off each item.</p>
 <div class="turn-in-checklist">
-<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all comprehension questions in complete sentences.</div></div>
-<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my Show What You Know and Writing Connection.</div></div>
-<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied my work to Canvas or downloaded the PDF.</div></div>
-<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">Everything is submitted.</div></div>
+<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered both chapter questions in full sentences.</div></div>
+<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote the heart of my story and how I felt.</div></div>
+<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Show What You Know about CVC and CVCe words.</div></div>
+<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied my work and pasted it in Canvas.</div></div>
 </div></div></div>
 </div><!-- /tab-assignment -->
 <div class="footer">
@@ -2531,12 +3088,13 @@ function oaoGoTabTop(tabId) {
   } catch (e) {}
 }
 
+function dolHighlight(word,explanation){word.classList.toggle('highlighted');var ex=document.getElementById('dolExplain');if(!ex)return;var on=document.querySelectorAll('#dolModel .highlighted');ex.textContent=(word.classList.contains('highlighted')&&explanation)?'→ '+explanation:(on.length?ex.textContent:'');}
 function expandIntro(){document.getElementById("introSection").classList.remove("collapsed")}
 function gatherAnswers(){var output="";var sections=[
-{title:"🌅 WARM-UP",ids:["journal-wgrd","journal-dol"]},
-{title:"🔤 WORD STUDY",ids:["journal-swyk","journal-grammar"]},
-{title:"📖 READING",ids:["journal-pause1","journal-rwm-reader","journal-rwm-writer","journal-rwm-mimic"]},
-{title:"📬 COMPREHENSION",ids:["journal-q1","journal-q2","journal-q3","journal-wp"]}
+{title:"🌅 WARM-UP",ids:["journal-dol"]},
+{title:"🔤 WORD STUDY",ids:["journal-swyk"]},
+{title:"📖 CHAPTER THINKING",ids:["journal-q2","journal-q3"]},
+{title:"✍️ WRITER'S WORKSHOP",ids:["journal-writing"]}
 ];
 output+="LESSON 2.3 — Flat Stanley, Being Flat\n";
 output+="════════════════════════════════════════\n\n";
@@ -3346,4 +3904,9 @@ function gramSpotFix(word, sid){
 })();
 </script>
 
+
+<!-- ═════════ OAO SPARKLE LAYER (additive) ═════════ -->
+<link rel="stylesheet" href="g3-sparkle.css">
+<script src="g3-sparkle.js" defer></script>
+<!-- ═════════ END OAO SPARKLE ═════════ -->
 </body></html>

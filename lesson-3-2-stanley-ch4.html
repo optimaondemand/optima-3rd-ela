@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Optima Academy Online — Lesson 3.2: Flat Stanley (The Museum Thieves)</title>
+<title>Optima Academy Online — Lesson 3.2: Flat Stanley (The Museum Thieves) (Sparkle)</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Nunito:wght@400;600;700;800;900&display=swap');
 
@@ -1890,10 +1890,618 @@ body {
 .standards-codes{font-size:13px;color:rgba(255,255,255,.75);line-height:1.6;}
 .standards-codes .fl-code{color:#80CBC4;font-weight:700;}
 .footer-standards{font-size:10px;color:rgba(255,255,255,.35);margin-top:6px;letter-spacing:.3px;}
+.dol-model-label{font-size:12px;color:#34B76F;text-transform:uppercase;letter-spacing:.6px;font-weight:800;margin-bottom:6px}
+.dol-fix-label{font-size:12px;color:#B8860B;text-transform:uppercase;letter-spacing:.6px;font-weight:800;margin-bottom:6px;margin-top:16px}
+.dol-sentence-wrap{background:#fff;border:1.5px solid #E2E8F4;border-radius:10px;padding:12px 16px;font-size:17px;color:#2A0A4A;line-height:1.8;font-family:'Lora',Georgia,serif}
+.dol-highlight-word{display:inline;padding:2px 4px;border-radius:4px;cursor:pointer;transition:background .15s;border:1.5px solid transparent}
+.dol-highlight-word:hover{background:#EAF8FD}
+.dol-highlight-word.highlighted{background:#E3F8ED;border-color:#34B76F;font-weight:700}
+.dol-hint{font-size:14px;color:#7A88A8;font-style:italic;margin-top:8px}
 </style>
 <style>
 .decode-steps{margin:14px 0}.decode-step{display:flex;gap:14px;margin-bottom:16px;align-items:flex-start}.decode-step:last-child{margin-bottom:0}.decode-step-num{width:36px;height:36px;border-radius:50%;color:#fff;font-size:18px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0}.decode-step-content{flex:1}.decode-step-title{font-size:16px;font-weight:800;color:#0E1C42;margin-bottom:4px}.decode-step-text{font-size:15px;color:#3A4A6B;line-height:1.6;margin-bottom:8px}.decode-sentence{background:#FFF8F0;border:2px solid #F5E6C8;border-left:4px solid #C7922C;border-radius:10px;padding:12px 16px;font-family:"Lora",Georgia,serif;font-size:16px;color:#0E1C42;line-height:1.6;font-style:italic;margin-bottom:10px}.decode-word-parts{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0}.decode-part{display:inline-flex;padding:6px 14px;border-radius:8px;font-family:"Lora",Georgia,serif;font-size:16px;font-weight:700}.decode-part-root{background:#F0E8FF;color:#8B6FC0;border:1.5px solid #D8CCF0}.decode-part-affix{background:#EAF8FD;color:#1A6B8E;border:1.5px solid #D6F2FB}.decode-part-plus{color:#B0B8CC;font-size:12px;font-weight:800}.decode-reveal{display:none;background:#E3F8ED;border:2px solid #B8E8CF;border-left:4px solid #34B76F;border-radius:10px;padding:12px 16px;font-size:15px;color:#0E1C42;line-height:1.5;margin-top:8px}.decode-reveal.show{display:block}.vocab-decode-item{margin-bottom:14px}.fluency-passage{background:linear-gradient(135deg,#FFF8F0 0%,#FFF3DC 100%);border:2px solid #F5E6C8;border-left:6px solid #C7922C;border-radius:14px;padding:20px 24px;margin-bottom:16px;font-family:"Lora",Georgia,serif;font-size:17px;color:#0E1C42;line-height:1.85;font-style:italic}.textbox-prompt{font-size:15px;color:#3A4A6B;line-height:1.6;margin-bottom:8px;padding:10px 14px;background:#FAFBFF;border:1.5px solid #E2E8F4;border-radius:10px}
 </style>
+<script type="application/json" id="oao-lesson">
+{"grade": 3, "subject": "ela", "book": "stanley", "week": 3, "day": 2, "bookTitle": "Flat Stanley", "chapters": "Chapter 4"}
+</script>
+<script type="application/json" id="oao-data">
+{
+ "refresh": 1,
+ "wsprog": 1,
+ "writingFocus": "draft",
+ "carryLids": [
+  "2.2",
+  "3.1"
+ ],
+ "connector": "Last time, Stanley was Arthur’s kite, and you wrote the beginning of your story. Today Stanley helps catch some thieves, and you’ll write your middle.",
+ "transcripts": {
+  "welcome": "Welcome back! Last time, Stanley flew as Arthur’s kite, and it didn’t end well. Today Stanley visits the Famous Museum, and he has a big idea. Here’s something to watch for: Stanley’s feelings change a lot in this chapter. What happens each time to change them?"
+ },
+ "glossary": [
+  {
+   "w": "event",
+   "m": "something that happens in a story"
+  },
+  {
+   "w": "prefix",
+   "m": "a word part added to the front of a word, like un in unhappy"
+  },
+  {
+   "w": "subject",
+   "m": "the part of a sentence that tells who or what"
+  },
+  {
+   "w": "predicate",
+   "m": "the part of a sentence that tells what the subject did"
+  },
+  {
+   "w": "silent e",
+   "m": "an e at the end of a word that you don’t say, but it makes the vowel say its name"
+  },
+  {
+   "w": "draft",
+   "m": "the first time you write your story in sentences"
+  },
+  {
+   "w": "encyclopedia",
+   "m": "a set of big books full of facts"
+  },
+  {
+   "w": "thief",
+   "m": "someone who steals; more than one are thieves"
+  },
+  {
+   "w": "shepherdess",
+   "m": "a girl or woman who takes care of sheep"
+  }
+ ],
+ "sayWords": [
+  "museum",
+  "sneak",
+  "frightened",
+  "disguise"
+ ],
+ "notes": {
+  "wgrd": "Good readers notice how an event (something that happens) changes how a character feels or acts.",
+  "vocab": [
+   [
+    "museum",
+    "a building where art or important things are kept for people to see"
+   ],
+   [
+    "sneak",
+    "to move quietly so no one notices you"
+   ],
+   [
+    "frightened",
+    "very scared"
+   ],
+   [
+    "disguise",
+    "clothes that make you look like someone else"
+   ]
+  ],
+  "wordParts": "The prefix un means not. Put it on the front of a word: un + lock = unlock.",
+  "grammar": "Every sentence has two parts. The subject tells who or what (My cat). The predicate tells what the subject did (slept in the sun).",
+  "spelling": "A silent e at the end makes the vowel say its name (plane). With no silent e, a consonant closes the vowel in, so it’s short (plan)."
+ },
+ "dol": {
+  "a": {
+   "raw": "you will wear this dress said mr dart",
+   "fixed": "<strong>“Y</strong>ou will wear this dress<strong>,”</strong> said <strong>M</strong>r<strong>.</strong> <strong>D</strong>art<strong>.</strong>",
+   "why": "His words go inside quotation marks, with a comma inside the closing mark. You starts with a capital. Mr. needs a period, and Dart is a name."
+  },
+  "b": {
+   "raw": "i want my cowboy suit said stanley",
+   "fixed": "<strong>“I</strong> want my cowboy suit<strong>,”</strong> said <strong>S</strong>tanley<strong>.</strong>",
+   "why": "His words go inside quotation marks, with a comma inside the closing mark. I is always a capital, and Stanley is a name."
+  }
+ },
+ "flags": {
+  "journal-q2": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q3": {
+   "quote": false,
+   "count": 2
+  }
+ },
+ "scholar": {
+  "journal-q2": "… and tell which part of the plan was Mr. Dart’s idea.",
+  "journal-q3": "… and tell what might have happened if Stanley had stayed quiet."
+ },
+ "virtue": {
+  "name": "good manners",
+  "title": "Manners Watch: Did they use good manners?",
+  "items": [
+   {
+    "t": "Mr. Dart asks Mrs. Lambchop for permission before Stanley helps.",
+    "ok": true,
+    "why": "He checks with Stanley’s mom first. That’s polite and respectful."
+   },
+   {
+    "t": "Stanley puts on the shepherdess dress, even though he doesn’t like it.",
+    "ok": true,
+    "why": "He was a good sport. He didn’t whine. He did what the plan needed."
+   },
+   {
+    "t": "The thieves sneak in through a trapdoor at night.",
+    "ok": false,
+    "why": "Sneaking in to steal paintings isn’t good manners. It’s against the law!"
+   }
+  ]
+ },
+ "since": {
+  "reveal": {
+   "3.1": "Yes! Stanley hides in an empty picture frame, dressed up as a shepherdess, so he looks like a painting."
+  }
+ },
+ "predict": {
+  "title": "What will happen next?",
+  "sub": "Make a guess. Next lesson, Opti will show you if you were right.",
+  "q": "In Chapter 5, Stanley gets tired of being flat. What do you think will happen?",
+  "opts": [
+   "Someone finds a way to make him round again",
+   "He stays flat forever",
+   "He gets even flatter"
+  ]
+ },
+ "wordgame": {
+  "type": "mail",
+  "title": "Mail Stanley",
+  "sub": "Stanley gets a letter! Every right answer adds a stamp to the envelope.",
+  "todo": "Read the question. Tap the answer you think is right. A right answer adds a stamp to Stanley’s envelope.",
+  "win": "Today’s 8 stamps are on. Come back next lesson to add more.",
+  "winWeek": "The envelope is full of stamps. Stanley’s letter is on its way!",
+  "items": [
+   {
+    "title": "Find the base word",
+    "q": "What is the base word in <b>unpack</b>?",
+    "opts": [
+     "unp",
+     "pack"
+    ],
+    "a": 1,
+    "why": "un + pack. Unpack means take things out.",
+    "miss": {
+     "0": "Unp isn’t a word. Cover the un at the front. What’s left?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "What does it mean?",
+    "q": "What does <b>untrue</b> mean?",
+    "opts": [
+     "not true",
+     "true again"
+    ],
+    "a": 0,
+    "why": "un + true. Un means not.",
+    "miss": {
+     "1": "Re means again. Un means something else. Think of unsafe: not safe."
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Pick the word",
+    "q": "Which word means <b>not well</b>?",
+    "opts": [
+     "rewell",
+     "unwell"
+    ],
+    "a": 1,
+    "why": "un + well. Unwell means sick.",
+    "miss": {
+     "0": "Re means again. Which prefix means not?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Pick the word",
+    "q": "Which word is built on the base word <b>zip</b>?",
+    "opts": [
+     "unzip",
+     "zippy"
+    ],
+    "a": 0,
+    "why": "un + zip. Unzip means open the zipper.",
+    "miss": {
+     "1": "Zippy has zip in it, but it has no prefix at the front. Which word starts with un?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Short or long?",
+    "q": "Which word has a long o that says its name?",
+    "opts": [
+     "rob",
+     "robe"
+    ],
+    "a": 1,
+    "why": "Robe has a silent e, so the o says its name.",
+    "miss": {
+     "0": "Rob has no silent e. The b closes in the o, so it’s short."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "CVC or CVCe?",
+    "q": "Which word is CVCe?",
+    "opts": [
+     "cute",
+     "cut"
+    ],
+    "a": 0,
+    "why": "Cute ends with a silent e, so the u says its name.",
+    "miss": {
+     "1": "Cut ends with t. The t closes in the u, so it’s short. That’s CVC."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Open syllable",
+    "q": "Which word ends with the vowel, so the vowel says its name?",
+    "opts": [
+     "got",
+     "go"
+    ],
+    "a": 1,
+    "why": "Go ends with o, so the o says its name. That’s an open syllable.",
+    "miss": {
+     "0": "Got ends with t. The t closes in the o, so it’s short."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "What did the e do?",
+    "q": "<b>pin</b> becomes <b>pine</b>. What did the silent e do?",
+    "opts": [
+     "It made no change.",
+     "It made the i say its name."
+    ],
+    "a": 1,
+    "why": "Pin has a short i. Add a silent e, and pine says its name: eye.",
+    "miss": {
+     "0": "Say pin, then pine. Listen to the i. Did it change?"
+    },
+    "s": "spell"
+   }
+  ]
+ },
+ "miss": {
+  "match": {
+   "museum": "Mr. Dart is the director of the Famous Museum of Art. Which meaning is about a place where paintings are kept?",
+   "sneak": "The thieves came in through a secret trapdoor so no one would see. Which meaning is about moving quietly?",
+   "frightened": "Stanley heard the thieves talk about what they’d do if they were caught. Which meaning is about being scared?",
+   "disguise": "Mr. Dart gave Stanley a dress, a hat and a wig so he’d look like a painting. Which meaning is about looking like someone else?"
+  },
+  "morph": {
+   "uncover": "Cover the un in uncover. Cover is left. What do you do when you take a cover off?",
+   "unaware": "Cover the un in unaware. Aware means knowing. So what does un do to it?",
+   "unfold": "Cover the un in unfold. Fold is left. What’s the opposite of folding?",
+   "unsafe": "Cover the un in unsafe. Safe is left. Un means not, so what does unsafe mean?"
+  },
+  "spot": {
+   "gspot1": "That word doesn’t tell who. Ask: who stared at the sheep girl?",
+   "gspot2": "That word doesn’t tell who. Ask: who came up through the trapdoor?",
+   "gspot3": "That word doesn’t tell who. Ask: who shouted for the police?",
+   "gspot4": "That word doesn’t tell who. Ask: who rushed into the main hall?",
+   "frog": "Frog has a short o, closed in by the g. Look for a silent e at the end of a word.",
+   "step": "Step has a short e, closed in by the p. Look for a silent e at the end of a word.",
+   "chin": "Chin has a short i, closed in by the n. Look for a silent e at the end of a word.",
+   "mud": "Mud has a short u, closed in by the d. Which word ends with a silent e?",
+   "crab": "Crab has a short a, closed in by the b. Which word ends with a silent e?",
+   "fish": "Fish has a short i, closed in by the sh. Which word ends with a silent e?",
+   "nest": "Nest has a short e, closed in by the st. Look for the word with a silent e.",
+   "clap": "Clap has a short a, closed in by the p. Look for the word with a silent e.",
+   "dot": "Dot has a short o, closed in by the t. Look for the word with a silent e.",
+   "grin": "Grin has a short i, closed in by the n. Which word ends with a silent e?",
+   "shop": "Shop has a short o, closed in by the p. Which word ends with a silent e?",
+   "bus": "Bus has a short u, closed in by the s. Which word ends with a silent e?"
+  }
+ },
+ "guess": [
+  {
+   "id": "gram",
+   "reveal": "#gramNotice",
+   "q": "The big truck rumbled down the street. Which part is the subject?",
+   "opts": [
+    {
+     "t": "The big truck",
+     "ok": true,
+     "why": "Yes! The big truck is what the sentence is about."
+    },
+    {
+     "t": "rumbled down the street",
+     "ok": false,
+     "why": "That tells what the truck did. That’s the predicate. Which part tells who or what?"
+    }
+   ]
+  },
+  {
+   "id": "ww",
+   "kind": "order",
+   "q": "What happened first in Clara’s middle? Tap the sentences in order.",
+   "items": [
+    "First, I bent down to look closer.",
+    "Next, I saw that one wing was sticking out funny.",
+    "Then I ran inside to get my mom."
+   ],
+   "shuffle": [
+    2,
+    0,
+    1
+   ],
+   "miss": "Not that one yet. What did Clara have to do before that?",
+   "done": "That’s Clara’s middle in order: First, Next, Then."
+  }
+ ],
+ "demo": {
+  "title": "Clara writes her middle",
+  "doc": "I bent down to look closer.\nI ran inside to get my mom.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "Opti, I’m stuck. My middle only has two sentences, and it feels like something is missing."
+   },
+   {
+    "who": "opti",
+    "act": "none",
+    "say": "Let’s look at your story map. What did you notice about the bird before you ran inside?"
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "find": "I bent down to look closer.",
+    "text": "\nI saw that one wing was sticking out funny.",
+    "say": "Oh! I saw that one wing was sticking out funny. That’s why I went to get my mom."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "one wing was sticking out funny",
+    "say": "That’s the missing piece. Without it, your reader doesn’t know why you ran inside."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "find": "I bent down",
+    "text": "First, I bent down",
+    "say": "Now I’ll add time-order words. First, I bent down to look closer."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "find": "I saw that",
+    "text": "Next, I saw that",
+    "say": "Next, I saw that one wing was sticking out funny."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "find": "I ran inside",
+    "text": "Then I ran inside",
+    "say": "Then I ran inside to get my mom."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "Then I ran inside",
+    "say": "Now each event leads to the next one, just like Stanley’s plan in Chapter 4. Your reader can follow every step."
+   }
+  ],
+  "end": "Now it’s your turn. Write the middle of your story in 3 to 5 sentences. Use time-order words like First, Next and Then.",
+  "ask": {
+   "who": "clara",
+   "q": "When you get stuck, what will you look at?",
+   "opts": [
+    {
+     "t": "My story map",
+     "reply": "Good plan. That’s what helped me find my missing piece."
+    },
+    {
+     "t": "My beginning",
+     "reply": "Smart. Ask yourself, what happened right after that?"
+    },
+    {
+     "t": "Clara’s middle",
+     "reply": "Sure! Look at how mine goes in order. Then write yours."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Try telling your middle out loud first. Then write down what you said."
+    }
+   ]
+  }
+ },
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My middle",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My middle",
+  "min": 35,
+  "items": [
+   "My middle tells what happened after my beginning.",
+   "My events are in the order they happened.",
+   "I used time-order words like First, Next and Then."
+  ],
+  "next": "Next time, you’ll slow down at the most important part of your story."
+ },
+ "helper": {
+  "idle": "Scroll to any activity, then tap me. I’ll give you a hint about that part.",
+  "spots": [
+   {
+    "find": "What Good Readers",
+    "say": "An event is something that happens. Find one, then ask: how did the character feel right after?",
+    "ask": [
+     {
+      "q": "What counts as an event?",
+      "a": "Anything that happens. Stanley gets stuck in a tree. That’s an event."
+     }
+    ]
+   },
+   {
+    "find": "Daily Oral",
+    "say": "Look at the correct sentence. When you talk to someone by name, a comma goes before the name."
+   },
+   {
+    "find": "Mail Stanley",
+    "say": "Read both choices out loud. Which one sounds right? You can scroll up to look at today’s rules again."
+   },
+   {
+    "find": "My Word Study Week",
+    "say": "These stars show your first try on each activity. Doing an activity again is great practice, but the stars stay the same."
+   },
+   {
+    "find": "Manners Watch",
+    "say": "Think about what the Lambchops say about good manners. Did the person speak or act politely?"
+   },
+   {
+    "find": "Poetry",
+    "say": "Read it once to know the words. Then read it again, slowly, like you’re holding very still."
+   },
+   {
+    "find": "Morphology",
+    "say": "Cover the un with your finger. Say the word that’s left. Then say its opposite."
+   },
+   {
+    "find": "Vocabulary",
+    "say": "Flip each card and say the word in a sentence. Then play the match."
+   },
+   {
+    "find": "Grammar",
+    "say": "Ask: who or what is this sentence about? Tap that word.",
+    "ask": [
+     {
+      "q": "Is the subject always the first word?",
+      "a": "Often, but not always. Ask who or what the sentence is about, and tap that word."
+     }
+    ]
+   },
+   {
+    "find": "Spelling",
+    "say": "Say each word slowly. Then look at the end. The word with a silent e has the vowel that says its name."
+   },
+   {
+    "find": "Read:",
+    "say": "Read the Pause and Think question first. Watch how Stanley’s feelings change."
+   },
+   {
+    "find": "What will happen next",
+    "say": "There’s no wrong guess. Think about how Stanley might feel after being famous for a while."
+   },
+   {
+    "find": "Chapter Thinking",
+    "say": "Tell the plan in order, one step at a time. Start with First."
+   },
+   {
+    "find": "Writer",
+    "say": "Read your beginning again. Then ask: what happened right after that?",
+    "ask": [
+     {
+      "q": "How long should my middle be?",
+      "a": "3 to 5 sentences. Each one should tell one thing that happened, in order."
+     }
+    ]
+   }
+  ]
+ },
+ "teach": {
+  "dropTurnNotes": true,
+  "mods": [
+   {
+    "id": "wgrd",
+    "find": "What Good Readers",
+    "fold": [
+     ":scope > p:not(.g3-do)",
+     ":scope > .key-concept"
+    ],
+    "todo": "Listen to Opti. Then tap the lens you will use today.",
+    "script": "[warmly] Good readers notice how an event changes a character. In this chapter, Stanley’s feelings change again and again, and each time, something happens first. For example, if your team loses a game, you might feel grumpy, and you might go straight to your room. The loss is the event. Pick one of the two lenses below. Then write about one event in your journal."
+   },
+   {
+    "id": "dol",
+    "find": "Daily Oral",
+    "fold": [],
+    "todo": "Tap the yellow parts. Then pick Sentence A or B and type it the right way.",
+    "script": "Let’s fix a sentence. In the correct one, Stanley is talking, so his words go inside quotation marks. His words start with I, and I is always a capital letter. His words end with a comma inside the closing mark, because the sentence keeps going: said Stanley. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way."
+   },
+   {
+    "id": "morph",
+    "find": "Morphology",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. Remember, the prefix un means not. It turns a word into its opposite. For example, untidy means not tidy. Today you’ll match each un word to what it means. Here’s a trick: cover the un, say the word that’s left, then say its opposite.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "vocab",
+    "find": "Vocabulary",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll meet four new words from Chapter 4: museum, sneak, frightened and disguise. First, say each word and flip its card. Then match each word to its meaning. If you get stuck, think about the story. For example, the thieves came in at night through a secret door. So what kind of thieves were they?",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "gram",
+    "find": "Grammar",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. Remember, the subject tells who or what, and the predicate tells what they did. Today you’ll find the subject in each sentence. Here’s a trick: ask, who did it? For example: Grandma baked cookies. Who baked cookies? Grandma. So Grandma is the subject.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "spell",
+    "find": "Spelling",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. Remember, a silent e at the end makes the vowel say its name. For example, in bike, the e is silent, and the i says its name: eye. Today you’re a sound detective. Say all four words in a row, and find the one where the vowel says its name.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "read",
+    "find": "^\\s*\\S*\\s*Read:",
+    "fold": [],
+    "todo": "Read the question first. Then read all of Chapter 4 in your book.",
+    "script": "Today you’ll read Chapter 4, called The Museum Thieves. Read the Pause and Think question first. It’s the part where Mr. Dart shows Stanley his disguise. Stop there and say your answer out loud. Then keep reading, and notice the order things happen in."
+   },
+   {
+    "id": "chq",
+    "find": "Chapter Thinking",
+    "fold": [],
+    "todo": "Say your answer to the first question out loud. Then answer the two questions in full sentences.",
+    "script": "Now show what you understood. First, say out loud what the problem is at the museum. Then answer the two questions in full sentences. When you tell a plan, tell it in order. For example: First, we packed the car. Next, we drove to the lake. Then we set up the tent."
+   },
+   {
+    "id": "write",
+    "find": "Writer.s Workshop",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen. Then find Draft on the path below. That’s your step today.",
+    "script": "[warmly] Last time, you wrote your beginning. Today you’ll write the middle, in order. The middle tells what happened next, step by step. For example: First, I grabbed my skates. Next, I wobbled onto the ice. Then I fell right down. When each step leads to the next one, your reader never gets lost. Watch what Clara does when she gets stuck.",
+    "label": "Opti: today’s goal"
+   }
+  ]
+ },
+ "plate": {
+  "src": "art/stanley/stanley-louvre-gallery.jpg",
+  "alt": "A painting of a big museum room with paintings covering the walls and people copying them",
+  "credit": "Gallery of the Louvre · Samuel F. B. Morse, 1831–1833 · Terra Foundation for American Art · Public domain",
+  "look": "A painting of a room in the Louvre, a famous art museum in Paris, with paintings from floor to ceiling. The man who painted it, Samuel Morse, also helped invent the telegraph. In Chapter 4, Stanley helps catch thieves at the Famous Museum of Art."
+ }
+}
+</script>
 </head>
 <body><div id="pageTop"></div><canvas id="confettiCanvas" style="position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:9999;"></canvas>
 <button id="backToTop" class="back-to-top" title="Back to top">↑</button>
@@ -2121,7 +2729,7 @@ body {
 <div class="standards-panel">
   <div class="standards-panel-inner">
     <div class="standards-group">
-      <div class="standards-group-label">Florida B.E.S.T.</div>
+      <div class="standards-group-label">CPALMS</div>
       <div class="standards-codes"><span class="fl-code">ELA.3.R.1.1</span> · <span class="fl-code">ELA.3.C.1.2</span> · <span class="fl-code">ELA.3.C.1.5</span> · <span class="fl-code">ELA.3.F.1.3</span> · <span class="fl-code">ELA.3.F.1.4</span> · <span class="fl-code">ELA.3.V.1.2</span> · <span class="fl-code">ELA.3.C.3.1</span></div>
     </div>
   </div>
@@ -2182,45 +2790,44 @@ body {
 </div>
 
 <div class="activity bl-purple">
-<div class="activity-head"><div class="activity-num" style="background:#8B6FC0;">1</div><div style="flex:1;"><div class="activity-title">📚 What Good Readers Do</div><div class="activity-sub">Explain how events affect a character.</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#8B6FC0;">1</div><div style="flex:1;"><div class="activity-title">📚 What Good Readers Do</div><div class="activity-sub">How events change characters</div></div></div>
 <div class="activity-body">
-<p>Good readers pay attention to <strong>how events affect characters</strong>. When something important happens, it changes what a character feels, thinks, or decides to do next.</p>
+<p class="g3-do" data-say="lens"><b>What to do:</b> Read the two lenses. Tap the one you will use today.</p>
+<p>Good readers notice how an <strong>event</strong> changes how a character <strong>feels</strong>, and what they <strong>do</strong> next.</p>
 <div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin:10px 0;">
-<div class="key-concept-label" style="color:#3D5285;">🔍 How to Do It</div>
+<div class="key-concept-label" style="color:#3D5285;">&#x1F50D; How to Do It</div>
 <ol style="margin:6px 0 6px 20px;font-size:14px;color:#3A4A6B;line-height:1.8;">
-<li><strong>Find the event:</strong> What happened to the character?</li>
-<li><strong>Notice the reaction:</strong> How did the character feel or act after?</li>
-<li><strong>Think about why:</strong> Why did the event change the character?</li>
+<li><strong>Feeling clue:</strong> Find a moment when Stanley’s feelings change in Chapter 4. What happened right before?</li>
+<li><strong>Action clue:</strong> Find something Stanley does because of how he feels. What made him do it?</li>
 </ol>
 </div>
-<div class="socratic-box"><div class="socratic-label">🧠 Think about this</div>
-<p class="socratic-q">Stanley hides in a picture frame, disguised as a shepherdess. <strong>How do you think he feels waiting in the dark?</strong></p></div>
-<div class="journal-label">📓 Your thoughts <span class="saved-dot" id="dot-wgrd"></span></div>
-<textarea class="journal-box" id="journal-wgrd" data-label="What Good Readers Do" placeholder="I think..." oninput="autoSave(this,'dot-wgrd')"></textarea>
+<div class="callout callout-info g3-journal"><span class="callout-icon">📓</span><p><strong>In your journal:</strong> Write one event from Chapter 4, and how it changed what Stanley felt or did.</p></div>
+
 </div></div>
 <div class="activity bl-cyan">
-<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">2</div><div style="flex:1;"><div class="activity-title">✏️ Daily Oral Language</div><div class="activity-sub">Study the model, then fix the sentence.</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">2</div><div style="flex:1;"><div class="activity-title">✏️ Daily Oral Language</div><div class="activity-sub">Study the model. Then fix a sentence.</div></div></div>
 <div class="activity-body">
-<p>First, read the <strong>model sentence</strong> carefully. Notice what the author does right. Then, fix the <strong>second sentence</strong> using the same skills.</p>
-<div class="task-box" style="background:#E3F8ED;border-color:#B8E8CF;">
-<div class="task-label" style="color:#34B76F;">✅ Model Sentence — Study What's Right</div>
-<div class="task-sentence" style="border-left-color:#34B76F;">&ldquo;Stanley,&rdquo; Mr. Dart said, &ldquo;if your mother gives her permission, I will put you and your plan to work.&rdquo;</div>
-<p style="font-size:14px;color:#3A4A6B;line-height:1.6;margin-top:8px;">Notice: When dialogue is split by <em>Mr. Dart said</em>, the second part starts with a lowercase letter because it continues the same sentence.</p>
-</div>
+<p class="g3-do" data-say="dol"><b>What to do:</b> Tap the highlighted parts of the correct sentence to see why they are right. Then choose Sentence A or Sentence B, and type it the right way in the box.</p>
 <div class="task-box">
-<div class="task-label" style="color:#c7627e;">🔧 Fix-It Sentence — Now You Try</div>
-<div class="task-sentence" style="border-left-color:#c7627e;">police police the sneak thieves are here shouted stanley in his loudest most terrifying voice</div>
+<div class="dol-model-label">&#9989; The correct sentence</div>
+<div class="dol-sentence-wrap" id="dolModel" style="border-left:4px solid #34B76F;"><span class="dol-highlight-word" onclick="dolHighlight(this,'An opening quotation mark, then a capital I. The word I is always a capital.')">&ldquo;I</span> will wear my cowboy <span class="dol-highlight-word" onclick="dolHighlight(this,'The spoken words end with a comma, INSIDE the closing quotation mark.')">suit,&rdquo;</span> said <span class="dol-highlight-word" onclick="dolHighlight(this,'A name starts with a capital letter, and the sentence ends with a period.')">Stanley.</span></div>
+<div id="dolExplain" style="min-height:24px;margin-top:6px;font-size:15px;color:#1B7A4E;font-weight:700;"></div>
+<div class="dol-fix-label">🔧 Now fix this one</div>
+<div class="dol-sentence-wrap" style="border-left:4px solid #B8860B;">you will wear this dress said mr dart</div>
+<div class="dol-hint">Use the correct sentence to help you.</div>
 <div class="journal-label">📓 Write the corrected sentence <span class="saved-dot" id="dot-dol"></span></div>
 <textarea class="journal-box" id="journal-dol" data-label="DOL: Corrected sentence" placeholder="Write the corrected sentence here..." oninput="autoSave(this,'dot-dol')" style="min-height:70px;"></textarea>
 <button class="dol-check-btn" onclick="document.getElementById('dolAns').classList.toggle('show')">🔍 Check My Work</button>
 <div class="dol-answer" id="dolAns">
 <p style="margin-bottom:8px;"><strong>Corrected:</strong></p>
-<p><strong>&ldquo;POLICE! POLICE!</strong> THE SNEAK THIEVES ARE HERE<strong>!&rdquo;</strong> shouted <strong>Stanley</strong> in his loudest<strong>,</strong> most terrifying voice<strong>.</strong></p>
+<p><strong>&ldquo;Y</strong>ou will wear this dress<strong>,&rdquo;</strong> said <strong>M</strong>r<strong>.</strong> <strong>D</strong>art<strong>.</strong></p>
 </div></div>
 </div></div>
 <div class="activity bl-rose">
 <div class="activity-head"><div class="activity-num" style="background:#c7627e;">3</div><div style="flex:1;"><div class="activity-title">🪶 Poetry</div><div class="activity-sub">Read and enjoy</div></div></div>
-<div class="activity-body"><div class="poem-box">
+<div class="activity-body">
+<p class="g3-do"><b>What to do:</b> Read the poem out loud two times. The second time, read it slowly, like you’re standing very still in a frame.</p>
+<div class="poem-box">
 <div class="poem-title">The Brave Shepherdess</div>
 <div class="poem-author">— a poem for Flat Stanley readers</div>
 <div class="poem-text">Standing still inside a frame,
@@ -2235,132 +2842,115 @@ Heroes come in shapes all &rsquo;round.</div>
 <div class="tab-panel" id="tab-words">
 <!-- MORPHOLOGY -->
 <div class="activity bl-purple">
-<div class="activity-head"><div class="activity-num" style="background:#8B6FC0;">1</div><div style="flex:1;"><div class="activity-title">🌱 Morphology: Prefix un- means not</div><div class="activity-sub">Identify the skill<script>
+<div class="activity-head"><div class="activity-num" style="background:#8B6FC0;">1</div><div style="flex:1;"><div class="activity-title">🌱 Morphology: The prefix un</div><div class="activity-sub">Match each un word to its meaning<script>
 function morphMatchClick(item){var g=item.closest('.match-grid');if(!g)return;if(item.classList.contains('matched'))return;var sel=g.querySelector('.match-item.selected');if(!sel){item.classList.add('selected');return;}if(sel===item){sel.classList.remove('selected');return;}if(sel.getAttribute('data-match')===item.getAttribute('data-match')&&sel.classList.contains('is-word')!==item.classList.contains('is-word')){sel.classList.remove('selected');sel.classList.add('matched');item.classList.add('matched');if(g.querySelectorAll('.match-item.matched').length===g.querySelectorAll('.match-item').length){var fb=g.parentElement.querySelector('.match-feedback');if(fb)fb.classList.add('show');}}else{item.classList.add('wrong-flash');sel.classList.add('wrong-flash');setTimeout(function(){item.classList.remove('wrong-flash');sel.classList.remove('wrong-flash','selected');},500);}}
 </script>
 </div></div></div>
 <div class="activity-body">
-<!-- morph-notice-first -->
-<div class="callout callout-info" style="margin-bottom:14px;"><span class="callout-icon">&#x1F52E;</span><p>Before you start: say what the front chunk does from memory. Then use the examples to check yourself.</p></div>
-<div class="key-concept"><div class="key-concept-label">📌 Examples</div>
-<p><strong>un- + happy = unhappy</strong> &mdash; <em>un-</em> means <em>not</em>, so unhappy means not happy</p>
-<p><strong>un- + lock = unlock</strong> &mdash; not locked, to open a lock</p>
-<p><strong>un- + fair = unfair</strong> &mdash; not fair</p>
-</div>
-<div class="callout callout-info"><span class="callout-icon">🎯</span><p><strong>Practice: Match the Word to Its Meaning!</strong></p></div>
+<p class="g3-do"><b>What to do:</b> Tap Opti: today’s goal and listen.</p>
+<h3 class="chapter-section-title g3-seed-title">Your turn: match each word to its meaning</h3>
+<p class="g3-ww-say">Tap a word that starts with un. Then tap what it means.</p>
 <div class="match-game" id="morphMatch"><div class="match-grid" id="morphMatchGrid">
 <div class="match-item is-word" data-match="A" onclick="morphMatchClick(this)">uncover</div>
-<div class="match-item" data-match="A" onclick="morphMatchClick(this)">not covered &mdash; to reveal</div>
+<div class="match-item" data-match="A" onclick="morphMatchClick(this)">take the cover off</div>
 <div class="match-item is-word" data-match="B" onclick="morphMatchClick(this)">unaware</div>
-<div class="match-item" data-match="B" onclick="morphMatchClick(this)">not aware &mdash; didn&rsquo;t know</div>
+<div class="match-item" data-match="B" onclick="morphMatchClick(this)">not knowing about something</div>
 <div class="match-item is-word" data-match="C" onclick="morphMatchClick(this)">unfold</div>
-<div class="match-item" data-match="C" onclick="morphMatchClick(this)">not folded &mdash; to open up</div>
+<div class="match-item" data-match="C" onclick="morphMatchClick(this)">open up something that was folded</div>
 <div class="match-item is-word" data-match="D" onclick="morphMatchClick(this)">unsafe</div>
-<div class="match-item" data-match="D" onclick="morphMatchClick(this)">not safe &mdash; dangerous</div>
+<div class="match-item" data-match="D" onclick="morphMatchClick(this)">not safe</div>
 </div><div class="match-feedback" id="morphMatchFeedback">✨ All matched!</div></div>
 </div></div>
 <!-- VOCABULARY -->
 <div class="activity bl-cyan">
-<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">2</div><div style="flex:1;"><div class="activity-title">🔤 Vocabulary: This Week's Words</div><div class="activity-sub">Quick Sort</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">2</div><div style="flex:1;"><div class="activity-title">🔤 Vocabulary</div><div class="activity-sub">Four words from Chapter 4</div></div></div>
 <div class="activity-body">
-<p>These words show up in this week's reading. Tap a card to see the definition.</p>
+<p class="g3-do"><b>What to do:</b> Tap Opti: today’s goal and listen.</p>
+<h3 class="chapter-section-title g3-seed-title">Meet the words</h3>
+<p class="g3-ww-say">Say each word out loud. Then tap the card to see what it means.</p>
 <div class="vocab-grid">
-<div class="vocab-decode-item">
-<div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">🖼️</div><div class="fc-word">museum</div><div class="fc-tap">tap to flip</div></div><div class="flip-card-back"><div class="fc-word-back">museum</div><div class="fc-def">A building where art or important objects are kept for people to see.</div></div></div></div></div>
-<div class="vocab-decode-item">
-<div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">🕵️</div><div class="fc-word">sneak</div><div class="fc-tap">tap to flip</div></div><div class="flip-card-back"><div class="fc-word-back">sneak</div><div class="fc-def">To move quietly so you won&rsquo;t be noticed. Or a person who is sneaky.</div></div></div></div></div>
-<div class="vocab-decode-item">
-<div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">😨</div><div class="fc-word">frightened</div><div class="fc-tap">tap to flip</div></div><div class="flip-card-back"><div class="fc-word-back">frightened</div><div class="fc-def">Very scared.</div></div></div></div></div>
-<div class="vocab-decode-item">
-<div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">🎭</div><div class="fc-word">disguise</div><div class="fc-tap">tap to flip</div></div><div class="flip-card-back"><div class="fc-word-back">disguise</div><div class="fc-def">Clothes or makeup that make you look like someone else.</div></div></div></div></div>
+<div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">🖼️</div><div class="fc-word">museum</div><div class="fc-tap">tap to flip</div></div><div class="flip-card-back"><div class="fc-word-back">museum</div><div class="fc-def">A building where art or important things are kept for people to see.</div></div></div></div>
+<div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">🕵️</div><div class="fc-word">sneak</div><div class="fc-tap">tap to flip</div></div><div class="flip-card-back"><div class="fc-word-back">sneak</div><div class="fc-def">To move quietly so no one notices you.</div></div></div></div>
+<div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">😨</div><div class="fc-word">frightened</div><div class="fc-tap">tap to flip</div></div><div class="flip-card-back"><div class="fc-word-back">frightened</div><div class="fc-def">Very scared.</div></div></div></div>
+<div class="flip-card" onclick="this.classList.toggle('flipped')"><div class="flip-card-inner"><div class="flip-card-front"><div class="fc-emoji">🎭</div><div class="fc-word">disguise</div><div class="fc-tap">tap to flip</div></div><div class="flip-card-back"><div class="fc-word-back">disguise</div><div class="fc-def">Clothes that make you look like someone else.</div></div></div></div>
 </div>
-<div class="callout callout-info" style="margin-top:16px;"><span class="callout-icon">🎯</span><p><strong>Quick Match:</strong> Tap a word, then tap its meaning.</p></div>
+<h3 class="chapter-section-title g3-seed-title">Your turn: match each word to its meaning</h3>
+<p class="g3-ww-say">Tap a word. Then tap what it means.</p>
 <div class="match-game" id="vocabMatch"><div class="match-grid" id="matchGrid">
 <div class="match-item is-word" data-match="A" onclick="matchClick(this)">museum</div>
-<div class="match-item" data-match="A" onclick="matchClick(this)">A building where art or important objects are kept for people to see.</div>
-<div class="match-item is-word" data-match="B" onclick="matchClick(this)">sneak</div>
-<div class="match-item" data-match="B" onclick="matchClick(this)">To move quietly so you won&rsquo;t be noticed. Or a person who is sneaky.</div>
-<div class="match-item is-word" data-match="C" onclick="matchClick(this)">frightened</div>
 <div class="match-item" data-match="C" onclick="matchClick(this)">Very scared.</div>
+<div class="match-item is-word" data-match="B" onclick="matchClick(this)">sneak</div>
+<div class="match-item" data-match="A" onclick="matchClick(this)">A building where art or important things are kept for people to see.</div>
+<div class="match-item is-word" data-match="C" onclick="matchClick(this)">frightened</div>
+<div class="match-item" data-match="D" onclick="matchClick(this)">Clothes that make you look like someone else.</div>
 <div class="match-item is-word" data-match="D" onclick="matchClick(this)">disguise</div>
-<div class="match-item" data-match="D" onclick="matchClick(this)">Clothes or makeup that make you look like someone else.</div>
+<div class="match-item" data-match="B" onclick="matchClick(this)">To move quietly so no one notices you.</div>
 </div><div class="match-feedback" id="matchFeedback">✨ All matched!</div></div>
+
 </div></div>
 <!-- GRAMMAR -->
 <div class="activity bl-gold">
-<div class="activity-head"><div class="activity-num" style="background:#C7922C;">3</div><div style="flex:1;"><div class="activity-title">✏️ Grammar: Subject and predicate</div><div class="activity-sub">Day 2: Identify &mdash; find the pattern at work in the reading.</div>
+<div class="activity-head"><div class="activity-num" style="background:#C7922C;">3</div><div style="flex:1;"><div class="activity-title">✏️ Grammar: Subject and predicate</div><div class="activity-sub">Who or what, and what they did</div>
 <!-- grammar-level -->
 <div style="margin-top:6px;"><span style="display:inline-block;background:#EAF7FC;color:#2A7E99;border:1px solid #55C8E8;border-radius:999px;padding:3px 10px;font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;">🔍 Grammar Level: Word Watcher</span></div></div></div>
-<div class="activity-body"><!-- grammar-notice-first -->
-<div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin:0 0 14px;">
-<div class="key-concept-label" style="color:#3D5285;">&#x1F50E; What do you notice?</div>
-<p>This sentence has been split into two parts. Look at where the split falls.</p>
-</div>
-
-<div class="task-box" style="background:#FFF8E8;border-color:#F5E6C8;"><div class="task-label" style="color:#C7922C;">👀 Look</div>
-<div class="task-sentence">The sneak thieves | came up through the trapdoor.</div>
-</div>
-
-<div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">&#x1F4AD;</span><p><strong>Think it through.</strong></p>
-<ol style="margin:6px 0 0 20px;font-size:15px;color:#3A4A6B;line-height:1.8;">
-<li>What does the first part of the sentence tell you?</li>
-<li>What does the second part tell you?</li>
-<li>Why do you think the split lands exactly there and not somewhere else?</li>
-</ol></div>
-<button class="dol-check-btn" onclick="document.getElementById('gramNotice').classList.toggle('show')">&#x1F50D; Now check your thinking</button>
-<div class="dol-answer" id="gramNotice">
-<p><strong>Remember the Rule:</strong> Every sentence has two parts. The <strong>subject</strong> tells <em>who</em> or <em>what</em> the sentence is about. The <strong>predicate</strong> tells what the subject <em>does</em> or <em>is</em>.</p>
-<p>Subject: <em>The sneak thieves</em> (who?). Predicate: <em>came up through the trapdoor</em> (what did they do?).</p>
-</div>
-<div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">🎯</span><p><strong>Your turn.</strong> Tap the <strong>subject</strong> in each sentence. Tap to check &mdash; green means you got it.</p></div>
+<div class="activity-body">
+<p class="g3-do"><b>What to do:</b> Tap Opti: today’s goal and listen.</p>
+<h3 class="chapter-section-title g3-seed-title">Try one together</h3>
+<p class="g3-ww-say">Read the sentence. Then tap your answer.</p>
+<div class="g3-guess-host" data-guess="gram"></div>
+<div class="dol-answer" id="gramNotice"><p><strong>Remember:</strong> The <strong>subject</strong> tells who or what. The <strong>predicate</strong> tells what they did.</p></div>
+<h3 class="chapter-section-title g3-seed-title">Your turn: tap the subject</h3>
+<p class="g3-ww-say">Read each sentence. Tap the word that tells who or what.</p>
 <div class="spotter-game" id="grammarGame">
-<div class="spotter-sentence" id="gspot1"><span class="spotter-word" onclick="spotterPick(this,'gspot1')" data-correct="false">The</span> <span class="spotter-word" onclick="spotterPick(this,'gspot1')" data-correct="false">museum</span> <span class="spotter-word" onclick="spotterPick(this,'gspot1')" data-correct="true">thieves</span> <span class="spotter-word" onclick="spotterPick(this,'gspot1')" data-correct="false">worked</span> <span class="spotter-word" onclick="spotterPick(this,'gspot1')" data-correct="false">at</span> <span class="spotter-word" onclick="spotterPick(this,'gspot1')" data-correct="false">night.</span><div class="spotter-result" id="gspot1-result"></div></div>
-<div class="spotter-sentence" id="gspot2"><span class="spotter-word" onclick="spotterPick(this,'gspot2')" data-correct="false">Mrs.</span> <span class="spotter-word" onclick="spotterPick(this,'gspot2')" data-correct="true">Lambchop</span> <span class="spotter-word" onclick="spotterPick(this,'gspot2')" data-correct="false">wrote</span> <span class="spotter-word" onclick="spotterPick(this,'gspot2')" data-correct="false">the</span> <span class="spotter-word" onclick="spotterPick(this,'gspot2')" data-correct="false">numbers</span> <span class="spotter-word" onclick="spotterPick(this,'gspot2')" data-correct="false">down.</span><div class="spotter-result" id="gspot2-result"></div></div>
-<div class="spotter-sentence" id="gspot3"><span class="spotter-word" onclick="spotterPick(this,'gspot3')" data-correct="false">The</span> <span class="spotter-word" onclick="spotterPick(this,'gspot3')" data-correct="true">kite</span> <span class="spotter-word" onclick="spotterPick(this,'gspot3')" data-correct="false">climbed</span> <span class="spotter-word" onclick="spotterPick(this,'gspot3')" data-correct="false">higher</span> <span class="spotter-word" onclick="spotterPick(this,'gspot3')" data-correct="false">and</span> <span class="spotter-word" onclick="spotterPick(this,'gspot3')" data-correct="false">higher.</span><div class="spotter-result" id="gspot3-result"></div></div>
-<div class="spotter-sentence" id="gspot4"><span class="spotter-word" onclick="spotterPick(this,'gspot4')" data-correct="true">Arthur</span> <span class="spotter-word" onclick="spotterPick(this,'gspot4')" data-correct="false">found</span> <span class="spotter-word" onclick="spotterPick(this,'gspot4')" data-correct="false">the</span> <span class="spotter-word" onclick="spotterPick(this,'gspot4')" data-correct="false">bicycle</span> <span class="spotter-word" onclick="spotterPick(this,'gspot4')" data-correct="false">pump.</span><div class="spotter-result" id="gspot4-result"></div></div>
+<div class="spotter-sentence" id="gspot1"><span class="spotter-word" onclick="spotterPick(this,'gspot1')" data-correct="true">Luther</span> <span class="spotter-word" onclick="spotterPick(this,'gspot1')" data-correct="false">stared</span> <span class="spotter-word" onclick="spotterPick(this,'gspot1')" data-correct="false">at</span> <span class="spotter-word" onclick="spotterPick(this,'gspot1')" data-correct="false">the</span> <span class="spotter-word" onclick="spotterPick(this,'gspot1')" data-correct="false">sheep</span> <span class="spotter-word" onclick="spotterPick(this,'gspot1')" data-correct="false">girl.</span><div class="spotter-result" id="gspot1-result"></div></div>
+<div class="spotter-sentence" id="gspot2"><span class="spotter-word" onclick="spotterPick(this,'gspot2')" data-correct="true">Thieves</span> <span class="spotter-word" onclick="spotterPick(this,'gspot2')" data-correct="false">came</span> <span class="spotter-word" onclick="spotterPick(this,'gspot2')" data-correct="false">up</span> <span class="spotter-word" onclick="spotterPick(this,'gspot2')" data-correct="false">through</span> <span class="spotter-word" onclick="spotterPick(this,'gspot2')" data-correct="false">a</span> <span class="spotter-word" onclick="spotterPick(this,'gspot2')" data-correct="false">trapdoor.</span><div class="spotter-result" id="gspot2-result"></div></div>
+<div class="spotter-sentence" id="gspot3"><span class="spotter-word" onclick="spotterPick(this,'gspot3')" data-correct="true">Stanley</span> <span class="spotter-word" onclick="spotterPick(this,'gspot3')" data-correct="false">shouted</span> <span class="spotter-word" onclick="spotterPick(this,'gspot3')" data-correct="false">for</span> <span class="spotter-word" onclick="spotterPick(this,'gspot3')" data-correct="false">the</span> <span class="spotter-word" onclick="spotterPick(this,'gspot3')" data-correct="false">police.</span><div class="spotter-result" id="gspot3-result"></div></div>
+<div class="spotter-sentence" id="gspot4"><span class="spotter-word" onclick="spotterPick(this,'gspot4')" data-correct="true">Policemen</span> <span class="spotter-word" onclick="spotterPick(this,'gspot4')" data-correct="false">rushed</span> <span class="spotter-word" onclick="spotterPick(this,'gspot4')" data-correct="false">into</span> <span class="spotter-word" onclick="spotterPick(this,'gspot4')" data-correct="false">the</span> <span class="spotter-word" onclick="spotterPick(this,'gspot4')" data-correct="false">main</span> <span class="spotter-word" onclick="spotterPick(this,'gspot4')" data-correct="false">hall.</span><div class="spotter-result" id="gspot4-result"></div></div>
 </div>
+<h3 class="chapter-section-title g3-seed-title">Show what you know</h3>
+<p class="g3-ww-say">Type your answer in the box.</p>
 <div class="swyk"><div class="swyk-label">🪶 Show What You Know</div>
-<div class="swyk-prompt">Find one sentence in today&rsquo;s reading. Write it out and draw a line between the subject and the predicate.</div>
-<div class="journal-label">📓 Your answer <span class="saved-dot" id="dot-grammar"></span></div>
-<textarea class="journal-box" id="journal-grammar" data-label="Grammar response" placeholder="I noticed that..." oninput="autoSave(this,'dot-grammar')"></textarea></div>
+<div class="swyk-prompt">Write your own sentence about Chapter 4. Then write it again with a / between the subject and the predicate.</div>
+<div class="journal-label">📓 Your answer <span class="saved-dot" id="dot-swyk"></span></div>
+<textarea class="journal-box" id="journal-swyk" data-label="SWYK: Write your own sentence about Chapter 4. Then write it again with a / between the subject and the predicate." placeholder="My sentence: ... With the line: ... / ..." oninput="autoSave(this,'dot-swyk');gatherAnswers();"></textarea>
+</div>
+
 </div></div>
 <!-- SPELLING -->
 <div class="activity bl-navy">
-<div class="activity-head"><div class="activity-num" style="background:#0E1C42;">4</div><div style="flex:1;"><div class="activity-title">🔠 Spelling: Long vowels and silent-e review</div><div class="activity-sub">Identify long vowels by ear.</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#0E1C42;">4</div><div style="flex:1;"><div class="activity-title">🔠 Spelling: Vowel patterns</div><div class="activity-sub">Listen for the vowel that says its name</div></div></div>
 <div class="activity-body">
-<!-- spell-notice-first -->
-<div class="callout callout-info" style="margin-bottom:14px;"><span class="callout-icon">&#x1F440;</span><p>Before you start: find the letter that changes the vowel without making a sound.</p></div>
-<div class="callout callout-gold" style="margin-bottom:14px;background:#FFF8E8;border:2px solid #F5E6C8;border-left:5px solid #C7922C;border-radius:10px;padding:14px 18px;"><span class="callout-icon">📖</span><p style="font-size:15px;color:#0E1C42;line-height:1.6;"><strong>The Rule:</strong> When a word ends in <strong>silent <em>e</em></strong>, the vowel before it says its <strong>long sound</strong> (its name). Compare: <em>hid</em> → short <em>i</em>, but <em>hide</em> → long <em>i</em>. Words like <em>frame</em>, <em>spoke</em>, and <em>stole</em> all follow this pattern.</p></div>
-
-<div class="callout callout-info"><span class="callout-icon">🔎</span><p><strong>Sound Detective!</strong> One word in each row lets its vowel say its name. Say them out loud to hear it.</p></div>
+<p class="g3-do"><b>What to do:</b> Tap Opti: today’s goal and listen.</p>
+<h3 class="chapter-section-title g3-seed-title">Your turn: be a sound detective</h3>
+<p class="g3-ww-say">Say the four words in a row out loud. Tap the one where the vowel says its name.</p>
 <div class="spotter-game" id="spellGame">
-<p style="font-size:14px;color:#3A4A6B;margin:10px 0 4px;">Tap the word with the <strong>long</strong> vowel sound.</p>
+<p style="font-size:14px;color:#3A4A6B;margin:10px 0 4px;">Tap the word where the vowel says its <strong>name</strong>.</p>
 <div class="spotter-sentence" id="spell1">
-<span class="spotter-word" onclick="spotterPick(this,'spell1')" data-correct="true">broke</span>
-<span class="spotter-word" onclick="spotterPick(this,'spell1')" data-correct="false">slid</span>
-<span class="spotter-word" onclick="spotterPick(this,'spell1')" data-correct="false">trip</span>
-<span class="spotter-word" onclick="spotterPick(this,'spell1')" data-correct="false">stuck</span>
+<span class="spotter-word" onclick="spotterPick(this,'spell1')" data-correct="false">frog</span>
+<span class="spotter-word" onclick="spotterPick(this,'spell1')" data-correct="true">plate</span>
+<span class="spotter-word" onclick="spotterPick(this,'spell1')" data-correct="false">step</span>
+<span class="spotter-word" onclick="spotterPick(this,'spell1')" data-correct="false">chin</span>
 <div class="spotter-result" id="spell1-result"></div></div>
-<p style="font-size:14px;color:#3A4A6B;margin:10px 0 4px;">Tap the word with the <strong>long</strong> vowel sound.</p>
+<p style="font-size:14px;color:#3A4A6B;margin:10px 0 4px;">Tap the word where the vowel says its <strong>name</strong>.</p>
 <div class="spotter-sentence" id="spell2">
-<span class="spotter-word" onclick="spotterPick(this,'spell2')" data-correct="false">kept</span>
-<span class="spotter-word" onclick="spotterPick(this,'spell2')" data-correct="true">frame</span>
-<span class="spotter-word" onclick="spotterPick(this,'spell2')" data-correct="false">still</span>
-<span class="spotter-word" onclick="spotterPick(this,'spell2')" data-correct="false">held</span>
+<span class="spotter-word" onclick="spotterPick(this,'spell2')" data-correct="false">mud</span>
+<span class="spotter-word" onclick="spotterPick(this,'spell2')" data-correct="false">crab</span>
+<span class="spotter-word" onclick="spotterPick(this,'spell2')" data-correct="true">froze</span>
+<span class="spotter-word" onclick="spotterPick(this,'spell2')" data-correct="false">fish</span>
 <div class="spotter-result" id="spell2-result"></div></div>
-<p style="font-size:14px;color:#3A4A6B;margin:10px 0 4px;">Tap the word with the <strong>long</strong> vowel sound.</p>
+<p style="font-size:14px;color:#3A4A6B;margin:10px 0 4px;">Tap the word where the vowel says its <strong>name</strong>.</p>
 <div class="spotter-sentence" id="spell3">
-<span class="spotter-word" onclick="spotterPick(this,'spell3')" data-correct="false">pump</span>
-<span class="spotter-word" onclick="spotterPick(this,'spell3')" data-correct="true">shame</span>
-<span class="spotter-word" onclick="spotterPick(this,'spell3')" data-correct="false">left</span>
-<span class="spotter-word" onclick="spotterPick(this,'spell3')" data-correct="false">dark</span>
+<span class="spotter-word" onclick="spotterPick(this,'spell3')" data-correct="true">tube</span>
+<span class="spotter-word" onclick="spotterPick(this,'spell3')" data-correct="false">nest</span>
+<span class="spotter-word" onclick="spotterPick(this,'spell3')" data-correct="false">clap</span>
+<span class="spotter-word" onclick="spotterPick(this,'spell3')" data-correct="false">dot</span>
 <div class="spotter-result" id="spell3-result"></div></div>
-<p style="font-size:14px;color:#3A4A6B;margin:10px 0 4px;">Tap the word with the <strong>long</strong> vowel sound.</p>
+<p style="font-size:14px;color:#3A4A6B;margin:10px 0 4px;">Tap the word where the vowel says its <strong>name</strong>.</p>
 <div class="spotter-sentence" id="spell4">
-<span class="spotter-word" onclick="spotterPick(this,'spell4')" data-correct="false">still</span>
-<span class="spotter-word" onclick="spotterPick(this,'spell4')" data-correct="true">brave</span>
-<span class="spotter-word" onclick="spotterPick(this,'spell4')" data-correct="false">kept</span>
-<span class="spotter-word" onclick="spotterPick(this,'spell4')" data-correct="false">cross</span>
+<span class="spotter-word" onclick="spotterPick(this,'spell4')" data-correct="false">grin</span>
+<span class="spotter-word" onclick="spotterPick(this,'spell4')" data-correct="false">shop</span>
+<span class="spotter-word" onclick="spotterPick(this,'spell4')" data-correct="false">bus</span>
+<span class="spotter-word" onclick="spotterPick(this,'spell4')" data-correct="true">trade</span>
 <div class="spotter-result" id="spell4-result"></div></div>
 </div>
 
@@ -2384,50 +2974,28 @@ function morphMatchClick(item){var g=item.closest('.match-grid');if(!g)return;if
 </div>
 <div class="tracker-chapter-label">📍 You are here: <strong>Chapter 4 &mdash; The Museum Thieves</strong></div></div>
 <div class="activity bl-cyan">
-<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">1</div><div style="flex:1;"><div class="activity-title">📕 Read: Chapter 4</div><div class="activity-sub">Read carefully. Take your time.</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">1</div><div style="flex:1;"><div class="activity-title">📕 Read: Chapter 4</div><div class="activity-sub">The Museum Thieves</div></div></div>
 <div class="activity-body">
-<p>Read Chapter 4. Stanley comes up with a plan to catch the thieves at the Famous Museum.</p>
-<!-- pause-before-reading -->
-<div class="callout callout-info" style="margin-bottom:14px;"><span class="callout-icon">&#x23F8;&#xFE0F;</span><p><strong>Read these first.</strong> Look them over before you open your book, then stop and answer each one when you reach that part.</p></div>
+<p class="g3-do" data-say="read"><b>What to do:</b> Read the Pause and Think question first. Then read all of Chapter 4 in your book. Stop at the question and say your answer out loud.</p>
 <div class="pause-columns"><div class="pause-col">
 <div class="socratic-box" style="margin-bottom:0;"><div class="socratic-label">⏸️ Pause &amp; Think</div>
-<p class="socratic-q"><strong>Stop when Mr. Dart takes out the white dress, the straw hat and the blond wig.</strong> Stanley says he wishes he had never had his idea. <strong>Which event changed how he felt about a plan that was his own?</strong></p></div>
-<div class="journal-label">📓 Your response <span class="saved-dot" id="dot-pause1"></span></div>
-<textarea class="journal-box" id="journal-pause1" data-label="Pause &amp; Think" placeholder="I think..." oninput="autoSave(this,'dot-pause1')"></textarea>
+<p class="socratic-q"><strong>Stop when Mr. Dart takes the white dress and the blond wig out of the closet.</strong> Stanley says he wishes he had never had his idea. What changed how he feels about his own plan? Say it out loud.</p></div>
 </div></div>
-
 <div class="open-book-wrap"><div class="open-book-cover"></div><div class="open-book-spine"></div><div class="open-book-pages-3"></div><div class="open-book-pages-2"></div><div class="open-book-pages-1"></div>
 <div class="open-book"><div class="open-book-left"><div class="open-book-left-deco">📬</div></div>
 <div class="open-book-right"><div class="open-book-title"><em>Flat Stanley</em></div><div style="height:10px;"></div>
 <div class="open-book-chapter" style="font-size:14px;color:#7A88A8;font-style:normal;font-family:'Nunito',sans-serif;font-weight:700;">Chapter 4</div>
-<div class="open-book-prompt" style="margin-top:8px;">Open your book to the chapter listed above. Read at your own pace, and the Pause &amp; Think prompts above are your stopping points.</div></div></div></div>
+<div class="open-book-prompt" style="margin-top:8px;">Open your book to Chapter 4. Read the whole chapter. It ends when Stanley gets his medal.</div></div></div></div>
+<h3 class="chapter-section-title g3-seed-title">Read like a writer</h3>
+<p class="g3-ww-say">Read the author’s sentence. Answer the two questions out loud. Then write your own.</p>
+<div class="task-box"><div class="task-label">📖 The author’s sentence</div><div class="task-sentence">&ldquo;Stanley understood everything all at once.&rdquo;</div></div>
+<div class="callout callout-info g3-sayit"><span class="callout-icon">🗣️</span><p><strong>Say it out loud:</strong> A trapdoor just opened in the floor. What did Stanley figure out?</p></div>
+<p>The author tells this chapter in a clear order. <strong>First</strong> Stanley hides in the frame. <strong>Next</strong> the thieves come up through the trapdoor. <strong>Then</strong> he shouts for the police. Each event causes the next one, so you never get lost.</p>
+<div class="callout callout-info g3-sayit"><span class="callout-icon">🗣️</span><p><strong>Say it out loud:</strong> What would happen to the story if Stanley shouted before the thieves came?</p></div>
+<div class="callout callout-info g3-journal"><span class="callout-icon">📓</span><p><strong>In your journal:</strong> Write three things that happen in Chapter 4, in order. Start with First, Next and Then.</p></div>
+
 </div></div>
-<div class="rwm-box">
-<div class="rwm-header">📖 RWM — Read like a Reader, Read like a Writer, Mimic</div>
-<div class="rwm-sentence">&ldquo;Stanley understood everything all at once.&rdquo;</div>
-<div class="rwm-step">
-<div class="rwm-step-label">📖 Read like a Reader</div>
-<div class="rwm-step-text">What does Stanley suddenly understand? Think about everything that just happened &mdash; the thieves, the museum, his plan. Why is this moment important to the story?</div>
-<div class="textbox-prompt">Write 1 sentence: What does Stanley realize?</div>
-<div class="journal-label">📓 Your response <span class="saved-dot" id="dot-rwm-reader"></span></div>
-<textarea class="journal-box" id="journal-rwm-reader" data-label="RWM — Read like a Reader" placeholder="Stanley realizes that..." oninput="autoSave(this,'dot-rwm-reader');gatherAnswers();"></textarea>
-</div>
-<div class="rwm-step">
-<div class="rwm-step-label">✏️ Read like a Writer</div>
-<div class="rwm-step-text">The author writes events in a <strong>clear sequence</strong>: first Stanley hides in the painting, then the thieves come, then he shouts. Notice how the events build &mdash; each one leads to the next. The sentence &ldquo;understood everything all at once&rdquo; shows the <strong>turning point</strong> where it all clicks.</div>
-<div class="textbox-prompt">Write 1 sentence: Why did the author save this moment for the end of the action?</div>
-<div class="journal-label">📓 Your response <span class="saved-dot" id="dot-rwm-writer"></span></div>
-<textarea class="journal-box" id="journal-rwm-writer" data-label="RWM — Read like a Writer" placeholder="I think the author waited because..." oninput="autoSave(this,'dot-rwm-writer');gatherAnswers();"></textarea>
-</div>
-<div class="rwm-step">
-<div class="rwm-step-label">🖊️ Mimic</div>
-<div class="rwm-step-text">Write your own sentence using the same pattern &mdash; a character suddenly understands something after a <strong>sequence of events</strong>. Put the events in order and end with the moment it all makes sense.</div>
-<div class="rwm-frame">Sentence frame: [Character name] understood [what] all at once.</div>
-<div class="textbox-prompt">Write your sentence using a clear sequence that leads to an &ldquo;aha!&rdquo; moment.</div>
-<div class="journal-label">📓 Your sentence <span class="saved-dot" id="dot-rwm-mimic"></span></div>
-<textarea class="journal-box" id="journal-rwm-mimic" data-label="RWM — Mimic" placeholder="Write your sentence here..." oninput="autoSave(this,'dot-rwm-mimic');gatherAnswers();"></textarea>
-</div>
-</div>
+
 <div class="tab-next-wrap">
 <p class="tab-transition-voice">You&rsquo;ve read and thought carefully. Time to show what you know!</p>
 <button class="tab-next-btn" onclick="switchTab('assignment')">Continue to 📬 Assignment →</button>
@@ -2436,55 +3004,43 @@ function morphMatchClick(item){var g=item.closest('.match-grid');if(!g)return;if
 <div class="callout callout-info" style="margin-bottom:20px;"><span class="callout-icon">📬</span>
 <p>Answer the comprehension questions below in complete sentences. When done, scroll down to copy or download all your work.</p></div>
 <div class="activity bl-cyan">
-<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">📖</div><div style="flex:1;"><div class="activity-title">Reading Comprehension</div><div class="activity-sub">Answer in complete sentences. Use evidence from the text.</div></div></div>
+<div class="activity-head"><div class="activity-num" style="background:#55C8E8;">📖</div><div style="flex:1;"><div class="activity-title">📖 Chapter Thinking</div><div class="activity-sub">Answer in full sentences. Use details from the book.</div></div></div>
 <div class="activity-body">
-<div class="q-block"><div class="q-text"><span class="q-num">1</span>What is the problem at the Famous Museum? Who is Mr. Dart?</div></div>
-<textarea class="journal-box" id="journal-q1" data-label="Q1: What is the problem at the Famous Museum? Who is Mr. Dart?" placeholder="The problem is... Mr. Dart is..." oninput="autoSave(this,'dot-q1');gatherAnswers();" style="min-height:60px;"></textarea>
-<div class="q-block"><div class="q-text"><span class="q-num">2</span>Describe Stanley&rsquo;s plan to catch the thieves. What makes his plan clever?</div></div>
-<textarea class="journal-box" id="journal-q2" data-label="Q2: Describe Stanley&rsquo;s plan to catch the thieves. What mak" placeholder="Stanley&rsquo;s plan is to..." oninput="autoSave(this,'dot-q2');gatherAnswers();" style="min-height:60px;"></textarea>
-<div class="q-block"><div class="q-text"><span class="q-num">3</span>How does Stanley feel when the thieves call him a &lsquo;pretty little thing&rsquo;? How does this affect what he does next?</div></div>
-<textarea class="journal-box" id="journal-q3" data-label="Q3: How does Stanley feel when the thieves call him a &lsquo;pre" placeholder="Stanley feels... so he..." oninput="autoSave(this,'dot-q3');gatherAnswers();" style="min-height:60px;"></textarea>
+<p class="g3-do" data-say="chq"><b>What to do:</b> Say your answer to the first question out loud. Then answer the two questions in full sentences. Use details from the book.</p>
+<div class="callout callout-info g3-sayit"><span class="callout-icon">🗣️</span><p><strong>Say it out loud:</strong> What is the problem at the Famous Museum?</p></div>
+<div class="q-block"><div class="q-text"><span class="q-num">1</span>Tell Stanley’s plan to catch the thieves, in order. Use First, Next and Then.</div></div>
+<textarea class="journal-box" id="journal-q2" data-label="Q1: Tell Stanley’s plan to catch the thieves, in order. Use First, Next and Then." placeholder="First, Stanley ... Next, ... Then, ..." oninput="autoSave(this,'dot-q2');gatherAnswers();" style="min-height:60px;"></textarea>
+<div class="q-block"><div class="q-text"><span class="q-num">2</span>How does Stanley feel when Max calls him a pretty little thing? What does he do next because of it?</div></div>
+<textarea class="journal-box" id="journal-q3" data-label="Q2: How does Stanley feel when Max calls him a pretty little thing? What does he do next because of it?" placeholder="Stanley feels ... because ... So he ..." oninput="autoSave(this,'dot-q3');gatherAnswers();" style="min-height:60px;"></textarea>
+
 </div></div>
 <div class="activity bl-gold" style="margin-top:18px;" id="writers-workshop">
 <div class="activity-head" style="background:linear-gradient(135deg,#FFF8E8,#FFF3DC);border-bottom-color:#F5E6C8;">
 <div class="activity-num" style="background:#C7922C;">✍️</div><div style="flex:1;">
-<div class="activity-title">Writer&rsquo;s Workshop: Week 3 &middot; DRAFT</div>
-<div class="activity-sub">Draft your ending</div></div></div>
+<div class="activity-title">Writer&rsquo;s Workshop: Week 3 &middot; Draft</div>
+<div class="activity-sub">Write your middle in order</div></div></div>
 <div class="activity-body">
-<div style="display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-start;align-items:center;margin-bottom:10px;">
-<span style="background:#E8F1E8;color:#4A7C2E;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Seed Ideas</span>
-<span style="background:#E8F1E8;color:#4A7C2E;padding:4px 8px;border-radius:6px;font-size:11px;">✓ Plan</span>
-<span style="background:#C7922C;color:#fff;padding:4px 8px;border-radius:6px;font-size:11px;">★ Draft</span>
-<span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Add Craft</span>
-<span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Revise & Edit</span>
-<span style="background:#FAFBFF;color:#7A88A8;padding:4px 8px;border-radius:6px;font-size:11px;">○ Publish</span>
+<p class="g3-do" data-say="ww"><b>What to do:</b> Tap Opti: today’s goal and listen. Then find Draft on the path below. That’s your step today.</p>
+<p class="g3-ww-today">Today: <strong>write the middle of your story in order</strong></p><p class="g3-arc-k">Your true story, step by step</p><ol class="g3-arc"><li class="done">Seed Ideas</li><li class="done">Plan</li><li class="now">Draft</li><li>Revise</li><li>Publish</li></ol>
+<h3 class="chapter-section-title g3-seed-title">Your plan and your beginning</h3>
+<p class="g3-ww-say">Here’s your plan and the beginning you wrote last time. Don’t see them? That’s okay. Think about what happened after your beginning.</p>
+<div class="g3-carry-host"></div>
+<h3 class="chapter-section-title g3-seed-title">Clara writes her middle</h3>
+<p class="g3-ww-say">Tap <b>Play</b>. Watch Clara get stuck, and see how Opti helps. Then answer Clara’s question.</p>
+<div class="g3-demo-host"></div>
+<h3 class="chapter-section-title g3-seed-title">Try it together: put Clara’s middle in order</h3>
+<p class="g3-ww-say">Tap the sentences in the order they happened.</p>
+<div class="g3-guess-host" data-guess="ww"></div>
+<h3 class="chapter-section-title g3-seed-title">Your turn: write your middle</h3>
+<p class="g3-ww-say">Write the middle of your story in 3 to 5 sentences. Use time-order words like <b>First</b>, <b>Next</b> and <b>Then</b>.</p>
+<div class="g3-wbox">
+<div class="journal-label">📓 My middle <span class="saved-dot" id="dot-writing"></span></div>
+<textarea class="journal-box" id="journal-writing" data-label="My middle" placeholder="Next, I ...&#10;Then ..." oninput="autoSave(this,'dot-writing');gatherAnswers();" style="min-height:150px;"></textarea>
 </div>
-<div class="callout callout-info" style="margin:0 0 14px 0;padding:10px 14px;"><span class="callout-icon">🎯</span><p style="font-size:14px;"><strong>Today&rsquo;s focus:</strong> Today: <strong>IDENTIFY.</strong> Find where the author builds suspense in Chapter 4. How does the story get more exciting?</p></div>
-<div class="key-concept" style="background:#FFFEF7;border-color:#F5E6C8;margin-bottom:14px;">
-<div class="key-concept-label" style="color:#C7922C;">👀 Watch How &mdash; Meet Clara, our example writer</div>
-<p style="font-size:14px;">Clara is a 3rd grader just like you. Watch how she works through today&rsquo;s writing step.</p>
-<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px;">
-<div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;"><div style="font-size:11px;color:#C7627E;font-weight:700;">BEFORE</div><div style="font-style:italic;font-size:13px;margin-top:4px;">End notes: Wildlife center. Goodbye. Proud.</div></div>
-<div style="background:#FFF;border:1px solid #F5E6C8;border-radius:6px;padding:10px;"><div style="font-size:11px;color:#4A7C2E;font-weight:700;">AFTER</div><div style="font-style:italic;font-size:13px;margin-top:4px;">&ldquo;At the wildlife center, a lady with gentle hands took the box. She said the bird would be okay. I waved goodbye through the window. In the car, I felt proud and a little sad at the same time.&rdquo;</div></div>
-</div>
-<p style="margin-top:10px;font-size:13px;color:#3A4A6B;"><strong>Notice:</strong> Clara&rsquo;s ending has an action (waved goodbye), a fact (bird would be okay), and a FEELING (proud and sad).</p>
-</div>
-<div class="key-concept" style="background:#F0F7FF;border-color:#C8DCEE;margin-bottom:14px;">
-<div class="key-concept-label" style="color:#3D5285;">📋 Today&rsquo;s Tool: Strong Endings</div>
-<p style="margin-top:12px;font-size:13px;color:#3D5285;"><strong>Your turn:</strong></p>
-<div style="background:#FAFBFF;border:2px dashed #BFC8E0;border-radius:8px;padding:14px;margin-top:8px;font-size:13px;">Write your ending. Include: what happened last + how you felt + what you learned.</div>
-</div>
-<div class="key-concept" style="background:#F0E8FF;border-color:#D8CCF0;margin-bottom:14px;">
-<div class="key-concept-label" style="color:#6B4FB0;">🪶 Sentence Frames You Can Borrow</div>
-<p style="font-size:13px;margin-bottom:6px;">Stuck? Try one of these:</p>
-<ul style="margin:0 0 0 18px;font-size:14px;">
-<li style="margin-bottom:4px;">&ldquo;In the end, ___.&rdquo;</li>
-<li style="margin-bottom:4px;">&ldquo;I learned that ___.&rdquo;</li>
-<li style="margin-bottom:4px;">&ldquo;Looking back, I felt ___.&rdquo;</li>
-</ul></div>
-<div class="callout callout-info" style="background:#E8F1E8;border-color:#A8C8A8;margin:0 0 10px 0;padding:10px 14px;"><span class="callout-icon">📝</span><p style="font-size:14px;"><strong>Now you try.</strong> Use what Clara showed you. Borrow a sentence frame if you want.</p></div>
-<div class="textbox-prompt">Write the ending of your narrative (2&ndash;3 sentences). Close the moment with a feeling or lesson.</div>
-<textarea class="journal-box" id="journal-wp" data-label="Writer's Workshop: Draft" placeholder="My writing..." oninput="autoSave(this,'dot-wp');gatherAnswers();" style="min-height:100px;"></textarea>
+<h3 class="chapter-section-title g3-seed-title">Check your work</h3>
+<p class="g3-ww-say">Tap each line that is true for your writing.</p>
+<div class="g3-wwcheck-host"></div>
+
 </div></div>
 <div class="gathered-card"><div class="gathered-header"><div class="gathered-header-icon">📋</div><div><div class="gathered-header-label">All Your Work</div><div class="gathered-header-title">Review, Copy, or Download</div></div></div>
 <div class="gathered-body"><p class="gathered-intro">Everything you typed is gathered below.</p>
@@ -2496,10 +3052,10 @@ function morphMatchClick(item){var g=item.closest('.match-grid');if(!g)return;if
 <div class="turn-in-header"><div class="turn-in-header-icon">📬</div><div><div class="turn-in-header-label">Ready to Submit?</div><div class="turn-in-header-title">Before You Turn In</div></div></div>
 <div class="turn-in-body"><p class="turn-in-intro">Check off each item.</p>
 <div class="turn-in-checklist">
-<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered all comprehension questions in complete sentences.</div></div>
-<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I completed my Show What You Know and Writing Connection.</div></div>
-<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied my work to Canvas or downloaded the PDF.</div></div>
-<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">Everything is submitted.</div></div>
+<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I answered both chapter questions in full sentences.</div></div>
+<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote the middle of my story: 3 to 5 sentences.</div></div>
+<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I wrote my Show What You Know about subjects and predicates.</div></div>
+<div class="turn-in-item" onclick="toggleCheck(this)"><div class="turn-in-check"></div><div class="turn-in-item-text">I copied my work and pasted it in Canvas.</div></div>
 </div></div></div>
 </div><!-- /tab-assignment -->
 <div class="footer">
@@ -2537,12 +3093,13 @@ function oaoGoTabTop(tabId) {
   } catch (e) {}
 }
 
+function dolHighlight(word,explanation){word.classList.toggle('highlighted');var ex=document.getElementById('dolExplain');if(!ex)return;var on=document.querySelectorAll('#dolModel .highlighted');ex.textContent=(word.classList.contains('highlighted')&&explanation)?'→ '+explanation:(on.length?ex.textContent:'');}
 function expandIntro(){document.getElementById("introSection").classList.remove("collapsed")}
 function gatherAnswers(){var output="";var sections=[
-{title:"🌅 WARM-UP",ids:["journal-wgrd","journal-dol"]},
-{title:"🔤 WORD STUDY",ids:["journal-swyk","journal-grammar"]},
-{title:"📖 READING",ids:["journal-pause1", "journal-rwm-reader", "journal-rwm-writer", "journal-rwm-mimic"]},
-{title:"📬 COMPREHENSION",ids:["journal-q1","journal-q2","journal-q3","journal-wp"]}
+{title:"🌅 WARM-UP",ids:["journal-dol"]},
+{title:"🔤 WORD STUDY",ids:["journal-swyk"]},
+{title:"📖 CHAPTER THINKING",ids:["journal-q2","journal-q3"]},
+{title:"✍️ WRITER'S WORKSHOP",ids:["journal-writing"]}
 ];
 output+="LESSON 3.2 — Flat Stanley, The Museum Thieves\n";
 output+="════════════════════════════════════════\n\n";
@@ -3319,4 +3876,9 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 </script>
 
+
+<!-- ═════════ OAO SPARKLE LAYER (additive) ═════════ -->
+<link rel="stylesheet" href="g3-sparkle.css">
+<script src="g3-sparkle.js" defer></script>
+<!-- ═════════ END OAO SPARKLE ═════════ -->
 </body></html>

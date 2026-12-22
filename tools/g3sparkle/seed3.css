@@ -1,0 +1,97 @@
+/* ── Seed Ideas (Writer's Workshop brainstorm, Semester Refresh 1, Dec 2026) ── */
+.g3-seed { margin: 14px 0; display: grid; gap: 14px; }
+.g3-seed-part { background: #FFFDF6; border: 2px solid #EBD9A8; border-radius: 14px; padding: 16px 18px; }
+.g3-seed-h { display: flex; align-items: center; gap: 10px; font: 800 20px/1.3 Nunito, sans-serif; color: #0E1C42; margin-bottom: 10px; }
+.g3-seed-n { flex: none; width: 30px; height: 30px; border-radius: 50%; background: #C7922C; color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 16px; }
+.g3-seed-tip, .g3-seed-step { font-size: 16px; color: #3A4A6B; margin: 0 0 10px; }
+.g3-seed-step { font-weight: 800; color: #8A6A1F; text-transform: uppercase; letter-spacing: .04em; font-size: 13px; }
+.g3-seed-topic { font: 700 22px/1.4 'Lora', Georgia, serif; color: #0E1C42; margin: 0 0 12px; }
+.g3-seed-opts { display: flex; flex-wrap: wrap; gap: 10px; }
+.g3-seed-rows { list-style: none; counter-reset: seed; margin: 0; padding: 0; display: grid; gap: 8px; }
+.g3-seed-row { counter-increment: seed; display: flex; align-items: center; gap: 8px; }
+.g3-seed-row::before { content: counter(seed) "."; flex: none; width: 26px; font: 800 18px Nunito, sans-serif; color: #8A6A1F; text-align: right; }
+.g3-seed-in { flex: 1; min-width: 0; font: 600 18px/1.4 Nunito, sans-serif; color: #0E1C42; padding: 10px 12px; border: 2px solid #D9CFB4; border-radius: 10px; background: #fff; }
+.g3-seed-in:focus { outline: none; border-color: #C7922C; box-shadow: 0 0 0 3px rgba(199,146,44,.2); }
+.g3-seed-row.is-pick .g3-seed-in { border-color: #C7922C; background: #FFF6DA; }
+.g3-seed-star { flex: none; font: 800 15px Nunito, sans-serif; padding: 10px 12px; border-radius: 999px; border: 2px solid #C7922C; background: #fff; color: #8A6A1F; cursor: pointer; white-space: nowrap; }
+.g3-seed-star[aria-pressed="true"] { background: #C7922C; color: #fff; }
+.g3-seed-star:disabled { opacity: .35; cursor: default; border-style: dashed; }
+.g3-seed-count { margin: 12px 0 0; font: 700 16px Nunito, sans-serif; color: #7A5A10; }
+.g3-seed-count.ok { color: #1B7A4E; }
+.g3-seed-picked { font-size: 18px; color: #0E1C42; margin: 0 0 10px; }
+.g3-seed-why { width: 100%; box-sizing: border-box; font: 600 18px/1.5 Nunito, sans-serif; color: #0E1C42; padding: 10px 12px; border: 2px solid #D9CFB4; border-radius: 10px; resize: vertical; }
+.g3-seed-done { margin: 10px 0 0; font: 800 17px Nunito, sans-serif; color: #1B7A4E; }
+.g3-seed-hidden { display: none !important; }
+@media (max-width: 520px) {
+  .g3-seed-part { padding: 14px 12px; }
+  .g3-seed-row { flex-wrap: wrap; }
+  .g3-seed-in { flex-basis: calc(100% - 34px); }
+  .g3-seed-star { margin-left: 34px; }
+}
+/* Clara's one model list */
+.g3-clara-list { margin: 6px 0 10px 22px; font-size: 17px; line-height: 1.8; color: #0E1C42; }
+.g3-clara-pick { font-weight: 800; color: #8A6A1F; }
+/* the starred moment on later lessons */
+.g3-seed-carry { margin: 12px 0; padding: 14px 16px; background: #FFF6DA; border: 2px solid #E2C26B; border-radius: 14px; }
+.g3-seed-carry-k { font: 800 13px Nunito, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: #8A6A1F; }
+.g3-seed-carry-t { font: 700 22px/1.35 'Lora', Georgia, serif; color: #0E1C42; margin: 6px 0; }
+.g3-seed-carry-why { font-size: 16px; color: #3A4A6B; margin: 0 0 6px; }
+.g3-seed-carry-more summary { cursor: pointer; font-weight: 700; color: #3D5285; }
+.g3-seed-carry-note { font-size: 13px; color: #7A88A8; margin: 6px 0 0; }
+/* journal / say-it-out-loud lines that replaced ungraded boxes */
+.g3-journal, .g3-sayit { font-size: 16px; }
+.g3-seed-hidden + .spk-wc { display: none !important; }
+/* the six-step arc, big enough to read (it was 11px chips) */
+.g3-arc { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; padding: 0; list-style: none; }
+.g3-arc li { font: 700 14px Nunito, sans-serif; padding: 6px 12px; border-radius: 999px; background: #F3F1EA; color: #6B6A63; border: 1.5px solid #E2DED2; }
+.g3-arc li.now { background: #C7922C; color: #fff; border-color: #C7922C; }
+.g3-arc li.now::before { content: "\2605  "; }
+.g3-arc-k { font: 800 12px Nunito, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: #8A6A1F; margin: 0 0 6px; }
+.pause-columns:has(> .pause-col:only-child) { grid-template-columns: 1fr; }
+.g3-seed-title { font: 800 20px/1.3 Nunito, sans-serif; color: #0E1C42; margin: 18px 0 10px; padding-bottom: 6px; border-bottom: 2px solid #F0E2BC; }
+.g3-seed-sorthost, .g3-seed-listhost { margin: 0 0 12px; display: grid; gap: 14px; }
+.g3-seed-checks { list-style: none; margin: 0 0 10px; padding: 0; display: grid; gap: 8px; }
+.g3-seed-checks li { font: 700 18px/1.4 Nunito, sans-serif; color: #5B6785; }
+.g3-seed-checks li.ok { color: #14213D; }
+.g3-seed-next { margin: 8px 0 0; padding: 12px 14px; border-radius: 12px; background: #EEF2FA; font: 700 17px/1.45 Nunito, sans-serif; color: #14213D; }
+.g3-seed-notyet { font: 700 16px Nunito, sans-serif; color: #9A3B1E; }
+.g3-ww-say { font: 700 18px/1.45 Nunito, sans-serif; color: #14213D; margin: 0 0 12px; }
+/* the 5-week path replaces the older "What you are writing" card on refreshed pages */
+.g3-r1 .activity:has(.g3-arc) .spk-goal { display: none !important; }
+.g3-ww-today { font: 800 22px/1.3 'Lora', Georgia, serif; color: #14213D; margin: 4px 0 12px; }
+.g3-ww-today strong { color: #8A6A1F; }
+/* ── v6: My page beside Clara's page; the student's own writing is blue ── */
+.g3-mypage { display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: 14px; align-items: start; }
+@media (max-width: 760px) { .g3-mypage { grid-template-columns: 1fr; } .g3-seed-clara { order: -1; } }
+.g3-mine { background: #F5F9FF; border-color: #BFD3EE; }
+.g3-mypage-h { font: 800 20px/1.3 Nunito, sans-serif; color: #2E5A94; margin-bottom: 6px; }
+.g3-mine .g3-seed-in { border-color: #BFD3EE; }
+.g3-mine .g3-seed-in:focus { border-color: #3B6EA5; box-shadow: 0 0 0 3px rgba(59,110,165,.18); }
+.g3-mine .g3-seed-row::before { color: #2E5A94; }
+.g3-mine .g3-seed-why { border-color: #BFD3EE; }
+.g3-seed-clara { background: #FAF8FD; border: 1.5px solid #E6DCF3; border-radius: 14px; padding: 12px 14px; font-size: 15px; }
+.g3-seed-clara-k { font: 800 12px Nunito, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: #7B5BB0; margin-bottom: 6px; }
+.g3-seed-clara ol { margin: 0 0 0 18px; padding: 0; line-height: 1.6; color: #14213D; }
+.g3-seed-clara s { color: #8A93A8; text-decoration-color: #C0392B; }
+/* My Writer's Notebook shelf */
+.g3-nb { margin-top: 16px; padding: 14px; border-radius: 16px; background: #F5F9FF; border: 1.5px solid #BFD3EE; }
+.g3-nb-h { font: 800 17px Nunito, sans-serif; color: #2E5A94; margin-bottom: 10px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.g3-nb-saved { font-size: 13px; padding: 3px 10px; border-radius: 999px; background: #1B7A4E; color: #fff; }
+.g3-nb-row { display: flex; gap: 10px; overflow-x: auto; padding-bottom: 4px; }
+.g3-nb-page { flex: none; width: 170px; min-height: 96px; background: #fff; border: 1.5px solid #BFD3EE; border-radius: 6px 12px 12px 6px; box-shadow: inset 6px 0 0 #3B6EA5, 0 3px 8px rgba(20,33,61,.08); padding: 10px 10px 10px 16px; }
+.g3-nb-page summary { cursor: pointer; list-style: none; }
+.g3-nb-page summary::-webkit-details-marker { display: none; }
+.g3-nb-page b { display: block; font: 800 15px/1.3 Nunito, sans-serif; color: #14213D; }
+.g3-nb-l { display: block; font: 800 11px Nunito, sans-serif; letter-spacing: .05em; text-transform: uppercase; color: #5B6785; margin-bottom: 4px; }
+.g3-nb-page[open] { width: 260px; }
+.g3-nb-text { margin-top: 8px; font: 600 14px/1.5 Nunito, sans-serif; color: #14213D; }
+.g3-nb-page.next { border-style: dashed; box-shadow: none; background: transparent; }
+.g3-nb-page.next b { color: #8A93A8; }
+.g3-nb-note { margin: 8px 0 0; font-size: 13px; color: #5B6785; }
+@media (prefers-reduced-motion: no-preference) { .g3-nb.fresh .g3-nb-page.now { animation: g3nb .6s ease-out; } @keyframes g3nb { 0% { transform: translateY(-16px) rotate(-4deg); opacity: 0; } 70% { transform: translateY(2px) rotate(1deg); opacity: 1; } 100% { transform: none; } } }
+.g3-seed-clara summary { cursor: pointer; } .g3-seed-clara:not([open]) summary::after { content: '  (tap to see)'; text-transform: none; letter-spacing: 0; font-weight: 700; color: #5B6785; }
+.g3-seed-clara[open] summary { margin-bottom: 6px; }
+.g3-carry-pages { display: grid; gap: 8px; margin-top: 10px; }
+.g3-carry-page { background: #fff; border: 1.5px solid #BFD3EE; border-radius: 10px; padding: 8px 12px; font: 600 15px/1.45 Nunito, sans-serif; color: #14213D; }
+.g3-carry-page b { display: block; font-size: 12px; letter-spacing: .05em; text-transform: uppercase; color: #2E5A94; margin-bottom: 2px; }
+.g3-carry-page p { margin: 0; }
