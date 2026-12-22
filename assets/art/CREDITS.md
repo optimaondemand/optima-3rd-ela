@@ -117,3 +117,7 @@ Downloaded from Wikimedia Commons at 900 px wide (smaller originals kept at full
 - `desp/desp-lacemaker.jpg` (9.2): The Lacemaker · Johannes Vermeer, about 1669–1671 · Louvre, Paris · Public domain. Wikimedia Commons: File:Johannes Vermeer - The lacemaker (c.1669-1671).jpg
 - `desp/desp-prison-stairs.jpg` (9.3): The Drawbridge, from the Imaginary Prisons · Giovanni Battista Piranesi, 1745, printed later · Public domain. Wikimedia Commons: File:Giovanni Battista Piranesi - The Drawbridge, plate VII from the series Carceri d'Invenzione - Google Art Project.jpg
 - `desp/desp-candle.jpg` (9.4): Saint Joseph the Carpenter · Georges de La Tour, about 1642 · Louvre, Paris · Public domain. Wikimedia Commons: File:Georges de La Tour 048.jpg
+- `desp/desp-orrery.jpg` (10.1): A Philosopher Lecturing on the Orrery · Joseph Wright of Derby, about 1766 · Derby Museum and Art Gallery · Public domain. Wikimedia Commons: File:Wright of Derby, The Orrery.jpg
+- `desp/desp-banquet.jpg` (10.2): Les Très Riches Heures du duc de Berry, January · the Limbourg brothers, 1412–1416 · Musée Condé, Chantilly · Public domain. Wikimedia Commons: File:Les Très Riches Heures du duc de Berry Janvier.jpg
+- `desp/desp-chandelier.jpg` (10.3): The Arnolfini Portrait · Jan van Eyck, 1434 · National Gallery, London · Public domain. Wikimedia Commons: File:Van Eyck - Arnolfini Portrait.jpg
+- `desp/desp-wagon.jpg` (10.4): The Hay Wain · John Constable, 1821 · National Gallery, London · Public domain. Wikimedia Commons: File:John Constable - The Hay Wain (1821).jpg

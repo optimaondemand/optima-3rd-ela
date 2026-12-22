@@ -1,0 +1,1133 @@
+{
+ "week": 10,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "_note": "ElevenLabs voices for G3 ELA (eleven_v4, one take, no filter). Clara chosen by Bethany Dec 17 2026 after a test line on two voices (flow xMmHAzDA7o671ivVhxmS). Child voices can't be designed from a prompt, so Clara uses an existing library voice.",
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "10.1",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last week, Despereaux was sent down to the dark dungeon. This week, the book goes back in time, before Despereaux was born, to tell a rat’s story. Here’s something to watch for: two characters can look at the same thing and see it in different ways.",
+   "chars": 263,
+   "file": "assets/audio/guide/opti/g3ela-10-1-welcome.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] This week, the story goes back in time, and you meet a rat named Roscuro. Watch for this: two characters can look at the same thing and see it in different ways. For example, a thunderstorm. You might think it’s scary, and your dog might hide under the bed, but your friend might think it’s exciting. Same storm, different eyes. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 399,
+   "file": "assets/audio/guide/opti/g3ela-10-1-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. This week, watch the pronouns. When someone does the action, use I, he, she, we or they. Here’s a trick: take away the other person and say it. Me and Kate ran, becomes me ran. That sounds wrong. Kate and I ran. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 325,
+   "file": "assets/audio/guide/opti/g3ela-10-1-teach-dol.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn a new prefix: mis. Mis goes at the front of a word, and it means wrong, or badly. For example, misspell means to spell wrong. Watch me take one apart. Then you’ll find some base words.",
+   "chars": 215,
+   "file": "assets/audio/guide/opti/g3ela-10-1-teach-morph.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn four words from Chapters 16 and 17. Here’s a detective trick: picture what the sentence is showing you, like a movie in your head. For example: The kitten was so tiny it fit in my palm. I picture a kitten in a hand, so tiny means very small. Watch me try suspended.",
+   "chars": 296,
+   "file": "assets/audio/guide/opti/g3ela-10-1-teach-vocab.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn about pronouns. A pronoun takes the place of a name. Some pronouns do the action, like he. Some get the action, like him. For example: He threw the ball. The dog chased him. Watch Clara and me fix her sentences.",
+   "chars": 242,
+   "file": "assets/audio/guide/opti/g3ela-10-1-teach-gram.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn three ways to make a plural. A plural means more than one. Most words just add s, like cat and cats. But listen to the end of the word, because some words need more. Watch me make two plurals.",
+   "chars": 223,
+   "file": "assets/audio/guide/opti/g3ela-10-1-teach-spell.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read Chapters 16 and 17. Book the Second starts here, years before Despereaux was born. Read the Pause and Think question first. It’s in Chapter 16, when Gregory lights a match. Stop there and say your answer out loud. Then read on.",
+   "chars": 245,
+   "file": "assets/audio/guide/opti/g3ela-10-1-teach-read.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud how Roscuro got his name. Then answer the two questions in full sentences. When two characters see something differently, tell what each one thinks. For example: Maya thought the movie was funny, but Leo thought it was boring.",
+   "chars": 276,
+   "file": "assets/audio/guide/opti/g3ela-10-1-teach-chq.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] This week, your plan becomes a story. The first try is called a draft. Today you’ll write the beginning, and you’ll start in the action. That means your first sentence shows your character doing something. The book starts Roscuro’s story with him chewing on a rope. For example, instead of, This is a story about a turtle, try, Pebble dipped one toe in the pond and yanked it right back out. Let’s see how Clara starts.",
+   "chars": 428,
+   "file": "assets/audio/guide/opti/g3ela-10-1-teach-write.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Here’s the first line of my plan. Wren loves the school garden. Can I just start my story with that?",
+   "chars": 100,
+   "file": "assets/audio/guide/demo/g3ela-10-1-ww-1.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "That tells us she loves it. Show her doing something in the garden instead. Then we’ll see it for ourselves.",
+   "chars": 108,
+   "file": "assets/audio/guide/demo/g3ela-10-1-ww-2.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Wren knelt in the school garden and pressed her ear to a tomato plant.",
+   "chars": 70,
+   "file": "assets/audio/guide/demo/g3ela-10-1-ww-3.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now I can see her. Why is she listening to a plant?",
+   "chars": 51,
+   "file": "assets/audio/guide/demo/g3ela-10-1-ww-4.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "You’re thirsty, she whispered. The leaves rustled back.",
+   "chars": 55,
+   "file": "assets/audio/guide/demo/g3ela-10-1-ww-5.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "You never said she’s unusual, but now we know. The book did that too. It showed Roscuro chewing a rope before it told us anything about him.",
+   "chars": 140,
+   "file": "assets/audio/guide/demo/g3ela-10-1-ww-6.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demo.clips[6]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Then she saw the new sign on the fence. Parking lot coming soon.",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-10-1-ww-7.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write the beginning of your story. Show your character doing something. Then show the first sign of the problem.",
+   "chars": 132,
+   "file": "assets/audio/guide/demo/g3ela-10-1-ww-end.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What will your character be doing when your story starts?",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-10-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Like Wren in her garden! Now show it, so we can picture it.",
+   "chars": 59,
+   "file": "assets/audio/guide/demo/g3ela-10-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Then let something surprising happen, so the problem can start.",
+   "chars": 69,
+   "file": "assets/audio/guide/demo/g3ela-10-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ooh. Drop us right into it, like the rope and the match in Chapter 16.",
+   "chars": 70,
+   "file": "assets/audio/guide/demo/g3ela-10-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Look at your plan. What is your character doing right before the problem shows up?",
+   "chars": 82,
+   "file": "assets/audio/guide/demo/g3ela-10-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demos[0].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a word: misbehave. Look at the front. See the m, i, s? Cover it with your finger. Behave is left, and behave is a real word.",
+   "chars": 131,
+   "file": "assets/audio/guide/demo/g3ela-10-1-morph-1.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demos[0].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So the word has two parts: the prefix mis, plus the base word behave.",
+   "chars": 69,
+   "file": "assets/audio/guide/demo/g3ela-10-1-morph-2.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demos[0].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Mis means wrong, or badly. When a puppy misbehaves, it behaves badly. It chews your shoe!",
+   "chars": 89,
+   "file": "assets/audio/guide/demo/g3ela-10-1-morph-3.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demos[0].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now try one with me.",
+   "chars": 20,
+   "file": "assets/audio/guide/demo/g3ela-10-1-morph-end.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demos[1].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a new word: suspended. Gregory does it to Roscuro.",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-10-1-vocab-1.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demos[1].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "First, Gregory picks the rat up by his tail. So Roscuro’s feet are off the ground.",
+   "chars": 82,
+   "file": "assets/audio/guide/demo/g3ela-10-1-vocab-2.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demos[1].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Then he holds him upside down. I can picture it: a rat hanging in the air by his tail.",
+   "chars": 86,
+   "file": "assets/audio/guide/demo/g3ela-10-1-vocab-3.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demos[1].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So suspended means hanging in the air.",
+   "chars": 38,
+   "file": "assets/audio/guide/demo/g3ela-10-1-vocab-4.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demos[1].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s the trick. Picture what the sentence is showing you, like a movie in your head. Now try one with me.",
+   "chars": 107,
+   "file": "assets/audio/guide/demo/g3ela-10-1-vocab-end.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demos[2].clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I wrote two sentences about Wren’s garden. Something sounds wrong.",
+   "chars": 66,
+   "file": "assets/audio/guide/demo/g3ela-10-1-gram-1.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demos[2].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Who planted the seeds? Wren and you. You’re doing the action, so use a subject pronoun. Take Wren away and say it: me planted seeds. That sounds wrong.",
+   "chars": 151,
+   "file": "assets/audio/guide/demo/g3ela-10-1-gram-2.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demos[2].clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Wren and I planted seeds. I planted seeds. That sounds right.",
+   "chars": 61,
+   "file": "assets/audio/guide/demo/g3ela-10-1-gram-3.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demos[2].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now, who got the water? The seeds. They get the action, so use an object pronoun.",
+   "chars": 81,
+   "file": "assets/audio/guide/demo/g3ela-10-1-gram-4.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demos[2].clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Grandpa Joe gave them water. Now both pronouns are right.",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-10-1-gram-5.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demos[2].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Subject pronouns do the action. Object pronouns get the action. Say the sentence out loud, and your ear will help you.",
+   "chars": 118,
+   "file": "assets/audio/guide/demo/g3ela-10-1-gram-end.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demos[3].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s bus. It ends in s. If I just add s, I get buss. I can’t even hear it!",
+   "chars": 76,
+   "file": "assets/audio/guide/demo/g3ela-10-1-spell-1.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demos[3].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So I add es. Buses. Now I hear an extra beat at the end.",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-10-1-spell-2.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demos[3].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s puppy. It ends in y, and the letter before the y is p. That’s a consonant.",
+   "chars": 81,
+   "file": "assets/audio/guide/demo/g3ela-10-1-spell-3.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demos[3].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So the y changes to i, then I add es. Puppies.",
+   "chars": 46,
+   "file": "assets/audio/guide/demo/g3ela-10-1-spell-4.mp3"
+  },
+  {
+   "lesson": "10.1",
+   "kind": "demo",
+   "key": "demos[3].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Listen to the end of the word. Ends in s, x, ch or sh? Add es. Ends in a consonant and y? Change the y to i and add es. Most other words just add s.",
+   "chars": 148,
+   "file": "assets/audio/guide/demo/g3ela-10-1-spell-end.mp3"
+  },
+  {
+   "lesson": "10.2",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, Roscuro saw a match and fell in love with light. Today he visits the new prisoner, and then he climbs upstairs for the very first time. Here’s something to watch for: how does the castle look to a rat who has only ever seen the dark?",
+   "chars": 258,
+   "file": "assets/audio/guide/opti/g3ela-10-2-welcome.mp3"
+  },
+  {
+   "lesson": "10.2",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today, Roscuro goes upstairs for the first time. The king sees his banquet hall every day, so it’s ordinary to him. But Roscuro has only seen the dark. For example, if you’ve never seen snow, your first snowy morning feels like magic. Someone who shovels it every day just sees work. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 354,
+   "file": "assets/audio/guide/opti/g3ela-10-2-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "10.2",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. Watch the pronouns again. If someone gets the action, use me, him, her, us or them. For example: The coach called us over. And days of the week start with a capital letter. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 286,
+   "file": "assets/audio/guide/opti/g3ela-10-2-teach-dol.mp3"
+  },
+  {
+   "lesson": "10.2",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Remember, mis means wrong. Today you’ll match each mis word to what it means. Here’s a trick: cover the mis, say the word that’s left, then add the word wrong. For example, misspell. Cover the mis, and you get spell. Misspell means spell wrong.",
+   "chars": 262,
+   "file": "assets/audio/guide/opti/g3ela-10-2-teach-morph.mp3"
+  },
+  {
+   "lesson": "10.2",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll meet four new words from Chapters 18 and 19. First, read each sentence and flip its card. Then match each word to its meaning. Here’s a tip: look at the words right next to the new word. For example: The puppy wagged and wiggled and yipped. Wagged and yipped help you picture wiggled.",
+   "chars": 309,
+   "file": "assets/audio/guide/opti/g3ela-10-2-teach-vocab.mp3"
+  },
+  {
+   "lesson": "10.2",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll find the object pronoun in each sentence. First, find who does the action. Then find the pronoun that gets it. For example: The teacher thanked her. The teacher does the thanking. Her gets thanked, so her is the object pronoun. Then you’ll explain it in your own words.",
+   "chars": 294,
+   "file": "assets/audio/guide/opti/g3ela-10-2-teach-gram.mp3"
+  },
+  {
+   "lesson": "10.2",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll pick the right spelling for plurals. Say the word out loud and look at how it ends. For example, pass. It ends in s, so I add es: passes. I can hear the extra beat.",
+   "chars": 189,
+   "file": "assets/audio/guide/opti/g3ela-10-2-teach-spell.mp3"
+  },
+  {
+   "lesson": "10.2",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read Chapters 18 and 19. Read the Pause and Think question first. It’s at the end of Chapter 18, when Roscuro drags the red cloth back to his nest. Stop there and say your answer out loud. Then read Chapter 19, and go upstairs with him.",
+   "chars": 249,
+   "file": "assets/audio/guide/opti/g3ela-10-2-teach-read.mp3"
+  },
+  {
+   "lesson": "10.2",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud what Roscuro takes from the prisoner. Then answer the two questions in full sentences. When you tell how a place looks to a character, give details. For example: To Ava, the new school looked huge, with long halls and a hundred doors.",
+   "chars": 284,
+   "file": "assets/audio/guide/opti/g3ela-10-2-teach-chq.mp3"
+  },
+  {
+   "lesson": "10.2",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Last time, you wrote your beginning. Today you’ll draft the middle, where the problem gets harder. The best way is to let us see and hear it. Show what the characters do, and let one of them talk. For example, instead of, The crab was mean to Pebble, try, The crab snapped his claws. Scaredy-turtle, he said. Watch Clara turn her plan into a scene.",
+   "chars": 357,
+   "file": "assets/audio/guide/opti/g3ela-10-2-teach-write.mp3"
+  },
+  {
+   "lesson": "10.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Here’s the middle of my plan. Grandpa Joe helps with posters. Mason tears them down.",
+   "chars": 84,
+   "file": "assets/audio/guide/demo/g3ela-10-2-ww-1.mp3"
+  },
+  {
+   "lesson": "10.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Turn that plan line into a scene. Show us what they do, so we can see it happen.",
+   "chars": 80,
+   "file": "assets/audio/guide/demo/g3ela-10-2-ww-2.mp3"
+  },
+  {
+   "lesson": "10.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Wren and Grandpa Joe taped Save Our Garden posters all down the hall.",
+   "chars": 69,
+   "file": "assets/audio/guide/demo/g3ela-10-2-ww-3.mp3"
+  },
+  {
+   "lesson": "10.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now let us hear Mason. When a character talks, the reader feels like they’re right there. Remember Botticelli in Chapter 17? We know just what he thinks, because we hear him.",
+   "chars": 174,
+   "file": "assets/audio/guide/demo/g3ela-10-2-ww-4.mp3"
+  },
+  {
+   "lesson": "10.2",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nobody reads these, Mason said. He ripped one off the wall.",
+   "chars": 59,
+   "file": "assets/audio/guide/demo/g3ela-10-2-ww-5.mp3"
+  },
+  {
+   "lesson": "10.2",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ouch. And how does Wren feel?",
+   "chars": 29,
+   "file": "assets/audio/guide/demo/g3ela-10-2-ww-6.mp3"
+  },
+  {
+   "lesson": "10.2",
+   "kind": "demo",
+   "key": "demo.clips[6]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Wren’s face got hot. She picked up the torn poster and held it tight.",
+   "chars": 69,
+   "file": "assets/audio/guide/demo/g3ela-10-2-ww-7.mp3"
+  },
+  {
+   "lesson": "10.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write the middle of your story. Show the helper and the troublemaker, and let one of them talk.",
+   "chars": 115,
+   "file": "assets/audio/guide/demo/g3ela-10-2-ww-end.mp3"
+  },
+  {
+   "lesson": "10.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Who will talk in your middle part?",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-10-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "10.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. What do they say that helps?",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-10-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "10.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ooh. What do they say that makes things worse?",
+   "chars": 46,
+   "file": "assets/audio/guide/demo/g3ela-10-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "10.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. What does your character say back?",
+   "chars": 40,
+   "file": "assets/audio/guide/demo/g3ela-10-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "10.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Pick one person in the scene. What is one thing they would say out loud?",
+   "chars": 72,
+   "file": "assets/audio/guide/demo/g3ela-10-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "10.3",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, Roscuro came upstairs and found a party full of light. Today he climbs up high to get a better look, and one small moment changes everything. Here’s something to watch for: the same moment looks different to the Pea, the queen and Roscuro.",
+   "chars": 264,
+   "file": "assets/audio/guide/opti/g3ela-10-3-welcome.mp3"
+  },
+  {
+   "lesson": "10.3",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today, one moment changes everything at the banquet. Try telling it three ways: the way the Pea would tell it, the way the queen would, and the way Roscuro would. For example, when a ball breaks a window, the kid who threw it, the person inside and the person who owns the window each tell it differently. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 376,
+   "file": "assets/audio/guide/opti/g3ela-10-3-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "10.3",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. Check every pronoun. Does it do the action, or get it? Here’s a trick: say the pronoun by itself with the verb. Me made soup? No. I made soup. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 256,
+   "file": "assets/audio/guide/opti/g3ela-10-3-teach-dol.mp3"
+  },
+  {
+   "lesson": "10.3",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Some words start with m, i, s, but mis isn’t a prefix there. Cover the mis. If a real word is left, it’s the prefix. For example, miser. Cover the mis, and you get er. That’s not a word, so miser doesn’t have the prefix mis.",
+   "chars": 242,
+   "file": "assets/audio/guide/opti/g3ela-10-3-teach-morph.mp3"
+  },
+  {
+   "lesson": "10.3",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll meet four new words from Chapters 20 and 21. First, read each sentence and flip its card. Then match each word to its meaning. If you get stuck, picture the banquet: the music, the lights, the soup.",
+   "chars": 223,
+   "file": "assets/audio/guide/opti/g3ela-10-3-teach-vocab.mp3"
+  },
+  {
+   "lesson": "10.3",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Each row has two sentences. Read both out loud, and tap the one with the right pronoun. For example: Us went home, or We went home? We does the going, so we is right.",
+   "chars": 184,
+   "file": "assets/audio/guide/opti/g3ela-10-3-teach-gram.mp3"
+  },
+  {
+   "lesson": "10.3",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll write plurals, and then explain the rule. Look at how each word ends. For example, beach ends in ch, so I add es: beaches. Fairy ends in a consonant and y, so I change the y to i and add es: fairies.",
+   "chars": 224,
+   "file": "assets/audio/guide/opti/g3ela-10-3-teach-spell.mp3"
+  },
+  {
+   "lesson": "10.3",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read Chapters 20 and 21. Read the Pause and Think question first. It’s in Chapter 20, when the Pea shouts from the table. Stop there and say your answer out loud. Then read Chapter 21. Something very sad happens to the queen.",
+   "chars": 238,
+   "file": "assets/audio/guide/opti/g3ela-10-3-teach-read.mp3"
+  },
+  {
+   "lesson": "10.3",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud where Roscuro lands when he falls. Then answer the two questions in full sentences. When a word hurts a character, tell why. For example: The word baby hurt Sam’s feelings, because he wanted to be big.",
+   "chars": 251,
+   "file": "assets/audio/guide/opti/g3ela-10-3-teach-chq.mp3"
+  },
+  {
+   "lesson": "10.3",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today you’ll draft the worst moment, and you’ll slow it down. The worst moment is the most important part, so don’t rush it. Tell what your character sees, hears and feels. For example, instead of, Pebble fell in the pond, try, The log tipped. Cold water rushed up to Pebble’s neck. He couldn’t feel the bottom. Watch Clara slow hers down.",
+   "chars": 348,
+   "file": "assets/audio/guide/opti/g3ela-10-3-teach-write.mp3"
+  },
+  {
+   "lesson": "10.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This is the worst moment in my story. On Thursday, a bulldozer came. But it goes by so fast!",
+   "chars": 92,
+   "file": "assets/audio/guide/demo/g3ela-10-3-ww-1.mp3"
+  },
+  {
+   "lesson": "10.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "The worst moment is the most important part, so slow it down. The book does that too. When Roscuro falls, the author stops to tell us the word rat, and how ugly it sounds to him.",
+   "chars": 178,
+   "file": "assets/audio/guide/demo/g3ela-10-3-ww-2.mp3"
+  },
+  {
+   "lesson": "10.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "On Thursday, a day early, a yellow bulldozer rumbled up to the garden fence.",
+   "chars": 76,
+   "file": "assets/audio/guide/demo/g3ela-10-3-ww-3.mp3"
+  },
+  {
+   "lesson": "10.3",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now I can see it and hear it. What does Wren feel in her body?",
+   "chars": 62,
+   "file": "assets/audio/guide/demo/g3ela-10-3-ww-4.mp3"
+  },
+  {
+   "lesson": "10.3",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "The ground shook under her sneakers. Her heart pounded.",
+   "chars": 55,
+   "file": "assets/audio/guide/demo/g3ela-10-3-ww-5.mp3"
+  },
+  {
+   "lesson": "10.3",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "And what does she do?",
+   "chars": 21,
+   "file": "assets/audio/guide/demo/g3ela-10-3-ww-6.mp3"
+  },
+  {
+   "lesson": "10.3",
+   "kind": "demo",
+   "key": "demo.clips[6]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Wren ran and stood in front of the tomato plants, all alone.",
+   "chars": 60,
+   "file": "assets/audio/guide/demo/g3ela-10-3-ww-7.mp3"
+  },
+  {
+   "lesson": "10.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write the moment when everything goes wrong. Tell what your character sees, hears and feels.",
+   "chars": 112,
+   "file": "assets/audio/guide/demo/g3ela-10-3-ww-end.mp3"
+  },
+  {
+   "lesson": "10.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What will your character hear in the worst moment?",
+   "chars": 50,
+   "file": "assets/audio/guide/demo/g3ela-10-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "10.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Use a sound word, like rumbled or crashed.",
+   "chars": 48,
+   "file": "assets/audio/guide/demo/g3ela-10-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "10.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Write exactly what they say, in quotation marks.",
+   "chars": 54,
+   "file": "assets/audio/guide/demo/g3ela-10-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "10.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ooh. Silence can be scary. Tell us how quiet it gets.",
+   "chars": 53,
+   "file": "assets/audio/guide/demo/g3ela-10-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "10.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Close your eyes and picture the moment. What is the first sound you notice?",
+   "chars": 75,
+   "file": "assets/audio/guide/demo/g3ela-10-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "10.4",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, Roscuro fell into the queen’s soup, and the Pea’s look broke his heart. Today you’ll finish Book the Second. Here’s something to watch for: the same sad day makes the king and Roscuro do very different things.",
+   "chars": 234,
+   "file": "assets/audio/guide/opti/g3ela-10-4-welcome.mp3"
+  },
+  {
+   "lesson": "10.4",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today the queen has died, and two characters are very sad. Watch what each one does. The king makes new laws. Roscuro makes a plan. For example, two kids both lose a soccer game. One practices harder. The other one stomps off and won’t play. Same loss, different choices. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 342,
+   "file": "assets/audio/guide/opti/g3ela-10-4-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "10.4",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. Check every pronoun one more time. Doing the action? Use I, he, she, we or they. Getting the action? Use me, him, her, us or them. For example: We thanked her. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 273,
+   "file": "assets/audio/guide/opti/g3ela-10-4-teach-dol.mp3"
+  },
+  {
+   "lesson": "10.4",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll build mis words yourself. Read what each word means, then put mis on the front. For example: to manage badly. Mis plus manage is mismanage.",
+   "chars": 164,
+   "file": "assets/audio/guide/opti/g3ela-10-4-teach-morph.mp3"
+  },
+  {
+   "lesson": "10.4",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll meet four words from Chapters 22 and 23 and match them to their meanings. Then you’ll use two of them in sentences about Roscuro. Here’s a tip: say your sentence out loud first, then write it. For example, if the word is gloomy: The dungeon was dark and gloomy.",
+   "chars": 286,
+   "file": "assets/audio/guide/opti/g3ela-10-4-teach-vocab.mp3"
+  },
+  {
+   "lesson": "10.4",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. In each sentence, one pronoun is used the wrong way. Read it out loud and find it. For example: Her ate the last cookie. Her sounds wrong, because she is doing the eating. It should be she.",
+   "chars": 207,
+   "file": "assets/audio/guide/opti/g3ela-10-4-teach-gram.mp3"
+  },
+  {
+   "lesson": "10.4",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll sort nine plurals: just s, es, or y to i and es. Find the base word first. For example, daisies. Take off the ies, put the y back, and you get daisy. So daisy changed its y.",
+   "chars": 198,
+   "file": "assets/audio/guide/opti/g3ela-10-4-teach-spell.mp3"
+  },
+  {
+   "lesson": "10.4",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read Chapters 22 and 23, the end of Book the Second. Read the Pause and Think question first. It’s in Chapter 22, when Roscuro finds the queen’s spoon. Stop there and say your answer out loud. Then read Chapter 23, where everything starts to connect.",
+   "chars": 263,
+   "file": "assets/audio/guide/opti/g3ela-10-4-teach-read.mp3"
+  },
+  {
+   "lesson": "10.4",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud what Roscuro makes for himself. Then answer the two questions in full sentences. When you explain what an author means, put it in your own words. For example: When Mom said I had ants in my pants, she meant I couldn’t sit still.",
+   "chars": 278,
+   "file": "assets/audio/guide/opti/g3ela-10-4-teach-chq.mp3"
+  },
+  {
+   "lesson": "10.4",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today you’ll finish your draft. Write the ending, where your character solves the problem. The best endings let your character do it themselves. For example, the turtle who is scared of water finally paddles across the pond to reach his friend. Nobody carries him. Then you’ll read your whole story out loud. Watch Clara finish hers.",
+   "chars": 342,
+   "file": "assets/audio/guide/opti/g3ela-10-4-teach-write.mp3"
+  },
+  {
+   "lesson": "10.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Here’s the end of my plan. The garden gets saved. Is that enough?",
+   "chars": 65,
+   "file": "assets/audio/guide/demo/g3ela-10-4-ww-1.mp3"
+  },
+  {
+   "lesson": "10.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Who saves it? The best endings let your character solve the problem herself. Show Wren doing it.",
+   "chars": 96,
+   "file": "assets/audio/guide/demo/g3ela-10-4-ww-2.mp3"
+  },
+  {
+   "lesson": "10.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Wren put her hand on the bulldozer’s cold door. Listen, she said. The tomatoes are scared.",
+   "chars": 90,
+   "file": "assets/audio/guide/demo/g3ela-10-4-ww-3.mp3"
+  },
+  {
+   "lesson": "10.4",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "She uses the thing that makes her different. What happens next?",
+   "chars": 63,
+   "file": "assets/audio/guide/demo/g3ela-10-4-ww-4.mp3"
+  },
+  {
+   "lesson": "10.4",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Kids ran out to stand with her. Even Mason came.",
+   "chars": 48,
+   "file": "assets/audio/guide/demo/g3ela-10-4-ww-5.mp3"
+  },
+  {
+   "lesson": "10.4",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Principal Ortiz looked at the long line of kids. The garden stays, she said.",
+   "chars": 76,
+   "file": "assets/audio/guide/demo/g3ela-10-4-ww-6.mp3"
+  },
+  {
+   "lesson": "10.4",
+   "kind": "demo",
+   "key": "demo.clips[6]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now read your whole story out loud, from the very first line. You’ll hear if anything is missing.",
+   "chars": 97,
+   "file": "assets/audio/guide/demo/g3ela-10-4-ww-7.mp3"
+  },
+  {
+   "lesson": "10.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write your ending. Show your character solving the problem. Then read your whole story out loud.",
+   "chars": 116,
+   "file": "assets/audio/guide/demo/g3ela-10-4-ww-end.mp3"
+  },
+  {
+   "lesson": "10.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "How will your character solve the problem?",
+   "chars": 42,
+   "file": "assets/audio/guide/demo/g3ela-10-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "10.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Like Despereaux in the dark! Show the brave thing they do.",
+   "chars": 58,
+   "file": "assets/audio/guide/demo/g3ela-10-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "10.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Like Wren hearing the plants! That makes a great ending.",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-10-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "10.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Just make sure your character does the most important part.",
+   "chars": 65,
+   "file": "assets/audio/guide/demo/g3ela-10-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "10.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ask: what can my character do that nobody else in the story can?",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-10-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 16401
+}

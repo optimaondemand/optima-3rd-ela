@@ -18,6 +18,8 @@ p.s = (p.s[:i] + '<div class="fluency-passage" style="font-style:normal;">📕 O
 p.resub(r'This is how Despereaux&rsquo;s time in the dungeon begins.*?(?=</p>)',
         'This is how Despereaux&rsquo;s time in the dungeon begins. Read slowly. Make the word &ldquo;stank&rdquo; sound awful, and let the last sentence sound small and scared.')
 p.rep('A passage inspired by Chapters 13&ndash;14 — Down the Dungeon Stairs', 'From Chapter 14 — Down in the Dark')
+p.rep('<div class="info-value">Inspired by Ch. 13&ndash;14</div><div class="info-detail">4–5 sentences', '<div class="info-value">From Ch. 14</div><div class="info-detail">One paragraph')
+p.rep('A Passage Inspired by the Book', 'A Passage From the Book')
 os.makedirs(OUT, exist_ok=True)
 io.open(os.path.join(OUT, F), 'w', encoding='utf-8').write(p.s)
 print('ok', F, 'div balance', p.s.count('<div') - p.s.count('</div'))

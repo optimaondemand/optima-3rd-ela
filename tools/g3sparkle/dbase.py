@@ -194,3 +194,23 @@ VOCAB_MISS_W9C = {
  "unbearable": "Despereaux can’t stand not telling the princess what happened to him. Which meaning is about something too hard to stand?",
  "perfidy": "His own brother is taking him to the dungeon. Which meaning is about turning against someone who trusts you?",
  "trembling": "Despereaux tries hard not to shake in front of his mother. Which meaning is about shaking?"}
+VOCAB_MISS_W10A = {
+ "suspended": "Gregory holds Roscuro by his tail, upside down, off the ground. Which meaning is about hanging in the air?",
+ "illumination": "Roscuro is always on the lookout for light. Which meaning is about light?",
+ "obsession": "Botticelli is tired of Roscuro thinking about light all the time. Which meaning is about thinking about something all the time?",
+ "despicable": "Botticelli says mice are the opposite of everything rats want to be. Which meaning is about being bad and not worth liking?"}
+VOCAB_MISS_W10B = {
+ "longingly": "Roscuro stares into the match light because he wants it so much. Which meaning is about wanting something very much?",
+ "enchanted": "Everything glitters, and Roscuro is filled with delight. Which meaning is about delight, like a spell?",
+ "glimmered": "The sequins on the Pea’s gown wink in the light. Which meaning is about a small, flickering shine?",
+ "tapestries": "They hang in the castle, sewn in gold. Which meaning is about big cloths with pictures sewn in?"}
+VOCAB_MISS_W10C = {
+ "ornate": "The chandelier is beautiful, with crystals hanging from it. Which meaning is about fancy decoration?",
+ "spectacle": "Roscuro hangs from the chandelier, admiring the party below. Which meaning is about something amazing to watch?",
+ "merriment": "There is so much music, laughing and juggling that no one hears the Pea. Which meaning is about happy fun?",
+ "masterwork": "Cook made her very best soup for the banquet. Which meaning is about the best thing someone has made?"}
+VOCAB_MISS_W10D = {
+ "revenge": "Roscuro wants to pay the Pea back for how she looked at him. Which meaning is about hurting someone back?",
+ "crooked": "Roscuro’s broken heart heals, but in a lopsided way. Which meaning is about being bent, not straight?",
+ "consequence": "The author says every action has one, no matter how small. Which meaning is about what happens because of something you did?",
+ "outlaw": "The king declares that all rats are against the law. Which meaning is about being against the law?"}
