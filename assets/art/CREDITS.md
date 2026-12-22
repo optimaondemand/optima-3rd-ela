@@ -109,3 +109,7 @@ Downloaded from Wikimedia Commons at 900 px wide (smaller originals kept at full
 - `nonfic/nonfic-stagecoach.jpg` (7.2): The Arrival of the Stagecoach · Carl Spitzweg, about 1859 · Public domain. Wikimedia Commons: File:Carl Spitzweg - Ankunft der Postkutsche (ca. 1859).jpg
 - `nonfic/nonfic-canyon.jpg` (7.3): The Chasm of the Colorado · Thomas Moran, 1873–1874 · Smithsonian American Art Museum · Public domain. Wikimedia Commons: File:Thomas Moran - The Chasm of the Colorado - L.1968.84.2 - Smithsonian American Art Museum.jpg
 - `nonfic/nonfic-see-america.jpg` (7.4): See America: Welcome to Montana · WPA poster, about 1937 · Library of Congress · Public domain. Wikimedia Commons: File:See America, Welcome to Montana, WPA poster, ca. 1937.jpg
+- `desp/desp-castle.jpg` (8.1): Les Très Riches Heures du duc de Berry, September · the Limbourg brothers, 1412–1416 · Musée Condé, Chantilly · Public domain. Wikimedia Commons: File:Les Très Riches Heures du duc de Berry septembre.jpg
+- `desp/desp-lute.jpg` (8.2): The Lute Player · Orazio Gentileschi, about 1612–1620 · National Gallery of Art · CC0. Wikimedia Commons: File:Orazio Gentileschi, The Lute Player, c. 1612-1620, NGA 46434.jpg
+- `desp/desp-god-speed.jpg` (8.3): God Speed! · Edmund Blair Leighton, 1900 · Public domain. Wikimedia Commons: File:Edmund Blair Leighton - God Speed (1900).jpg
+- `desp/desp-accolade.jpg` (8.4): The Accolade · Edmund Blair Leighton, 1901 · Public domain. Wikimedia Commons: File:Accolade by Edmund Blair Leighton.jpg
