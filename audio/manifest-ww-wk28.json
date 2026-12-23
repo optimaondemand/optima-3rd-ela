@@ -1,0 +1,432 @@
+{
+ "week": 28,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "28.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Here’s my first try. It just says what happened.",
+   "chars": 48,
+   "file": "assets/audio/guide/demo/g3ela-28-1-ww-1.mp3"
+  },
+  {
+   "lesson": "28.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Good how? What does Father Christmas stand for?",
+   "chars": 47,
+   "file": "assets/audio/guide/demo/g3ela-28-1-ww-2.mp3"
+  },
+  {
+   "lesson": "28.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Lewis uses Father Christmas as a symbol of hope.",
+   "chars": 48,
+   "file": "assets/audio/guide/demo/g3ela-28-1-ww-3.mp3"
+  },
+  {
+   "lesson": "28.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "The Witch made it always winter and never Christmas. When he arrives in Chapter 10, he says her magic is weakening.",
+   "chars": 115,
+   "file": "assets/audio/guide/demo/g3ela-28-1-ww-4.mp3"
+  },
+  {
+   "lesson": "28.1",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "His arrival shows that her power is starting to crack.",
+   "chars": 54,
+   "file": "assets/audio/guide/demo/g3ela-28-1-ww-5.mp3"
+  },
+  {
+   "lesson": "28.1",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Name the symbol, say what it stands for, then why it matters.",
+   "chars": 61,
+   "file": "assets/audio/guide/demo/g3ela-28-1-ww-6.mp3"
+  },
+  {
+   "lesson": "28.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Name a symbol and explain it.",
+   "chars": 49,
+   "file": "assets/audio/guide/demo/g3ela-28-1-ww-end.mp3"
+  },
+  {
+   "lesson": "28.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which symbol will you write about?",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-28-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "28.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Think about what the Witch kept away.",
+   "chars": 43,
+   "file": "assets/audio/guide/demo/g3ela-28-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "28.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Think about who is coming.",
+   "chars": 32,
+   "file": "assets/audio/guide/demo/g3ela-28-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "28.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Think about what each gift is for.",
+   "chars": 41,
+   "file": "assets/audio/guide/demo/g3ela-28-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "28.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Look for something in Chapters 10 to 12 that changes Narnia.",
+   "chars": 60,
+   "file": "assets/audio/guide/demo/g3ela-28-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "28.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This one is about the snow melting. But it’s fuzzy.",
+   "chars": 51,
+   "file": "assets/audio/guide/demo/g3ela-28-2-ww-1.mp3"
+  },
+  {
+   "lesson": "28.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Getting better how? Say exactly what the thaw stands for.",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-28-2-ww-2.mp3"
+  },
+  {
+   "lesson": "28.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "The thaw is a symbol of hope beating fear.",
+   "chars": 42,
+   "file": "assets/audio/guide/demo/g3ela-28-2-ww-3.mp3"
+  },
+  {
+   "lesson": "28.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "When the snow melts as Aslan comes near, Lewis suggests that goodness and warmth go together.",
+   "chars": 93,
+   "file": "assets/audio/guide/demo/g3ela-28-2-ww-4.mp3"
+  },
+  {
+   "lesson": "28.2",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Suggests is a strong word. It means the book hints at it.",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-28-2-ww-5.mp3"
+  },
+  {
+   "lesson": "28.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Make one fuzzy phrase precise.",
+   "chars": 50,
+   "file": "assets/audio/guide/demo/g3ela-28-2-ww-end.mp3"
+  },
+  {
+   "lesson": "28.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which word will you use?",
+   "chars": 24,
+   "file": "assets/audio/guide/demo/g3ela-28-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "28.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. The thing represents the bigger idea.",
+   "chars": 43,
+   "file": "assets/audio/guide/demo/g3ela-28-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "28.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Use it when the book hints.",
+   "chars": 33,
+   "file": "assets/audio/guide/demo/g3ela-28-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "28.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. It means the same as stands for.",
+   "chars": 39,
+   "file": "assets/audio/guide/demo/g3ela-28-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "28.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Try represents. It fits almost every symbol.",
+   "chars": 44,
+   "file": "assets/audio/guide/demo/g3ela-28-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "28.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I have two separate pieces. They don’t connect yet.",
+   "chars": 51,
+   "file": "assets/audio/guide/demo/g3ela-28-3-ww-1.mp3"
+  },
+  {
+   "lesson": "28.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "In addition to showing a character’s choice, Lewis fills Narnia with symbols. He uses Father Christmas as a symbol of hope.",
+   "chars": 123,
+   "file": "assets/audio/guide/demo/g3ela-28-3-ww-2.mp3"
+  },
+  {
+   "lesson": "28.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "In addition to tells the reader: here comes a new, connected idea.",
+   "chars": 66,
+   "file": "assets/audio/guide/demo/g3ela-28-3-ww-3.mp3"
+  },
+  {
+   "lesson": "28.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Join your symbol paragraph with a joining phrase.",
+   "chars": 69,
+   "file": "assets/audio/guide/demo/g3ela-28-3-ww-end.mp3"
+  },
+  {
+   "lesson": "28.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which joining phrase will you use?",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-28-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "28.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Then name your symbol.",
+   "chars": 28,
+   "file": "assets/audio/guide/demo/g3ela-28-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "28.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Then say what it stands for.",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-28-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "28.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Finish the sentence with your symbol.",
+   "chars": 44,
+   "file": "assets/audio/guide/demo/g3ela-28-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "28.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Try In addition. It’s the easiest.",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-28-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "28.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I checked my response. Opening, choice paragraph, symbol paragraph. All there.",
+   "chars": 78,
+   "file": "assets/audio/guide/demo/g3ela-28-4-ww-1.mp3"
+  },
+  {
+   "lesson": "28.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "What about the closing?",
+   "chars": 23,
+   "file": "assets/audio/guide/demo/g3ela-28-4-ww-2.mp3"
+  },
+  {
+   "lesson": "28.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Lewis lets readers figure out his symbols, and that makes reading feel like solving a puzzle.",
+   "chars": 93,
+   "file": "assets/audio/guide/demo/g3ela-28-4-ww-3.mp3"
+  },
+  {
+   "lesson": "28.4",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "That says what the symbols do for the reader. Strong ending.",
+   "chars": 60,
+   "file": "assets/audio/guide/demo/g3ela-28-4-ww-4.mp3"
+  },
+  {
+   "lesson": "28.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Polish it and add your closing.",
+   "chars": 51,
+   "file": "assets/audio/guide/demo/g3ela-28-4-ww-end.mp3"
+  },
+  {
+   "lesson": "28.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What do symbols do for a reader?",
+   "chars": 32,
+   "file": "assets/audio/guide/demo/g3ela-28-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "28.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Say that in your closing.",
+   "chars": 31,
+   "file": "assets/audio/guide/demo/g3ela-28-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "28.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Name the feeling.",
+   "chars": 23,
+   "file": "assets/audio/guide/demo/g3ela-28-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "28.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Say what bigger idea it gives you.",
+   "chars": 41,
+   "file": "assets/audio/guide/demo/g3ela-28-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "28.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Think about how you felt when the snow started melting.",
+   "chars": 55,
+   "file": "assets/audio/guide/demo/g3ela-28-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 2135
+}

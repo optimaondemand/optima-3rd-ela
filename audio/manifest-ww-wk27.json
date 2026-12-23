@@ -1,0 +1,422 @@
+{
+ "week": 27,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "27.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I’m comparing how Edmund and Lucy react when they hear Aslan’s name. Here’s my rough plan.",
+   "chars": 90,
+   "file": "assets/audio/guide/demo/g3ela-27-1-ww-1.mp3"
+  },
+  {
+   "lesson": "27.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "One thing and another? Tell how each one feels, and why.",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-27-1-ww-2.mp3"
+  },
+  {
+   "lesson": "27.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Edmund feels a mysterious horror, because he has already sided with the Witch.",
+   "chars": 78,
+   "file": "assets/audio/guide/demo/g3ela-27-1-ww-3.mp3"
+  },
+  {
+   "lesson": "27.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Lucy feels like summer is beginning. She’s hopeful and happy.",
+   "chars": 61,
+   "file": "assets/audio/guide/demo/g3ela-27-1-ww-4.mp3"
+  },
+  {
+   "lesson": "27.1",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "The difference: Edmund is pulled toward the Witch, while Lucy is pulled toward hope.",
+   "chars": 84,
+   "file": "assets/audio/guide/demo/g3ela-27-1-ww-5.mp3"
+  },
+  {
+   "lesson": "27.1",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Not just different. You said why they’re different.",
+   "chars": 51,
+   "file": "assets/audio/guide/demo/g3ela-27-1-ww-6.mp3"
+  },
+  {
+   "lesson": "27.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Plan how two characters react, and why.",
+   "chars": 59,
+   "file": "assets/audio/guide/demo/g3ela-27-1-ww-end.mp3"
+  },
+  {
+   "lesson": "27.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which two characters will you compare?",
+   "chars": 38,
+   "file": "assets/audio/guide/demo/g3ela-27-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "27.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Look at Chapter 7, when they hear Aslan’s name.",
+   "chars": 53,
+   "file": "assets/audio/guide/demo/g3ela-27-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "27.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Think about how each brother acts.",
+   "chars": 40,
+   "file": "assets/audio/guide/demo/g3ela-27-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "27.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. One trusts Aslan, and one doesn’t.",
+   "chars": 41,
+   "file": "assets/audio/guide/demo/g3ela-27-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "27.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Reread the part where the Beavers first say Aslan’s name.",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-27-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "27.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Here’s my rough draft. Good and bad don’t say much.",
+   "chars": 51,
+   "file": "assets/audio/guide/demo/g3ela-27-2-ww-1.mp3"
+  },
+  {
+   "lesson": "27.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Edmund and Lucy react to Aslan’s name very differently. Lucy feels like summer is beginning, which shows she is ready for hope. Edmund feels a “mysterious horror,” which reveals he is closer to the Witch’s side than he knows.",
+   "chars": 225,
+   "file": "assets/audio/guide/demo/g3ela-27-2-ww-2.mp3"
+  },
+  {
+   "lesson": "27.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Shows tells what Lucy’s feeling means.",
+   "chars": 38,
+   "file": "assets/audio/guide/demo/g3ela-27-2-ww-3.mp3"
+  },
+  {
+   "lesson": "27.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "And reveals tells something hidden about Edmund.",
+   "chars": 48,
+   "file": "assets/audio/guide/demo/g3ela-27-2-ww-4.mp3"
+  },
+  {
+   "lesson": "27.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Draft it with shows or reveals.",
+   "chars": 51,
+   "file": "assets/audio/guide/demo/g3ela-27-2-ww-end.mp3"
+  },
+  {
+   "lesson": "27.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which word will you use?",
+   "chars": 24,
+   "file": "assets/audio/guide/demo/g3ela-27-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "27.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Put it right after the feeling.",
+   "chars": 37,
+   "file": "assets/audio/guide/demo/g3ela-27-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "27.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Use it for something hidden.",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-27-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "27.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Use it when the book hints.",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-27-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "27.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Try shows first. It works almost everywhere.",
+   "chars": 44,
+   "file": "assets/audio/guide/demo/g3ela-27-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "27.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This sentence is fuzzy.",
+   "chars": 23,
+   "file": "assets/audio/guide/demo/g3ela-27-3-ww-1.mp3"
+  },
+  {
+   "lesson": "27.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "See things differently how? What have they done?",
+   "chars": 48,
+   "file": "assets/audio/guide/demo/g3ela-27-3-ww-2.mp3"
+  },
+  {
+   "lesson": "27.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Edmund’s horror at Aslan’s name reveals that his choice to side with the Witch has already pulled him away from his family.",
+   "chars": 123,
+   "file": "assets/audio/guide/demo/g3ela-27-3-ww-3.mp3"
+  },
+  {
+   "lesson": "27.3",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it says exactly what the horror shows.",
+   "chars": 42,
+   "file": "assets/audio/guide/demo/g3ela-27-3-ww-4.mp3"
+  },
+  {
+   "lesson": "27.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Find a fuzzy phrase and make it precise.",
+   "chars": 60,
+   "file": "assets/audio/guide/demo/g3ela-27-3-ww-end.mp3"
+  },
+  {
+   "lesson": "27.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "How will you find your fuzzy phrase?",
+   "chars": 36,
+   "file": "assets/audio/guide/demo/g3ela-27-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "27.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Different how?",
+   "chars": 20,
+   "file": "assets/audio/guide/demo/g3ela-27-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "27.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Those are often fuzzy.",
+   "chars": 28,
+   "file": "assets/audio/guide/demo/g3ela-27-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "27.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Listen for a phrase that could mean anything.",
+   "chars": 52,
+   "file": "assets/audio/guide/demo/g3ela-27-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "27.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Find the sentence a reader would ask How? about.",
+   "chars": 48,
+   "file": "assets/audio/guide/demo/g3ela-27-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "27.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My response is almost done. It needs a strong closing.",
+   "chars": 54,
+   "file": "assets/audio/guide/demo/g3ela-27-4-ww-1.mp3"
+  },
+  {
+   "lesson": "27.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Lewis uses these opposite reactions to show that each character’s choices shape what they see.",
+   "chars": 94,
+   "file": "assets/audio/guide/demo/g3ela-27-4-ww-2.mp3"
+  },
+  {
+   "lesson": "27.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "That’s a big idea. It’s not just about Edmund and Lucy. It’s about choices.",
+   "chars": 75,
+   "file": "assets/audio/guide/demo/g3ela-27-4-ww-3.mp3"
+  },
+  {
+   "lesson": "27.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write your final response and end with a big idea.",
+   "chars": 70,
+   "file": "assets/audio/guide/demo/g3ela-27-4-ww-end.mp3"
+  },
+  {
+   "lesson": "27.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What big idea will you end with?",
+   "chars": 32,
+   "file": "assets/audio/guide/demo/g3ela-27-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "27.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. How do the characters’ choices change what they feel?",
+   "chars": 59,
+   "file": "assets/audio/guide/demo/g3ela-27-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "27.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Who has it, and why?",
+   "chars": 26,
+   "file": "assets/audio/guide/demo/g3ela-27-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "27.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. What makes a character afraid?",
+   "chars": 37,
+   "file": "assets/audio/guide/demo/g3ela-27-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "27.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ask: what does the difference teach me?",
+   "chars": 39,
+   "file": "assets/audio/guide/demo/g3ela-27-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 2260
+}

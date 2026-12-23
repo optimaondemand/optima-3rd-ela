@@ -1,0 +1,442 @@
+{
+ "week": 31,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "31.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My rough plan just says both texts are about courage.",
+   "chars": 53,
+   "file": "assets/audio/guide/demo/g3ela-31-1-ww-1.mp3"
+  },
+  {
+   "lesson": "31.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Good how? What exactly does Text 1 say courage is?",
+   "chars": 50,
+   "file": "assets/audio/guide/demo/g3ela-31-1-ww-2.mp3"
+  },
+  {
+   "lesson": "31.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Text 1 says courage is choosing to act, even when you’re afraid.",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-31-1-ww-3.mp3"
+  },
+  {
+   "lesson": "31.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "A character who shows it: Prince Brat. He’s scared of the dark sewer, but he goes in anyway.",
+   "chars": 92,
+   "file": "assets/audio/guide/demo/g3ela-31-1-ww-4.mp3"
+  },
+  {
+   "lesson": "31.1",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My claim: courage is a choice you make, not something you’re born with.",
+   "chars": 71,
+   "file": "assets/audio/guide/demo/g3ela-31-1-ww-5.mp3"
+  },
+  {
+   "lesson": "31.1",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "That’s a claim. It says what they agree on.",
+   "chars": 43,
+   "file": "assets/audio/guide/demo/g3ela-31-1-ww-6.mp3"
+  },
+  {
+   "lesson": "31.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Plan your comparison.",
+   "chars": 41,
+   "file": "assets/audio/guide/demo/g3ela-31-1-ww-end.mp3"
+  },
+  {
+   "lesson": "31.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which character will you think about?",
+   "chars": 37,
+   "file": "assets/audio/guide/demo/g3ela-31-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "31.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Find a moment one of them was scared but acted.",
+   "chars": 53,
+   "file": "assets/audio/guide/demo/g3ela-31-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "31.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Think about the dungeon.",
+   "chars": 30,
+   "file": "assets/audio/guide/demo/g3ela-31-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "31.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Think about the end of the book.",
+   "chars": 39,
+   "file": "assets/audio/guide/demo/g3ela-31-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "31.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Think of a character who was afraid and did it anyway.",
+   "chars": 54,
+   "file": "assets/audio/guide/demo/g3ela-31-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "31.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This opening doesn’t name the texts or say what they agree on.",
+   "chars": 62,
+   "file": "assets/audio/guide/demo/g3ela-31-2-ww-1.mp3"
+  },
+  {
+   "lesson": "31.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Both “What Is Courage?” and “The Choice at the Bridge” show that courage is choosing to act even when you are afraid. The informational text explains this idea, while the story shows it through one girl’s choice.",
+   "chars": 212,
+   "file": "assets/audio/guide/demo/g3ela-31-2-ww-2.mp3"
+  },
+  {
+   "lesson": "31.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Both titles, and what they agree on.",
+   "chars": 36,
+   "file": "assets/audio/guide/demo/g3ela-31-2-ww-3.mp3"
+  },
+  {
+   "lesson": "31.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "And while shows how they’re different.",
+   "chars": 38,
+   "file": "assets/audio/guide/demo/g3ela-31-2-ww-4.mp3"
+  },
+  {
+   "lesson": "31.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Name both texts, what they agree on, and how they differ.",
+   "chars": 77,
+   "file": "assets/audio/guide/demo/g3ela-31-2-ww-end.mp3"
+  },
+  {
+   "lesson": "31.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "How are your two texts different?",
+   "chars": 33,
+   "file": "assets/audio/guide/demo/g3ela-31-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "31.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Use while to put them side by side.",
+   "chars": 41,
+   "file": "assets/audio/guide/demo/g3ela-31-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "31.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Say that in your opening.",
+   "chars": 31,
+   "file": "assets/audio/guide/demo/g3ela-31-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "31.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Name the difference in a few words.",
+   "chars": 42,
+   "file": "assets/audio/guide/demo/g3ela-31-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "31.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "One has facts. The other has a character. Start there.",
+   "chars": 54,
+   "file": "assets/audio/guide/demo/g3ela-31-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "31.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My notes are short. Now I need real evidence.",
+   "chars": 45,
+   "file": "assets/audio/guide/demo/g3ela-31-3-ww-1.mp3"
+  },
+  {
+   "lesson": "31.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "The informational text says that most courageous acts involve fear, and that what makes them courageous is choosing to act anyway.",
+   "chars": 130,
+   "file": "assets/audio/guide/demo/g3ela-31-3-ww-2.mp3"
+  },
+  {
+   "lesson": "31.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "The story shows this when Mira’s feet want to turn around, but she walks onto the bridge. She says, “I just decided that he mattered more than my fear did.”",
+   "chars": 156,
+   "file": "assets/audio/guide/demo/g3ela-31-3-ww-3.mp3"
+  },
+  {
+   "lesson": "31.3",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "A detail and Mira’s own words. Now connect them.",
+   "chars": 48,
+   "file": "assets/audio/guide/demo/g3ela-31-3-ww-4.mp3"
+  },
+  {
+   "lesson": "31.3",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Mira’s words match the informational text almost exactly.",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-31-3-ww-5.mp3"
+  },
+  {
+   "lesson": "31.3",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "That’s the connecting sentence. It shows one text proves the other.",
+   "chars": 67,
+   "file": "assets/audio/guide/demo/g3ela-31-3-ww-6.mp3"
+  },
+  {
+   "lesson": "31.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Evidence from each text, then connect them.",
+   "chars": 63,
+   "file": "assets/audio/guide/demo/g3ela-31-3-ww-end.mp3"
+  },
+  {
+   "lesson": "31.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which part of Mira’s story will you use?",
+   "chars": 40,
+   "file": "assets/audio/guide/demo/g3ela-31-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "31.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. That shows she’s afraid.",
+   "chars": 30,
+   "file": "assets/audio/guide/demo/g3ela-31-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "31.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. That’s her choice.",
+   "chars": 24,
+   "file": "assets/audio/guide/demo/g3ela-31-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "31.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Her words connect to Text 1.",
+   "chars": 35,
+   "file": "assets/audio/guide/demo/g3ela-31-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "31.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Find where she’s scared but does it anyway.",
+   "chars": 43,
+   "file": "assets/audio/guide/demo/g3ela-31-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "31.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I have my opening and my evidence. I need a closing.",
+   "chars": 52,
+   "file": "assets/audio/guide/demo/g3ela-31-4-ww-1.mp3"
+  },
+  {
+   "lesson": "31.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Both texts remind us that courage isn’t something you have or don’t have. It’s something you build, one choice at a time.",
+   "chars": 121,
+   "file": "assets/audio/guide/demo/g3ela-31-4-ww-2.mp3"
+  },
+  {
+   "lesson": "31.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Your claim in new words, and something to think about.",
+   "chars": 54,
+   "file": "assets/audio/guide/demo/g3ela-31-4-ww-3.mp3"
+  },
+  {
+   "lesson": "31.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Put it all together and check it.",
+   "chars": 53,
+   "file": "assets/audio/guide/demo/g3ela-31-4-ww-end.mp3"
+  },
+  {
+   "lesson": "31.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What will your closing remind the reader?",
+   "chars": 41,
+   "file": "assets/audio/guide/demo/g3ela-31-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "31.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Say it in new words.",
+   "chars": 26,
+   "file": "assets/audio/guide/demo/g3ela-31-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "31.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Connect it to both texts.",
+   "chars": 31,
+   "file": "assets/audio/guide/demo/g3ela-31-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "31.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Make it something to think about.",
+   "chars": 40,
+   "file": "assets/audio/guide/demo/g3ela-31-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "31.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Start with Both texts remind us that.",
+   "chars": 37,
+   "file": "assets/audio/guide/demo/g3ela-31-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 2446
+}

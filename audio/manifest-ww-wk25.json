@@ -1,0 +1,472 @@
+{
+ "week": 25,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "25.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I’m writing about how Lewis makes Narnia feel real. My first note is pretty plain.",
+   "chars": 82,
+   "file": "assets/audio/guide/demo/g3ela-25-1-ww-1.mp3"
+  },
+  {
+   "lesson": "25.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapter 1. What does the snow feel like? What does Lucy hear?",
+   "chars": 74,
+   "file": "assets/audio/guide/demo/g3ela-25-1-ww-2.mp3"
+  },
+  {
+   "lesson": "25.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Lucy hears something crunching under her feet.",
+   "chars": 46,
+   "file": "assets/audio/guide/demo/g3ela-25-1-ww-3.mp3"
+  },
+  {
+   "lesson": "25.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "She feels something soft and powdery and extremely cold.",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-25-1-ww-4.mp3"
+  },
+  {
+   "lesson": "25.1",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "And she sees a lamp-post standing in the middle of a wood.",
+   "chars": 58,
+   "file": "assets/audio/guide/demo/g3ela-25-1-ww-5.mp3"
+  },
+  {
+   "lesson": "25.1",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now we can feel it. Hear, feel, see: that’s how Lewis makes a place real.",
+   "chars": 73,
+   "file": "assets/audio/guide/demo/g3ela-25-1-ww-6.mp3"
+  },
+  {
+   "lesson": "25.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Look back at Chapter 1 and collect your details.",
+   "chars": 68,
+   "file": "assets/audio/guide/demo/g3ela-25-1-ww-end.mp3"
+  },
+  {
+   "lesson": "25.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which sense will you look for first?",
+   "chars": 36,
+   "file": "assets/audio/guide/demo/g3ela-25-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "25.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Look around the lamp-post.",
+   "chars": 32,
+   "file": "assets/audio/guide/demo/g3ela-25-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "25.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Listen for her feet.",
+   "chars": 26,
+   "file": "assets/audio/guide/demo/g3ela-25-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "25.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Look at what touches her hands and face.",
+   "chars": 47,
+   "file": "assets/audio/guide/demo/g3ela-25-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "25.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Reread the part where Lucy pushes through the coats.",
+   "chars": 52,
+   "file": "assets/audio/guide/demo/g3ela-25-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "25.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Here’s my rough try. It’s true, but it doesn’t say much.",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-25-2-ww-1.mp3"
+  },
+  {
+   "lesson": "25.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Which book? And what will the details show?",
+   "chars": 43,
+   "file": "assets/audio/guide/demo/g3ela-25-2-ww-2.mp3"
+  },
+  {
+   "lesson": "25.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "In The Lion, the Witch and the Wardrobe, C.S. Lewis makes Narnia feel like a real place by telling exactly what Lucy hears, feels, and sees.",
+   "chars": 140,
+   "file": "assets/audio/guide/demo/g3ela-25-2-ww-3.mp3"
+  },
+  {
+   "lesson": "25.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Book and author, right up front.",
+   "chars": 32,
+   "file": "assets/audio/guide/demo/g3ela-25-2-ww-4.mp3"
+  },
+  {
+   "lesson": "25.2",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "And this tells the reader what you’ll prove.",
+   "chars": 44,
+   "file": "assets/audio/guide/demo/g3ela-25-2-ww-5.mp3"
+  },
+  {
+   "lesson": "25.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Name the book and author, and say what you’ll show.",
+   "chars": 71,
+   "file": "assets/audio/guide/demo/g3ela-25-2-ww-end.mp3"
+  },
+  {
+   "lesson": "25.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What will your opening say Lewis does?",
+   "chars": 38,
+   "file": "assets/audio/guide/demo/g3ela-25-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "25.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Then say how: what Lucy sees, hears, or feels.",
+   "chars": 52,
+   "file": "assets/audio/guide/demo/g3ela-25-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "25.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Your details about snow will prove it.",
+   "chars": 44,
+   "file": "assets/audio/guide/demo/g3ela-25-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "25.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Think of the lamp-post.",
+   "chars": 30,
+   "file": "assets/audio/guide/demo/g3ela-25-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "25.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Look at your details. What do they all make you feel?",
+   "chars": 53,
+   "file": "assets/audio/guide/demo/g3ela-25-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "25.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My evidence just names things. It doesn’t prove anything yet.",
+   "chars": 61,
+   "file": "assets/audio/guide/demo/g3ela-25-3-ww-1.mp3"
+  },
+  {
+   "lesson": "25.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Try quote, then explain. A few words from the book, then what they show.",
+   "chars": 72,
+   "file": "assets/audio/guide/demo/g3ela-25-3-ww-2.mp3"
+  },
+  {
+   "lesson": "25.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Lewis describes the snow as soft and powdery and extremely cold, which lets the reader feel it right alongside Lucy.",
+   "chars": 116,
+   "file": "assets/audio/guide/demo/g3ela-25-3-ww-3.mp3"
+  },
+  {
+   "lesson": "25.3",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s the explain part: what the words do for the reader.",
+   "chars": 59,
+   "file": "assets/audio/guide/demo/g3ela-25-3-ww-4.mp3"
+  },
+  {
+   "lesson": "25.3",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "He also puts a lamp-post in the middle of a wood, which makes Narnia feel strange and magical.",
+   "chars": 94,
+   "file": "assets/audio/guide/demo/g3ela-25-3-ww-5.mp3"
+  },
+  {
+   "lesson": "25.3",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "A detail, then what it shows. Two sentences of proof.",
+   "chars": 53,
+   "file": "assets/audio/guide/demo/g3ela-25-3-ww-6.mp3"
+  },
+  {
+   "lesson": "25.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Quote a few words, then explain.",
+   "chars": 52,
+   "file": "assets/audio/guide/demo/g3ela-25-3-ww-end.mp3"
+  },
+  {
+   "lesson": "25.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which part of Chapters 1 to 3 will you quote?",
+   "chars": 45,
+   "file": "assets/audio/guide/demo/g3ela-25-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "25.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Find the words about how it feels.",
+   "chars": 40,
+   "file": "assets/audio/guide/demo/g3ela-25-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "25.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. What makes it surprising?",
+   "chars": 31,
+   "file": "assets/audio/guide/demo/g3ela-25-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "25.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. What does Lucy see inside?",
+   "chars": 33,
+   "file": "assets/audio/guide/demo/g3ela-25-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "25.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Flip to the part you can picture best.",
+   "chars": 38,
+   "file": "assets/audio/guide/demo/g3ela-25-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "25.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My first closing just stops.",
+   "chars": 28,
+   "file": "assets/audio/guide/demo/g3ela-25-4-ww-1.mp3"
+  },
+  {
+   "lesson": "25.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "A closing should wrap up your big idea, not just say the end.",
+   "chars": 61,
+   "file": "assets/audio/guide/demo/g3ela-25-4-ww-2.mp3"
+  },
+  {
+   "lesson": "25.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "By piling up details you can see, hear, and feel, Lewis makes Narnia feel as real as a place you could visit.",
+   "chars": 109,
+   "file": "assets/audio/guide/demo/g3ela-25-4-ww-3.mp3"
+  },
+  {
+   "lesson": "25.4",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "That’s why readers still want to step through the wardrobe.",
+   "chars": 59,
+   "file": "assets/audio/guide/demo/g3ela-25-4-ww-4.mp3"
+  },
+  {
+   "lesson": "25.4",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Big idea in new words, then why it matters.",
+   "chars": 43,
+   "file": "assets/audio/guide/demo/g3ela-25-4-ww-5.mp3"
+  },
+  {
+   "lesson": "25.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Wrap up your big idea, and say why it matters.",
+   "chars": 66,
+   "file": "assets/audio/guide/demo/g3ela-25-4-ww-end.mp3"
+  },
+  {
+   "lesson": "25.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "How will your closing start?",
+   "chars": 28,
+   "file": "assets/audio/guide/demo/g3ela-25-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "25.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Then say what the details do.",
+   "chars": 35,
+   "file": "assets/audio/guide/demo/g3ela-25-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "25.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Then say your big idea in new words.",
+   "chars": 42,
+   "file": "assets/audio/guide/demo/g3ela-25-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "25.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Just don’t copy your opening.",
+   "chars": 36,
+   "file": "assets/audio/guide/demo/g3ela-25-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "25.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Try By using details that. Then finish the sentence.",
+   "chars": 52,
+   "file": "assets/audio/guide/demo/g3ela-25-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 2506
+}

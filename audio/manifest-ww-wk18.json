@@ -1,0 +1,452 @@
+{
+ "week": 18,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "18.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This week I’m writing my opinion about a character. Here’s my first idea.",
+   "chars": 73,
+   "file": "assets/audio/guide/demo/g3ela-18-1-ww-1.mp3"
+  },
+  {
+   "lesson": "18.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Bad is a start. But bad how? A reader needs a stronger word.",
+   "chars": 60,
+   "file": "assets/audio/guide/demo/g3ela-18-1-ww-2.mp3"
+  },
+  {
+   "lesson": "18.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "So I picked a stronger word. Prince Brat is the most unfair character.",
+   "chars": 70,
+   "file": "assets/audio/guide/demo/g3ela-18-1-ww-3.mp3"
+  },
+  {
+   "lesson": "18.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Then I added why. Because he uses his power to hurt others.",
+   "chars": 59,
+   "file": "assets/audio/guide/demo/g3ela-18-1-ww-4.mp3"
+  },
+  {
+   "lesson": "18.1",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "See the word because? That’s where the reason starts. A character, what she thinks, and why. All three parts.",
+   "chars": 109,
+   "file": "assets/audio/guide/demo/g3ela-18-1-ww-5.mp3"
+  },
+  {
+   "lesson": "18.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Pick a character, say what you think, and tell why.",
+   "chars": 71,
+   "file": "assets/audio/guide/demo/g3ela-18-1-ww-end.mp3"
+  },
+  {
+   "lesson": "18.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Who will you write about?",
+   "chars": 25,
+   "file": "assets/audio/guide/demo/g3ela-18-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "18.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Pick your own word for him. It doesn’t have to be unfair.",
+   "chars": 63,
+   "file": "assets/audio/guide/demo/g3ela-18-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "18.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Think about what he does every time he gets whacked.",
+   "chars": 58,
+   "file": "assets/audio/guide/demo/g3ela-18-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "18.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Interesting. Think about the rule he keeps in the castle.",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-18-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "18.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Think back to the feast in Chapter 1. Who did you have the strongest feeling about?",
+   "chars": 83,
+   "file": "assets/audio/guide/demo/g3ela-18-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "18.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My claim says the prince is unfair. Now I have to prove it. A reason tells why.",
+   "chars": 79,
+   "file": "assets/audio/guide/demo/g3ela-18-2-ww-1.mp3"
+  },
+  {
+   "lesson": "18.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "One reason is that he wants Jemmy whipped hard for things the prince did.",
+   "chars": 73,
+   "file": "assets/audio/guide/demo/g3ela-18-2-ww-2.mp3"
+  },
+  {
+   "lesson": "18.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "One reason is that tells the reader: here comes the why.",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-18-2-ww-3.mp3"
+  },
+  {
+   "lesson": "18.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "And this part ties back to unfair. Jemmy gets hurt for someone else’s mistakes.",
+   "chars": 79,
+   "file": "assets/audio/guide/demo/g3ela-18-2-ww-4.mp3"
+  },
+  {
+   "lesson": "18.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Copy your claim, then add one reason under it.",
+   "chars": 66,
+   "file": "assets/audio/guide/demo/g3ela-18-2-ww-end.mp3"
+  },
+  {
+   "lesson": "18.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Where will you look for your reason?",
+   "chars": 36,
+   "file": "assets/audio/guide/demo/g3ela-18-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "18.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "The feast is full of clues. What happens after the wigs fly?",
+   "chars": 60,
+   "file": "assets/audio/guide/demo/g3ela-18-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "18.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Watch the lesson with the tutor closely.",
+   "chars": 46,
+   "file": "assets/audio/guide/demo/g3ela-18-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "18.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Smart. Today’s chapters might give you a brand-new reason.",
+   "chars": 58,
+   "file": "assets/audio/guide/demo/g3ela-18-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "18.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Reread your claim. Then ask: what did my character do that made me think that?",
+   "chars": 78,
+   "file": "assets/audio/guide/demo/g3ela-18-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "18.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My reason says the prince wants Jemmy whipped hard. Now I need proof from the book.",
+   "chars": 83,
+   "file": "assets/audio/guide/demo/g3ela-18-3-ww-1.mp3"
+  },
+  {
+   "lesson": "18.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "For example, in Chapter 2, the prince tells the tutor to give ten whacks at least, good and hard.",
+   "chars": 97,
+   "file": "assets/audio/guide/demo/g3ela-18-3-ww-2.mp3"
+  },
+  {
+   "lesson": "18.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "You named the chapter. Now any reader can go find it.",
+   "chars": 53,
+   "file": "assets/audio/guide/demo/g3ela-18-3-ww-3.mp3"
+  },
+  {
+   "lesson": "18.3",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "And it matches the reason. The prince asks for the whipping himself.",
+   "chars": 68,
+   "file": "assets/audio/guide/demo/g3ela-18-3-ww-4.mp3"
+  },
+  {
+   "lesson": "18.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Find one moment in your book. Start with For example, in Chapter.",
+   "chars": 85,
+   "file": "assets/audio/guide/demo/g3ela-18-3-ww-end.mp3"
+  },
+  {
+   "lesson": "18.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What will you do first?",
+   "chars": 23,
+   "file": "assets/audio/guide/demo/g3ela-18-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "18.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good plan. Look for a moment that made you feel something about your character.",
+   "chars": 79,
+   "file": "assets/audio/guide/demo/g3ela-18-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "18.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Smart. Your example has to match it.",
+   "chars": 36,
+   "file": "assets/audio/guide/demo/g3ela-18-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "18.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Then skim it for your character’s name.",
+   "chars": 45,
+   "file": "assets/audio/guide/demo/g3ela-18-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "18.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Think of the moment you remember best. Which chapter was it in?",
+   "chars": 63,
+   "file": "assets/audio/guide/demo/g3ela-18-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "18.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Here’s my claim, my reason and my example. Now I check it, like a real writer.",
+   "chars": 78,
+   "file": "assets/audio/guide/demo/g3ela-18-4-ww-1.mp3"
+  },
+  {
+   "lesson": "18.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Question one: is the claim clear? Does it name a character and say what you think?",
+   "chars": 82,
+   "file": "assets/audio/guide/demo/g3ela-18-4-ww-2.mp3"
+  },
+  {
+   "lesson": "18.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Yes. Prince Brat, and unfair.",
+   "chars": 29,
+   "file": "assets/audio/guide/demo/g3ela-18-4-ww-3.mp3"
+  },
+  {
+   "lesson": "18.4",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Question two: does the reason tell why?",
+   "chars": 39,
+   "file": "assets/audio/guide/demo/g3ela-18-4-ww-4.mp3"
+  },
+  {
+   "lesson": "18.4",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Yes. Jemmy gets hurt for the prince’s mistakes.",
+   "chars": 47,
+   "file": "assets/audio/guide/demo/g3ela-18-4-ww-5.mp3"
+  },
+  {
+   "lesson": "18.4",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Question three: is the example from the book?",
+   "chars": 45,
+   "file": "assets/audio/guide/demo/g3ela-18-4-ww-6.mp3"
+  },
+  {
+   "lesson": "18.4",
+   "kind": "demo",
+   "key": "demo.clips[6]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Yes, Chapter 2. But I never said what it shows. So I’ll add one sentence: This shows he doesn’t care that Jemmy gets hurt.",
+   "chars": 122,
+   "file": "assets/audio/guide/demo/g3ela-18-4-ww-7.mp3"
+  },
+  {
+   "lesson": "18.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Ask your writing the same three questions. Then write one thing you’ll add or fix.",
+   "chars": 102,
+   "file": "assets/audio/guide/demo/g3ela-18-4-ww-end.mp3"
+  },
+  {
+   "lesson": "18.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which question will be hardest for your writing?",
+   "chars": 48,
+   "file": "assets/audio/guide/demo/g3ela-18-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "18.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Check for a character and a strong word about them.",
+   "chars": 51,
+   "file": "assets/audio/guide/demo/g3ela-18-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "18.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Read it after the word because. Does it prove your claim?",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-18-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "18.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Find the chapter in your book and check that it really happens there.",
+   "chars": 69,
+   "file": "assets/audio/guide/demo/g3ela-18-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "18.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Read your writing out loud. The part where you stop and wonder is your fix.",
+   "chars": 75,
+   "file": "assets/audio/guide/demo/g3ela-18-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 2835
+}
