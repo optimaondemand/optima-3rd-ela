@@ -1,0 +1,152 @@
+{
+ "id": "g3-ela-wk15-checkin",
+ "title": "Week 15 Check-In · The Tale of Despereaux, Rereading Key Scenes",
+ "description": "This week you reread the best parts of The Tale of Despereaux, performed a scene out loud and explained how Despereaux changes. You learned adverbs, the suffix er and r-controlled syllables. Show what you know!",
+ "quarter": 2,
+ "chapters": "Key scenes from the whole book",
+ "questions": [
+  {
+   "n": 1,
+   "section": "Grammar",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Which sentence uses an adverb correctly?",
+   "options": [
+    "The mouse crept quiet down the hall.",
+    "The mouse crept quietly down the hall.",
+    "The mouse crept quietlly down the hall."
+   ],
+   "answer": 1,
+   "from": "15.3 pick the right one, 15.4 find the mistake",
+   "status": "new (the old questions tested quotation marks, which week 15 doesn’t teach)"
+  },
+  {
+   "n": 2,
+   "section": "Grammar",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Fix the capital and the adverb. Write the sentence the right way: the mouse ran swift down the stairs",
+   "from": "15.1–15.4 Daily Oral Language",
+   "status": "new"
+  },
+  {
+   "n": 3,
+   "section": "Grammar",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Write a sentence about a character in the book with an adverb that tells how. Then write the adverb by itself.",
+   "from": "15.1 sort and journal, 15.2 Show What You Know",
+   "status": "new"
+  },
+  {
+   "n": 4,
+   "section": "Suffix er",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Break the word painter into its base word and suffix. Then tell what painter means.",
+   "from": "15.1 find the base word, 15.3 build the word",
+   "status": "new (the old questions tested re and un)"
+  },
+  {
+   "n": 5,
+   "section": "Suffix er",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "This bread is fresher than that bread. What does fresher mean?",
+   "options": [
+    "more fresh",
+    "one who is fresh",
+    "not fresh"
+   ],
+   "answer": 0,
+   "from": "15.2 match, 15.4 pick the word that fits",
+   "status": "new"
+  },
+  {
+   "n": 6,
+   "section": "Suffix er",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Write one word where er means one who, and one word where er means more. Use each word in a sentence.",
+   "from": "15.1 Opti’s demo, So the rule is… and Show What You Know",
+   "status": "new"
+  },
+  {
+   "n": 7,
+   "section": "Spelling",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Split each word into syllables: garden, hornet, perhaps",
+   "from": "15.2 which split is right, 15.3 find the first syllable",
+   "status": "new (the old questions tested au, which week 15 doesn’t teach)"
+  },
+  {
+   "n": 8,
+   "section": "Spelling",
+   "type": "essay_question",
+   "points": 1,
+   "text": "What does an r do to the vowel right in front of it? Why doesn’t the a in car sound like the a in cat?",
+   "from": "15.1 So the rule is…, 15.3 Show What You Know",
+   "status": "new"
+  },
+  {
+   "n": 9,
+   "section": "Spelling",
+   "type": "essay_question",
+   "points": 1,
+   "text": "One word is spelled wrong: dirt, frist, porch. Write it the right way.",
+   "from": "15.1 sort, 15.4 sort",
+   "status": "new"
+  },
+  {
+   "n": 10,
+   "section": "Reading",
+   "type": "essay_question",
+   "points": 1,
+   "text": "How does Despereaux’s family treat him when he is born? Use a detail from the passage.",
+   "from": "15.1 reread Chapter 1 and Chapter Thinking",
+   "status": "new"
+  },
+  {
+   "n": 11,
+   "section": "Reading",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Roscuro’s fall into the queen’s soup is a turning point. What happens because of it?",
+   "from": "15.2 What Good Readers Do and Chapter Thinking",
+   "status": "new"
+  },
+  {
+   "n": 12,
+   "section": "Reading",
+   "type": "essay_question",
+   "points": 1,
+   "text": "How does Despereaux change from the beginning of the book to the end? Give one example from each.",
+   "from": "15.4 What Good Readers Do, Chapter Thinking and Writer’s Workshop",
+   "status": "new (the week’s performance task)"
+  },
+  {
+   "n": 13,
+   "section": "Writing",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Model: “‘No,’ said Despereaux. And this time, he did not whisper the word.” The words around the talking tell you how to say it. Write a line of talking, then tell the reader how to say it.",
+   "from": "15.3 Read like a writer",
+   "status": "new (Reader’s Theater day)"
+  },
+  {
+   "n": 14,
+   "section": "Writing",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Finish this sentence: Despereaux changes from ___ to ___. Then name one scene that proves it, with its chapter.",
+   "from": "15.1–15.4 Writer’s Workshop",
+   "status": "new (checks the week’s writing)"
+  }
+ ],
+ "passage": {
+  "before": 10,
+  "title": "Reading passage (a retelling of key scenes)",
+  "text": "When Despereaux was born, his eyes were open and his ears were too big. His father said there was something wrong with him, and his brothers and sisters stepped away from him. Years before, a rat named Roscuro had fallen from a chandelier into the queen’s soup. Soon after, the queen died, and the sad king made soup against the law. Later, the Mouse Council told Despereaux to say he was sorry for loving the princess. He said no, and they sent him to the dungeon. Near the end of the book, Despereaux came home and forgave his father. Then he went back down into the dungeon to save the princess. When he found her, she offered the rat some soup, and she called Despereaux her knight.\n— Retold from The Tale of Despereaux by Kate DiCamillo"
+ }
+}

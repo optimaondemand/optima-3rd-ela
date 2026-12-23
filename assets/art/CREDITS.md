@@ -137,3 +137,15 @@ Downloaded from Wikimedia Commons at 900 px wide (smaller originals kept at full
 - `desp/desp-galahad.jpg` (13.2): Sir Galahad · George Frederic Watts, 1860–1862 · Harvard Art Museums · Public domain. Wikimedia Commons: File:George Frederick Watts, 1860-62, Sir Galahad, oil on canvas, 191.8 x 107 cm, Harvard Art Museums, Fogg Museum.jpg
 - `desp/desp-kitchen.jpg` (13.3): Interior of a Kitchen · Martin Drolling, 1815 · Musée du Louvre, Paris · Public domain. Wikimedia Commons: File:Martin Drolling - Interior of a Kitchen - WGA6678.jpg
 - `desp/desp-soup-girl.jpg` (13.4): Girl Eating Soup · Albert Anker, 1898 · Public domain. Wikimedia Commons: File:Albert Anker - Suppe essendes Mädchen (1898).jpg
+
+## Semester Refresh 1 plates, week 14 (Dec 23 2026)
+- `desp/desp-spiral-stairs.jpg` (14.1): Philosopher in Meditation · Rembrandt, 1632 · Musée du Louvre, Paris · Public domain. Wikimedia Commons.
+- `desp/desp-mother-sewing.jpg` (14.2): Young Mother Sewing · Mary Cassatt, 1900 · The Metropolitan Museum of Art, New York · Public domain (CC0). Wikimedia Commons: File:Young Mother Sewing MET DP139632.jpg
+- `desp/desp-feast.jpg` (14.3): The Feast of St. Nicholas · Jan Steen, about 1665–1668 · Rijksmuseum, Amsterdam · Public domain. Wikimedia Commons.
+- `desp/desp-storyteller.jpg` (14.4): The Boyhood of Raleigh · John Everett Millais, 1870 · Tate Britain, London · Public domain. Wikimedia Commons.
+
+## Semester Refresh 1 plates, week 15 (Dec 23 2026)
+- `desp/desp-sunbeams.jpg` (15.1): Dust Motes Dancing in the Sunbeams · Vilhelm Hammershøi, 1900 · Ordrupgaard, Copenhagen · Public domain. Wikimedia Commons: File:Hammershøi Dust motes dancing.jpg
+- `desp/desp-wedding-feast.jpg` (15.2): The Peasant Wedding · Pieter Bruegel the Elder, 1567 · Kunsthistorisches Museum, Vienna · Public domain. Wikimedia Commons: File:Pieter Bruegel the Elder - Peasant Wedding - Google Art Project 2.jpg
+- `desp/desp-drama.jpg` (15.3): The Drama · Honoré Daumier, about 1860 · Neue Pinakothek, Munich · Public domain. Wikimedia Commons: File:Honoré Daumier - The Drama - WGA5961.jpg
+- `desp/desp-saint-george.jpg` (15.4): Saint George and the Dragon · Paolo Uccello, about 1470 · The National Gallery, London · Public domain. Wikimedia Commons: File:Paolo Uccello - Saint George and the Dragon (National Gallery).jpg

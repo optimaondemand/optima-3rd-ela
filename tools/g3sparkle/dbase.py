@@ -274,3 +274,43 @@ VOCAB_MISS_W13D = {
  "anxiously": "Cook is worried that Despereaux won’t like her soup. Which meaning is about being worried?",
  "opportunity": "Cook says this is a mouse’s one chance to get away. Which meaning is about a good chance?",
  "indicator": "Cook says feeding a mouse soup is a sign of strange days. Which meaning is about a sign?"}
+VOCAB_MISS_W14A = {
+ "accustomed": "Despereaux’s eyes get used to the dark, so he moves faster. Which meaning is about getting used to something?",
+ "gusto": "Despereaux pushes the thread so hard that it rolls away from him. Which meaning is about lots of energy?",
+ "dire": "Despereaux is tiny, alone, and surrounded by rats. Which meaning is about very bad and dangerous?",
+ "assistance": "Botticelli offers to help Despereaux find the princess. Which meaning is about help?"}
+VOCAB_MISS_W14B = {
+ "unpleasant": "Holding a rat’s tail feels scaly and cold. Which meaning is about not nice?",
+ "vengeful": "The rats want to get back at mice. Which meaning is about getting back at someone?",
+ "contemplate": "What Despereaux sees is too horrible to think about. Which meaning is about thinking for a long time?",
+ "sentiment": "Mig has heard many times that nobody cares what she wants. Which meaning is about a feeling or idea someone says?"}
+VOCAB_MISS_W14C = {
+ "fragile": "The Pea feels how easily her heart could be hurt. Which meaning is about being easy to break?",
+ "torment": "Roscuro thinks the princess is teasing him about soup. Which meaning is about making someone suffer?",
+ "mend": "Hearts can break and then heal again. Which meaning is about fixing something?",
+ "atone": "Mig’s father treats her like a princess to make up for what he did. Which meaning is about making up for something wrong?"}
+VOCAB_MISS_W14D = {
+ "cupped": "Gregory held Despereaux in his curved hand. Which meaning is about a hand shaped like a cup?",
+ "adoring": "The king loves the princess very much. Which meaning is about loving someone a lot?",
+ "banquet": "Everyone gathers at a big table with a kettle of soup. Which meaning is about a big, fancy meal?",
+ "light": "Gregory says stories help in the dark. Which meaning is about bringing hope?"}
+VOCAB_MISS_W15A = {
+ "exhausted": "Despereaux’s mother has just worked hard to have her babies. Which meaning is about being very tired?",
+ "proclaimed": "Antoinette says it from her bed so everyone hears. Which meaning is about saying something loudly?",
+ "released": "Gregory lets go of Roscuro’s tail and flings him away. Which meaning is about letting go?",
+ "apologize": "Gregory wants Roscuro to say sorry for chewing the rope. Which meaning is about saying sorry?"}
+VOCAB_MISS_W15B = {
+ "beckoning": "The crystals swing and twinkle, as if they’re waving Roscuro closer. Which meaning is about calling someone closer?",
+ "discovered": "Somebody is bound to spot a rat on a chandelier. Which meaning is about being found?",
+ "insult": "Rat is a word that hurts Roscuro’s feelings. Which meaning is about words that hurt?",
+ "enemy": "The princess doesn’t like Roscuro. He took her to the dungeon. Which meaning is about someone against you?"}
+VOCAB_MISS_W15C = {
+ "renounce": "The council wants Despereaux to take back what he did. Which meaning is about giving something up?",
+ "revenge": "Roscuro wants to hurt the princess because she hurt his feelings. Which meaning is about getting back at someone?",
+ "empathy": "The princess thinks about how Mig must feel. Which meaning is about understanding someone’s feelings?",
+ "duty": "A knight must protect the princess. Which meaning is about something you must do?"}
+VOCAB_MISS_W15D = {
+ "determined": "The sun is weak, but it keeps shining through the window. Which meaning is about not giving up?",
+ "bravery": "Despereaux says no to the whole Mouse Council. Which meaning is about doing something scary?",
+ "forgiveness": "Despereaux chooses to stop being angry at his father. Which meaning is about forgiving?",
+ "knight": "The princess calls Despereaux her protector, with a needle for a sword. Which meaning is about a brave fighter?"}
