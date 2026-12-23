@@ -1,0 +1,521 @@
+{
+ "week": 19,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ"
+ },
+ "clips": [
+  {
+   "lesson": "19.1",
+   "kind": "say",
+   "key": "g3ela-19-1-say-amiss",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Amiss. Something's amiss here. Amiss means wrong, not the way it should be. Billy can tell something doesn't add up.",
+   "chars": 116,
+   "file": "assets/audio/guide/opti/g3ela-19-1-say-amiss.mp3"
+  },
+  {
+   "lesson": "19.1",
+   "kind": "say",
+   "key": "g3ela-19-1-say-flummox",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Flummox. I'm thinking these lads have mixed themselves up to flummox us. To flummox someone means to confuse them completely.",
+   "chars": 125,
+   "file": "assets/audio/guide/opti/g3ela-19-1-say-flummox.mp3"
+  },
+  {
+   "lesson": "19.1",
+   "kind": "say",
+   "key": "g3ela-19-1-say-ransom",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ransom. The outlaws want the king to pay gold to get his son back. That gold is a ransom. A ransom is money people demand before they will set a prisoner free.",
+   "chars": 159,
+   "file": "assets/audio/guide/opti/g3ela-19-1-say-ransom.mp3"
+  },
+  {
+   "lesson": "19.1",
+   "kind": "say",
+   "key": "g3ela-19-1-say-scheme",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Scheme. A scheme had leaped into his head. A scheme is a clever plan, often a sneaky one. Jemmy has a plan to trick the outlaws.",
+   "chars": 128,
+   "file": "assets/audio/guide/opti/g3ela-19-1-say-scheme.mp3"
+  },
+  {
+   "lesson": "19.1",
+   "kind": "teach",
+   "key": "g3ela-19-1-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. Answer in full sentences, with details from the book. One, what valuable thing do the outlaws find in the basket, and why are they so excited? Two, the prince can't write his own name. How does that give Jemmy power, for once? Three, what scheme leaps into Jemmy's head? Want a challenge? Pick Scholar, and add one more detail to each answer.",
+   "chars": 372,
+   "file": "assets/audio/guide/opti/g3ela-19-1-teach-chq.mp3"
+  },
+  {
+   "lesson": "19.1",
+   "kind": "teach",
+   "key": "g3ela-19-1-teach-copia",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Remember copia? It means saying one idea in many ways. Watch me try one first, with a different sentence. Jemmy ate the bread. Box one, change the opener: In the gloomy hut, Jemmy ate the bread. Box two, swap the verb for a stronger one: Jemmy gobbled the bread. Box three, add a detail: Jemmy ate the stale bread with a herring on top. Same idea, three new ways. Now it's your turn with Billy's sentence, one box at a time. If you get stuck, tap Show one way.",
+   "chars": 469,
+   "file": "assets/audio/guide/opti/g3ela-19-1-teach-copia.mp3"
+  },
+  {
+   "lesson": "19.1",
+   "kind": "teach",
+   "key": "g3ela-19-1-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. Look at the correct one first. Billy is talking, so his words go inside quotation marks. There's has an apostrophe, because it's short for there is. Your Young Majesty gets capital letters, because it's a title, like a name. And a comma goes before the closing quotation mark, because the sentence keeps going: he said, chuckling. Tap the yellow parts to see each rule. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 454,
+   "file": "assets/audio/guide/opti/g3ela-19-1-teach-dol.mp3"
+  },
+  {
+   "lesson": "19.1",
+   "kind": "teach",
+   "key": "g3ela-19-1-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Time to read Chapters 6 and 7 in your book. First, read the two Pause and Think questions below, so you know where to stop. In Chapter 6, the outlaws open the prince's basket and find something that makes them very excited. In Chapter 7, the outlaws need someone to write a note to the king. Watch who can write and who can't, and what the outlaws decide because of it. Stop at each question, think of your answer, and keep reading.",
+   "chars": 432,
+   "file": "assets/audio/guide/opti/g3ela-19-1-teach-read.mp3"
+  },
+  {
+   "lesson": "19.1",
+   "kind": "teach",
+   "key": "g3ela-19-1-teach-spotlight",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here's something to think about. In Chapter 7, the outlaws want the prince to write a note to the king. But the prince can't write, and Jemmy can. So Jemmy offers to write it. Is he being kind to the prince? Or does he have a plan of his own? From the outside, helping someone and using someone can look the same. Watch what Jemmy really wants.",
+   "chars": 344,
+   "file": "assets/audio/guide/opti/g3ela-19-1-teach-spotlight.mp3"
+  },
+  {
+   "lesson": "19.1",
+   "kind": "teach",
+   "key": "g3ela-19-1-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. Good readers ask why characters do what they do. In Chapters 6 and 7, the outlaws take the boys to their hideout in the forest. Ask yourself: what does Jemmy want right now? And what does the prince want? Below are two lenses. Tap the one you will use while you read. You don't need to write anything.",
+   "chars": 338,
+   "file": "assets/audio/guide/opti/g3ela-19-1-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "19.1",
+   "kind": "teach",
+   "key": "g3ela-19-1-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Strong writers think about the other side. That means, what would someone who disagrees with you say? Listen to Clara. Her opinion is, Prince Brat is the most unfair character. Then she thought, someone might say Jemmy is more unfair, because he tricked the outlaws. But she still thinks she's right, because Prince Brat started everything by running away. Now you try. Write one sentence. Start with, Some people might think. Then add, but I believe, and tell why.",
+   "chars": 465,
+   "file": "assets/audio/guide/opti/g3ela-19-1-teach-write.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "card",
+   "key": "g3ela-19-2-card-backward",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Billy and Cutwater can’t read the note Jemmy wrote. So in Chapter 9, Billy makes Jemmy read it backward, from the last word to the first. Now you try it. Turn each note around. Then think about why Billy wanted it read that way.",
+   "chars": 228,
+   "file": "assets/audio/guide/opti/g3ela-19-2-card-backward.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "say",
+   "key": "g3ela-19-2-say-gallows",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Gallows. Warn him we fear no gallows! A gallows is a wooden frame that was used long ago to punish criminals. Billy is bragging that he is not afraid.",
+   "chars": 150,
+   "file": "assets/audio/guide/opti/g3ela-19-2-say-gallows.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "say",
+   "key": "g3ela-19-2-say-obliged",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Obliged. He'll be ever so much obliged to know you're safe and hearty. Obliged means thankful for a favor.",
+   "chars": 106,
+   "file": "assets/audio/guide/opti/g3ela-19-2-say-obliged.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "say",
+   "key": "g3ela-19-2-say-scoundrel",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Scoundrel. Our captors are loyal subjects, but scoundrels by trade. A scoundrel is a dishonest, wicked person. Jemmy writes this about the outlaws, right in front of them!",
+   "chars": 171,
+   "file": "assets/audio/guide/opti/g3ela-19-2-say-scoundrel.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "say",
+   "key": "g3ela-19-2-say-scribblement",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Scribblement. But how are we going to do the scribblement? We can't write. Scribblement is Cutwater's own word for writing. He makes it up because he can't write.",
+   "chars": 162,
+   "file": "assets/audio/guide/opti/g3ela-19-2-say-scribblement.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "teach",
+   "key": "g3ela-19-2-teach-backward",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here's Billy's test from Chapter 9. Billy makes Jemmy read the ransom note backward, from the last word to the first. Now you try it! Each note below is written backward. Read it out loud, starting with the last word. Then tap the words in the right order to fix it. Last, answer the question. Why does Billy want the note read backward?",
+   "chars": 337,
+   "file": "assets/audio/guide/opti/g3ela-19-2-teach-backward.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "teach",
+   "key": "g3ela-19-2-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now answer in full sentences, with details from the book. One, how does Jemmy get the outlaws to let him write the ransom note? Two, Jemmy signs the note Prince Horace, not Prince Brat. Why use the real name? Think about who will read the note. Three, at the end of Chapter 9, how does Jemmy say the note should get to the castle? And who would really go free? For a challenge, pick Scholar, and add one more detail to each answer.",
+   "chars": 431,
+   "file": "assets/audio/guide/opti/g3ela-19-2-teach-chq.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "teach",
+   "key": "g3ela-19-2-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. Look at the correct one first. Billy is giving an order, so his words go inside quotation marks, and a comma goes before the closing quotation mark. Hold-Your-Nose Billy is his name, so every part of it gets a capital letter, even with the little dashes in between. Tap the yellow parts to see each rule. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 389,
+   "file": "assets/audio/guide/opti/g3ela-19-2-teach-dol.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "teach",
+   "key": "g3ela-19-2-teach-poem",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here are two haiku about a cold morning. Remember, a haiku has three lines. Five beats, then seven, then five. Read both out loud, and clap the beats in each line. Five, steps, to, the, gate. That's five! Then look at the last line of each haiku. A haiku often saves its surprise for the end. Find the word where each one changes direction.",
+   "chars": 340,
+   "file": "assets/audio/guide/opti/g3ela-19-2-teach-poem.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "teach",
+   "key": "g3ela-19-2-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Time to read Chapters 8 and 9 in your book. First, read the two Pause and Think questions below. In Chapter 8, Jemmy writes the ransom note. Billy wants to ask the king for the prince's weight in gold. Watch what Jemmy asks for instead, and why. In Chapter 9, Billy gives Jemmy a tricky test. Stop at each question, think of your answer, and keep reading. Then do the Read Like a Writer box, and try Read It Backward.",
+   "chars": 417,
+   "file": "assets/audio/guide/opti/g3ela-19-2-teach-read.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "teach",
+   "key": "g3ela-19-2-teach-spotlight",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about this before you read. Jemmy is writing the ransom note, and the outlaws think he is the prince. The real prince has to sit and watch. Jemmy's plan could set the prince free. It could also get Jemmy rid of the prince for good. Can helping someone and using someone look the same? Watch what Jemmy does, and think about why.",
+   "chars": 334,
+   "file": "assets/audio/guide/opti/g3ela-19-2-teach-spotlight.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "teach",
+   "key": "g3ela-19-2-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. Good readers notice when a character does something they didn't expect. Today, watch for a moment when Jemmy does something kind for the prince, even though the prince has not been kind to him. Then tap one of the two lenses below, and use it while you read. You don't need to write anything.",
+   "chars": 329,
+   "file": "assets/audio/guide/opti/g3ela-19-2-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "teach",
+   "key": "g3ela-19-2-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today, read your opinion out loud, like a real writer. Your ears catch things your eyes miss. Clara read hers out loud. She noticed that her sentences all started with He. She also noticed her example needed a transition word in front of it. Transition words help a reader follow you, like One reason is, Another reason is, and For example. Read your writing out loud. Then pick one sentence and write it again with a transition word.",
+   "chars": 434,
+   "file": "assets/audio/guide/opti/g3ela-19-2-teach-write.mp3"
+  },
+  {
+   "lesson": "19.3",
+   "kind": "teach",
+   "key": "g3ela-19-3-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now answer in full sentences, with details from the book. One, Chapter 11 asks if the prince has sand for brains. What does the prince do that makes Jemmy think that? Two, why might the prince not want to go home? Look at what he says about his father. Three, when the outlaws step outside, what do Jemmy and the prince argue about, and what does the prince decide? For a challenge, pick Scholar, and add one more detail to each answer.",
+   "chars": 436,
+   "file": "assets/audio/guide/opti/g3ela-19-3-teach-chq.mp3"
+  },
+  {
+   "lesson": "19.3",
+   "kind": "teach",
+   "key": "g3ela-19-3-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. Today's model is short: Jemmy was struck dumb. That means he was so surprised he couldn't speak. Nobody is talking in this sentence. The storyteller is telling us what happened, so there are no quotation marks. It needs a capital letter at the start and a period at the end. Tap the yellow parts to see each rule. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 398,
+   "file": "assets/audio/guide/opti/g3ela-19-3-teach-dol.mp3"
+  },
+  {
+   "lesson": "19.3",
+   "kind": "teach",
+   "key": "g3ela-19-3-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Time to read Chapters 10 and 11 in your book. First, read the two Pause and Think questions below. Remember, the outlaws think the real prince is the whipping boy! In Chapter 10, they decide to send him to the castle with the note. Watch what the prince says. In Chapter 11, Billy pulls off his belt. Watch what Jemmy does. Stop at each question, think of your answer, and keep reading. After you read, do the Read Like a Writer box.",
+   "chars": 433,
+   "file": "assets/audio/guide/opti/g3ela-19-3-teach-read.mp3"
+  },
+  {
+   "lesson": "19.3",
+   "kind": "teach",
+   "key": "g3ela-19-3-teach-spotlight",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about the prince today. He gets a chance to go home, and he says no. Jemmy can't understand it. Is the prince just being a brat again? Or is something else going on inside him? Watch closely. Sometimes people do things for reasons they don't say out loud.",
+   "chars": 261,
+   "file": "assets/audio/guide/opti/g3ela-19-3-teach-spotlight.mp3"
+  },
+  {
+   "lesson": "19.3",
+   "kind": "teach",
+   "key": "g3ela-19-3-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. Good readers notice when a character changes, even a little. In Chapter 11, the prince makes a choice that surprises Jemmy. Watch for it, and ask yourself: why would he choose that? Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 312,
+   "file": "assets/audio/guide/opti/g3ela-19-3-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "19.3",
+   "kind": "teach",
+   "key": "g3ela-19-3-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Every opinion needs an ending. It's called a conclusion. A good conclusion doesn't just repeat your first sentence. It says your big idea in a fresh way, and it gives your reader something to think about. Listen to the end of Clara's: A true prince would learn to use his power to protect, not to punish. Doesn't that sound like an ending? Now write a conclusion sentence for your own paragraph. Don't copy your first sentence word for word.",
+   "chars": 441,
+   "file": "assets/audio/guide/opti/g3ela-19-3-teach-write.mp3"
+  },
+  {
+   "lesson": "19.4",
+   "kind": "teach",
+   "key": "g3ela-19-4-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now look back and answer in full sentences, with details from the book. One, Jemmy signs the note as the prince. How does that help him, and how could it hurt him? Two, describe one moment in Chapter 11 when the prince does something unexpected. Three, who is cleverer in Chapters 6 to 11, Jemmy or the prince? Give one example for each boy. For a challenge, pick Scholar, and add one more detail to each answer.",
+   "chars": 412,
+   "file": "assets/audio/guide/opti/g3ela-19-4-teach-chq.mp3"
+  },
+  {
+   "lesson": "19.4",
+   "kind": "teach",
+   "key": "g3ela-19-4-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. Look at the correct one first. The prince is talking, so his words go inside quotation marks. Doesn't has an apostrophe, because it's short for does not. And a comma goes before the closing quotation mark, because the sentence keeps going: Prince Brat said coldly. Tap the yellow parts to see each rule. Then pick Sentence A or Sentence B, and type it the right way. Watch out, the sentence you fix needs two apostrophes!",
+   "chars": 443,
+   "file": "assets/audio/guide/opti/g3ela-19-4-teach-dol.mp3"
+  },
+  {
+   "lesson": "19.4",
+   "kind": "teach",
+   "key": "g3ela-19-4-teach-poem",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here are the two cold-morning haiku again. Today, you'll make up your own. Look out your window. What do you see? A bird, a car, the rain, a tree? Make up three lines about it, and count the beats on your fingers. Five, then seven, then five. Try to save a little surprise for the last line. Say your haiku out loud. You don't need to write it.",
+   "chars": 344,
+   "file": "assets/audio/guide/opti/g3ela-19-4-teach-poem.mp3"
+  },
+  {
+   "lesson": "19.4",
+   "kind": "teach",
+   "key": "g3ela-19-4-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There are no new chapters today. Instead, look back through Chapters 6 to 11 in your book. First, read the two Pause and Think questions below. One is about something Jemmy says to the prince: It's not me you think you're protecting, is it? The other asks if the prince has really changed. Flip back through the pages to find clues. Then do the Read Like a Writer box.",
+   "chars": 368,
+   "file": "assets/audio/guide/opti/g3ela-19-4-teach-read.mp3"
+  },
+  {
+   "lesson": "19.4",
+   "kind": "teach",
+   "key": "g3ela-19-4-teach-spotlight",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at the whole week. Jemmy wrote the ransom note, played the prince, and tricked two outlaws. Was he helping the prince, or helping himself? Maybe both! Now think about the prince. He could have gone home, and he said no. What do you think he really wants?",
+   "chars": 264,
+   "file": "assets/audio/guide/opti/g3ela-19-4-teach-spotlight.mp3"
+  },
+  {
+   "lesson": "19.4",
+   "kind": "teach",
+   "key": "g3ela-19-4-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] There are no new chapters today. Instead, good readers look back at everything they've read so far. Think about Jemmy and the prince in Chapter 1, back at the castle. Now think about them in the outlaws' hut. How has each boy changed? Then tap one of the two lenses below to use while you look back. You don't need to write anything.",
+   "chars": 342,
+   "file": "assets/audio/guide/opti/g3ela-19-4-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "19.4",
+   "kind": "teach",
+   "key": "g3ela-19-4-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you put it all together. Clara had five pieces: her claim, a reason, an example, the other side, and a conclusion. Then she put them in order to make one paragraph. Read hers and listen to how it flows. It starts with her claim, gives a reason, proves it with an example from Chapter 2, answers the other side, and ends with a conclusion. Now write your own paragraph in the box, with all five parts. Use your work from this week to help.",
+   "chars": 444,
+   "file": "assets/audio/guide/opti/g3ela-19-4-teach-write.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-backward",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read each note out loud from the last word to the first. Then tap the words in the right order. Last, answer the question.",
+   "chars": 122,
+   "file": "assets/audio/guide/opti/g3ela-how-backward.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-comma",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap Now check your thinking. Type the word the comma goes after. Tap Check My Answers. Then write your own.",
+   "chars": 107,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-comma.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-halves",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap Now check your thinking. Then tap the two complete thoughts in each sentence. Skip the joining word.",
+   "chars": 104,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-halves.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-sort3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap Now check your thinking. Then sort each word group. Last, answer the question in the box.",
+   "chars": 93,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-sort3.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-morph-root1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the four words. Tap See if you cracked it. Then type the missing root in each box and tap Check My Work.",
+   "chars": 108,
+   "file": "assets/audio/guide/opti/g3ela-how-morph-root1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-poem-make",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Make up a haiku about something outside your window. Count 5, 7, 5. Say it out loud.",
+   "chars": 84,
+   "file": "assets/audio/guide/opti/g3ela-how-poem-make.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-poem-turn",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the two haiku out loud. Clap the beats: 5, then 7, then 5. Find where each one changes.",
+   "chars": 92,
+   "file": "assets/audio/guide/opti/g3ela-how-poem-turn.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-find",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "In each row, tap the one word that ends in a consonant-le syllable.",
+   "chars": 67,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-find.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-sort",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the words in Group A and B. Tap See the Rule. Then sort the eight words.",
+   "chars": 76,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-sort.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-wagon",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the words on the card. Tap the sack where they belong. A right answer adds gold to the wagon.",
+   "chars": 98,
+   "file": "assets/audio/guide/opti/g3ela-how-wagon.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-conclusion",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Write one conclusion sentence. Say your big idea in a new way.",
+   "chars": 62,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-conclusion.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-counter",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Write one sentence: Some people might think ___, but I believe ___ because ___.",
+   "chars": 79,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-counter.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-full",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Write your paragraph with all five parts: claim, reason, example, the other side, and conclusion.",
+   "chars": 97,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-full.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-transition",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read your writing out loud. Write one sentence again with a transition word, like For example.",
+   "chars": 94,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-transition.mp3"
+  }
+ ],
+ "total_chars": 13411
+}
