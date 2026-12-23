@@ -1,0 +1,401 @@
+{
+ "week": 21,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ"
+ },
+ "clips": [
+  {
+   "lesson": "21.1",
+   "kind": "teach",
+   "key": "g3ela-21-1-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. Answer in full sentences, with details from the book. One, the prince makes no sound when he is whipped, just like Jemmy always did. What does that tell you? Two, what does Jemmy think about the prince afterward? Three, where does each outlaw go when the bear charges? For a challenge, pick Scholar, and add one more detail to each answer.",
+   "chars": 369,
+   "file": "assets/audio/guide/opti/g3ela-21-1-teach-chq.mp3"
+  },
+  {
+   "lesson": "21.1",
+   "kind": "teach",
+   "key": "g3ela-21-1-teach-copia",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Remember copia? It means saying one idea in many ways. Watch me try one first, with a different sentence. The coach stopped. Box one, change the opener: On the river road, the coach stopped. Box two, swap the verb for a stronger one: The coach jolted to a halt. Box three, add a detail: The old potato coach stopped. Now it's your turn, one box at a time. If you get stuck, tap Show one way.",
+   "chars": 400,
+   "file": "assets/audio/guide/opti/g3ela-21-1-teach-copia.mp3"
+  },
+  {
+   "lesson": "21.1",
+   "kind": "teach",
+   "key": "g3ela-21-1-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. Look at the correct one first. Bawl out! Jemmy shouted. I won't tell anyone! Jemmy says two things, so each one gets its own quotation marks. The exclamation marks go inside. Tap the yellow parts to see each rule. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 298,
+   "file": "assets/audio/guide/opti/g3ela-21-1-teach-dol.mp3"
+  },
+  {
+   "lesson": "21.1",
+   "kind": "teach",
+   "key": "g3ela-21-1-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Time to read Chapters 16 and 17. First, read the two Pause and Think questions below. In Chapter 16, the outlaws stop the coach, and Billy picks up a whip. Watch the prince's face, and listen for what he does not say. Then in Chapter 17, someone comes to help. Stop at each question, think, and keep reading.",
+   "chars": 308,
+   "file": "assets/audio/guide/opti/g3ela-21-1-teach-read.mp3"
+  },
+  {
+   "lesson": "21.1",
+   "kind": "teach",
+   "key": "g3ela-21-1-teach-spotlight",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here's something to think about. Jemmy tells the prince to say he swam the river. Then he hides, and he holds his breath. He thinks the prince might give him away again, like he did in Chapter 12. Will he? Keep that question with you while you read.",
+   "chars": 249,
+   "file": "assets/audio/guide/opti/g3ela-21-1-teach-spotlight.mp3"
+  },
+  {
+   "lesson": "21.1",
+   "kind": "teach",
+   "key": "g3ela-21-1-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. At the end of a book, the characters have usually learned something. That lesson is called the theme. In Chapters 16 and 17, watch the prince. Has he learned something? Has Jemmy? Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 310,
+   "file": "assets/audio/guide/opti/g3ela-21-1-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "21.1",
+   "kind": "teach",
+   "key": "g3ela-21-1-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "This week you compare Jemmy and the prince. Clara started with rough notes. Then she made them better: for each boy, she wrote how he acted at the beginning, how he acts later, and the chapter where she saw it. Now fill in the chart for both boys. Beginning, end, and what changed him.",
+   "chars": 285,
+   "file": "assets/audio/guide/opti/g3ela-21-1-teach-write.mp3"
+  },
+  {
+   "lesson": "21.2",
+   "kind": "teach",
+   "key": "g3ela-21-2-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now answer in full sentences, with details from the book. One, what does the prince say when he carries the kettle, and what does it show? Two, what does the news seller shout, and how does Jemmy feel? Three, what happens between the boys in the dark sewer? For a challenge, pick Scholar, and add one more detail to each answer.",
+   "chars": 328,
+   "file": "assets/audio/guide/opti/g3ela-21-2-teach-chq.mp3"
+  },
+  {
+   "lesson": "21.2",
+   "kind": "teach",
+   "key": "g3ela-21-2-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one is from Chapter 18: The prince drained the mug and shuffled away. One person does two things, drained and shuffled, joined by and. No comma needed. Now look at the sentence to fix. Something belongs to someone there, so watch for an apostrophe. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 367,
+   "file": "assets/audio/guide/opti/g3ela-21-2-teach-dol.mp3"
+  },
+  {
+   "lesson": "21.2",
+   "kind": "teach",
+   "key": "g3ela-21-2-teach-poem",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here's a short poem about an eagle on a high rock. Read it out loud. Now look closer. Does an eagle really have hands? Can the sea really crawl? The poet writes about them as if they were people. That's called personification. Find two things in the poem that act like people.",
+   "chars": 276,
+   "file": "assets/audio/guide/opti/g3ela-21-2-teach-poem.mp3"
+  },
+  {
+   "lesson": "21.2",
+   "kind": "teach",
+   "key": "g3ela-21-2-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Time to read Chapters 18 and 19. First, read the two Pause and Think questions below. At the fair, the prince carries something for the first time in his life. Then a news seller shouts about the whipping boy, and Jemmy runs for the sewers. Watch who follows him. After you read, watch my video in the Read Like a Writer box before you try it.",
+   "chars": 343,
+   "file": "assets/audio/guide/opti/g3ela-21-2-teach-read.mp3"
+  },
+  {
+   "lesson": "21.2",
+   "kind": "teach",
+   "key": "g3ela-21-2-teach-spotlight",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about this before you read. At the fair, the prince gives himself a new name. And in the dark sewer, the boys end up holding hands. Not long ago, they couldn't stand each other. What changed?",
+   "chars": 197,
+   "file": "assets/audio/guide/opti/g3ela-21-2-teach-spotlight.mp3"
+  },
+  {
+   "lesson": "21.2",
+   "kind": "teach",
+   "key": "g3ela-21-2-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. Sometimes one small word means a lot. Today, listen for the word friend. Who says it, and how does the other boy answer? Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 251,
+   "file": "assets/audio/guide/opti/g3ela-21-2-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "21.2",
+   "kind": "teach",
+   "key": "g3ela-21-2-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "A comparison needs a strong first sentence. Clara's first try was: Jemmy and Prince Brat both changed. True, but short! Her new one tells how each boy started, and says they both changed. Now write your opening sentence. Name both boys, and say how each one started.",
+   "chars": 266,
+   "file": "assets/audio/guide/opti/g3ela-21-2-teach-write.mp3"
+  },
+  {
+   "lesson": "21.3",
+   "kind": "teach",
+   "key": "g3ela-21-3-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now answer in full sentences, with details from the book. One, why doesn't Jemmy want to go back, and how does the prince get him to come? Two, what has the prince sworn to do, and what does Jemmy figure out? Three, what does the king say at the very end? For a challenge, pick Scholar, and add one more detail to each answer.",
+   "chars": 326,
+   "file": "assets/audio/guide/opti/g3ela-21-3-teach-chq.mp3"
+  },
+  {
+   "lesson": "21.3",
+   "kind": "teach",
+   "key": "g3ela-21-3-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. Look at the correct one. We're going back to the castle, said the prince. The words he says go inside quotation marks, with a comma before the closing mark. Then comes who said it. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 287,
+   "file": "assets/audio/guide/opti/g3ela-21-3-teach-dol.mp3"
+  },
+  {
+   "lesson": "21.3",
+   "kind": "teach",
+   "key": "g3ela-21-3-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Time to read Chapter 20, the last chapter. First, read the two Pause and Think questions below. The prince does something that looks like a betrayal. Keep reading, and watch his face. Then the boys stand in front of the king. Listen for the promise the prince made. After you read, do the Read Like a Writer box.",
+   "chars": 312,
+   "file": "assets/audio/guide/opti/g3ela-21-3-teach-read.mp3"
+  },
+  {
+   "lesson": "21.3",
+   "kind": "teach",
+   "key": "g3ela-21-3-teach-spotlight",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about this before you read. Jemmy has a price on his head. The king thinks he is a rascal. And the prince wants to walk him right back to the castle. Is that a trick, or a plan? Watch the prince closely.",
+   "chars": 209,
+   "file": "assets/audio/guide/opti/g3ela-21-3-teach-spotlight.mp3"
+  },
+  {
+   "lesson": "21.3",
+   "kind": "teach",
+   "key": "g3ela-21-3-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. Today you read the very last chapter. The theme is the big lesson the story wants you to take away. As you read, ask: what is this story saying about friends, and about people changing? Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 316,
+   "file": "assets/audio/guide/opti/g3ela-21-3-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "21.3",
+   "kind": "teach",
+   "key": "g3ela-21-3-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "The middle of a comparison has two parts. First, how are the boys alike? Then, how are they different? Clara says both boys learned to trust someone very different. Then she says how each boy changed in his own way. Now write one way they changed the same, and one way they changed differently.",
+   "chars": 294,
+   "file": "assets/audio/guide/opti/g3ela-21-3-teach-write.mp3"
+  },
+  {
+   "lesson": "21.4",
+   "kind": "teach",
+   "key": "g3ela-21-4-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now look back and answer in full sentences, with details from the book. One, what was the prince's real plan when he said to turn Jemmy in? Two, what deal does the king make, and is it fair? Three, what is the theme? Say it in one sentence, and use one event to show it. For a challenge, pick Scholar, and add one more detail.",
+   "chars": 326,
+   "file": "assets/audio/guide/opti/g3ela-21-4-teach-chq.mp3"
+  },
+  {
+   "lesson": "21.4",
+   "kind": "teach",
+   "key": "g3ela-21-4-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one is from Chapter 20. You got me off without so much as a single whack, Jemmy whispered. His words go inside quotation marks, and a comma goes before the closing mark. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 288,
+   "file": "assets/audio/guide/opti/g3ela-21-4-teach-dol.mp3"
+  },
+  {
+   "lesson": "21.4",
+   "kind": "teach",
+   "key": "g3ela-21-4-teach-poem",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here's the eagle poem again. This time, look at just one word: crawls. The wrinkled sea beneath him crawls. Picture the sea from way up high. Does it look fast or slow? Big or small? Answer the question about what that one word tells you.",
+   "chars": 238,
+   "file": "assets/audio/guide/opti/g3ela-21-4-teach-poem.mp3"
+  },
+  {
+   "lesson": "21.4",
+   "kind": "teach",
+   "key": "g3ela-21-4-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There are no new chapters today. Instead, look back through Chapters 16 to 20 in your book. First, read the two Pause and Think questions below. One asks how the king sees Jemmy now. The other is about the ballad sellers at the very end. Flip back to find clues. Then do the Read Like a Writer box.",
+   "chars": 298,
+   "file": "assets/audio/guide/opti/g3ela-21-4-teach-read.mp3"
+  },
+  {
+   "lesson": "21.4",
+   "kind": "teach",
+   "key": "g3ela-21-4-teach-spotlight",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at the whole book. In Chapter 1, Jemmy is whipped for the prince's tricks. By Chapter 20, the prince makes promises so Jemmy can stay safe. Which moment do you think changed the prince the most?",
+   "chars": 204,
+   "file": "assets/audio/guide/opti/g3ela-21-4-teach-spotlight.mp3"
+  },
+  {
+   "lesson": "21.4",
+   "kind": "teach",
+   "key": "g3ela-21-4-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] You finished the whole book! There are no new chapters today. Think about the prince in Chapter 1, and the prince in Chapter 20. Think about Jemmy too. What was this story really about? Then tap one of the two lenses below to use while you look back. You don't need to write anything.",
+   "chars": 293,
+   "file": "assets/audio/guide/opti/g3ela-21-4-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "21.4",
+   "kind": "teach",
+   "key": "g3ela-21-4-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you finish. A strong conclusion names both boys one last time, says what they both learned, and ends with a sentence your reader will remember. Clara's ends with: they left as something neither of them expected. Write your conclusion. Then add one sentence that says what the story teaches.",
+   "chars": 296,
+   "file": "assets/audio/guide/opti/g3ela-21-4-teach-write.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-phrase1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap Now check your thinking. Then sort each phrase: where, when, or how.",
+   "chars": 72,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-phrase1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-phrase3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Remember box. Type the noun each phrase ends on. Tap Check My Answers.",
+   "chars": 79,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-phrase3.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-morph-pre1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about the question. Tap See what was hiding. Then type each whole word and tap Check My Answers.",
+   "chars": 102,
+   "file": "assets/audio/guide/opti/g3ela-how-morph-pre1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-poem-crawl",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the poem out loud again. Then answer the question about the word crawls.",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-how-poem-crawl.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-sewer",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the question. Tap the tunnel with the right answer. A right answer moves Jemmy and the prince closer to daylight.",
+   "chars": 118,
+   "file": "assets/audio/guide/opti/g3ela-how-sewer.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-homo1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the three sentences. Tap See the Rule. Then sort each phrase: to, two, or too.",
+   "chars": 83,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-homo1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-homo4",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap Roll the dice. Say which spelling fits and why. Tap Check my answer. Roll all six.",
+   "chars": 86,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-homo4.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-homob",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the two sentences. Tap Now check your thinking. Sort the words. Then pick the right spelling in each sentence.",
+   "chars": 115,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-homob.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-body",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Write one way the boys changed the same, and one way they changed differently.",
+   "chars": 78,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-body.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-chart",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Fill in the chart for each boy: beginning, end, and what changed him.",
+   "chars": 69,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-chart.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-open",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Write the opening sentence of your comparison. Name both boys.",
+   "chars": 62,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-open.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-publish",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Write a conclusion for your comparison, then one sentence that says what the story teaches.",
+   "chars": 91,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-publish.mp3"
+  }
+ ],
+ "total_chars": 8966
+}
