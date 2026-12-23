@@ -1,0 +1,411 @@
+{
+ "week": 26,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ"
+ },
+ "clips": [
+  {
+   "lesson": "26.1",
+   "kind": "teach",
+   "key": "g3ela-26-1-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions, in full sentences, with details from the book. One, what Edmund chooses, and what the narrator tells us about the Turkish Delight. Two, why the Witch wants all four children. Three, two effects of the enchanted sweets.",
+   "chars": 235,
+   "file": "assets/audio/guide/opti/g3ela-26-1-teach-chq.mp3"
+  },
+  {
+   "lesson": "26.1",
+   "kind": "teach",
+   "key": "g3ela-26-1-teach-copia",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's copia: one idea, said many ways. Let me try a different sentence first. The dwarf bowed. Box one, change the opener: On the sledge, the dwarf bowed. Box two, a stronger verb: The dwarf bent low. Box three, add a detail: The fat dwarf bowed with a smile. Now it's your turn, one box at a time. If you get stuck, tap Show one way.",
+   "chars": 344,
+   "file": "assets/audio/guide/opti/g3ela-26-1-teach-copia.mp3"
+  },
+  {
+   "lesson": "26.1",
+   "kind": "teach",
+   "key": "g3ela-26-1-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. The Queen smiles at Edmund, and she gives him a box of Turkish Delight. Smiles and gives are both happening now. Keep them in the same time. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 270,
+   "file": "assets/audio/guide/opti/g3ela-26-1-teach-dol.mp3"
+  },
+  {
+   "lesson": "26.1",
+   "kind": "teach",
+   "key": "g3ela-26-1-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read Chapter 4 in your book, with your lens in mind. Watch for each choice Edmund makes on the Queen's sledge. Then try the Truth Watch right after this box, and answer the three questions.",
+   "chars": 189,
+   "file": "assets/audio/guide/opti/g3ela-26-1-teach-read.mp3"
+  },
+  {
+   "lesson": "26.1",
+   "kind": "teach",
+   "key": "g3ela-26-1-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's this week's reading tip. In a story, almost nothing goes wrong by accident. Someone decides something first. Find the moment a character chooses, then follow what happens because of it. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 295,
+   "file": "assets/audio/guide/opti/g3ela-26-1-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "26.1",
+   "kind": "teach",
+   "key": "g3ela-26-1-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you draft a paragraph about a choice. Clara's first try just said Edmund made a bad choice. Her draft names the choice, gives the reason, and tells what happened next. Choice, reason, consequence. Write yours.",
+   "chars": 215,
+   "file": "assets/audio/guide/opti/g3ela-26-1-teach-write.mp3"
+  },
+  {
+   "lesson": "26.2",
+   "kind": "teach",
+   "key": "g3ela-26-2-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions, in full sentences. One, what Edmund says, and what it does to Lucy. Two, how Peter answers him. Three, the Professor's main argument about Lucy's story.",
+   "chars": 169,
+   "file": "assets/audio/guide/opti/g3ela-26-2-teach-chq.mp3"
+  },
+  {
+   "lesson": "26.2",
+   "kind": "teach",
+   "key": "g3ela-26-2-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. Edmund had been to Narnia, but he told Peter and Susan it was only a game. Been and told both point to the past, so the sentence never slips. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 271,
+   "file": "assets/audio/guide/opti/g3ela-26-2-teach-dol.mp3"
+  },
+  {
+   "lesson": "26.2",
+   "kind": "teach",
+   "key": "g3ela-26-2-teach-poem",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[curious] Here's a poem by Robert Louis Stevenson. Read it out loud. Who is riding by, all night long, in the dark and wet? You never see him. Then answer the question.",
+   "chars": 168,
+   "file": "assets/audio/guide/opti/g3ela-26-2-teach-poem.mp3"
+  },
+  {
+   "lesson": "26.2",
+   "kind": "teach",
+   "key": "g3ela-26-2-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read Chapter 5 in your book, with your lens in mind. Then try the Truth Watch, and watch my video in the Read Like a Writer box before you write.",
+   "chars": 145,
+   "file": "assets/audio/guide/opti/g3ela-26-2-teach-read.mp3"
+  },
+  {
+   "lesson": "26.2",
+   "kind": "teach",
+   "key": "g3ela-26-2-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. A choice can cost someone else. Watch what Edmund says when Peter asks him about Narnia, and who pays for it. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 240,
+   "file": "assets/audio/guide/opti/g3ela-26-2-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "26.2",
+   "kind": "teach",
+   "key": "g3ela-26-2-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you make the link clearer. Clara's draft was three short sentences. Her revision joins the choice to what it causes, with words like because. Add one connecting word to your paragraph.",
+   "chars": 190,
+   "file": "assets/audio/guide/opti/g3ela-26-2-teach-write.mp3"
+  },
+  {
+   "lesson": "26.3",
+   "kind": "teach",
+   "key": "g3ela-26-3-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions, in full sentences. One, three details about Mr. Tumnus's cave. Two, Lucy's reason for helping him, and whether it convinces you. Three, why Lewis might choose a robin as a guide.",
+   "chars": 195,
+   "file": "assets/audio/guide/opti/g3ela-26-3-teach-chq.mp3"
+  },
+  {
+   "lesson": "26.3",
+   "kind": "teach",
+   "key": "g3ela-26-3-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. When the children climbed into the wardrobe, they pushed past the coats and stepped into the snow. Climbed, pushed and stepped all stay in the past. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 278,
+   "file": "assets/audio/guide/opti/g3ela-26-3-teach-dol.mp3"
+  },
+  {
+   "lesson": "26.3",
+   "kind": "teach",
+   "key": "g3ela-26-3-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read Chapter 6 in your book, with your lens in mind. Watch what the children choose at Mr. Tumnus's cave. Then try the Truth Watch and the three questions.",
+   "chars": 155,
+   "file": "assets/audio/guide/opti/g3ela-26-3-teach-read.mp3"
+  },
+  {
+   "lesson": "26.3",
+   "kind": "teach",
+   "key": "g3ela-26-3-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. Some choices are brave. When the children find Mr. Tumnus's cave, they have to choose: go on, or go home? Watch who wants what. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 258,
+   "file": "assets/audio/guide/opti/g3ela-26-3-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "26.3",
+   "kind": "teach",
+   "key": "g3ela-26-3-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you put it all together. Clara had three separate pieces. She joined them into one paragraph with words like because and as a result. Put yours together the same way.",
+   "chars": 172,
+   "file": "assets/audio/guide/opti/g3ela-26-3-teach-write.mp3"
+  },
+  {
+   "lesson": "26.4",
+   "kind": "teach",
+   "key": "g3ela-26-4-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions to finish the week, in full sentences. One, what Edmund's choice shows. Two, the most important consequence, and why it matters. Three, one example of how Lewis makes the choice and consequence easy to see.",
+   "chars": 222,
+   "file": "assets/audio/guide/opti/g3ela-26-4-teach-chq.mp3"
+  },
+  {
+   "lesson": "26.4",
+   "kind": "teach",
+   "key": "g3ela-26-4-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. The Witch spoke kindly and promised Edmund a crown, but Lucy said she was a terrible person. Spoke, promised and said all stay in the past. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 269,
+   "file": "assets/audio/guide/opti/g3ela-26-4-teach-dol.mp3"
+  },
+  {
+   "lesson": "26.4",
+   "kind": "teach",
+   "key": "g3ela-26-4-teach-poem",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here's Stevenson's poem again. He never says the word wind after the second line. So how do you know the rider is the wind? Read it out loud again, and answer out loud.",
+   "chars": 168,
+   "file": "assets/audio/guide/opti/g3ela-26-4-teach-poem.mp3"
+  },
+  {
+   "lesson": "26.4",
+   "kind": "teach",
+   "key": "g3ela-26-4-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "No new chapters today. Look back at Chapters 4 to 6, and follow Edmund's choice to the trouble it causes. Then try the Truth Watch and the three questions.",
+   "chars": 155,
+   "file": "assets/audio/guide/opti/g3ela-26-4-teach-read.mp3"
+  },
+  {
+   "lesson": "26.4",
+   "kind": "teach",
+   "key": "g3ela-26-4-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. Look back and connect the dots. One choice on the Queen's sledge leads to trouble chapters later. Follow it all the way. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 251,
+   "file": "assets/audio/guide/opti/g3ela-26-4-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "26.4",
+   "kind": "teach",
+   "key": "g3ela-26-4-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Last step: polish. Clara found one weak word, bad, and changed it to dangerous. Find one weak word in your paragraph, and choose a stronger one.",
+   "chars": 144,
+   "file": "assets/audio/guide/opti/g3ela-26-4-teach-write.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-delight",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read what is on the sweet. Tap the right answer. A right answer adds a sweet to the box.",
+   "chars": 88,
+   "file": "assets/audio/guide/opti/g3ela-how-delight.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-pass2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap Check yourself. Tap every word that needs fixing. Then tap See the answers.",
+   "chars": 79,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-pass2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-tense1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap Now check your thinking. Then tap every verb that slipped out of the past.",
+   "chars": 78,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-tense1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-tense2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the verb that slipped. Tap Now check your thinking. Then tap every word that is wrong.",
+   "chars": 91,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-tense2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-tense3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the before and after. Rewrite the sentences in the past tense.",
+   "chars": 67,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-tense3.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-look-ch46",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 4 to 6. Then try the Truth Watch below.",
+   "chars": 61,
+   "file": "assets/audio/guide/opti/g3ela-how-look-ch46.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-morph-form1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about the question. Tap See what was hiding. Type the missing part of each word.",
+   "chars": 86,
+   "file": "assets/audio/guide/opti/g3ela-how-morph-form1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-poem-windy1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the poem out loud. Then answer the question.",
+   "chars": 49,
+   "file": "assets/audio/guide/opti/g3ela-how-poem-windy1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-poem-windy2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the poem again. Then answer the question out loud.",
+   "chars": 55,
+   "file": "assets/audio/guide/opti/g3ela-how-poem-windy2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-beats1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Clap the words. Tap See the Rule. Then sort all nine words by beats.",
+   "chars": 68,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-beats1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-beats2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the rule. In each row, tap the word that matches.",
+   "chars": 54,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-beats2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-beats3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the rule. Say each word in chunks. Tap the card to see the beats.",
+   "chars": 70,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-beats3.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-vsentence46",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Choose one word. Write one sentence about Chapters 4 to 6.",
+   "chars": 58,
+   "file": "assets/audio/guide/opti/g3ela-how-vsentence46.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-choice1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Name a character's choice, the reason, and what happened because of it.",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-choice1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-connect",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Add one connecting word, like because or as a result.",
+   "chars": 53,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-connect.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-polish",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Swap one weak word for a stronger one. Write your final version.",
+   "chars": 64,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-polish.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-together",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Put your opening, evidence and closing together into one paragraph.",
+   "chars": 67,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-together.mp3"
+  }
+ ],
+ "total_chars": 6157
+}
