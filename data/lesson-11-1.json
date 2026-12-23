@@ -420,7 +420,13 @@
      "text": "\n= the state of being dark",
      "say": "Dark describes a place. Darkness is the thing itself: the state of being dark. Roscuro was born in the darkness of the dungeon."
     }
-   ]
+   ],
+   "clips": [
+    "assets/audio/guide/demo/g3ela-11-1-morph-1.mp3",
+    "assets/audio/guide/demo/g3ela-11-1-morph-2.mp3",
+    "assets/audio/guide/demo/g3ela-11-1-morph-3.mp3"
+   ],
+   "endClip": "assets/audio/guide/demo/g3ela-11-1-morph-end.mp3"
   },
   {
    "id": "vocab",
@@ -454,7 +460,14 @@
      "text": "\nresemble = to look like something else",
      "say": "So resemble means to look like something else."
     }
-   ]
+   ],
+   "clips": [
+    "assets/audio/guide/demo/g3ela-11-1-vocab-1.mp3",
+    "assets/audio/guide/demo/g3ela-11-1-vocab-2.mp3",
+    "assets/audio/guide/demo/g3ela-11-1-vocab-3.mp3",
+    "assets/audio/guide/demo/g3ela-11-1-vocab-4.mp3"
+   ],
+   "endClip": "assets/audio/guide/demo/g3ela-11-1-vocab-end.mp3"
   },
   {
    "id": "gram",
@@ -494,7 +507,15 @@
      "text": "The kids help",
      "say": "The kids help her. Now both verbs agree."
     }
-   ]
+   ],
+   "clips": [
+    "assets/audio/guide/demo/g3ela-11-1-gram-1.mp3",
+    "assets/audio/guide/demo/g3ela-11-1-gram-2.mp3",
+    "assets/audio/guide/demo/g3ela-11-1-gram-3.mp3",
+    "assets/audio/guide/demo/g3ela-11-1-gram-4.mp3",
+    "assets/audio/guide/demo/g3ela-11-1-gram-5.mp3"
+   ],
+   "endClip": "assets/audio/guide/demo/g3ela-11-1-gram-end.mp3"
   },
   {
    "id": "spell",
@@ -529,7 +550,14 @@
      "text": "two cats",
      "say": "So I just add s. Two cats. No apostrophe."
     }
-   ]
+   ],
+   "clips": [
+    "assets/audio/guide/demo/g3ela-11-1-spell-1.mp3",
+    "assets/audio/guide/demo/g3ela-11-1-spell-2.mp3",
+    "assets/audio/guide/demo/g3ela-11-1-spell-3.mp3",
+    "assets/audio/guide/demo/g3ela-11-1-spell-4.mp3"
+   ],
+   "endClip": "assets/audio/guide/demo/g3ela-11-1-spell-end.mp3"
   }
  ],
  "clues": {
@@ -718,8 +746,23 @@
      "t": "I’m not sure yet",
      "reply": "Read your story and look for a sentence where something happens, but you never said why."
     }
+   ],
+   "clip": "assets/audio/guide/demo/g3ela-11-1-ww-ask.mp3",
+   "clips": [
+    "assets/audio/guide/demo/g3ela-11-1-ww-reply-1.mp3",
+    "assets/audio/guide/demo/g3ela-11-1-ww-reply-2.mp3",
+    "assets/audio/guide/demo/g3ela-11-1-ww-reply-3.mp3",
+    "assets/audio/guide/demo/g3ela-11-1-ww-reply-4.mp3"
    ]
-  }
+  },
+  "clips": [
+   "assets/audio/guide/demo/g3ela-11-1-ww-1.mp3",
+   "assets/audio/guide/demo/g3ela-11-1-ww-2.mp3",
+   "assets/audio/guide/demo/g3ela-11-1-ww-3.mp3",
+   "assets/audio/guide/demo/g3ela-11-1-ww-4.mp3",
+   "assets/audio/guide/demo/g3ela-11-1-ww-5.mp3"
+  ],
+  "endClip": "assets/audio/guide/demo/g3ela-11-1-ww-end.mp3"
  },
  "studio": {
   "boxes": [
