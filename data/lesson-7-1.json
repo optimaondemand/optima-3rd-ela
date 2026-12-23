@@ -414,7 +414,14 @@
      "text": "\n= full of help",
      "say": "Ful means full of. So helpful means full of help. A helpful friend is full of help. And look: the suffix ful has just one l, even though the word full has two."
     }
-   ]
+   ],
+   "clips": [
+    "assets/audio/guide/demo/g3ela-7-1-morph-1.mp3",
+    "assets/audio/guide/demo/g3ela-7-1-morph-2.mp3",
+    "assets/audio/guide/demo/g3ela-7-1-morph-3.mp3",
+    "assets/audio/guide/demo/g3ela-7-1-morph-4.mp3"
+   ],
+   "endClip": "assets/audio/guide/demo/g3ela-7-1-morph-end.mp3"
   },
   {
    "id": "vocab",
@@ -448,7 +455,14 @@
      "text": "\nheading = a title for one part of an article",
      "say": "So a heading is a title for one part of an article. In a cookbook, the heading Cookies tells you every recipe under it is a cookie."
     }
-   ]
+   ],
+   "clips": [
+    "assets/audio/guide/demo/g3ela-7-1-vocab-1.mp3",
+    "assets/audio/guide/demo/g3ela-7-1-vocab-2.mp3",
+    "assets/audio/guide/demo/g3ela-7-1-vocab-3.mp3",
+    "assets/audio/guide/demo/g3ela-7-1-vocab-4.mp3"
+   ],
+   "endClip": "assets/audio/guide/demo/g3ela-7-1-vocab-end.mp3"
   },
   {
    "id": "gram",
@@ -482,7 +496,14 @@
      "find": "5, 2026",
      "say": "Right. The comma keeps the two numbers apart. Without it, five and twenty twenty six would run together."
     }
-   ]
+   ],
+   "clips": [
+    "assets/audio/guide/demo/g3ela-7-1-gram-1.mp3",
+    "assets/audio/guide/demo/g3ela-7-1-gram-2.mp3",
+    "assets/audio/guide/demo/g3ela-7-1-gram-3.mp3",
+    "assets/audio/guide/demo/g3ela-7-1-gram-4.mp3"
+   ],
+   "endClip": "assets/audio/guide/demo/g3ela-7-1-gram-end.mp3"
   },
   {
    "id": "spell",
@@ -512,7 +533,13 @@
      "text": "jump → jumping",
      "say": "Jump ends with two consonants, m and p. That’s not one consonant, so nothing doubles. I just add ing: jumping."
     }
-   ]
+   ],
+   "clips": [
+    "assets/audio/guide/demo/g3ela-7-1-spell-1.mp3",
+    "assets/audio/guide/demo/g3ela-7-1-spell-2.mp3",
+    "assets/audio/guide/demo/g3ela-7-1-spell-3.mp3"
+   ],
+   "endClip": "assets/audio/guide/demo/g3ela-7-1-spell-end.mp3"
   }
  ],
  "clues": {
@@ -702,8 +729,25 @@
      "t": "I’m not sure yet",
      "reply": "Think of a place you go a lot. You’re already the expert on it."
     }
+   ],
+   "clip": "assets/audio/guide/demo/g3ela-7-1-ww-ask.mp3",
+   "clips": [
+    "assets/audio/guide/demo/g3ela-7-1-ww-reply-1.mp3",
+    "assets/audio/guide/demo/g3ela-7-1-ww-reply-2.mp3",
+    "assets/audio/guide/demo/g3ela-7-1-ww-reply-3.mp3",
+    "assets/audio/guide/demo/g3ela-7-1-ww-reply-4.mp3"
    ]
-  }
+  },
+  "clips": [
+   "assets/audio/guide/demo/g3ela-7-1-ww-1.mp3",
+   "assets/audio/guide/demo/g3ela-7-1-ww-2.mp3",
+   "assets/audio/guide/demo/g3ela-7-1-ww-3.mp3",
+   "assets/audio/guide/demo/g3ela-7-1-ww-4.mp3",
+   "assets/audio/guide/demo/g3ela-7-1-ww-5.mp3",
+   "assets/audio/guide/demo/g3ela-7-1-ww-6.mp3",
+   "assets/audio/guide/demo/g3ela-7-1-ww-7.mp3"
+  ],
+  "endClip": "assets/audio/guide/demo/g3ela-7-1-ww-end.mp3"
  },
  "studio": {
   "boxes": [
