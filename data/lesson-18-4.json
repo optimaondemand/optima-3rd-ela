@@ -350,17 +350,12 @@
     "script": "Now look back and answer in full sentences, with details from the book. One, describe Jemmy's life at the castle. What is good about it, and what is hard? Two, what are two pranks the prince has pulled, and why does no one ever punish him? Three, both boys are captives now. Who is more responsible for that? Use one detail. For a challenge, pick Scholar, and add one more detail to each answer."
    },
    {
-    "id": "write",
+    "id": "wwgoal",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
-    "todo": "Read your claim, reason and example. Write one thing you will add or fix.",
-    "script": "This week you wrote a claim, a reason, and an example. Today you'll check your work, like a real writer. Clara read her draft and asked three questions. Is my claim clear? Does my reason tell why? Is my example from the book? Then she found one thing to add. Now read your own claim, reason, and example. Ask the same three questions. Then write one thing you'll add or fix to make your opinion stronger."
+    "fold": [],
+    "label": "Opti: today’s goal",
+    "todo": "Tap Opti: today’s goal and listen. Then find Check on the path below. That’s your step today.",
+    "script": "This week, you wrote a claim, a reason and an example. Today, you check your work with three questions. Is my claim clear? Does my reason tell why? Is my example from the book? If one answer is no, that’s your fix. Watch Clara check hers, and find the one thing she adds."
    }
   ],
   "cards": {}
@@ -385,5 +380,127 @@
     "why": "He is scared, but he still tries to help."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara checks her writing",
+  "doc": "Prince Brat is the most unfair character because he uses his power to hurt others.\nOne reason is that he wants Jemmy whipped hard for things the prince did.\nFor example, in Chapter 2, the prince tells the tutor to give ten whacks at least, good and hard.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "Here’s my claim, my reason and my example. Now I check it, like a real writer."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "Prince Brat is the most unfair character",
+    "say": "Question one: is the claim clear? Does it name a character and say what you think?"
+   },
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "Yes. Prince Brat, and unfair."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "One reason is that",
+    "say": "Question two: does the reason tell why?"
+   },
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "Yes. Jemmy gets hurt for the prince’s mistakes."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "For example, in Chapter 2",
+    "say": "Question three: is the example from the book?"
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "find": "good and hard.",
+    "text": "\nThis shows he doesn’t care that Jemmy gets hurt.",
+    "say": "Yes, Chapter 2. But I never said what it shows. So I’ll add one sentence: This shows he doesn’t care that Jemmy gets hurt."
+   }
+  ],
+  "end": "Now it’s your turn. Ask your writing the same three questions. Then write one thing you’ll add or fix.",
+  "ask": {
+   "who": "clara",
+   "q": "Which question will be hardest for your writing?",
+   "opts": [
+    {
+     "t": "Is my claim clear?",
+     "reply": "Check for a character and a strong word about them."
+    },
+    {
+     "t": "Does my reason tell why?",
+     "reply": "Read it after the word because. Does it prove your claim?"
+    },
+    {
+     "t": "Is my example from the book?",
+     "reply": "Find the chapter in your book and check that it really happens there."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Read your writing out loud. The part where you stop and wonder is your fix."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Lee wrote: Goldilocks is the rudest character. For example, she eats Baby Bear’s porridge. What is Lee missing?",
+   "opts": [
+    {
+     "t": "A reason that tells why",
+     "ok": true,
+     "why": "Yes! Lee says what he thinks and gives an example, but he never says why. One reason is that… is missing."
+    },
+    {
+     "t": "A character",
+     "ok": false,
+     "why": "Goldilocks is right there in his first sentence. Look for the why."
+    },
+    {
+     "t": "An example",
+     "ok": false,
+     "why": "For example, she eats Baby Bear’s porridge. That’s an example. What else is missing?"
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My check",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My check",
+  "min": 30,
+  "items": [
+   "I asked my writing all three questions.",
+   "I wrote one thing I will add or fix.",
+   "I told why that change makes my opinion stronger."
+  ],
+  "next": "Next week, you’ll add more reasons to your opinion."
+ },
+ "carryLids": [
+  "18.1",
+  "18.2",
+  "18.3"
+ ],
+ "carryTitle": "Your writing this week"
 }

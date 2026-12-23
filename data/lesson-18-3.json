@@ -401,17 +401,12 @@
     "script": "Now show what you understood, in full sentences with details from the book. One, how does Jemmy know who Hold-Your-Nose Billy is, and what does that tell us about how famous Billy is? Two, when the prince says who he is, the outlaws don't bow. What do they do instead? Three, Jemmy jabbed the prince to keep him quiet. Was that the right thing to do? Use a detail to back up your answer. For a challenge, pick Scholar and add one more detail."
    },
    {
-    "id": "write",
+    "id": "wwgoal",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
-    "todo": "Write one example from the book. Start with: For example, in Chapter.",
-    "script": "You have a claim and a reason. Today you'll prove your reason with an example from the book. Clara's reason was, Prince Brat enjoys watching Jemmy get whipped. To prove it, she found a real moment. For example, in Chapter 2, the prince tells the tutor, ten whacks at least. Always name the chapter, so your reader can find it. Now write one example of your own. Start with, For example, in Chapter. Then copy it into your document."
+    "fold": [],
+    "label": "Opti: today’s goal",
+    "todo": "Tap Opti: today’s goal and listen. Then find Example on the path below. That’s your step today.",
+    "script": "You have a claim and a reason. Today, you prove the reason with an example from the book, and you name the chapter. For example: the wolf huffs and puffs and blows the straw house in. That’s a real moment from the story. When you name where it happens, a reader can go find it. Watch Clara find her example."
    }
   ],
   "cards": {}
@@ -436,5 +431,110 @@
     "why": "He stays calm and tries a trick to protect them. That takes courage."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara finds an example",
+  "doc": "One reason is that he wants Jemmy whipped hard for things the prince did.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "My reason says the prince wants Jemmy whipped hard. Now I need proof from the book."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "find": "One reason is that he wants Jemmy whipped hard for things the prince did.",
+    "text": "\nFor example, in Chapter 2, the prince tells the tutor to give ten whacks at least, good and hard.",
+    "say": "For example, in Chapter 2, the prince tells the tutor to give ten whacks at least, good and hard."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "in Chapter 2",
+    "say": "You named the chapter. Now any reader can go find it."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "ten whacks at least, good and hard",
+    "say": "And it matches the reason. The prince asks for the whipping himself."
+   }
+  ],
+  "end": "Now it’s your turn. Find one moment in your book. Start with For example, in Chapter.",
+  "ask": {
+   "who": "clara",
+   "q": "What will you do first?",
+   "opts": [
+    {
+     "t": "Flip back through my book",
+     "reply": "Good plan. Look for a moment that made you feel something about your character."
+    },
+    {
+     "t": "Reread my reason",
+     "reply": "Smart. Your example has to match it."
+    },
+    {
+     "t": "Pick a chapter",
+     "reply": "Nice. Then skim it for your character’s name."
+    },
+    {
+     "t": "I’m stuck",
+     "reply": "Think of the moment you remember best. Which chapter was it in?"
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Reason: Goldilocks takes things that aren’t hers. Which example proves it?",
+   "opts": [
+    {
+     "t": "She eats all of Baby Bear’s porridge.",
+     "ok": true,
+     "why": "Yes! The porridge isn’t hers, and she takes it. That proves the reason."
+    },
+    {
+     "t": "She runs out of the house.",
+     "ok": false,
+     "why": "That happens at the end. But does running away show taking things?"
+    },
+    {
+     "t": "Papa Bear’s porridge is too hot.",
+     "ok": false,
+     "why": "That’s about the porridge. What does Goldilocks do that shows taking?"
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My example",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My example",
+  "min": 30,
+  "items": [
+   "I started with For example, in Chapter.",
+   "My example really happens in that chapter.",
+   "My example matches my reason."
+  ],
+  "next": "Next time, you’ll check your claim, reason and example."
+ },
+ "carryLids": [
+  "18.1",
+  "18.2"
+ ],
+ "carryTitle": "Your claim and reason"
 }

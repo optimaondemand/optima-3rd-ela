@@ -7044,10 +7044,11 @@ function buildWhy() {
      - a new step scrolls so its direction sits right under the tabs
    ══════════════════════════════════════════════════════════════ */
 function buildRefresh() {
+  /* the 5-week path (.g3-arc) replaces the older "What you are writing" card, so the card leaves the page (not just hidden: a hidden block would still be an empty step).
+     Runs before the refresh check: Q3/Q4 pages got the refreshed Writer's Workshop (week 18 on) without the rest of the refresh. */
+  document.querySelectorAll('.tab-panel .activity').forEach(function (a) { if (a.querySelector('.g3-arc')) a.querySelectorAll('.spk-goal, .spk-write-tools, .spk-wc' + (DATA.refresh ? '' : ', .spk-earlier')).forEach(function (g) { g.remove(); }); });
   if (!DATA.refresh) return;
   document.body.classList.add('g3-r1');
-  /* the 5-week path (.g3-arc) replaces the older "What you are writing" card, so the card leaves the page (not just hidden: a hidden block would still be an empty step) */
-  document.querySelectorAll('.tab-panel .activity').forEach(function (a) { if (a.querySelector('.g3-arc')) a.querySelectorAll('.spk-goal, .spk-write-tools, .spk-wc').forEach(function (g) { g.remove(); }); });
   var EMO = /^\s*((?:\p{Extended_Pictographic}️?‍?)+)\s*/u;
   document.querySelectorAll('.tab-panel .activity').forEach(function (a) {
     var head = a.querySelector(':scope > .activity-head'), t = head && head.querySelector('.activity-title');
