@@ -1,0 +1,391 @@
+{
+ "week": 24,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ"
+ },
+ "clips": [
+  {
+   "lesson": "24.1",
+   "kind": "teach",
+   "key": "g3ela-24-1-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now answer in full sentences, with details from the article. One, what is the central idea? Say it in one sentence. Two, explain one cause and effect. Use because or so that. Three, in The Whipping Boy, the boys run away from a castle. How would its walls and gates make that easy, and hard?",
+   "chars": 291,
+   "file": "assets/audio/guide/opti/g3ela-24-1-teach-chq.mp3"
+  },
+  {
+   "lesson": "24.1",
+   "kind": "teach",
+   "key": "g3ela-24-1-teach-copia",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's copia: one idea, said many ways. Let me try a different sentence first. The mason cut the stone. Box one, change the opener: In the cold morning, the mason cut the stone. Box two, a stronger verb: The mason chipped the stone. Box three, add a detail: The busy mason cut the heavy gray stone. Now it's your turn, one box at a time. If you get stuck, tap Show one way.",
+   "chars": 382,
+   "file": "assets/audio/guide/opti/g3ela-24-1-teach-copia.mp3"
+  },
+  {
+   "lesson": "24.1",
+   "kind": "teach",
+   "key": "g3ela-24-1-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. Look at the correct one first. The workers at Dover Castle built a great tower for King Henry the Second. Dover Castle is the name of one castle, so both words get capitals. King is a title right before a name. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 317,
+   "file": "assets/audio/guide/opti/g3ela-24-1-teach-dol.mp3"
+  },
+  {
+   "lesson": "24.1",
+   "kind": "teach",
+   "key": "g3ela-24-1-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the two Pause and Think questions first. Then read how castles were built, with your lens in mind. When you finish, try the Diligence Watch right after the article. You don't write your Pause and Think answers.",
+   "chars": 215,
+   "file": "assets/audio/guide/opti/g3ela-24-1-teach-read.mp3"
+  },
+  {
+   "lesson": "24.1",
+   "kind": "teach",
+   "key": "g3ela-24-1-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. A cause is why something happens. The effect is what happens. Castle builders did everything for a reason, and the article tells you why. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 268,
+   "file": "assets/audio/guide/opti/g3ela-24-1-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "24.1",
+   "kind": "teach",
+   "key": "g3ela-24-1-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you write the whole thing! Clara's first draft had only two short sentences. Her new one has a topic sentence, two details with facts, and a closing sentence. Write your whole paragraph in the box. Borrow a sentence frame if you get stuck.",
+   "chars": 245,
+   "file": "assets/audio/guide/opti/g3ela-24-1-teach-write.mp3"
+  },
+  {
+   "lesson": "24.2",
+   "kind": "teach",
+   "key": "g3ela-24-2-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now answer in full sentences. One, what is the central idea? Two, tell the steps to becoming a knight, with first, then and finally. Three, in The Whipping Boy, who comes closest to acting with chivalry by the end? Give one example.",
+   "chars": 232,
+   "file": "assets/audio/guide/opti/g3ela-24-2-teach-chq.mp3"
+  },
+  {
+   "lesson": "24.2",
+   "kind": "teach",
+   "key": "g3ela-24-2-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. Look at the correct one first. Sir William of Bath was dubbed a knight by King Edward at Windsor Castle. Sir and King are titles right before names. But knight stays small. It isn't a name. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 296,
+   "file": "assets/audio/guide/opti/g3ela-24-2-teach-dol.mp3"
+  },
+  {
+   "lesson": "24.2",
+   "kind": "teach",
+   "key": "g3ela-24-2-teach-poem",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here's a very silly poem by Lewis Carroll. Read it out loud. Brillig? Slithy toves? Those aren't real words! But you can still tell the toves are some kind of creature, because they do things. Find the real words and the made-up ones. Then say how you can tell what a made-up word is doing.",
+   "chars": 290,
+   "file": "assets/audio/guide/opti/g3ela-24-2-teach-poem.mp3"
+  },
+  {
+   "lesson": "24.2",
+   "kind": "teach",
+   "key": "g3ela-24-2-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the two Pause and Think questions first. Then read about knights. After that, try the Diligence Watch, and watch my video in the Read Like a Writer box before you write.",
+   "chars": 174,
+   "file": "assets/audio/guide/opti/g3ela-24-2-teach-read.mp3"
+  },
+  {
+   "lesson": "24.2",
+   "kind": "teach",
+   "key": "g3ela-24-2-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. Becoming a knight happened in steps. Each step had a reason: it got a boy ready for the next one. Ask why each step came first. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 258,
+   "file": "assets/audio/guide/opti/g3ela-24-2-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "24.2",
+   "kind": "teach",
+   "key": "g3ela-24-2-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Clara read her paragraph out loud and found a problem. Her paragraph was about servants, but one sentence was about knights. So she cut it. Read your paragraph out loud. Find a sentence that doesn't fit your topic, and fix it or cut it.",
+   "chars": 236,
+   "file": "assets/audio/guide/opti/g3ela-24-2-teach-write.mp3"
+  },
+  {
+   "lesson": "24.3",
+   "kind": "teach",
+   "key": "g3ela-24-3-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Four questions today, in full sentences. One, the central idea. Two, why towns grew near cathedrals, rivers and trade routes. Three, which details from The Whipping Boy seem real? Four, find two details that prove a town was loud, busy and smelly.",
+   "chars": 247,
+   "file": "assets/audio/guide/opti/g3ela-24-3-teach-chq.mp3"
+  },
+  {
+   "lesson": "24.3",
+   "kind": "teach",
+   "key": "g3ela-24-3-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. Look at the correct one first. In the market town of Shrewsbury, merchants from France sold silk and spices every Thursday. See the comma after Shrewsbury? It ends the opening part. And Thursday gets a capital, because the days of the week are names. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 357,
+   "file": "assets/audio/guide/opti/g3ela-24-3-teach-dol.mp3"
+  },
+  {
+   "lesson": "24.3",
+   "kind": "teach",
+   "key": "g3ela-24-3-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the two Pause and Think questions first. Then read about medieval towns. Look for what you could see, hear and smell. Then try the Diligence Watch and the Read Like a Writer box.",
+   "chars": 183,
+   "file": "assets/audio/guide/opti/g3ela-24-3-teach-read.mp3"
+  },
+  {
+   "lesson": "24.3",
+   "kind": "teach",
+   "key": "g3ela-24-3-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. Today's article helps you see, hear and smell a medieval town. Every busy sound and bad smell had a cause. Ask what caused it. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 257,
+   "file": "assets/audio/guide/opti/g3ela-24-3-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "24.3",
+   "kind": "teach",
+   "key": "g3ela-24-3-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you edit, like a careful scribe. Clara found two sentences with no capital at the start, and a number to write as a word. Check your paragraph with the checklist, one line at a time. Then write one mistake you fixed.",
+   "chars": 222,
+   "file": "assets/audio/guide/opti/g3ela-24-3-teach-write.mp3"
+  },
+  {
+   "lesson": "24.4",
+   "kind": "teach",
+   "key": "g3ela-24-4-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions to finish the unit, in full sentences. One, the central idea. Two, name two real things stories like The Whipping Boy get right, and one thing that might be made up. Three, what is the most important thing you learned, and how does it change the way you think about The Whipping Boy?",
+   "chars": 299,
+   "file": "assets/audio/guide/opti/g3ela-24-4-teach-chq.mp3"
+  },
+  {
+   "lesson": "24.4",
+   "kind": "teach",
+   "key": "g3ela-24-4-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. Look at the correct one first. Historians debate whether whipping boys really existed in the courts of England and France. England and France are names of countries, so they get capitals. Historians gets one too, because it starts the sentence. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 351,
+   "file": "assets/audio/guide/opti/g3ela-24-4-teach-dol.mp3"
+  },
+  {
+   "lesson": "24.4",
+   "kind": "teach",
+   "key": "g3ela-24-4-teach-poem",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here's Carroll's silly poem again. This time, you're the word maker! Make up two words of your own. Then use them in one sentence, so a listener can tell what they mean. Say it out loud. You don't need to write it.",
+   "chars": 214,
+   "file": "assets/audio/guide/opti/g3ela-24-4-teach-poem.mp3"
+  },
+  {
+   "lesson": "24.4",
+   "kind": "teach",
+   "key": "g3ela-24-4-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the two Pause and Think questions first. Then read the last article. Sort what is real from what stories made up. Then try the Diligence Watch and the Read Like a Writer box.",
+   "chars": 179,
+   "file": "assets/audio/guide/opti/g3ela-24-4-teach-read.mp3"
+  },
+  {
+   "lesson": "24.4",
+   "kind": "teach",
+   "key": "g3ela-24-4-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. Think like a history detective. Stories change real life for a reason. When you find something a story changed, ask why the storyteller changed it. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 278,
+   "file": "assets/audio/guide/opti/g3ela-24-4-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "24.4",
+   "kind": "teach",
+   "key": "g3ela-24-4-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Publishing day! Clara read her paragraph one last time with the checklist. Then she thought about what she did well, and what she'd change next time. Do the same with yours. Then write what you're most proud of.",
+   "chars": 211,
+   "file": "assets/audio/guide/opti/g3ela-24-4-teach-write.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-main1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap Now check your thinking. Then sort each sentence: main idea, detail, or off the topic.",
+   "chars": 90,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-main1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-main2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Remember box. Then tap the main idea in each paragraph.",
+   "chars": 64,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-main2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-main3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Remember box. Type the one word each set of details is about.",
+   "chars": 70,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-main3.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-main4",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap the off-topic sentence, or tap No mistake. Then tap See the answers and answer the question in the box.",
+   "chars": 107,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-main4.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-market",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the word on the basket. Tap the stall that sells it. A right answer brings a customer to the market.",
+   "chars": 105,
+   "file": "assets/audio/guide/opti/g3ela-how-market.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-morph-script1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about the questions. Tap See if you cracked it. Type the missing part of each word.",
+   "chars": 89,
+   "file": "assets/audio/guide/opti/g3ela-how-morph-script1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-poem-jab1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the poem out loud. Then find the real words and the made-up ones.",
+   "chars": 70,
+   "file": "assets/audio/guide/opti/g3ela-how-poem-jab1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-poem-jab2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the poem again. Then make up two words and use them in a sentence out loud.",
+   "chars": 80,
+   "file": "assets/audio/guide/opti/g3ela-how-poem-jab2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-suf1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the words. Tap See the Rule. Then sort all eight words.",
+   "chars": 59,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-suf1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-suf2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the rule. In each row, tap the word with the named ending.",
+   "chars": 63,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-suf2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-suf3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the rule. Tap each card to break the word apart.",
+   "chars": 53,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-suf3.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-suf4",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap Roll the dice. Pick an ending and say why. Tap Check my answer. Roll all six.",
+   "chars": 81,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-suf4.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-draft2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Write your whole paragraph: a topic sentence, two details, and a closing sentence.",
+   "chars": 82,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-draft2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-publish2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read your paragraph with the checklist. Then write what you are most proud of.",
+   "chars": 78,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-publish2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-revise",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read your paragraph out loud. Write the sentence you cut or fixed, and how you changed it.",
+   "chars": 90,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-revise.mp3"
+  }
+ ],
+ "total_chars": 7183
+}
