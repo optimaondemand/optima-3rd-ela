@@ -1,0 +1,431 @@
+{
+ "week": 20,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ"
+ },
+ "clips": [
+  {
+   "lesson": "20.1",
+   "kind": "teach",
+   "key": "g3ela-20-1-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. Answer in full sentences, with details from the book. One, when Cutwater comes back into the hut, what does the prince tell him? Two, why is Jemmy so surprised? Think about how the prince acted before. Three, is it a betrayal, or could there be another reason? For a challenge, pick Scholar, and add one more detail to each answer.",
+   "chars": 361,
+   "file": "assets/audio/guide/opti/g3ela-20-1-teach-chq.mp3"
+  },
+  {
+   "lesson": "20.1",
+   "kind": "teach",
+   "key": "g3ela-20-1-teach-copia",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Remember copia? It means saying one idea in many ways. Watch me try one first, with a different sentence. The outlaw rode away. Box one, change the opener: Without a word, the outlaw rode away. Box two, swap the verb for a stronger one: The outlaw galloped away. Box three, add a detail: The big outlaw rode away on the king's horse. Now it's your turn, one box at a time. If you get stuck, tap Show one way.",
+   "chars": 417,
+   "file": "assets/audio/guide/opti/g3ela-20-1-teach-copia.mp3"
+  },
+  {
+   "lesson": "20.1",
+   "kind": "teach",
+   "key": "g3ela-20-1-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. Look at the correct one first. The prince had crossed to the wicker basket and snatched up an uneaten apple tart. Nobody is talking, so there are no quotation marks. It starts with a capital letter, and a period ends it. Tap the yellow parts to see each rule. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 344,
+   "file": "assets/audio/guide/opti/g3ela-20-1-teach-dol.mp3"
+  },
+  {
+   "lesson": "20.1",
+   "kind": "teach",
+   "key": "g3ela-20-1-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Time to read. You met Chapter 11 last week, so skim it to remember what happened. Then slow down for Chapter 12. First, read the two Pause and Think questions below. In Chapter 12, Jemmy makes a plan to escape, and he needs the prince to say one thing to Cutwater. Watch what the prince says instead. Stop at each question, think, and keep reading.",
+   "chars": 348,
+   "file": "assets/audio/guide/opti/g3ela-20-1-teach-read.mp3"
+  },
+  {
+   "lesson": "20.1",
+   "kind": "teach",
+   "key": "g3ela-20-1-teach-spotlight",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here's something to think about. In Chapter 11, the prince refuses to go home, and Billy pulls off his belt. Jemmy steps in with a new plan. Jemmy has every reason to let the prince suffer. So why does he keep helping him? Keep that question with you while you read.",
+   "chars": 266,
+   "file": "assets/audio/guide/opti/g3ela-20-1-teach-spotlight.mp3"
+  },
+  {
+   "lesson": "20.1",
+   "kind": "teach",
+   "key": "g3ela-20-1-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. Sometimes a character doesn't say how he feels. So watch what he does instead. In Chapter 12, Jemmy dives under the straw to hide. He never says, I'm scared. What do his actions tell you? Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 318,
+   "file": "assets/audio/guide/opti/g3ela-20-1-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "20.1",
+   "kind": "teach",
+   "key": "g3ela-20-1-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Good writers prove what they say. Listen to Clara. Her weak example was: the prince watches Jemmy get whipped. Which chapter? What exactly happened? Her strong example names Chapter 2, and gives the prince's own words. Now find one example in your paragraph that needs a chapter number. Write it again with the chapter and a clear detail.",
+   "chars": 338,
+   "file": "assets/audio/guide/opti/g3ela-20-1-teach-write.mp3"
+  },
+  {
+   "lesson": "20.2",
+   "kind": "teach",
+   "key": "g3ela-20-2-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now answer in full sentences, with details from the book. One, tell Jemmy's escape step by step: how he gets out of the hut, what he does in the forest, and where he hides. Two, what does the prince say when Jemmy says, You betrayed me? Three, who is Betsy looking for, and which way does she point? For a challenge, pick Scholar, and add one more detail to each answer.",
+   "chars": 370,
+   "file": "assets/audio/guide/opti/g3ela-20-2-teach-chq.mp3"
+  },
+  {
+   "lesson": "20.2",
+   "kind": "teach",
+   "key": "g3ela-20-2-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one is from Chapter 13: Jemmy vanished into the wild green tangle. Jemmy is a name, so it starts with a capital. A period ends it. Now look at the sentence to fix. Dark and tangled both describe the same thing, so they need a comma between them. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 364,
+   "file": "assets/audio/guide/opti/g3ela-20-2-teach-dol.mp3"
+  },
+  {
+   "lesson": "20.2",
+   "kind": "teach",
+   "key": "g3ela-20-2-teach-poem",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here's a short poem about a little turtle. Is it a haiku? Let's check. A haiku has three lines: five beats, then seven, then five. And a haiku doesn't rhyme. Read the turtle poem out loud. Count the lines. Then listen to the ends of the lines. Do any of them rhyme? Now give two reasons it is not a haiku.",
+   "chars": 305,
+   "file": "assets/audio/guide/opti/g3ela-20-2-teach-poem.mp3"
+  },
+  {
+   "lesson": "20.2",
+   "kind": "teach",
+   "key": "g3ela-20-2-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Time to read Chapters 13 and 14. First, read the two Pause and Think questions below. Chapter 13 moves fast, so hang on. After the chase, listen to both sides of the argument. In Chapter 14, a girl comes through the woods calling for someone named Petunia. Then watch my video in the Read Like a Writer box before you try it.",
+   "chars": 325,
+   "file": "assets/audio/guide/opti/g3ela-20-2-teach-read.mp3"
+  },
+  {
+   "lesson": "20.2",
+   "kind": "teach",
+   "key": "g3ela-20-2-teach-spotlight",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about this before you read. The prince gave Jemmy away. Then, after the chase, the prince says, Then I forgive you. Forgive Jemmy? For what? Watch both boys while they argue. Each one thinks he is the one who got wronged.",
+   "chars": 227,
+   "file": "assets/audio/guide/opti/g3ela-20-2-teach-spotlight.mp3"
+  },
+  {
+   "lesson": "20.2",
+   "kind": "teach",
+   "key": "g3ela-20-2-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. When two people argue, listen to both sides. After the chase in Chapter 13, Jemmy and the prince argue. Jemmy is furious. But the prince has something to say too. Ask yourself: does each boy have a point? Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 335,
+   "file": "assets/audio/guide/opti/g3ela-20-2-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "20.2",
+   "kind": "teach",
+   "key": "g3ela-20-2-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Endings matter. Listen to Clara's first conclusion. It's fine, but it doesn't make you think. Her new one ends with a question: if no one ever teaches a prince to care about others, what kind of king will he become? Now that's an ending! Write your conclusion again. End with a question, or a challenge that starts with, If he never learns.",
+   "chars": 340,
+   "file": "assets/audio/guide/opti/g3ela-20-2-teach-write.mp3"
+  },
+  {
+   "lesson": "20.3",
+   "kind": "teach",
+   "key": "g3ela-20-3-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now answer in full sentences, with details from the book. One, what is mudlarking, and why does Jemmy do it? Two, the prince picks up a broken chair leg and asks if it's worth anything. What does that small moment show? Three, what is Jemmy feeling when he sees the prince standing alone in the road? For a challenge, pick Scholar, and add one more detail to each answer.",
+   "chars": 371,
+   "file": "assets/audio/guide/opti/g3ela-20-3-teach-chq.mp3"
+  },
+  {
+   "lesson": "20.3",
+   "kind": "teach",
+   "key": "g3ela-20-3-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one is from Chapter 15: He spotted a barrel stave and pounced upon it. That's two actions, spotted and pounced, joined by and. Two actions joined like that don't need a comma. Capital letter at the start, period at the end. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 342,
+   "file": "assets/audio/guide/opti/g3ela-20-3-teach-dol.mp3"
+  },
+  {
+   "lesson": "20.3",
+   "kind": "teach",
+   "key": "g3ela-20-3-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Time to read Chapter 15. First, read the two Pause and Think questions below. The tide is out, and the mud along the river has treasure in it, if you know where to look. Jemmy knows. Then a rickety old coach comes along. Stop at each question, think, and keep reading. After you read, do the Read Like a Writer box.",
+   "chars": 315,
+   "file": "assets/audio/guide/opti/g3ela-20-3-teach-read.mp3"
+  },
+  {
+   "lesson": "20.3",
+   "kind": "teach",
+   "key": "g3ela-20-3-teach-spotlight",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about this before you read. Jemmy says he'll give the prince the slip as soon as he can. He means it! But plans can change. Watch for the moment Jemmy looks back, and think about why he does what he does next.",
+   "chars": 215,
+   "file": "assets/audio/guide/opti/g3ela-20-3-teach-spotlight.mp3"
+  },
+  {
+   "lesson": "20.3",
+   "kind": "teach",
+   "key": "g3ela-20-3-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. Small things can tell you a lot about a character. On the mud flat in Chapter 15, watch what each boy picks up, and what each one says about it. What do those small moments show you? Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 313,
+   "file": "assets/audio/guide/opti/g3ela-20-3-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "20.3",
+   "kind": "teach",
+   "key": "g3ela-20-3-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you're the editor. Before anyone reads your paragraph, you check it. Go down the checklist one line at a time. Does every sentence start with a capital? Is there a comma before and, but, or so? Are names like Jemmy and Prince Brat capitalized? Fix what you find. Then write one mistake you fixed: what it was, and what it is now.",
+   "chars": 335,
+   "file": "assets/audio/guide/opti/g3ela-20-3-teach-write.mp3"
+  },
+  {
+   "lesson": "20.4",
+   "kind": "teach",
+   "key": "g3ela-20-4-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now look back and answer in full sentences, with details from the book. One, the prince gives Jemmy away, and later Jemmy goes back for him. What does that tell you about Jemmy? Two, how does Betsy's direction help the boys? Three, what danger is still coming at the end of Chapter 15? For a challenge, pick Scholar, and add one more detail to each answer.",
+   "chars": 356,
+   "file": "assets/audio/guide/opti/g3ela-20-4-teach-chq.mp3"
+  },
+  {
+   "lesson": "20.4",
+   "kind": "teach",
+   "key": "g3ela-20-4-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. Look at the correct one. Jemmy thought he saw a smile flash across the prince's face. The face belongs to the prince, so prince's needs an apostrophe before the s. Now look at the sentence to fix. Does something belong to someone there too? Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 347,
+   "file": "assets/audio/guide/opti/g3ela-20-4-teach-dol.mp3"
+  },
+  {
+   "lesson": "20.4",
+   "kind": "teach",
+   "key": "g3ela-20-4-teach-poem",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here's the turtle poem again. Today, turn it into a haiku. Remember, three lines, five beats, then seven, then five, and no rhyme. You can't fit everything in, so pick the best part. Maybe the box, or the puddle, or the rocks. Count the beats on your fingers. Say your haiku out loud. Then think: what did you leave out?",
+   "chars": 320,
+   "file": "assets/audio/guide/opti/g3ela-20-4-teach-poem.mp3"
+  },
+  {
+   "lesson": "20.4",
+   "kind": "teach",
+   "key": "g3ela-20-4-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There are no new chapters today. Instead, look back through Chapters 11 to 15 in your book. First, read the two Pause and Think questions below. One asks which event tells you the most about the prince. The other asks if Jemmy trusts the prince more now. Flip back through the pages to find clues. Then do the Read Like a Writer box.",
+   "chars": 333,
+   "file": "assets/audio/guide/opti/g3ela-20-4-teach-read.mp3"
+  },
+  {
+   "lesson": "20.4",
+   "kind": "teach",
+   "key": "g3ela-20-4-teach-spotlight",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at the whole week. In Chapter 12, the prince gives Jemmy away. In Chapter 15, Jemmy calls the prince his friend. Then he wonders why he said it! What happened in between? Was it the chase, the argument, Betsy, or the mud flat?",
+   "chars": 236,
+   "file": "assets/audio/guide/opti/g3ela-20-4-teach-spotlight.mp3"
+  },
+  {
+   "lesson": "20.4",
+   "kind": "teach",
+   "key": "g3ela-20-4-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] There are no new chapters today. Instead, look back. In Chapter 12, the prince gave Jemmy away. In Chapter 15, Jemmy went back for him. Something changed in between. Which moment do you think changed the story the most? Then tap one of the two lenses below to use while you look back. You don't need to write anything.",
+   "chars": 327,
+   "file": "assets/audio/guide/opti/g3ela-20-4-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "20.4",
+   "kind": "teach",
+   "key": "g3ela-20-4-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you finish your opinion paragraph. Clara checked hers by labeling every part: claim, reason, example, the other side, and conclusion. All five were there, so she was ready. Now label the parts in yours. Is anything missing? Then write one thing you're proud of, and one thing you'd make better next time.",
+   "chars": 310,
+   "file": "assets/audio/guide/opti/g3ela-20-4-teach-write.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-chase",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the question. Tap the answer you think is right. A right answer moves Jemmy one step closer to the hollow tree.",
+   "chars": 116,
+   "file": "assets/audio/guide/opti/g3ela-how-chase.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-prep1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap Now check your thinking. Then sort each phrase: where, when, or how.",
+   "chars": 72,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-prep1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-prep2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap Check yourself. Then tap every preposition in each sentence. Last, answer the question in the box.",
+   "chars": 102,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-prep2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-prep3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap Check yourself. Type a bank word in each blank. Tap Check My Answers. Then write two sentences.",
+   "chars": 99,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-prep3.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-morph-spect1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about the three questions. Tap See if you were right. Then type the missing word part in each box and tap Check My Work.",
+   "chars": 126,
+   "file": "assets/audio/guide/opti/g3ela-how-morph-spect1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-poem-haiku",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the poem out loud and count its lines. Then give two reasons it is not a haiku.",
+   "chars": 84,
+   "file": "assets/audio/guide/opti/g3ela-how-poem-haiku.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-poem-redo",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Make up a haiku about the turtle. Count 5, 7, 5, with no rhyme. Say it out loud.",
+   "chars": 80,
+   "file": "assets/audio/guide/opti/g3ela-how-poem-redo.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-beats",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say each word and clap its beats. In each row, tap the word with three syllables.",
+   "chars": 81,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-beats.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-softcg",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the eight words. Tap Now name the pattern. Then sort each word: soft or hard.",
+   "chars": 81,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-softcg.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-sort6",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say and clap the words in Group A and B. Tap See the Rule. Then sort the six words.",
+   "chars": 83,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-sort6.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-vocabflip2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Listen to each card. Guess the meaning, then flip the card. Then play the matching game.",
+   "chars": 88,
+   "file": "assets/audio/guide/opti/g3ela-how-vocabflip2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-anchor",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find one example in your paragraph. Write it again with the chapter number in it.",
+   "chars": 81,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-anchor.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-check",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Label the five parts of your paragraph. Write one thing you are proud of and one thing you would make better.",
+   "chars": 109,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-check.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-edit",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Check your paragraph with the checklist. Write one mistake you fixed.",
+   "chars": 69,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-edit.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-ending",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Write your conclusion again. End with a question or a challenge.",
+   "chars": 64,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-ending.mp3"
+  }
+ ],
+ "total_chars": 10113
+}
