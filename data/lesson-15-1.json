@@ -405,7 +405,13 @@
      "text": "\nsing + er = one who sings\ncold + er = more cold",
      "say": "So er has two jobs. Look at the base word. An action? Er means one who. A describing word? Er means more."
     }
-   ]
+   ],
+   "clips": [
+    "assets/audio/guide/demo/g3ela-15-1-morph-1.mp3",
+    "assets/audio/guide/demo/g3ela-15-1-morph-2.mp3",
+    "assets/audio/guide/demo/g3ela-15-1-morph-3.mp3"
+   ],
+   "endClip": "assets/audio/guide/demo/g3ela-15-1-morph-end.mp3"
   },
   {
    "id": "vocab",
@@ -433,7 +439,13 @@
      "text": "\nexhausted = very, very tired",
      "say": "After something long and hard, you’d feel very, very tired. So exhausted means very, very tired."
     }
-   ]
+   ],
+   "clips": [
+    "assets/audio/guide/demo/g3ela-15-1-vocab-1.mp3",
+    "assets/audio/guide/demo/g3ela-15-1-vocab-2.mp3",
+    "assets/audio/guide/demo/g3ela-15-1-vocab-3.mp3"
+   ],
+   "endClip": "assets/audio/guide/demo/g3ela-15-1-vocab-end.mp3"
   },
   {
    "id": "gram",
@@ -466,7 +478,14 @@
      "find": "calmly",
      "say": "Calmly tells how she whispered. A word that tells how or when an action happens is an adverb."
     }
-   ]
+   ],
+   "clips": [
+    "assets/audio/guide/demo/g3ela-15-1-gram-1.mp3",
+    "assets/audio/guide/demo/g3ela-15-1-gram-2.mp3",
+    "assets/audio/guide/demo/g3ela-15-1-gram-3.mp3",
+    "assets/audio/guide/demo/g3ela-15-1-gram-4.mp3"
+   ],
+   "endClip": "assets/audio/guide/demo/g3ela-15-1-gram-end.mp3"
   },
   {
    "id": "spell",
@@ -495,7 +514,13 @@
      "text": "\nar says /ar/, like car\nor says /or/, like corn",
      "say": "Bor has an r right after the o, too. It says or, like in corn. Two r-controlled syllables in one word."
     }
-   ]
+   ],
+   "clips": [
+    "assets/audio/guide/demo/g3ela-15-1-spell-1.mp3",
+    "assets/audio/guide/demo/g3ela-15-1-spell-2.mp3",
+    "assets/audio/guide/demo/g3ela-15-1-spell-3.mp3"
+   ],
+   "endClip": "assets/audio/guide/demo/g3ela-15-1-spell-end.mp3"
   }
  ],
  "clues": {
@@ -693,8 +718,24 @@
      "t": "I’m not sure yet",
      "reply": "Flip through your book and look at the chapter titles. They help you remember."
     }
+   ],
+   "clip": "assets/audio/guide/demo/g3ela-15-1-ww-ask.mp3",
+   "clips": [
+    "assets/audio/guide/demo/g3ela-15-1-ww-reply-1.mp3",
+    "assets/audio/guide/demo/g3ela-15-1-ww-reply-2.mp3",
+    "assets/audio/guide/demo/g3ela-15-1-ww-reply-3.mp3",
+    "assets/audio/guide/demo/g3ela-15-1-ww-reply-4.mp3"
    ]
-  }
+  },
+  "clips": [
+   "assets/audio/guide/demo/g3ela-15-1-ww-1.mp3",
+   "assets/audio/guide/demo/g3ela-15-1-ww-2.mp3",
+   "assets/audio/guide/demo/g3ela-15-1-ww-3.mp3",
+   "assets/audio/guide/demo/g3ela-15-1-ww-4.mp3",
+   "assets/audio/guide/demo/g3ela-15-1-ww-5.mp3",
+   "assets/audio/guide/demo/g3ela-15-1-ww-6.mp3"
+  ],
+  "endClip": "assets/audio/guide/demo/g3ela-15-1-ww-end.mp3"
  },
  "studio": {
   "boxes": [
