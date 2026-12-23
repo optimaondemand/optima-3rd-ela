@@ -1,0 +1,401 @@
+{
+ "week": 28,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ"
+ },
+ "clips": [
+  {
+   "lesson": "28.1",
+   "kind": "teach",
+   "key": "g3ela-28-1-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions, in full sentences, with details from the book. One, what Father Christmas's arrival stands for. Two, why each child gets a different kind of gift. Three, what Aslan seems to stand for so far.",
+   "chars": 208,
+   "file": "assets/audio/guide/opti/g3ela-28-1-teach-chq.mp3"
+  },
+  {
+   "lesson": "28.1",
+   "kind": "teach",
+   "key": "g3ela-28-1-teach-copia",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's copia: one idea, said many ways. Let me try a different sentence first. Peter smiled. Box one, change the opener: In the cold morning, Peter smiled. Box two, a stronger verb: Peter beamed. Box three, add a detail: Peter smiled at his shining new shield. Now it's your turn, one box at a time. If you get stuck, tap Show one way.",
+   "chars": 344,
+   "file": "assets/audio/guide/opti/g3ela-28-1-teach-copia.mp3"
+  },
+  {
+   "lesson": "28.1",
+   "kind": "teach",
+   "key": "g3ela-28-1-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. Lucy's coat wasn't warm enough, but she didn't complain about the cold. Lucy's shows belonging. Wasn't and didn't each join two words. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 264,
+   "file": "assets/audio/guide/opti/g3ela-28-1-teach-dol.mp3"
+  },
+  {
+   "lesson": "28.1",
+   "kind": "teach",
+   "key": "g3ela-28-1-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read Chapter 10 in your book, with your lens in mind. Listen for the jingling bells, and watch who arrives. Then try the Truth Watch and the three questions.",
+   "chars": 157,
+   "file": "assets/audio/guide/opti/g3ela-28-1-teach-read.mp3"
+  },
+  {
+   "lesson": "28.1",
+   "kind": "teach",
+   "key": "g3ela-28-1-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's this week's reading tip. Some things in a story stand for a bigger idea. Watch for things that keep coming back, like the snow, or Aslan's name. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 254,
+   "file": "assets/audio/guide/opti/g3ela-28-1-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "28.1",
+   "kind": "teach",
+   "key": "g3ela-28-1-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you write a symbol paragraph. Clara's first try just said Father Christmas came. Her new paragraph names the symbol, says what it stands for, and why it matters. Write yours the same way.",
+   "chars": 193,
+   "file": "assets/audio/guide/opti/g3ela-28-1-teach-write.mp3"
+  },
+  {
+   "lesson": "28.2",
+   "kind": "teach",
+   "key": "g3ela-28-2-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions, in full sentences. One, how the Witch acts when the snow melts. Two, one thing that keeps coming back, and what it stands for. Three, how Edmund has changed by the end of Chapter 11.",
+   "chars": 199,
+   "file": "assets/audio/guide/opti/g3ela-28-2-teach-chq.mp3"
+  },
+  {
+   "lesson": "28.2",
+   "kind": "teach",
+   "key": "g3ela-28-2-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. The Witch's wand turned the feasting creatures to stone, and the dwarf's whip couldn't make the reindeer go any faster. Witch's and dwarf's show belonging. Couldn't joins two words. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 311,
+   "file": "assets/audio/guide/opti/g3ela-28-2-teach-dol.mp3"
+  },
+  {
+   "lesson": "28.2",
+   "kind": "teach",
+   "key": "g3ela-28-2-teach-poem",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[curious] Here's a limerick by Edward Lear, the man who made them famous. Read it out loud, and listen to the last word of each line. Does it follow the pattern A, A, B, B, A? Answer out loud.",
+   "chars": 192,
+   "file": "assets/audio/guide/opti/g3ela-28-2-teach-poem.mp3"
+  },
+  {
+   "lesson": "28.2",
+   "kind": "teach",
+   "key": "g3ela-28-2-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read Chapter 11 in your book, with your lens in mind. Then try the Truth Watch, and watch my video in the Read Like a Writer box before you write.",
+   "chars": 146,
+   "file": "assets/audio/guide/opti/g3ela-28-2-teach-read.mp3"
+  },
+  {
+   "lesson": "28.2",
+   "kind": "teach",
+   "key": "g3ela-28-2-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. Snow has been in every chapter so far. Watch what happens to it in Chapter 11, and what that might mean. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 235,
+   "file": "assets/audio/guide/opti/g3ela-28-2-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "28.2",
+   "kind": "teach",
+   "key": "g3ela-28-2-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you make it precise. Clara swapped things are getting better for hope overcoming despair. Find one vague phrase in yours, and make it sharper.",
+   "chars": 148,
+   "file": "assets/audio/guide/opti/g3ela-28-2-teach-write.mp3"
+  },
+  {
+   "lesson": "28.3",
+   "kind": "teach",
+   "key": "g3ela-28-3-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions, in full sentences. One, what Peter does in his first battle. Two, what Aslan does next, and what it might mean. Three, how this connects to the four thrones.",
+   "chars": 174,
+   "file": "assets/audio/guide/opti/g3ela-28-3-teach-chq.mp3"
+  },
+  {
+   "lesson": "28.3",
+   "kind": "teach",
+   "key": "g3ela-28-3-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. Susan's horn rang out, and Peter ran to help, but Aslan's order meant the others didn't join the fight. Susan's and Aslan's show belonging. Didn't joins two words. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 293,
+   "file": "assets/audio/guide/opti/g3ela-28-3-teach-dol.mp3"
+  },
+  {
+   "lesson": "28.3",
+   "kind": "teach",
+   "key": "g3ela-28-3-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read Chapter 12 in your book, with your lens in mind. Part of it is a scary fight with a wolf. Peter is brave, and he is not hurt. Then try the Truth Watch and the three questions.",
+   "chars": 180,
+   "file": "assets/audio/guide/opti/g3ela-28-3-teach-read.mp3"
+  },
+  {
+   "lesson": "28.3",
+   "kind": "teach",
+   "key": "g3ela-28-3-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. Father Christmas gave Peter a sword. In Chapter 12, watch when Peter uses it, and what that shows about him. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 239,
+   "file": "assets/audio/guide/opti/g3ela-28-3-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "28.3",
+   "kind": "teach",
+   "key": "g3ela-28-3-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you put it together. Clara used a joining phrase, in addition to, to add her symbol paragraph to her response. Add yours the same way.",
+   "chars": 140,
+   "file": "assets/audio/guide/opti/g3ela-28-3-teach-write.mp3"
+  },
+  {
+   "lesson": "28.4",
+   "kind": "teach",
+   "key": "g3ela-28-4-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions to finish the week, in full sentences. One, your symbol and what it stands for. Two, why showing the thaw is stronger than just saying it. Three, a detail Lewis keeps bringing back, and why.",
+   "chars": 206,
+   "file": "assets/audio/guide/opti/g3ela-28-4-teach-chq.mp3"
+  },
+  {
+   "lesson": "28.4",
+   "kind": "teach",
+   "key": "g3ela-28-4-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. It's Susan's horn, and Peter doesn't stop to think. It's means it is. Susan's shows belonging. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 224,
+   "file": "assets/audio/guide/opti/g3ela-28-4-teach-dol.mp3"
+  },
+  {
+   "lesson": "28.4",
+   "kind": "teach",
+   "key": "g3ela-28-4-teach-poem",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Your turn to be the poet. Start with: There once was a. Lines one, two and five rhyme. Lines three and four are short, and they rhyme with each other. Say your limerick out loud.",
+   "chars": 178,
+   "file": "assets/audio/guide/opti/g3ela-28-4-teach-poem.mp3"
+  },
+  {
+   "lesson": "28.4",
+   "kind": "teach",
+   "key": "g3ela-28-4-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "No new chapters today. Look back at Chapters 10 to 12, and find the thing Lewis keeps bringing back. Then try the Truth Watch and the three questions.",
+   "chars": 150,
+   "file": "assets/audio/guide/opti/g3ela-28-4-teach-read.mp3"
+  },
+  {
+   "lesson": "28.4",
+   "kind": "teach",
+   "key": "g3ela-28-4-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. Look back at the things Lewis kept bringing back this week. Pick the one you think matters most. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 227,
+   "file": "assets/audio/guide/opti/g3ela-28-4-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "28.4",
+   "kind": "teach",
+   "key": "g3ela-28-4-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Last step: polish. Clara ended with what the symbols do for the reader. Read your whole response, and add your own closing sentence.",
+   "chars": 132,
+   "file": "assets/audio/guide/opti/g3ela-28-4-teach-write.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-apos1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap Now check your thinking. Then tap the five words that need an apostrophe.",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-apos1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-apos2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find what each apostrophe does. Tap Now check your thinking. Then tap every word that is wrong.",
+   "chars": 95,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-apos2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-apos3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the before and after. Put the apostrophes in the gray sentence.",
+   "chars": 68,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-apos3.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-pass4",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap Check yourself. Tap every word that needs fixing. Then tap See the answers.",
+   "chars": 79,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-pass4.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-look-ch1012",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 10 to 12. Then try the Truth Watch below.",
+   "chars": 63,
+   "file": "assets/audio/guide/opti/g3ela-how-look-ch1012.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-poem-lim3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the limerick out loud. Check it against A, A, B, B, A.",
+   "chars": 59,
+   "file": "assets/audio/guide/opti/g3ela-how-poem-lim3.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-poem-limw",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Make up your own limerick. Say it out loud.",
+   "chars": 43,
+   "file": "assets/audio/guide/opti/g3ela-how-poem-limw.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-end1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about the questions. Tap Now name the pattern. Then sort all eight words.",
+   "chars": 79,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-end1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-end3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the rule. Tap each card to build the new word.",
+   "chars": 51,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-end3.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-end4",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap Roll the dice. Decide which change the word needs. Tap Check my answer.",
+   "chars": 75,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-end4.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-thaw",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the word on the snow patch. Tap the right answer. A right answer melts the snow, and a flower comes up.",
+   "chars": 108,
+   "file": "assets/audio/guide/opti/g3ela-how-thaw.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-vsentence1012",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Choose one word. Write one sentence about Chapters 10 to 12.",
+   "chars": 60,
+   "file": "assets/audio/guide/opti/g3ela-how-vsentence1012.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-sym1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Write two or three sentences about one symbol from Chapter 10.",
+   "chars": 62,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-sym1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-sym2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Make one vague phrase in your symbol paragraph more precise.",
+   "chars": 60,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-sym2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-sym3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Add your symbol paragraph to your response, with a joining phrase.",
+   "chars": 66,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-sym3.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-sym4",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Polish your response. Add a closing sentence about what the symbols do.",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-sym4.mp3"
+  }
+ ],
+ "total_chars": 5910
+}
