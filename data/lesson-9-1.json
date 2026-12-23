@@ -415,7 +415,13 @@
      "text": "\n= not honest",
      "say": "Dis means not, or the opposite. Someone who is dishonest is not honest. They don’t tell the truth."
     }
-   ]
+   ],
+   "clips": [
+    "assets/audio/guide/demo/g3ela-9-1-morph-1.mp3",
+    "assets/audio/guide/demo/g3ela-9-1-morph-2.mp3",
+    "assets/audio/guide/demo/g3ela-9-1-morph-3.mp3"
+   ],
+   "endClip": "assets/audio/guide/demo/g3ela-9-1-morph-end.mp3"
   },
   {
    "id": "vocab",
@@ -449,7 +455,14 @@
      "text": "\ncommanding = giving an order that must be followed",
      "say": "So commanding means giving an order that must be followed."
     }
-   ]
+   ],
+   "clips": [
+    "assets/audio/guide/demo/g3ela-9-1-vocab-1.mp3",
+    "assets/audio/guide/demo/g3ela-9-1-vocab-2.mp3",
+    "assets/audio/guide/demo/g3ela-9-1-vocab-3.mp3",
+    "assets/audio/guide/demo/g3ela-9-1-vocab-4.mp3"
+   ],
+   "endClip": "assets/audio/guide/demo/g3ela-9-1-vocab-end.mp3"
   },
   {
    "id": "gram",
@@ -489,7 +502,15 @@
      "text": "Grandpa Joe’s",
      "say": "Grandpa Joe’s bean plants. Now you can tell who owns what."
     }
-   ]
+   ],
+   "clips": [
+    "assets/audio/guide/demo/g3ela-9-1-gram-1.mp3",
+    "assets/audio/guide/demo/g3ela-9-1-gram-2.mp3",
+    "assets/audio/guide/demo/g3ela-9-1-gram-3.mp3",
+    "assets/audio/guide/demo/g3ela-9-1-gram-4.mp3",
+    "assets/audio/guide/demo/g3ela-9-1-gram-5.mp3"
+   ],
+   "endClip": "assets/audio/guide/demo/g3ela-9-1-gram-end.mp3"
   },
   {
    "id": "spell",
@@ -524,7 +545,14 @@
      "text": "hurry + ing = hurrying",
      "say": "Ing starts with i. Two i’s in a row would look strange, so the y stays: hurrying."
     }
-   ]
+   ],
+   "clips": [
+    "assets/audio/guide/demo/g3ela-9-1-spell-1.mp3",
+    "assets/audio/guide/demo/g3ela-9-1-spell-2.mp3",
+    "assets/audio/guide/demo/g3ela-9-1-spell-3.mp3",
+    "assets/audio/guide/demo/g3ela-9-1-spell-4.mp3"
+   ],
+   "endClip": "assets/audio/guide/demo/g3ela-9-1-spell-end.mp3"
   }
  ],
  "clues": {
@@ -720,8 +748,24 @@
      "t": "I’m not sure yet",
      "reply": "Ask: what would make it really hard for my character to get what they want?"
     }
+   ],
+   "clip": "assets/audio/guide/demo/g3ela-9-1-ww-ask.mp3",
+   "clips": [
+    "assets/audio/guide/demo/g3ela-9-1-ww-reply-1.mp3",
+    "assets/audio/guide/demo/g3ela-9-1-ww-reply-2.mp3",
+    "assets/audio/guide/demo/g3ela-9-1-ww-reply-3.mp3",
+    "assets/audio/guide/demo/g3ela-9-1-ww-reply-4.mp3"
    ]
-  }
+  },
+  "clips": [
+   "assets/audio/guide/demo/g3ela-9-1-ww-1.mp3",
+   "assets/audio/guide/demo/g3ela-9-1-ww-2.mp3",
+   "assets/audio/guide/demo/g3ela-9-1-ww-3.mp3",
+   "assets/audio/guide/demo/g3ela-9-1-ww-4.mp3",
+   "assets/audio/guide/demo/g3ela-9-1-ww-5.mp3",
+   "assets/audio/guide/demo/g3ela-9-1-ww-6.mp3"
+  ],
+  "endClip": "assets/audio/guide/demo/g3ela-9-1-ww-end.mp3"
  },
  "studio": {
   "boxes": [
