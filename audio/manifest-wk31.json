@@ -1,0 +1,411 @@
+{
+ "week": 31,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ"
+ },
+ "clips": [
+  {
+   "lesson": "31.1",
+   "kind": "teach",
+   "key": "g3ela-31-1-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions, in full sentences. One, what Text 1 says courage is, in your own words. Two, one big moment and one quiet moment of courage from the text. Three, a character from this year's books who fits.",
+   "chars": 207,
+   "file": "assets/audio/guide/opti/g3ela-31-1-teach-chq.mp3"
+  },
+  {
+   "lesson": "31.1",
+   "kind": "teach",
+   "key": "g3ela-31-1-teach-copia",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's copia: one idea, said many ways. Let me try a different sentence first. Grace rowed. Box one, change the opener: Through the storm, Grace rowed. Box two, a stronger verb: Grace pulled hard on the oars. Box three, add a detail: Grace rowed toward the wreck as the waves crashed. Now you try it with the sentence from Text 1.",
+   "chars": 339,
+   "file": "assets/audio/guide/opti/g3ela-31-1-teach-copia.mp3"
+  },
+  {
+   "lesson": "31.1",
+   "kind": "teach",
+   "key": "g3ela-31-1-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. Bravery isn't the absence of fear; it's choosing to act anyway. Isn't joins is and not. It's joins it and is. The mark in the middle, a semicolon, joins two complete thoughts that belong together. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 326,
+   "file": "assets/audio/guide/opti/g3ela-31-1-teach-dol.mp3"
+  },
+  {
+   "lesson": "31.1",
+   "kind": "teach",
+   "key": "g3ela-31-1-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read Text 1, What Is Courage?, with your lens in mind. Ask: what does this author say courage is, and what is it not? Then try the Courage Watch and the three questions.",
+   "chars": 169,
+   "file": "assets/audio/guide/opti/g3ela-31-1-teach-read.mp3"
+  },
+  {
+   "lesson": "31.1",
+   "kind": "teach",
+   "key": "g3ela-31-1-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's this week's reading tip. Two authors can write about the same topic and still say different things about it. This week the topic is courage. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 250,
+   "file": "assets/audio/guide/opti/g3ela-31-1-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "31.1",
+   "kind": "teach",
+   "key": "g3ela-31-1-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you plan. Clara wrote down what Text 1 says courage is, a character who shows it, and her claim. Plan yours in the box.",
+   "chars": 125,
+   "file": "assets/audio/guide/opti/g3ela-31-1-teach-write.mp3"
+  },
+  {
+   "lesson": "31.2",
+   "kind": "teach",
+   "key": "g3ela-31-2-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions, in full sentences. One, two details that show Mira's courage. Two, how Mira fits what Text 1 says. Three, which way of showing courage you think is stronger, and why.",
+   "chars": 183,
+   "file": "assets/audio/guide/opti/g3ela-31-2-teach-chq.mp3"
+  },
+  {
+   "lesson": "31.2",
+   "kind": "teach",
+   "key": "g3ela-31-2-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. Although Mira was afraid, she walked onto the bridge. Although starts the opening part. A comma closes the opening part, and Mira is a name. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 270,
+   "file": "assets/audio/guide/opti/g3ela-31-2-teach-dol.mp3"
+  },
+  {
+   "lesson": "31.2",
+   "kind": "teach",
+   "key": "g3ela-31-2-teach-poem",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[curious] Here's a poem by Amy Lowell about the moon. Read it out loud. What are the fish-ponds compared to? That's a metaphor. Then make up a short poem of your own, and say it out loud.",
+   "chars": 187,
+   "file": "assets/audio/guide/opti/g3ela-31-2-teach-poem.mp3"
+  },
+  {
+   "lesson": "31.2",
+   "kind": "teach",
+   "key": "g3ela-31-2-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read Text 2, The Choice at the Bridge. It's a made-up story. The author never uses the word brave. Watch how the story shows it. Then try the Courage Watch, and watch my video in the Read Like a Writer box.",
+   "chars": 206,
+   "file": "assets/audio/guide/opti/g3ela-31-2-teach-read.mp3"
+  },
+  {
+   "lesson": "31.2",
+   "kind": "teach",
+   "key": "g3ela-31-2-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. A story often shows courage instead of telling it. Look for what a character does, thinks and says. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 230,
+   "file": "assets/audio/guide/opti/g3ela-31-2-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "31.2",
+   "kind": "teach",
+   "key": "g3ela-31-2-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you write your opening. Clara named both texts, said what they agree on, and said how they are different. Write yours.",
+   "chars": 124,
+   "file": "assets/audio/guide/opti/g3ela-31-2-teach-write.mp3"
+  },
+  {
+   "lesson": "31.3",
+   "kind": "teach",
+   "key": "g3ela-31-3-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions, in full sentences. One, the idea from Text 1 you want to use. Two, the detail from Mira's story that proves it. Three, a character from this year who shows the same courage.",
+   "chars": 190,
+   "file": "assets/audio/guide/opti/g3ela-31-3-teach-chq.mp3"
+  },
+  {
+   "lesson": "31.3",
+   "kind": "teach",
+   "key": "g3ela-31-3-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. The author of Text 1 defines courage, and the story in Text 2 shows it in action. Text 1 and Text 2 are the names of the texts, so they get capitals. A comma goes before and. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 304,
+   "file": "assets/audio/guide/opti/g3ela-31-3-teach-dol.mp3"
+  },
+  {
+   "lesson": "31.3",
+   "kind": "teach",
+   "key": "g3ela-31-3-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "No new text today. Read both texts again, slowly, and collect your best details: one from Text 1 and one from Text 2. Then try the Courage Watch and the three questions.",
+   "chars": 169,
+   "file": "assets/audio/guide/opti/g3ela-31-3-teach-read.mp3"
+  },
+  {
+   "lesson": "31.3",
+   "kind": "teach",
+   "key": "g3ela-31-3-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. Same topic, different message? Check what each author chose to show you, and how the two texts fit together. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 239,
+   "file": "assets/audio/guide/opti/g3ela-31-3-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "31.3",
+   "kind": "teach",
+   "key": "g3ela-31-3-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you write the middle. Clara wrote one paragraph about Text 1 and one about Text 2, then showed how they connect. Write yours.",
+   "chars": 131,
+   "file": "assets/audio/guide/opti/g3ela-31-3-teach-write.mp3"
+  },
+  {
+   "lesson": "31.4",
+   "kind": "teach",
+   "key": "g3ela-31-4-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Four questions today. One, your closing paragraph. Two, your best piece of evidence and why it works. Three, the character from this year who showed the most courage. Four, talk it over with someone at home.",
+   "chars": 207,
+   "file": "assets/audio/guide/opti/g3ela-31-4-teach-chq.mp3"
+  },
+  {
+   "lesson": "31.4",
+   "kind": "teach",
+   "key": "g3ela-31-4-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. After thinking about all four novels, I decided that courage looks different every time. After starts the opening part, and a comma closes it. I is always a capital. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 295,
+   "file": "assets/audio/guide/opti/g3ela-31-4-teach-dol.mp3"
+  },
+  {
+   "lesson": "31.4",
+   "kind": "teach",
+   "key": "g3ela-31-4-teach-poem",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Your last poem job this week: make up a poem of your own and say it out loud. Then name it, like a poet. Which form did you choose? Which figure of speech did you use?",
+   "chars": 167,
+   "file": "assets/audio/guide/opti/g3ela-31-4-teach-poem.mp3"
+  },
+  {
+   "lesson": "31.4",
+   "kind": "teach",
+   "key": "g3ela-31-4-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "No new text today. Read both texts one last time, and pick your strongest detail for your closing. Then try the Courage Watch and the questions.",
+   "chars": 144,
+   "file": "assets/audio/guide/opti/g3ela-31-4-teach-read.mp3"
+  },
+  {
+   "lesson": "31.4",
+   "kind": "teach",
+   "key": "g3ela-31-4-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. Before you finish, say what is alike and what is different about the two texts, in one sentence each. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 232,
+   "file": "assets/audio/guide/opti/g3ela-31-4-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "31.4",
+   "kind": "teach",
+   "key": "g3ela-31-4-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Last step: finish. Clara wrote a closing that says her claim in a new way. Put your whole comparison together, and check your capitals and end marks.",
+   "chars": 149,
+   "file": "assets/audio/guide/opti/g3ela-31-4-teach-write.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-spiral1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap Now check your thinking. Then tap all six words that need fixing.",
+   "chars": 69,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-spiral1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-types2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about the questions. Tap Now check your thinking. Then tap the four words that are wrong.",
+   "chars": 95,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-types2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-morph-ps1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about the questions. Tap See what was hiding. Type the missing part in each box.",
+   "chars": 86,
+   "file": "assets/audio/guide/opti/g3ela-how-morph-ps1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-poem-moon",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the poem out loud. Find the metaphor. Make up your own short poem.",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-how-poem-moon.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-poem-name",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Make up a poem and say it out loud. Name its form and one figure of speech.",
+   "chars": 75,
+   "file": "assets/audio/guide/opti/g3ela-how-poem-name.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-read-t1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read Text 1. Then try the Courage Watch below.",
+   "chars": 46,
+   "file": "assets/audio/guide/opti/g3ela-how-read-t1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-read-t2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read Text 2. Then try the Courage Watch below.",
+   "chars": 46,
+   "file": "assets/audio/guide/opti/g3ela-how-read-t2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-row",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the word on the boat. Tap the right answer. Each right answer is one pull on the oars.",
+   "chars": 91,
+   "file": "assets/audio/guide/opti/g3ela-how-row.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-rwm-text",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the sentence from the text. Then do the three parts in order. Write one sentence in each box.",
+   "chars": 98,
+   "file": "assets/audio/guide/opti/g3ela-how-rwm-text.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-ps1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about the questions. Tap Now name the pattern. Then sort all eight words.",
+   "chars": 79,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-ps1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-split2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the rule. Tap every word with three or more syllables.",
+   "chars": 59,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-split2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-talk",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask someone at home the question. Listen all the way to the end and ask one question. Then write what you learned in the box.",
+   "chars": 125,
+   "file": "assets/audio/guide/opti/g3ela-how-talk.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-vsentence-yr",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Choose one word. Write one sentence about a moment from a book.",
+   "chars": 63,
+   "file": "assets/audio/guide/opti/g3ela-how-vsentence-yr.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-c1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Plan in the box: what Text 1 says, a character, and your claim.",
+   "chars": 63,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-c1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-c2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Write your opening: name both texts, what they agree on, and how they differ.",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-c2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-c3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Write one paragraph for each text, and one sentence that connects them.",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-c3.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-c4",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Write your whole comparison: opening, two paragraphs and a closing.",
+   "chars": 67,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-c4.mp3"
+  }
+ ],
+ "total_chars": 6124
+}
