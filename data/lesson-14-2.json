@@ -1,0 +1,550 @@
+{
+ "refresh": 1,
+ "wsprog": 1,
+ "writingFocus": "publish",
+ "carryLids": [
+  "14.1"
+ ],
+ "carryTitle": "Your edited story",
+ "connector": "Last time, Despereaux went down into the dungeon, and you edited your story. Today Mig finally says what she wants, and you fix the talking in your story.",
+ "transcripts": {
+  "welcome": "Welcome back! Last time, Despereaux took hold of a rat’s tail and followed him into the dark. Today, the story goes back in time to Mig, the princess and Roscuro. Here’s something to watch for: someone finally asks Mig what she wants. What does she say?"
+ },
+ "glossary": [
+  {
+   "w": "character change",
+   "m": "how a character is different at the end of a story than at the beginning"
+  },
+  {
+   "w": "publish",
+   "m": "to make your writing ready to share with readers"
+  },
+  {
+   "w": "edit",
+   "m": "to fix capitals, punctuation and spelling"
+  },
+  {
+   "w": "series",
+   "m": "a list of three or more things, like eggs, milk, and bread"
+  },
+  {
+   "w": "prefix",
+   "m": "a word part added to the front of a word, like over in overfill"
+  },
+  {
+   "w": "open syllable",
+   "m": "a syllable that ends with a vowel, so the vowel is long: ti in tiger"
+  },
+  {
+   "w": "quest",
+   "m": "a long, hard trip to do something important"
+  },
+  {
+   "w": "dungeon",
+   "m": "a dark prison under a castle"
+  },
+  {
+   "w": "metaphor",
+   "m": "calling one thing another thing, with no like or as: life is a bird"
+  }
+ ],
+ "sayWords": [
+  "unpleasant",
+  "vengeful",
+  "contemplate",
+  "sentiment"
+ ],
+ "notes": {
+  "wgrd": "Good readers notice how characters change from the beginning of a story to the end.",
+  "vocab": [
+   [
+    "unpleasant",
+    "not nice; not enjoyable"
+   ],
+   [
+    "vengeful",
+    "wanting to get back at someone"
+   ],
+   [
+    "contemplate",
+    "to think about something for a long time"
+   ],
+   [
+    "sentiment",
+    "a feeling or idea that someone says"
+   ]
+  ],
+  "wordParts": "The prefix over can mean too much. Cover it, and a real word is left: over + fill = overfill.",
+  "grammar": "In a list of three or more things, put a comma after each thing except the last, and one before and: a hat, a scarf, and gloves.",
+  "spelling": "An open syllable ends with a vowel, so the vowel is long. Try splitting before a single middle consonant: si · lent."
+ },
+ "dol": {
+  "a": {
+   "raw": "my favorite colors are red blue and green",
+   "fixed": "<strong>M</strong>y favorite colors are red<strong>,</strong> blue<strong>,</strong> and green<strong>.</strong>",
+   "why": "The sentence starts with a capital. Red, blue and green are a list of three, so put a comma after red and after blue. The sentence ends with a period."
+  },
+  "b": {
+   "raw": "grandpa grows beans corn and squash",
+   "fixed": "<strong>G</strong>randpa grows beans<strong>,</strong> corn<strong>,</strong> and squash<strong>.</strong>",
+   "why": "Grandpa is used as a name, so it starts with a capital. Beans, corn and squash are a list of three, so put a comma after beans and after corn. The sentence ends with a period."
+  }
+ },
+ "flags": {
+  "journal-q2": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q3": {
+   "quote": false,
+   "count": 2
+  }
+ },
+ "scholar": {
+  "journal-q2": "… and tell what the princess says she wants, too.",
+  "journal-q3": "… and tell what Mig puts on her head."
+ },
+ "virtue": {
+  "name": "kindness",
+  "title": "Kindness Watch: Was it kind?",
+  "items": [
+   {
+    "t": "The princess asks, “What do you want, Mig?”",
+    "ok": true,
+    "why": "Nobody ever asked Mig what she wanted. The princess does."
+   },
+   {
+    "t": "Roscuro tells Mig that she will never look like a princess.",
+    "ok": false,
+    "why": "He says it to hurt her feelings."
+   },
+   {
+    "t": "The princess holds Mig’s hand and says she misses her mother, too.",
+    "ok": true,
+    "why": "She shows Mig she understands how she feels."
+   }
+  ]
+ },
+ "since": {
+  "reveal": {
+   "14.1": "He takes him to the princess. Despereaux sees light!"
+  }
+ },
+ "predict": {
+  "title": "What will happen next?",
+  "sub": "Make a guess. Next lesson, Opti will show you if you were right.",
+  "q": "In Chapter 50, Despereaux finally finds the princess. What do you think Roscuro will do?",
+  "opts": [
+   "Block his way",
+   "Run away",
+   "Say he’s sorry"
+  ]
+ },
+ "wordgame": {
+  "type": "tower",
+  "title": "Into the Dark",
+  "sub": "Despereaux heads down into the dungeon. Every right answer lights a candle along the way.",
+  "look": "This is a castle tower at night. Tiny stairs zig-zag up the stone wall. You light 8 steps each day this week. On Day 4 you reach the glowing window at the top.",
+  "todo": "Read the question. Tap the answer you think is right. A right answer lights the next step.",
+  "win": "Today’s 8 steps are lit. Come back next lesson to climb higher.",
+  "winWeek": "You lit the whole dungeon, all the way to the princess!",
+  "items": [
+   {
+    "title": "Find the base word",
+    "q": "What is the base word in <b>overgrown</b>?",
+    "opts": [
+     "grown",
+     "overg"
+    ],
+    "a": 0,
+    "why": "over + grown. An overgrown yard has grass that grew too much.",
+    "miss": {
+     "1": "Overg isn’t a word. Cover the over. What’s left?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "What does it mean?",
+    "q": "What does <b>overpay</b> mean?",
+    "opts": [
+     "to pay too little",
+     "to pay too much"
+    ],
+    "a": 1,
+    "why": "over + pay. Over means too much, so you pay more than you should.",
+    "miss": {
+     "0": "Over means too much. Does overpay sound like too little, or too much?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Pick the word",
+    "q": "Which word means <b>to use too much</b>?",
+    "opts": [
+     "overuse",
+     "useful"
+    ],
+    "a": 0,
+    "why": "over + use = overuse.",
+    "miss": {
+     "1": "Useful means full of use. Which word starts with over, meaning too much?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Too much or not?",
+    "q": "Does over mean too much in <b>overhead</b>?",
+    "opts": [
+     "Yes, it means too much head",
+     "No, it means up above you"
+    ],
+    "a": 1,
+    "why": "An airplane flying overhead is above you. Here over tells where, not too much.",
+    "miss": {
+     "0": "Is overhead too much head? Or something up above you?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Where does it split?",
+    "q": "How do you split <b>solo</b> into syllables?",
+    "opts": [
+     "sol · o",
+     "so · lo"
+    ],
+    "a": 1,
+    "why": "So ends with the vowel, so the o is long: so · lo.",
+    "miss": {
+     "0": "Say it. Is the first o long, like in go? Then split right after it."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Open or not?",
+    "q": "Which word starts with an open syllable?",
+    "opts": [
+     "crazy",
+     "crackle"
+    ],
+    "a": 0,
+    "why": "Cra ends with the vowel, so the a is long: cra · zy.",
+    "miss": {
+     "1": "Crack ends in k, so the a is short. Which one has a long a?"
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Where does it split?",
+    "q": "How do you split <b>raven</b> into syllables?",
+    "opts": [
+     "ra · ven",
+     "rav · en"
+    ],
+    "a": 0,
+    "why": "Ra ends with the vowel, so the a is long: ra · ven.",
+    "miss": {
+     "1": "Say it. Is the a long, like in cake? Then split right after it."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Long vowel?",
+    "q": "Which word has a long vowel in its first syllable?",
+    "opts": [
+     "itchy",
+     "item"
+    ],
+    "a": 1,
+    "why": "I ends the syllable, so it says its name: i · tem.",
+    "miss": {
+     "0": "Itch ends in ch, so the i is short. Which one says its name?"
+    },
+    "s": "spell"
+   }
+  ]
+ },
+ "miss": {
+  "match": {
+   "unpleasant": "Holding a rat’s tail feels scaly and cold. Which meaning is about not nice?",
+   "vengeful": "The rats want to get back at mice. Which meaning is about getting back at someone?",
+   "contemplate": "What Despereaux sees is too horrible to think about. Which meaning is about thinking for a long time?",
+   "sentiment": "Mig has heard many times that nobody cares what she wants. Which meaning is about a feeling or idea someone says?"
+  },
+  "morph": {
+   "overheat": "Cover the over. Heat is left. Over means too much. Which meaning is about too hot?",
+   "overtired": "Cover the over. Tired is left. Over means too much. Which meaning is about too tired?",
+   "overspend": "Cover the over. Spend is left. Over means too much. Which meaning is about spending too much?",
+   "overwater": "Cover the over. Water is left. Over means too much. Which meaning is about too much water?"
+  },
+  "spot": {
+   "gspot1": "Count the things Despereaux had: a needle, thread, courage. Which one is missing its comma?",
+   "gspot2": "Count the things in the soup: garlic, chicken, watercress. Which one is missing its comma?",
+   "gspot3": "Count the words about the dungeon: dark, cold, smelly. Which one is missing its comma?",
+   "gspot4": "Count the names: Mig, the Pea, Roscuro. Which one is missing its comma?",
+   "spell1": "Say baby. Is the first a long, like in cake? Then split right after it.",
+   "spell2": "Say moment. Is the o long, like in go? Then split right after it.",
+   "spell3": "Say hotel. Is the o long, like in go? Then split right after it.",
+   "spell4": "Say total. Is the o long, like in go? Then split right after it."
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which talking is punctuated right?",
+   "opts": [
+    {
+     "t": "“Nobody reads these” said Mason.",
+     "ok": false,
+     "why": "Look between these and the closing marks. Said comes after, so what mark goes there?"
+    },
+    {
+     "t": "“Nobody reads these,” said Mason.",
+     "ok": true,
+     "why": "Yes! Quotation marks around his words, and a comma inside."
+    },
+    {
+     "t": "Nobody reads these, said Mason.",
+     "ok": false,
+     "why": "Where are the quotation marks? Readers can’t tell where the talking starts."
+    }
+   ]
+  }
+ ],
+ "demo": {
+  "title": "Clara fixes the talking",
+  "doc": "Wren said this garden is alive\nIt’s just dirt said Mason.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "My characters talk a lot in my story. Today I check every line of talking."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "this garden is alive",
+    "say": "What does Wren say, exactly? This garden is alive. Said comes first, so put a comma after said, then the quotation marks, and a capital T."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "find": "Wren said this garden is alive",
+    "text": "Wren said, “This garden is alive.”",
+    "say": "Wren said, This garden is alive. With a period inside the marks."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "It’s just dirt said Mason.",
+    "say": "Now Mason. This time, said comes after. So the comma goes inside the closing marks."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "find": "It’s just dirt said Mason.",
+    "text": "“It’s just dirt,” said Mason.",
+    "say": "It’s just dirt, said Mason. Now you can tell exactly who says what."
+   }
+  ],
+  "end": "Now it’s your turn. Find two places where your characters talk. Fix the quotation marks, the capital and the comma.",
+  "ask": {
+   "who": "clara",
+   "q": "Who talks the most in your story?",
+   "opts": [
+    {
+     "t": "My main character",
+     "reply": "Good. Check every line they say."
+    },
+    {
+     "t": "The troublemaker",
+     "reply": "Nice. Troublemakers always have something to say. Check those lines."
+    },
+    {
+     "t": "The helper",
+     "reply": "Ooh. Check that each helpful line has its quotation marks."
+    },
+    {
+     "t": "Nobody talks yet",
+     "reply": "Add one line of talking now. It makes a story feel alive."
+    }
+   ]
+  }
+ },
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My talking, fixed",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My talking, fixed",
+  "min": 20,
+  "items": [
+   "I put quotation marks around the exact words.",
+   "The first spoken word starts with a capital.",
+   "A comma or end mark goes inside the closing marks."
+  ],
+  "next": "Next time, you’ll write your final copy, with a title."
+ },
+ "helper": {
+  "idle": "Scroll to any activity, then tap me. I’ll give you a hint about that part.",
+  "spots": [
+   {
+    "find": "Daily Oral",
+    "say": "Count the things in the list. Put a comma after each one, except the last."
+   },
+   {
+    "find": "Copywork",
+    "say": "Copy one word at a time. Look back at your book after each word to check it."
+   },
+   {
+    "find": "Into the Dark",
+    "say": "Read both choices out loud. You can scroll up to look at today’s rules again."
+   },
+   {
+    "find": "My Word Study Week",
+    "say": "These stars show your first try on each activity. Doing an activity again is great practice, but the stars stay the same."
+   },
+   {
+    "find": "Kindness Watch",
+    "say": "Ask: is this really kind, or does it only look kind?"
+   },
+   {
+    "find": "What Good Readers",
+    "say": "Mig wanted to be a princess. What does she say she wants now?"
+   },
+   {
+    "find": "Poetry",
+    "say": "Picture a bird that can’t fly. What is the poet calling life?"
+   },
+   {
+    "find": "Morphology",
+    "say": "Cover the over. Say the base word. Then add too much."
+   },
+   {
+    "find": "Vocabulary",
+    "say": "Read the sentence first. Then flip the card. Does the meaning fit the sentence?"
+   },
+   {
+    "find": "Grammar",
+    "say": "Count the things in the list. Which one doesn’t have a comma after it?"
+   },
+   {
+    "find": "Spelling",
+    "say": "Say the word slowly. If the first vowel says its name, split right after it."
+   },
+   {
+    "find": "Read:",
+    "say": "Read the Pause and Think question first. Chapter 48 is scary, and it’s short."
+   },
+   {
+    "find": "What will happen next",
+    "say": "There’s no wrong guess. Roscuro doesn’t want anyone to take the princess away."
+   },
+   {
+    "find": "Chapter Thinking",
+    "say": "Look back at Chapter 49. Find what Mig says she wants, and what she does next."
+   },
+   {
+    "find": "Writer",
+    "say": "Find every line of talking. Check: quotation marks, a capital, and a comma.",
+    "ask": [
+     {
+      "q": "What if my story has no talking?",
+      "a": "Add one line! Pick a moment and write what a character says out loud."
+     }
+    ]
+   }
+  ]
+ },
+ "teach": {
+  "dropTurnNotes": true,
+  "mods": [
+   {
+    "id": "wgrd",
+    "find": "What Good Readers",
+    "fold": [
+     ":scope > p:not(.g3-do)",
+     ":scope > .key-concept"
+    ],
+    "todo": "Listen to Opti. Then tap the lens you will use today.",
+    "script": "[warmly] Today, watch Mig. Characters can change when someone finally listens to them. For example, a new boy at school is grumpy, until someone asks him to play, and then he smiles for the first time. Pick one of the two lenses below. Then write in your journal."
+   },
+   {
+    "id": "dol",
+    "find": "Daily Oral",
+    "fold": [],
+    "todo": "Tap the yellow parts. Then pick Sentence A or B and type it the right way.",
+    "script": "Let’s fix a sentence. Count the things in the list. Put a comma after each one, except the last. For example: We saw lions, tigers, and bears. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way."
+   },
+   {
+    "id": "morph",
+    "find": "Morphology",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll match each over word to what it means. Cover the over, say the base word, then add too much. For example, overfill. Cover the over, and fill is left. Overfill means fill too much.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "vocab",
+    "find": "Vocabulary",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll meet four new words from Chapters 48 and 49. First, read each sentence and flip its card. Then match each word to its meaning. Here’s a tip: picture the scene. For example: The milk smelled sour and lumpy. I can picture it, so I know it’s not nice to drink.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "gram",
+    "find": "Grammar",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. Each list is missing one comma. Count the things in the list, then find the one without a comma. For example: I like cats, dogs and fish. Dogs needs a comma after it. Then you’ll explain commas in a list in your own words.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "spell",
+    "find": "Spelling",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll pick the right way to split long words. Say the word. If the first vowel says its name, split right after it. For example, paper: pa, per. The a is long.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "read",
+    "find": "^\\s*\\S*\\s*Read:",
+    "fold": [],
+    "todo": "Read the question first. Then read Chapters 48 and 49 in your book.",
+    "script": "Today you’ll read Chapters 48 and 49. Chapter 48 is the scariest part of the dungeon, but it’s short. Read the Pause and Think question first. It’s at the end of Chapter 48. Stop there and say your answer out loud. Then read Chapter 49, about Mig and the princess."
+   },
+   {
+    "id": "chq",
+    "find": "Chapter Thinking",
+    "fold": [],
+    "todo": "Say your answer to the first question out loud. Then answer the two questions in full sentences.",
+    "script": "Now show what you understood. First, say out loud what Despereaux sees at the end of Chapter 48. Then answer the two questions in full sentences. When you tell how a character changes, say what they did before and what they do now. For example: At first, Zoe hid at recess. Now she plays tag every day."
+   },
+   {
+    "id": "write",
+    "find": "Writer.s Workshop",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen. Then find Publish on the path below. That’s your step today.",
+    "script": "[warmly] Last time, you edited capitals, end marks and lists. Today, you’ll fix the talking in your story. Put quotation marks around the exact words, and check the capital and the comma. For example: Let’s go said Pebble becomes: Let’s go, said Pebble, with quotation marks around Let’s go. Watch Clara fix hers.",
+    "label": "Opti: today’s goal"
+   }
+  ]
+ },
+ "plate": {
+  "src": "art/desp/desp-mother-sewing.jpg",
+  "alt": "A painting of a mother in a pale blue dress sewing, with a little girl in white leaning on her lap",
+  "credit": "Young Mother Sewing · Mary Cassatt, 1900 · The Metropolitan Museum of Art, New York · Public domain",
+  "look": "A girl leaning close to her mother. When the princess asks Mig what she wants, Mig’s answer is about her mother."
+ }
+}

@@ -1,0 +1,579 @@
+{
+ "refresh": 1,
+ "wsprog": 1,
+ "writingFocus": "publish",
+ "carryLids": [
+  "14.1",
+  "14.2"
+ ],
+ "carryTitle": "Your edits this week",
+ "connector": "Last time, Mig finally said what she wanted, and you fixed the talking in your story. Today Despereaux reaches the princess, and you write your final copy.",
+ "transcripts": {
+  "welcome": "Welcome back! Last time, the princess asked Mig what she wanted, and Mig refused to chain her up. Today, Despereaux arrives. Here’s something to watch for: three characters make choices nobody expected. Who forgives whom?"
+ },
+ "glossary": [
+  {
+   "w": "character change",
+   "m": "how a character is different at the end of a story than at the beginning"
+  },
+  {
+   "w": "publish",
+   "m": "to make your writing ready to share with readers"
+  },
+  {
+   "w": "edit",
+   "m": "to fix capitals, punctuation and spelling"
+  },
+  {
+   "w": "series",
+   "m": "a list of three or more things, like eggs, milk, and bread"
+  },
+  {
+   "w": "prefix",
+   "m": "a word part added to the front of a word, like over in overfill"
+  },
+  {
+   "w": "open syllable",
+   "m": "a syllable that ends with a vowel, so the vowel is long: ti in tiger"
+  },
+  {
+   "w": "quest",
+   "m": "a long, hard trip to do something important"
+  },
+  {
+   "w": "dungeon",
+   "m": "a dark prison under a castle"
+  },
+  {
+   "w": "title",
+   "m": "the name of a story, written at the top"
+  },
+  {
+   "w": "final copy",
+   "m": "the last, neatest version of your writing, ready for readers"
+  }
+ ],
+ "sayWords": [
+  "fragile",
+  "torment",
+  "mend",
+  "atone"
+ ],
+ "notes": {
+  "wgrd": "Good readers notice how characters change from the beginning of a story to the end.",
+  "vocab": [
+   [
+    "fragile",
+    "easy to break or hurt"
+   ],
+   [
+    "torment",
+    "to make someone suffer on purpose"
+   ],
+   [
+    "mend",
+    "to fix something that was broken"
+   ],
+   [
+    "atone",
+    "to make up for something wrong you did"
+   ]
+  ],
+  "wordParts": "The prefix over can mean too much. Cover it, and a real word is left: over + fill = overfill.",
+  "grammar": "In a list of three or more things, put a comma after each thing except the last, and one before and: a hat, a scarf, and gloves.",
+  "spelling": "An open syllable ends with a vowel, so the vowel is long. Try splitting before a single middle consonant: si · lent."
+ },
+ "dol": {
+  "a": {
+   "raw": "on saturday we swam hiked and fished",
+   "fixed": "<strong>O</strong>n <strong>S</strong>aturday we swam<strong>,</strong> hiked<strong>,</strong> and fished<strong>.</strong>",
+   "why": "The sentence starts with a capital. Saturday is a day of the week, so it needs a capital. Swam, hiked and fished are a list of three, so put a comma after swam and after hiked. The sentence ends with a period."
+  },
+  "b": {
+   "raw": "my sister likes to sing dance and paint",
+   "fixed": "<strong>M</strong>y sister likes to sing<strong>,</strong> dance<strong>,</strong> and paint<strong>.</strong>",
+   "why": "The sentence starts with a capital. Sing, dance and paint are a list of three, so put a comma after sing and after dance. The sentence ends with a period."
+  }
+ },
+ "hints": {
+  "mfill1": {
+   "h1": "Crowded is the base word. Put over in front.",
+   "why": "over + crowded = overcrowded, too crowded."
+  },
+  "mfill2": {
+   "h1": "Load is the base word. Put over in front.",
+   "why": "over + load = overload, to put too much on."
+  },
+  "mfill3": {
+   "h1": "Priced is the base word. Put over in front.",
+   "why": "over + priced = overpriced, costing too much."
+  },
+  "mfill4": {
+   "h1": "Excited is the base word. Put over in front.",
+   "why": "over + excited = overexcited, too excited."
+  },
+  "sfill1": {
+   "h1": "Say student. The u says its name. Split right after it, and type the first part: s, t, u.",
+   "why": "stu · dent. Stu ends with the vowel, so the u is long."
+  },
+  "sfill2": {
+   "h1": "Say final. The i says its name. Split right after it, and type the first part.",
+   "why": "fi · nal. Fi ends with the vowel, so the i is long."
+  },
+  "sfill3": {
+   "h1": "Say bonus. The o says its name. Split right after it, and type the first part.",
+   "why": "bo · nus. Bo ends with the vowel, so the o is long."
+  },
+  "sfill4": {
+   "h1": "Say siren. The i says its name. Split right after it, and type the first part.",
+   "why": "si · ren. Si ends with the vowel, so the i is long."
+  }
+ },
+ "flags": {
+  "journal-q2": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q3": {
+   "quote": false,
+   "count": 2
+  }
+ },
+ "scholar": {
+  "journal-q2": "… and tell what smell reaches Roscuro’s nose.",
+  "journal-q3": "… and tell who brings Mig’s father up from the dungeon."
+ },
+ "virtue": {
+  "name": "kindness",
+  "title": "Kindness Watch: Was it kind?",
+  "items": [
+   {
+    "t": "The princess asks Roscuro, “Would you like some soup?”",
+    "ok": true,
+    "why": "She doesn’t like the rat, but she chooses to be kind to him anyway."
+   },
+   {
+    "t": "Despereaux lowers his needle.",
+    "ok": true,
+    "why": "He could hurt Roscuro, but he chooses not to."
+   },
+   {
+    "t": "Botticelli shouts at Despereaux to hurt Roscuro.",
+    "ok": false,
+    "why": "He wants someone to get hurt. That’s the opposite of kind."
+   }
+  ]
+ },
+ "since": {
+  "reveal": {
+   "14.2": "He blocks the way, baring his teeth. Then Mig swings the kitchen knife and cuts off his tail by mistake."
+  }
+ },
+ "predict": {
+  "title": "What will happen next?",
+  "sub": "Make a guess. Next lesson, Opti will show you if you were right.",
+  "q": "The book has one more short part, called the Coda. What do you think the author will do in it?",
+  "opts": [
+   "Say goodbye to the reader",
+   "Start a new adventure",
+   "Tell who Despereaux marries"
+  ]
+ },
+ "wordgame": {
+  "type": "tower",
+  "title": "Into the Dark",
+  "sub": "Despereaux heads down into the dungeon. Every right answer lights a candle along the way.",
+  "look": "This is a castle tower at night. Tiny stairs zig-zag up the stone wall. You light 8 steps each day this week. On Day 4 you reach the glowing window at the top.",
+  "todo": "Read the question. Tap the answer you think is right. A right answer lights the next step.",
+  "win": "Today’s 8 steps are lit. Come back next lesson to climb higher.",
+  "winWeek": "You lit the whole dungeon, all the way to the princess!",
+  "items": [
+   {
+    "title": "Find the base word",
+    "q": "What is the base word in <b>overstuffed</b>?",
+    "opts": [
+     "overst",
+     "stuffed"
+    ],
+    "a": 1,
+    "why": "over + stuffed. An overstuffed backpack has too much stuffed in it.",
+    "miss": {
+     "0": "Overst isn’t a word. Cover the over. What’s left?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "What does it mean?",
+    "q": "What does <b>overdress</b> mean?",
+    "opts": [
+     "to dress too fancy",
+     "to dress for bed"
+    ],
+    "a": 0,
+    "why": "over + dress. Wearing a fancy suit to the beach is overdressing.",
+    "miss": {
+     "1": "Over means too much. Does overdress sound like pajamas, or too fancy?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Pick the word",
+    "q": "Which word means <b>to charge too much money</b>?",
+    "opts": [
+     "charger",
+     "overcharge"
+    ],
+    "a": 1,
+    "why": "over + charge = overcharge.",
+    "miss": {
+     "0": "A charger is a thing that charges. Which one starts with over, meaning too much?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Too much or not?",
+    "q": "Does over mean too much in <b>overpass</b>?",
+    "opts": [
+     "No, it’s a bridge that goes over a road",
+     "Yes, it means passing too much"
+    ],
+    "a": 0,
+    "why": "An overpass is a bridge over a road. Here over tells where, not too much.",
+    "miss": {
+     "1": "Is an overpass too much passing? Or a bridge that goes over a road?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Where does it split?",
+    "q": "How do you split <b>meter</b> into syllables?",
+    "opts": [
+     "met · er",
+     "me · ter"
+    ],
+    "a": 1,
+    "why": "Me ends with the vowel, so the e is long: me · ter.",
+    "miss": {
+     "0": "Say it. Is the e long, like in me? Then split right after it."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Open or not?",
+    "q": "Which word starts with an open syllable?",
+    "opts": [
+     "zebra",
+     "zipper"
+    ],
+    "a": 0,
+    "why": "Ze ends with the vowel, so the e is long: ze · bra.",
+    "miss": {
+     "1": "Zip ends in p, so the i is short. Which one has a long vowel?"
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Where does it split?",
+    "q": "How do you split <b>duty</b> into syllables?",
+    "opts": [
+     "du · ty",
+     "dut · y"
+    ],
+    "a": 0,
+    "why": "Du ends with the vowel, so the u is long: du · ty.",
+    "miss": {
+     "1": "Say it. Is the u long, like in June? Then split right after it."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Long vowel?",
+    "q": "Which word has a long vowel in its first syllable?",
+    "opts": [
+     "pollen",
+     "polar"
+    ],
+    "a": 1,
+    "why": "Po ends the syllable, so the o says its name: po · lar.",
+    "miss": {
+     "0": "Pol ends in l, so the o is short. Which one says its name?"
+    },
+    "s": "spell"
+   }
+  ]
+ },
+ "miss": {
+  "match": {
+   "fragile": "The Pea feels how easily her heart could be hurt. Which meaning is about being easy to break?",
+   "torment": "Roscuro thinks the princess is teasing him about soup. Which meaning is about making someone suffer?",
+   "mend": "Hearts can break and then heal again. Which meaning is about fixing something?",
+   "atone": "Mig’s father treats her like a princess to make up for what he did. Which meaning is about making up for something wrong?"
+  },
+  "spot": {
+   "gspot1": "Look after paper. Each thing in the list needs a comma, except the last.",
+   "gspot2": "Look after ate. Ate isn’t part of the list. Does it need a comma?",
+   "gspot3": "Count the names: Max, Eva, Kim. Where are the commas?",
+   "gspot4": "Look right after and. Does a comma belong there?"
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which title would make you want to read the story?",
+   "opts": [
+    {
+     "t": "My Story",
+     "ok": false,
+     "why": "That could be any story. Does it make you curious?"
+    },
+    {
+     "t": "The Night the Moon Got Lost",
+     "ok": true,
+     "why": "Yes! Now you want to know how the moon got lost."
+    },
+    {
+     "t": "A Story About a Boy",
+     "ok": false,
+     "why": "That tells a little, but does it make you curious? Which one makes you ask a question?"
+    }
+   ]
+  }
+ ],
+ "demo": {
+  "title": "Clara picks a title",
+  "doc": "Title: My Story",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "My story is edited. Now I need a title, and I’ll write my final copy."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "My Story",
+    "say": "My Story could be the name of any story. A good title makes readers curious. It makes them ask a question."
+   },
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "What’s the most surprising thing in my story? Wren can hear what the tomato plants are feeling."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "find": "My Story",
+    "text": "The Girl Who Heard the Tomatoes",
+    "say": "The Girl Who Heard the Tomatoes."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "The Girl Who Heard the Tomatoes",
+    "say": "Now I want to know: how can she hear tomatoes? That’s a title that makes me open the book."
+   }
+  ],
+  "end": "Now it’s your turn. Pick a title that makes readers curious. Then write your final copy, neatly, with all your fixes.",
+  "ask": {
+   "who": "clara",
+   "q": "What will your title be about?",
+   "opts": [
+    {
+     "t": "My main character",
+     "reply": "Good. What’s the most surprising thing about them?"
+    },
+    {
+     "t": "The problem",
+     "reply": "Nice. Try making the problem sound like a question readers want answered."
+    },
+    {
+     "t": "The place",
+     "reply": "Ooh. A special place can make a great title."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Find the most surprising thing in your story. Try putting it in your title."
+    }
+   ]
+  }
+ },
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My final copy",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false,
+  "compareNb": [
+   "10.1",
+   "10.2",
+   "10.3",
+   "10.4"
+  ]
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My final copy",
+  "min": 100,
+  "items": [
+   "My title is on the first line.",
+   "I wrote my whole story with all my fixes.",
+   "I wrote it neatly, so a reader can read it."
+  ],
+  "next": "Next time, you’ll publish: read your story out loud and celebrate."
+ },
+ "helper": {
+  "idle": "Scroll to any activity, then tap me. I’ll give you a hint about that part.",
+  "spots": [
+   {
+    "find": "Daily Oral",
+    "say": "Count the things in the list. Put a comma after each one, except the last."
+   },
+   {
+    "find": "Copywork",
+    "say": "Copy one word at a time. Look back at your book after each word to check it."
+   },
+   {
+    "find": "Into the Dark",
+    "say": "Read both choices out loud. You can scroll up to look at today’s rules again."
+   },
+   {
+    "find": "My Word Study Week",
+    "say": "These stars show your first try on each activity. Doing an activity again is great practice, but the stars stay the same."
+   },
+   {
+    "find": "Kindness Watch",
+    "say": "Ask: is this really kind, or does it only look kind?"
+   },
+   {
+    "find": "What Good Readers",
+    "say": "Pick Despereaux, the princess or Roscuro. What do they choose to do?"
+   },
+   {
+    "find": "Morphology",
+    "say": "Read the meaning. Find the base word. Then put over in front."
+   },
+   {
+    "find": "Vocabulary",
+    "say": "Read the sentence first. Then flip the card. Does the meaning fit the sentence?"
+   },
+   {
+    "find": "Grammar",
+    "say": "Read both sentences. Check: a comma after each thing, one before and, none after and."
+   },
+   {
+    "find": "Spelling",
+    "say": "Say the word. If the first vowel says its name, the first syllable ends right there."
+   },
+   {
+    "find": "Read:",
+    "say": "Read the Pause and Think question first. It’s in Chapter 51."
+   },
+   {
+    "find": "What will happen next",
+    "say": "There’s no wrong guess. A coda is a short ending."
+   },
+   {
+    "find": "Chapter Thinking",
+    "say": "Look back at Chapters 50 to 52. Find what the princess offers, and what happens to Mig."
+   },
+   {
+    "find": "Writer",
+    "say": "Title first. Then your whole story, neatly, with all your fixes.",
+    "ask": [
+     {
+      "q": "Can I see how my story started?",
+      "a": "Yes! Tap Before and after in the writing box to see your first draft next to your final copy."
+     }
+    ]
+   }
+  ]
+ },
+ "teach": {
+  "dropTurnNotes": true,
+  "mods": [
+   {
+    "id": "wgrd",
+    "find": "What Good Readers",
+    "fold": [
+     ":scope > p:not(.g3-do)",
+     ":scope > .key-concept"
+    ],
+    "todo": "Listen to Opti. Then tap the lens you will use today.",
+    "script": "[warmly] Today, more than one character changes. Watch the choices Despereaux, the princess and even Roscuro make. For example, two kids who argued all year might end up sharing a lunch table, because one of them says sorry. Pick one of the two lenses below. Then write in your journal."
+   },
+   {
+    "id": "dol",
+    "find": "Daily Oral",
+    "fold": [],
+    "todo": "Tap the yellow parts. Then pick Sentence A or B and type it the right way.",
+    "script": "Let’s fix a sentence. A list can be actions, too. For example: We ran, jumped, and played. Put a comma after each action, except the last. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way."
+   },
+   {
+    "id": "morph",
+    "find": "Morphology",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll build over words yourself. Read what the word means, find the base word, then put over in front. For example: to fill too much. Fill is the base word. Over plus fill is overfill.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "vocab",
+    "find": "Vocabulary",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll meet four words from Chapters 51 and 52. Read each sentence, flip the card, and then match each word to its meaning. Here’s a tip: say the word in your own sentence. For example, if the word is gentle: I was gentle with the baby bird.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "gram",
+    "find": "Grammar",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll pick the sentence with commas in the right places. Check three things: a comma after each thing in the list, one before and, and none after and. For example: pens, pencils, and markers.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "spell",
+    "find": "Spelling",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll find the first syllable in long words. Say the word. If the first vowel says its name, split right after it. For example, robot: ro, bot. The first syllable is ro. Then you’ll explain open syllables in your own words.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "read",
+    "find": "^\\s*\\S*\\s*Read:",
+    "fold": [],
+    "todo": "Read the question first. Then read Chapters 50 to 52 in your book.",
+    "script": "Today you’ll read Chapters 50 to 52. That’s the end of the story! Read the Pause and Think question first. It’s in Chapter 51, when Despereaux holds his needle. Stop there and say your answer out loud. Then read to the end of Chapter 52."
+   },
+   {
+    "id": "chq",
+    "find": "Chapter Thinking",
+    "fold": [],
+    "todo": "Say your answer to the first question out loud. Then answer the two questions in full sentences.",
+    "script": "Now show what you understood. First, say out loud what the princess offers Roscuro. Then answer the two questions in full sentences. When you explain why a character chooses something, use because. For example: Nina gave her brother the last cookie because he was sad."
+   },
+   {
+    "id": "write",
+    "find": "Writer.s Workshop",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen. Then find Publish on the path below. That’s your step today.",
+    "script": "[warmly] Today, you’ll write your final copy. First, pick a title that makes readers curious. For example, instead of, The Frog, try, The Frog Who Couldn’t Jump. Now readers want to know why. Then write your whole story, neatly, with all your fixes. Watch Clara pick her title.",
+    "label": "Opti: today’s goal"
+   }
+  ]
+ },
+ "plate": {
+  "src": "art/desp/desp-feast.jpg",
+  "alt": "A busy painting of a family in an old Dutch home on a holiday morning, with children, treats, and toys on the floor",
+  "credit": "The Feast of St. Nicholas · Jan Steen, about 1665–1668 · Rijksmuseum, Amsterdam · Public domain",
+  "look": "A family together on a happy day, with treats everywhere. At the end of the story, there is soup in the castle again."
+ }
+}
