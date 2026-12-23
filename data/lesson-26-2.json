@@ -310,15 +310,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Add one connecting word, like because or as a result.",
-    "script": "Today you make the link clearer. Clara's draft was three short sentences. Her revision joins the choice to what it causes, with words like because. Add one connecting word to your paragraph."
+    "script": "Today you make the link clearer. Clara's draft was three short sentences. Her revision joins the choice to what it causes, with words like because. Add one connecting word to your paragraph.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -343,5 +338,123 @@
     "why": "He tells the truth about Lucy, even after an argument."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara connects her ideas",
+  "doc": "Edmund makes a bad choice. The Witch gives him sweets. He has to bring his family.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "My draft is three short sentences. They don’t show how they connect."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "Edmund trusts the White Witch because she gives him enchanted Turkish Delight.",
+    "find": "Edmund makes a bad choice. The Witch gives him sweets.",
+    "text": "Edmund trusts the White Witch because she gives him enchanted Turkish Delight."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Because tells why.",
+    "find": "because"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "As a result, he promises to bring his brother and sisters to her.",
+    "find": "He has to bring his family.",
+    "text": "As a result, he promises to bring his brother and sisters to her."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "Even after Lucy says the Witch is a terrible person, he still wants more.",
+    "find": "sisters to her.",
+    "text": " Even after Lucy says the Witch is a terrible person, he still wants more."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Even after shows the surprise. He was warned, and he still wants it.",
+    "find": "Even after"
+   }
+  ],
+  "end": "Now it’s your turn. Add connecting words to your paragraph.",
+  "ask": {
+   "who": "clara",
+   "q": "Which connecting word will you try first?",
+   "opts": [
+    {
+     "t": "Because",
+     "reply": "Good. Put it right before the reason."
+    },
+    {
+     "t": "As a result",
+     "reply": "Nice. Put it before what happened next."
+    },
+    {
+     "t": "Even after",
+     "reply": "Great. Use it for a surprise."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Start with because. Almost every choice has a reason."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which word connects these? “Jack plants the beans. ___, a giant beanstalk grows.”",
+   "opts": [
+    {
+     "t": "As a result",
+     "ok": true,
+     "why": "Yes! The beanstalk grows because he planted the beans."
+    },
+    {
+     "t": "But",
+     "ok": false,
+     "why": "But shows a difference. Is the beanstalk the opposite of planting?"
+    },
+    {
+     "t": "For example",
+     "ok": false,
+     "why": "For example gives proof. This is about what happened next."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My connected paragraph",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My connected paragraph",
+  "min": 30,
+  "items": [
+   "I used at least one connecting word.",
+   "My connecting word fits the idea.",
+   "I wrote the new version."
+  ],
+  "next": "Next time, you’ll put your whole paragraph together."
+ },
+ "carryLids": [
+  "26.1"
+ ],
+ "carryTitle": "Your choice paragraph"
 }

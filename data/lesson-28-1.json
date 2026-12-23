@@ -417,15 +417,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Write two or three sentences about one symbol from Chapter 10.",
-    "script": "Today you write a symbol paragraph. Clara's first try just said Father Christmas came. Her new paragraph names the symbol, says what it stands for, and why it matters. Write yours the same way."
+    "script": "Today you write a symbol paragraph. Clara's first try just said Father Christmas came. Her new paragraph names the symbol, says what it stands for, and why it matters. Write yours the same way.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -450,5 +445,119 @@
     "why": "She says how she really feels, even the part she is not sure about."
    }
   ]
+ },
+ "demo": {
+  "title": "Clara writes about a symbol",
+  "doc": "Father Christmas came. That is good for Narnia.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "Here’s my first try. It just says what happened."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Good how? What does Father Christmas stand for?",
+    "find": "That is good for Narnia."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "Lewis uses Father Christmas as a symbol of hope.",
+    "find": "Father Christmas came. That is good for Narnia.",
+    "text": "Lewis uses Father Christmas as a symbol of hope."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "The Witch made it always winter and never Christmas. When he arrives in Chapter 10, he says her magic is weakening.",
+    "find": "symbol of hope.",
+    "text": " The Witch made it always winter and never Christmas. When he arrives in Chapter 10, he says her magic is weakening."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "His arrival shows that her power is starting to crack.",
+    "find": "is weakening.",
+    "text": " His arrival shows that her power is starting to crack."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Name the symbol, say what it stands for, then why it matters.",
+    "find": "as a symbol of"
+   }
+  ],
+  "end": "Now it’s your turn. Name a symbol and explain it.",
+  "ask": {
+   "who": "clara",
+   "q": "Which symbol will you write about?",
+   "opts": [
+    {
+     "t": "Father Christmas",
+     "reply": "Good. Think about what the Witch kept away."
+    },
+    {
+     "t": "The melting snow",
+     "reply": "Nice. Think about who is coming."
+    },
+    {
+     "t": "The gifts",
+     "reply": "Great. Think about what each gift is for."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Look for something in Chapters 10 to 12 that changes Narnia."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which sentence tells what a symbol stands for?",
+   "opts": [
+    {
+     "t": "In the story, the sunrise stands for a new beginning.",
+     "ok": true,
+     "why": "Yes! It names a thing and the bigger idea it stands for."
+    },
+    {
+     "t": "The sun comes up.",
+     "ok": false,
+     "why": "That’s an event. What does it stand for?"
+    },
+    {
+     "t": "The sunrise is pretty.",
+     "ok": false,
+     "why": "That’s your opinion. What does it stand for?"
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My symbol paragraph",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My symbol paragraph",
+  "min": 30,
+  "items": [
+   "I named a symbol.",
+   "I said what it stands for.",
+   "I told why it matters."
+  ],
+  "next": "Next time, you’ll make your words more precise."
  }
 }

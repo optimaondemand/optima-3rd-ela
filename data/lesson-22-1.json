@@ -351,15 +351,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Find one vague sentence in your comparison paragraph. Write it again with a chapter number.",
-    "script": "A vague sentence is fuzzy. Prince Brat changed a lot. Changed how? When? Clara made hers specific: she named Chapter 20, and said what the prince did there. Find one fuzzy sentence in your comparison paragraph. Write it again with a chapter number."
+    "script": "A vague sentence is fuzzy. Prince Brat changed a lot. Changed how? When? Clara made hers specific: she named Chapter 20, and said what the prince did there. Find one fuzzy sentence in your comparison paragraph. Write it again with a chapter number.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {
@@ -389,5 +384,111 @@
     "why": "He is afraid, but he stays and answers, “Yes, My Lord.”"
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara makes a sentence specific",
+  "doc": "Prince Brat changed a lot.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "I found a fuzzy sentence in my paragraph."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Changed how? When? A fuzzy sentence makes the reader guess.",
+    "find": "changed a lot"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "In Chapter 20, Prince Brat tells the king that Jemmy saved him, something he never would have done in Chapter 1.",
+    "find": "Prince Brat changed a lot.",
+    "text": "In Chapter 20, Prince Brat tells the king that Jemmy saved him, something he never would have done in Chapter 1."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Now it has a chapter and an action. No guessing.",
+    "find": "In Chapter 20"
+   }
+  ],
+  "end": "Now it’s your turn. Find a fuzzy sentence and make it specific.",
+  "ask": {
+   "who": "clara",
+   "q": "How will you find your fuzzy sentence?",
+   "opts": [
+    {
+     "t": "Read it out loud",
+     "reply": "Good. Listen for words like a lot, good, or bad."
+    },
+    {
+     "t": "Look for a lot or very",
+     "reply": "Smart. Those words are often fuzzy."
+    },
+    {
+     "t": "Ask someone",
+     "reply": "Nice. Ask which sentence made them wonder."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Look for a sentence with no chapter in it."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which sentence is specific?",
+   "opts": [
+    {
+     "t": "In the story, the hare stops to take a nap under a tree.",
+     "ok": true,
+     "why": "Yes! You can picture exactly what happens."
+    },
+    {
+     "t": "The hare did stuff.",
+     "ok": false,
+     "why": "Did what? That’s fuzzy."
+    },
+    {
+     "t": "The hare was really, really bad.",
+     "ok": false,
+     "why": "Bad how? Really, really doesn’t tell us more."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My specific sentence",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My specific sentence",
+  "min": 30,
+  "items": [
+   "I found a fuzzy sentence.",
+   "My new sentence names a chapter.",
+   "My new sentence tells exactly what happens."
+  ],
+  "next": "Next time, you’ll tie your conclusion to the theme."
+ },
+ "carryLids": [
+  "21.2",
+  "21.3",
+  "21.4"
+ ],
+ "carryTitle": "Your comparison paragraph"
 }

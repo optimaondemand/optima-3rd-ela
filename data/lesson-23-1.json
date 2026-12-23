@@ -383,15 +383,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Write your own topic: one thing about medieval life you want to explain.",
-    "script": "Clara started with castles. Too big! So she made it smaller: what servants did in a castle. A good topic is one thing you can explain. Write your own topic in the box. Use a sentence frame if you get stuck."
+    "script": "Clara started with castles. Too big! So she made it smaller: what servants did in a castle. A good topic is one thing you can explain. Write your own topic in the box. Use a sentence frame if you get stuck.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -416,5 +411,105 @@
     "why": "Training for years takes steady, hard work."
    }
   ]
+ },
+ "demo": {
+  "title": "Clara picks her topic",
+  "doc": "I want to write about castles.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "This week I’m writing to teach facts. My first idea is castles."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Castles is huge. Walls, kings, food, knights. That’s a whole book.",
+    "find": "castles"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "So I picked one part: what servants did in a castle.",
+    "find": "I want to write about castles.",
+    "text": "My topic is what servants did in a medieval castle."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Now it’s one thing you can explain in one paragraph.",
+    "find": "what servants did"
+   }
+  ],
+  "end": "Now it’s your turn. Pick one thing about medieval life to explain.",
+  "ask": {
+   "who": "clara",
+   "q": "Which part of medieval life interests you most?",
+   "opts": [
+    {
+     "t": "People in the castle",
+     "reply": "Good. Pick one group of people, like cooks or guards."
+    },
+    {
+     "t": "Food and feasts",
+     "reply": "Yum. What did people eat, or how was it cooked?"
+    },
+    {
+     "t": "Knights",
+     "reply": "Nice. Pick one part, like how a boy became a knight."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Look back at today’s article. Which fact surprised you?"
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Lee wants to write about animals. Which topic is just right for one paragraph?",
+   "opts": [
+    {
+     "t": "How honeybees make honey",
+     "ok": true,
+     "why": "Yes! One thing he can explain in one paragraph."
+    },
+    {
+     "t": "Everything about animals",
+     "ok": false,
+     "why": "That’s way too big. It would fill a whole library."
+    },
+    {
+     "t": "Bees",
+     "ok": false,
+     "why": "Closer, but still big. What about bees?"
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My topic",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My topic",
+  "min": 25,
+  "items": [
+   "My topic is about medieval life.",
+   "My topic is small enough for one paragraph.",
+   "I wrote what I will explain."
+  ],
+  "next": "Next time, you’ll take notes from two articles."
  }
 }

@@ -370,15 +370,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Write one way the boys changed the same, and one way they changed differently.",
-    "script": "The middle of a comparison has two parts. First, how are the boys alike? Then, how are they different? Clara says both boys learned to trust someone very different. Then she says how each boy changed in his own way. Now write one way they changed the same, and one way they changed differently."
+    "script": "The middle of a comparison has two parts. First, how are the boys alike? Then, how are they different? Clara says both boys learned to trust someone very different. Then she says how each boy changed in his own way. Now write one way they changed the same, and one way they changed differently.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -403,5 +398,117 @@
     "why": "At first he wants to run away. Then he sees the wink."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara writes alike and different",
+  "doc": "Both changed.\nJemmy got nicer. Prince Brat got braver.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "These are my notes. Now they become real sentences."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "Both Jemmy and Prince Brat learn to trust someone very different from themselves.",
+    "find": "Both changed.",
+    "text": "Both Jemmy and Prince Brat learn to trust someone very different from themselves."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "That’s how they’re alike. Starting with both tells the reader.",
+    "find": "Both Jemmy and Prince Brat"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "However, Jemmy changes by going back for the prince, while the prince changes by taking a whipping and keeping Jemmy’s hiding place a secret.",
+    "find": "Jemmy got nicer. Prince Brat got braver.",
+    "text": "However, Jemmy changes by going back for the prince (Chapter 15), while the prince changes by taking a whipping and keeping Jemmy’s hiding place a secret (Chapter 16)."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "However flips to the difference. And while puts the two boys side by side.",
+    "find": "However"
+   }
+  ],
+  "end": "Now it’s your turn. Write one way they’re alike and one way they’re different.",
+  "ask": {
+   "who": "clara",
+   "q": "Which part will be easier for you?",
+   "opts": [
+    {
+     "t": "Alike",
+     "reply": "Good. Start with both, then say what they share."
+    },
+    {
+     "t": "Different",
+     "reply": "Nice. Use while to put the two boys side by side."
+    },
+    {
+     "t": "Both the same",
+     "reply": "Great. Write the alike sentence first."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Look at your chart. What’s the same in both Later boxes?"
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which sentence shows a difference?",
+   "opts": [
+    {
+     "t": "The tortoise wins by going slowly, while the hare loses by taking a nap.",
+     "ok": true,
+     "why": "Yes! While puts the two side by side and shows how they’re different."
+    },
+    {
+     "t": "Both the tortoise and the hare want to win.",
+     "ok": false,
+     "why": "Both tells how they’re alike. Look for while."
+    },
+    {
+     "t": "The race is long.",
+     "ok": false,
+     "why": "That’s about the race, not how the two are different."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My alike and different sentences",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My alike and different sentences",
+  "min": 50,
+  "items": [
+   "I wrote how they’re alike, using both.",
+   "I wrote how they’re different, using however or while.",
+   "I put a chapter with each part."
+  ],
+  "next": "Next time, you’ll write your conclusion."
+ },
+ "carryLids": [
+  "21.1",
+  "21.2"
+ ],
+ "carryTitle": "Your chart and your opening"
 }

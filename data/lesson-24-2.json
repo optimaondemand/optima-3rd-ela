@@ -373,15 +373,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Read your paragraph out loud. Write the sentence you cut or fixed, and how you changed it.",
-    "script": "Clara read her paragraph out loud and found a problem. Her paragraph was about servants, but one sentence was about knights. So she cut it. Read your paragraph out loud. Find a sentence that doesn't fit your topic, and fix it or cut it."
+    "script": "Clara read her paragraph out loud and found a problem. Her paragraph was about servants, but one sentence was about knights. So she cut it. Read your paragraph out loud. Find a sentence that doesn't fit your topic, and fix it or cut it.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -406,5 +401,115 @@
     "why": "That is about knights breaking rules, not about someone working hard."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara stays on topic",
+  "doc": "Servants in medieval castles worked hard every day. They cooked meals and cleaned. Knights also trained hard. Without servants, a castle could not have run.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "I read my paragraph out loud, and something sounded wrong."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Is this sentence about servants? Ask it: do you prove my big idea?",
+    "find": "Knights also trained hard."
+   },
+   {
+    "who": "clara",
+    "act": "strike",
+    "say": "No. It’s about knights. So I cut it.",
+    "find": "Knights also trained hard. "
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "Then I added a detail that does fit: some cared for the horses in the stables.",
+    "find": "cleaned.",
+    "text": " Some cared for the horses in the stables."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "That one stays on topic. It’s about servants’ work.",
+    "find": "cared for the horses"
+   }
+  ],
+  "end": "Now it’s your turn. Ask each sentence if it proves your big idea.",
+  "ask": {
+   "who": "clara",
+   "q": "How will you check each sentence?",
+   "opts": [
+    {
+     "t": "Read it out loud",
+     "reply": "Good. A sentence that doesn’t fit often sounds like a sudden turn."
+    },
+    {
+     "t": "Point at each one",
+     "reply": "Nice. Ask each one: do you prove my big idea?"
+    },
+    {
+     "t": "Ask someone",
+     "reply": "Great. Ask which sentence seemed to be about something else."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Read your topic sentence first. Then check each sentence against it."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Lee’s topic: how honeybees make honey. Which sentence doesn’t belong?",
+   "opts": [
+    {
+     "t": "My dog likes to chase bees.",
+     "ok": true,
+     "why": "Yes! That’s about Lee’s dog, not how bees make honey. Cut it."
+    },
+    {
+     "t": "Bees collect nectar from flowers.",
+     "ok": false,
+     "why": "That one belongs. It’s about making honey."
+    },
+    {
+     "t": "Bees store honey in wax cells.",
+     "ok": false,
+     "why": "That belongs too. Which one is about something else?"
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My on-topic fix",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My on-topic fix",
+  "min": 30,
+  "items": [
+   "I read my paragraph out loud.",
+   "I asked each sentence if it proves my big idea.",
+   "I wrote the sentence I cut or fixed."
+  ],
+  "next": "Next time, you’ll edit."
+ },
+ "carryLids": [
+  "24.1"
+ ],
+ "carryTitle": "Your paragraph"
 }

@@ -586,15 +586,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Read Clara's closing. Write 3 notes for sharing out loud, and the one thing you will show.",
-    "script": "Clara wrote a closing people remember. Your closing is on the Reading tab. Here, write three short notes for sharing out loud, and the one thing you'll show."
+    "script": "Clara wrote a closing people remember. Your closing is on the Reading tab. Here, write three short notes for sharing out loud, and the one thing you'll show.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -619,5 +614,110 @@
     "why": "That is not a pillar. Taking someone away is cruel."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara writes sharing notes",
+  "doc": "My character is Edmund from The Lion, the Witch and the Wardrobe, and the pillars I chose are responsibility and courage, because...",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "I started writing my notes, but this is way too long to read out loud."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Notes are short. Just enough to remind you.",
+    "find": "and the pillars I chose"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "Character: Edmund. Most important pillar: responsibility. Best detail: he says I’m sorry to each one.",
+    "find": "My character is Edmund from The Lion, the Witch and the Wardrobe, and the pillars I chose are responsibility and courage, because...",
+    "text": "• Edmund\n• Responsibility\n• Says “I’m sorry” to each one"
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "And I’ll show a drawing of the broken wand when I talk about courage.",
+    "find": "to each one",
+    "text": "\nShow: my drawing of the broken wand (when I talk about courage)"
+   }
+  ],
+  "end": "Now it’s your turn. Three short notes and one thing to show.",
+  "ask": {
+   "who": "clara",
+   "q": "What will you show?",
+   "opts": [
+    {
+     "t": "A drawing",
+     "reply": "Good. Draw your character at their big moment."
+    },
+    {
+     "t": "The book cover",
+     "reply": "Nice. Hold it up at the start."
+    },
+    {
+     "t": "A poster",
+     "reply": "Great. Put your pillar in big letters."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "A quick drawing works great."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which note helps most when sharing out loud?",
+   "opts": [
+    {
+     "t": "Charlotte · kindness · saves Wilbur",
+     "ok": true,
+     "why": "Yes! Short words that remind you what to say."
+    },
+    {
+     "t": "Charlotte is a very kind spider who lives in a barn and one day she decides to help Wilbur because...",
+     "ok": false,
+     "why": "That’s too long to glance at. Keep notes short."
+    },
+    {
+     "t": "Stuff about the book",
+     "ok": false,
+     "why": "Too fuzzy. Which character? Which pillar?"
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My sharing notes",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My sharing notes",
+  "min": 30,
+  "items": [
+   "I wrote three short notes.",
+   "I picked one thing to show.",
+   "I wrote when I will show it."
+  ],
+  "next": "Next time, you’ll publish and share."
+ },
+ "carryLids": [
+  "31.4"
+ ],
+ "carryTitle": "Your last finished piece"
 }

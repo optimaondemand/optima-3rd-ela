@@ -421,12 +421,12 @@
     "todo": "Pick Explorer or Scholar. Answer the three questions in full sentences."
    },
    {
-    "id": "wwgoal",
+    "id": "write",
     "find": "Writer.s Workshop",
     "fold": [],
-    "label": "Opti: today’s goal",
-    "todo": "Tap Opti: today’s goal and listen. Then find Claim on the path below. That’s your step today.",
-    "script": "[warmly] This week, you share your opinion about a character. Today’s step is the claim. A claim has three parts: a character, what you think of them, and why. For example: The big bad wolf is the meanest character, because he blows down the pigs’ houses. The wolf, meanest, and a reason. Watch Clara build her claim."
+    "script": "Today you'll write a claim. A claim is your opinion, said clearly, with a reason. Meet Clara. Her first idea was, I think the prince is bad. That's a start, but bad doesn't tell us much. So Clara made it stronger: Prince Brat is the most unfair character, because he uses his power to hurt others. See the three parts? A character. What she thinks. And a reason why. Now it's your turn. Pick a character, say what you think, and tell us why.",
+    "todo": "Write your claim: a character, what you think, and why.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {

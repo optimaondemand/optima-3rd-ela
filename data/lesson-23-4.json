@@ -370,15 +370,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Write your topic sentence and at least one detail sentence. Use your plan from Day 3.",
-    "script": "Today you start writing! Clara's topic sentence tells the main idea, and it makes you want to read more. Write your topic sentence and at least one detail. Use your plan from Day 3."
+    "script": "Today you start writing! Clara's topic sentence tells the main idea, and it makes you want to read more. Write your topic sentence and at least one detail. Use your plan from Day 3.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -403,5 +398,116 @@
     "why": "That is a fact about food, not about someone working."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara starts her draft",
+  "doc": "I am going to write about servants.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "This was my first try at a topic sentence."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "That tells us what you’ll do, not the big idea. Informational writing is about the topic, not the writer.",
+    "find": "I am going to write about"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "Servants in medieval castles worked hard every single day.",
+    "find": "I am going to write about servants.",
+    "text": "Servants in medieval castles worked hard every single day."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "They cooked meals, cleaned the castle, and cared for the horses.",
+    "find": "every single day.",
+    "text": " They cooked meals, cleaned the castle, and cared for the horses."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Now the reader learns the big idea right away, and wants to know more.",
+    "find": "worked hard every single day"
+   }
+  ],
+  "end": "Now it’s your turn. Write your topic sentence and one detail.",
+  "ask": {
+   "who": "clara",
+   "q": "How will your topic sentence start?",
+   "opts": [
+    {
+     "t": "In the Middle Ages,",
+     "reply": "Good. Then say your big idea."
+    },
+    {
+     "t": "With my topic’s name",
+     "reply": "Nice. Knights, cooks, castles: start right there."
+    },
+    {
+     "t": "Something else",
+     "reply": "Great. Just don’t start with I am going to."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Look at your plan. Your topic sentence is already there."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which topic sentence is strongest?",
+   "opts": [
+    {
+     "t": "Honeybees work as a team to make honey.",
+     "ok": true,
+     "why": "Yes! It tells the big idea right away."
+    },
+    {
+     "t": "I am going to tell you about bees.",
+     "ok": false,
+     "why": "That’s about Lee, not the bees. Say the big idea."
+    },
+    {
+     "t": "This paragraph is about bees.",
+     "ok": false,
+     "why": "That names the topic, but not the big idea."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My first sentences",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My first sentences",
+  "min": 30,
+  "items": [
+   "My topic sentence tells the big idea.",
+   "I didn’t write I am going to write about.",
+   "I wrote at least one detail sentence."
+  ],
+  "next": "Next week, you’ll write the whole paragraph."
+ },
+ "carryLids": [
+  "23.3"
+ ],
+ "carryTitle": "Your plan"
 }

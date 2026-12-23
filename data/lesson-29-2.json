@@ -336,15 +336,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Draft your response: your theme, and proof from two parts of the story.",
-    "script": "Today you draft. Clara said her theme as a full sentence. Then she gave proof from the beginning and the middle of the story. Write your draft the same way."
+    "script": "Today you draft. Clara said her theme as a full sentence. Then she gave proof from the beginning and the middle of the story. Write your draft the same way.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -369,5 +364,117 @@
     "why": "He tells them the truth about his feelings."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara drafts her theme response",
+  "doc": "Edmund does bad things. Then he becomes good. That is the theme.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "My rough draft doesn’t say the theme, and it has no chapters."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "The central theme of The Lion, the Witch and the Wardrobe is that even serious mistakes can be forgiven.",
+    "find": "Edmund does bad things. Then he becomes good. That is the theme.",
+    "text": "The central theme of The Lion, the Witch and the Wardrobe is that even serious mistakes can be forgiven."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "In Chapter 4, Edmund promises to bring his family to the White Witch for more Turkish Delight.",
+    "find": "be forgiven.",
+    "text": " In Chapter 4, Edmund promises to bring his family to the White Witch for more Turkish Delight."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "In Chapter 14, Aslan gives his own life to set Edmund free.",
+    "find": "Turkish Delight.",
+    "text": " In Chapter 14, Aslan gives his own life to set Edmund free."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Proof from the beginning, and proof from later. Two chapters.",
+    "find": "In Chapter 14"
+   }
+  ],
+  "end": "Now it’s your turn. Your theme, then proof from two parts.",
+  "ask": {
+   "who": "clara",
+   "q": "Which part of the story will your first proof come from?",
+   "opts": [
+    {
+     "t": "The beginning",
+     "reply": "Good. Start with what the character does wrong."
+    },
+    {
+     "t": "The middle",
+     "reply": "Nice. Then find proof from later too."
+    },
+    {
+     "t": "Chapter 14",
+     "reply": "Great. Then find an earlier moment it connects to."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Start where your character makes a choice."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Lee’s theme: kindness comes back to you. Which proof comes from two parts of a story?",
+   "opts": [
+    {
+     "t": "At the start, the mouse helps the lion. At the end, the lion saves the mouse.",
+     "ok": true,
+     "why": "Yes! Two parts of the story, and they connect."
+    },
+    {
+     "t": "The lion is big.",
+     "ok": false,
+     "why": "That’s a fact. Where’s the kindness?"
+    },
+    {
+     "t": "Mice are small.",
+     "ok": false,
+     "why": "True, but it doesn’t prove anything about kindness."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My theme draft",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My theme draft",
+  "min": 60,
+  "items": [
+   "I wrote my theme as a full sentence.",
+   "I gave proof from two parts of the story.",
+   "I named the chapters."
+  ],
+  "next": "Next time, you’ll add proof from Chapter 15."
+ },
+ "carryLids": [
+  "29.1"
+ ],
+ "carryTitle": "Your theme ideas"
 }

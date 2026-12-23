@@ -337,15 +337,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Write two evidence sentences. Use a short quote and say what it shows.",
-    "script": "Today you add evidence. Clara used a short quote from the book, then told what it shows. Quote, then explain. Write two evidence sentences like that."
+    "script": "Today you add evidence. Clara used a short quote from the book, then told what it shows. Quote, then explain. Write two evidence sentences like that.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -370,5 +365,122 @@
     "why": "He says out loud that he was wrong."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara adds evidence",
+  "doc": "Lewis uses snow. He also writes about the lamp-post.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "My evidence just names things. It doesn’t prove anything yet."
+   },
+   {
+    "who": "opti",
+    "act": "none",
+    "say": "Try quote, then explain. A few words from the book, then what they show."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "Lewis describes the snow as soft and powdery and extremely cold, which lets the reader feel it right alongside Lucy.",
+    "find": "Lewis uses snow.",
+    "text": "Lewis describes the snow as “soft and powdery and extremely cold,” which lets the reader feel it right alongside Lucy."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "There’s the explain part: what the words do for the reader.",
+    "find": "which lets the reader feel it"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "He also puts a lamp-post in the middle of a wood, which makes Narnia feel strange and magical.",
+    "find": "He also writes about the lamp-post.",
+    "text": "He also puts a lamp-post in the middle of a wood, which makes Narnia feel strange and magical."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "A detail, then what it shows. Two sentences of proof.",
+    "find": "which makes Narnia feel strange"
+   }
+  ],
+  "end": "Now it’s your turn. Quote a few words, then explain.",
+  "ask": {
+   "who": "clara",
+   "q": "Which part of Chapters 1 to 3 will you quote?",
+   "opts": [
+    {
+     "t": "The snow",
+     "reply": "Good. Find the words about how it feels."
+    },
+    {
+     "t": "The lamp-post",
+     "reply": "Nice. What makes it surprising?"
+    },
+    {
+     "t": "Mr. Tumnus’s cave",
+     "reply": "Great. What does Lucy see inside?"
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Flip to the part you can picture best."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which sentence quotes, then explains?",
+   "opts": [
+    {
+     "t": "The witch’s house is made of “bread and cakes,” which shows it was built to trick hungry children.",
+     "ok": true,
+     "why": "Yes! The story’s words, then what they show."
+    },
+    {
+     "t": "The witch’s house is made of bread and cakes.",
+     "ok": false,
+     "why": "That’s the detail. What does it show?"
+    },
+    {
+     "t": "I would eat that house.",
+     "ok": false,
+     "why": "That’s your opinion. Use a detail, then explain it."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My evidence",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My evidence",
+  "min": 30,
+  "items": [
+   "I used a few words from the book in quotation marks.",
+   "I explained what each one shows.",
+   "I wrote two evidence sentences."
+  ],
+  "next": "Next time, you’ll write your closing."
+ },
+ "carryLids": [
+  "25.1",
+  "25.2"
+ ],
+ "carryTitle": "Your details and your opening"
 }

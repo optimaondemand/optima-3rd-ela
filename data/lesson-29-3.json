@@ -332,15 +332,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Add two sentences of proof from Chapter 15 to your response.",
-    "script": "Today you revise. Clara added proof from Chapter 15 with a joining phrase: goes even deeper. Add two sentences of Chapter 15 proof to yours."
+    "script": "Today you revise. Clara added proof from Chapter 15 with a joining phrase: goes even deeper. Add two sentences of Chapter 15 proof to yours.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -365,5 +360,109 @@
     "why": "He tells them the whole truth, so they understand."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara adds stronger proof",
+  "doc": "The central theme of The Lion, the Witch and the Wardrobe is that even serious mistakes can be forgiven. In Chapter 4, Edmund promises to bring his family to the White Witch for more Turkish Delight. In Chapter 14, Aslan gives his own life to set Edmund free.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "My draft stops at Chapter 14. But Chapter 15 is the strongest part."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "Even more importantly, in Chapter 15, Aslan comes back to life because of the Deeper Magic. This shows that love is stronger than the Witch’s law.",
+    "find": "set Edmund free.",
+    "text": " Even more importantly, in Chapter 15, Aslan comes back to life because of the Deeper Magic. This shows that love is stronger than the Witch’s law."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Even more importantly tells the reader this proof is the strongest.",
+    "find": "Even more importantly"
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "And this explains what it shows.",
+    "find": "This shows that"
+   }
+  ],
+  "end": "Now it’s your turn. Add your Chapter 15 proof.",
+  "ask": {
+   "who": "clara",
+   "q": "Which joining phrase will you use?",
+   "opts": [
+    {
+     "t": "Even more importantly",
+     "reply": "Good. Then give your strongest proof."
+    },
+    {
+     "t": "Furthermore",
+     "reply": "Nice. It means and also."
+    },
+    {
+     "t": "This becomes clearest when",
+     "reply": "Great. Then name the moment."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Try Even more importantly."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which phrase tells the reader stronger proof is coming?",
+   "opts": [
+    {
+     "t": "Even more importantly",
+     "ok": true,
+     "why": "Yes! It says the next part matters even more."
+    },
+    {
+     "t": "The end",
+     "ok": false,
+     "why": "That stops the writing."
+    },
+    {
+     "t": "Once upon a time",
+     "ok": false,
+     "why": "That starts a story, not stronger proof."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My Chapter 15 proof",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My Chapter 15 proof",
+  "min": 30,
+  "items": [
+   "I started with a joining phrase.",
+   "I used proof from Chapter 15.",
+   "I explained what it shows about the theme."
+  ],
+  "next": "Next time, you’ll put your whole response together."
+ },
+ "carryLids": [
+  "29.2"
+ ],
+ "carryTitle": "Your theme draft"
 }

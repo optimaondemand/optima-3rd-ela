@@ -291,15 +291,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Swap one weak word for a stronger one. Write your final version.",
-    "script": "Last step: polish. Clara found one weak word, bad, and changed it to dangerous. Find one weak word in your paragraph, and choose a stronger one."
+    "script": "Last step: polish. Clara found one weak word, bad, and changed it to dangerous. Find one weak word in your paragraph, and choose a stronger one.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -324,5 +319,109 @@
     "why": "He admits what he does not know."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara polishes",
+  "doc": "In The Lion, the Witch and the Wardrobe, C.S. Lewis shows that Edmund’s choice to trust the White Witch puts his whole family in danger. Edmund trusts the White Witch because she gives him enchanted Turkish Delight. As a result, he promises to bring his brother and sisters to her. Even after Lucy says the Witch is a terrible person, he still wants more. One bad choice, made for a box of sweets, changes everything for the Pevensies.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "I read my paragraph one more time, looking for weak words."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Bad is fuzzy. Bad how?",
+    "find": "One bad choice"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "Dangerous. That says exactly what kind of choice it was.",
+    "find": "One bad choice",
+    "text": "One dangerous choice"
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "One word, and the whole sentence is sharper.",
+    "find": "One dangerous choice"
+   }
+  ],
+  "end": "Now it’s your turn. Find one weak word and swap it.",
+  "ask": {
+   "who": "clara",
+   "q": "Which weak word will you look for?",
+   "opts": [
+    {
+     "t": "Good",
+     "reply": "Try helpful, brave, or kind, whichever fits."
+    },
+    {
+     "t": "Bad",
+     "reply": "Try dangerous, selfish, or sneaky, whichever fits."
+    },
+    {
+     "t": "Nice",
+     "reply": "Try generous or gentle, whichever fits."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Read it out loud. The word that sounds plain is the one."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which word is stronger than nice?",
+   "opts": [
+    {
+     "t": "generous",
+     "ok": true,
+     "why": "Yes! Generous tells exactly how someone is nice."
+    },
+    {
+     "t": "good",
+     "ok": false,
+     "why": "Good is just as fuzzy as nice."
+    },
+    {
+     "t": "okay",
+     "ok": false,
+     "why": "Okay is even weaker than nice."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My polished paragraph",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My polished paragraph",
+  "min": 70,
+  "items": [
+   "I found a weak word like good, bad, or nice.",
+   "I swapped it for a stronger word.",
+   "I wrote my paragraph again with the new word."
+  ],
+  "next": "Next week, you’ll compare two characters."
+ },
+ "carryLids": [
+  "26.3"
+ ],
+ "carryTitle": "Your complete paragraph"
 }

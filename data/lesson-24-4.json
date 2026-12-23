@@ -366,15 +366,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Read your paragraph with the checklist. Then write what you are most proud of.",
-    "script": "Publishing day! Clara read her paragraph one last time with the checklist. Then she thought about what she did well, and what she'd change next time. Do the same with yours. Then write what you're most proud of."
+    "script": "Publishing day! Clara read her paragraph one last time with the checklist. Then she thought about what she did well, and what she'd change next time. Do the same with yours. Then write what you're most proud of.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -399,5 +394,117 @@
     "why": "That is something historians argue about, not someone working hard."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara publishes",
+  "doc": "Servants in medieval castles worked hard every single day. They cooked meals, cleaned the castle, and cared for the horses. Many children started helping with work by age seven or eight. Without servants, a castle could not have run.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "Here’s my finished paragraph. One last read with the checklist."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "A clear topic sentence?",
+    "find": "worked hard every single day"
+   },
+   {
+    "who": "clara",
+    "act": "highlight",
+    "say": "Yes. And two facts from the articles.",
+    "find": "by age seven or eight"
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "A closing that doesn’t copy the opener?",
+    "find": "Without servants"
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "Yes. Now my reflection: I’m proudest of my two facts. Next time, I’d add a detail about pages.",
+    "find": "could not have run.",
+    "text": "\nI’m proudest of my two facts. Next time, I’d add a detail about pages."
+   }
+  ],
+  "end": "Now it’s your turn. Read it one last time, then write your reflection.",
+  "ask": {
+   "who": "clara",
+   "q": "Who will you share your paragraph with?",
+   "opts": [
+    {
+     "t": "Someone at home",
+     "reply": "Good. Ask them which fact surprised them."
+    },
+    {
+     "t": "A friend",
+     "reply": "Nice. Ask what they learned."
+    },
+    {
+     "t": "Myself, out loud",
+     "reply": "Great. Listen for the sentence you like best."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Reading it to yourself counts."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which reflection helps a writer grow?",
+   "opts": [
+    {
+     "t": "I’m proud of my closing sentence, because it doesn’t copy my topic sentence.",
+     "ok": true,
+     "why": "Yes! It names one part and tells why."
+    },
+    {
+     "t": "It’s good.",
+     "ok": false,
+     "why": "Good how? Name the part you’re proud of."
+    },
+    {
+     "t": "I’m done.",
+     "ok": false,
+     "why": "Done is great! What part are you proudest of?"
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My reflection",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My reflection",
+  "min": 30,
+  "items": [
+   "I read my paragraph with the final checklist.",
+   "I wrote what I’m proudest of.",
+   "I wrote one thing I’d do differently."
+  ],
+  "next": "Next week, a new book: The Lion, the Witch and the Wardrobe."
+ },
+ "carryLids": [
+  "24.1",
+  "24.2",
+  "24.3"
+ ],
+ "carryTitle": "Your paragraph"
 }

@@ -418,15 +418,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Plan in the box: what Text 1 says, a character, and your claim.",
-    "script": "Today you plan. Clara wrote down what Text 1 says courage is, a character who shows it, and her claim. Plan yours in the box."
+    "script": "Today you plan. Clara wrote down what Text 1 says courage is, a character who shows it, and her claim. Plan yours in the box.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -451,5 +446,119 @@
     "why": "Text 1 says courage is not the same as having no fear. Brave people feel afraid and act anyway."
    }
   ]
+ },
+ "demo": {
+  "title": "Clara plans her comparison",
+  "doc": "Text 1 says courage is good. Text 2 also shows courage.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "My rough plan just says both texts are about courage."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Good how? What exactly does Text 1 say courage is?",
+    "find": "courage is good"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "Text 1 says courage is choosing to act, even when you’re afraid.",
+    "find": "Text 1 says courage is good.",
+    "text": "Text 1 says courage is choosing to act, even when you’re afraid."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "A character who shows it: Prince Brat. He’s scared of the dark sewer, but he goes in anyway.",
+    "find": "Text 2 also shows courage.",
+    "text": "\nA character who shows it: Prince Brat is scared of the dark sewer, but he goes in anyway (The Whipping Boy, Chapter 19)."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "My claim: courage is a choice you make, not something you’re born with.",
+    "find": "Chapter 19).",
+    "text": "\nMy claim: Both show that courage is a choice you make, not something you’re born with."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "That’s a claim. It says what they agree on.",
+    "find": "My claim:"
+   }
+  ],
+  "end": "Now it’s your turn. Plan your comparison.",
+  "ask": {
+   "who": "clara",
+   "q": "Which character will you think about?",
+   "opts": [
+    {
+     "t": "Prince Brat or Jemmy",
+     "reply": "Good. Find a moment one of them was scared but acted."
+    },
+    {
+     "t": "Despereaux",
+     "reply": "Nice. Think about the dungeon."
+    },
+    {
+     "t": "Edmund or Lucy",
+     "reply": "Great. Think about the end of the book."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Think of a character who was afraid and did it anyway."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which one is a claim that connects two texts?",
+   "opts": [
+    {
+     "t": "Both the poem and the article show that bees work as a team.",
+     "ok": true,
+     "why": "Yes! It says what both texts agree on."
+    },
+    {
+     "t": "The article is about bees.",
+     "ok": false,
+     "why": "That’s about one text. What do both agree on?"
+    },
+    {
+     "t": "I like the poem better.",
+     "ok": false,
+     "why": "That’s your opinion. A claim says what both texts show."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My comparison plan",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My comparison plan",
+  "min": 30,
+  "items": [
+   "I wrote what Text 1 says courage is.",
+   "I named a character who shows it.",
+   "I wrote a claim that connects them."
+  ],
+  "next": "Next time, you’ll write your opening."
  }
 }

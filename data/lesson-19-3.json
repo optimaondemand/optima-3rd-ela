@@ -349,15 +349,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Write one conclusion sentence. Say your big idea in a new way.",
-    "script": "Every opinion needs an ending. It's called a conclusion. A good conclusion doesn't just repeat your first sentence. It says your big idea in a fresh way, and it gives your reader something to think about. Listen to the end of Clara's: A true prince would learn to use his power to protect, not to punish. Doesn't that sound like an ending? Now write a conclusion sentence for your own paragraph. Don't copy your first sentence word for word."
+    "script": "Every opinion needs an ending. It's called a conclusion. A good conclusion doesn't just repeat your first sentence. It says your big idea in a fresh way, and it gives your reader something to think about. Listen to the end of Clara's: A true prince would learn to use his power to protect, not to punish. Doesn't that sound like an ending? Now write a conclusion sentence for your own paragraph. Don't copy your first sentence word for word.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -382,5 +377,117 @@
     "why": "He speaks up to two angry outlaws to stop a whipping. That takes courage."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara writes her conclusion",
+  "doc": "Prince Brat is the most unfair character because he uses his power to hurt others.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "My writing needs an ending. Here’s my claim at the top."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "My first try: In the end, Prince Brat is the most unfair character, because he uses his power to hurt others.",
+    "find": "Prince Brat is the most unfair character because he uses his power to hurt others.",
+    "text": "\nIn the end, Prince Brat is the most unfair character because he uses his power to hurt others."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Hmm. That’s your first sentence again, word for word. A reader already heard it.",
+    "find": "In the end, Prince Brat is the most unfair"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "So I’ll say my big idea a new way. In the end, a prince who never thinks about others hurts everyone around him.",
+    "find": "In the end, Prince Brat is the most unfair character because he uses his power to hurt others.",
+    "text": "In the end, a prince who never thinks about others hurts everyone around him."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Now it sounds like an ending. Same idea, fresh words.",
+    "find": "hurts everyone around him"
+   }
+  ],
+  "end": "Now it’s your turn. Write an ending that says your big idea in new words.",
+  "ask": {
+   "who": "clara",
+   "q": "How will your conclusion start?",
+   "opts": [
+    {
+     "t": "In the end",
+     "reply": "Good. Then say your big idea in new words."
+    },
+    {
+     "t": "This shows that",
+     "reply": "Nice. Tell what your reasons prove."
+    },
+    {
+     "t": "Something else",
+     "reply": "Great. Just don’t copy your first sentence."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Try In the end. Then finish it without using your claim’s words."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Lee’s claim: Goldilocks is the rudest character. Which is the best conclusion?",
+   "opts": [
+    {
+     "t": "In the end, walking into someone’s house and taking their things is never polite.",
+     "ok": true,
+     "why": "Yes! Same big idea, brand-new words."
+    },
+    {
+     "t": "Goldilocks is the rudest character.",
+     "ok": false,
+     "why": "That’s Lee’s claim again, word for word. A conclusion says it a new way."
+    },
+    {
+     "t": "Goldilocks has golden hair.",
+     "ok": false,
+     "why": "That doesn’t wrap up his opinion at all."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My conclusion",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My conclusion",
+  "min": 30,
+  "items": [
+   "I started with In the end or This shows that.",
+   "I did not copy my first sentence.",
+   "My conclusion says my big idea in new words."
+  ],
+  "next": "Next time, you’ll put all five parts together."
+ },
+ "carryLids": [
+  "18.2",
+  "19.2"
+ ],
+ "carryTitle": "Your claim and your new sentence"
 }

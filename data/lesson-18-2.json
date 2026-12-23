@@ -349,12 +349,12 @@
     "script": "Now show what you understood. Remember, a good answer is a full sentence with a detail from the book. One, what is Jemmy's plan to escape in the fog, and what stops it? Two, when the strangers grab the boys, what does Jemmy think they are, and why is he scared? Three, why does the prince pick Jemmy to run away with? Use a detail from Chapter 3. Want a challenge? Pick Scholar, and add one more detail to each answer."
    },
    {
-    "id": "wwgoal",
+    "id": "write",
     "find": "Writer.s Workshop",
     "fold": [],
-    "label": "Opti: today’s goal",
-    "todo": "Tap Opti: today’s goal and listen. Then find Reason on the path below. That’s your step today.",
-    "script": "Last time, you wrote a claim. Today, you add a reason. A reason proves your claim is true. For example, if my claim is that the wolf is mean, one reason is that he tries to eat the pigs. Mean, because he wants to eat them. See how the reason backs up the claim? Watch Clara add hers."
+    "todo": "Copy your claim from Day 1. Write one reason under it.",
+    "script": "On Day 1 you wrote a claim. Today you'll give it a reason. A reason tells why your claim is true. Listen to Clara. Her claim was, Prince Brat is the most unfair character. Then she added, One reason is that Prince Brat wants Jemmy whipped hard for things the prince did. See how the reason backs up the claim? Copy your claim from Day 1 into the box. Then write one reason under it. You can start with, One reason is that.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {

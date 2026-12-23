@@ -346,15 +346,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Write a conclusion for your comparison, then one sentence that says what the story teaches.",
-    "script": "Today you finish. A strong conclusion names both boys one last time, says what they both learned, and ends with a sentence your reader will remember. Clara's ends with: they left as something neither of them expected. Write your conclusion. Then add one sentence that says what the story teaches."
+    "script": "Today you finish. A strong conclusion names both boys one last time, says what they both learned, and ends with a sentence your reader will remember. Clara's ends with: they left as something neither of them expected. Write your conclusion. Then add one sentence that says what the story teaches.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -379,5 +374,117 @@
     "why": "He keeps going in the dark and helps someone who is afraid."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara writes her conclusion",
+  "doc": "In the end, both boys change.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "My conclusion needs more."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "In the end, Jemmy and Prince Brat come into the story as enemies, and leave as friends.",
+    "find": "In the end, both boys change.",
+    "text": "In the end, Jemmy and Prince Brat come into the story as enemies and leave as friends."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Both boys named one last time, and what they both became.",
+    "find": "as enemies and leave as friends"
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "Then I added what the story teaches. The Whipping Boy shows that a friend sees who you really are, not just what you were born to be.",
+    "find": "as friends.",
+    "text": " The Whipping Boy shows that a friend sees who you really are, not just what you were born to be."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "That’s a theme sentence. It’s the lesson under the story.",
+    "find": "The Whipping Boy shows that"
+   }
+  ],
+  "end": "Now it’s your turn. Name both boys, then say what the story teaches.",
+  "ask": {
+   "who": "clara",
+   "q": "What do you think the story teaches?",
+   "opts": [
+    {
+     "t": "Friendship",
+     "reply": "Good. What does the book show about friends?"
+    },
+    {
+     "t": "Courage",
+     "reply": "Nice. Who shows courage, and when?"
+    },
+    {
+     "t": "Something else",
+     "reply": "Great. Say it in one sentence."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Think about how the boys treat each other at the end. What lesson is that?"
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which one is a theme sentence?",
+   "opts": [
+    {
+     "t": "The Tortoise and the Hare shows that slow and steady can win.",
+     "ok": true,
+     "why": "Yes! It tells the lesson under the story."
+    },
+    {
+     "t": "The hare takes a nap.",
+     "ok": false,
+     "why": "That’s something that happens. A theme is the lesson."
+    },
+    {
+     "t": "The tortoise is a reptile.",
+     "ok": false,
+     "why": "That’s a fact. What lesson does the story teach?"
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My conclusion and theme",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My conclusion and theme",
+  "min": 30,
+  "items": [
+   "I named both boys.",
+   "I said what they both became.",
+   "I wrote what the story teaches."
+  ],
+  "next": "Next week, you’ll revise and share your comparison."
+ },
+ "carryLids": [
+  "21.2",
+  "21.3"
+ ],
+ "carryTitle": "Your opening and your middle"
 }

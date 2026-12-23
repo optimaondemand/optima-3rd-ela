@@ -390,15 +390,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Check your paragraph with the checklist. Write one mistake you fixed.",
-    "script": "Today you edit, like a careful scribe. Clara found two sentences with no capital at the start, and a number to write as a word. Check your paragraph with the checklist, one line at a time. Then write one mistake you fixed."
+    "script": "Today you edit, like a careful scribe. Clara found two sentences with no capital at the start, and a number to write as a word. Check your paragraph with the checklist, one line at a time. Then write one mistake you fixed.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -423,5 +418,131 @@
     "why": "Barbers did careful, hard jobs for the people in town."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara edits",
+  "doc": "servants in medieval castles worked hard every day. some children started work at age 7. Without servants the castle could not have run.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "Editing time. One checklist line at a time."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Line one: every sentence starts with a capital.",
+    "find": "servants in"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "So servants gets a capital S.",
+    "find": "servants in",
+    "text": "Servants in"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "And some gets a capital S too.",
+    "find": "some children",
+    "text": "Some children"
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Small numbers in writing look best as words.",
+    "find": "age 7"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "Age seven, spelled out.",
+    "find": "age 7",
+    "text": "age seven"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "And a comma after Without servants, so the reader can take a breath.",
+    "find": "Without servants the",
+    "text": "Without servants, the"
+   }
+  ],
+  "end": "Now it’s your turn. Go down the checklist and fix what you find.",
+  "ask": {
+   "who": "clara",
+   "q": "Which line will you check first?",
+   "opts": [
+    {
+     "t": "Capitals",
+     "reply": "Good. Look at the first letter of every sentence."
+    },
+    {
+     "t": "End marks",
+     "reply": "Nice. Every sentence needs a period at the end."
+    },
+    {
+     "t": "Names and places",
+     "reply": "Great. England and London need capitals."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Start with capitals. They’re the easiest to spot."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which sentence has no mistakes?",
+   "opts": [
+    {
+     "t": "Honeybees live in hives with thousands of other bees.",
+     "ok": true,
+     "why": "Yes! A capital at the start and a period at the end."
+    },
+    {
+     "t": "honeybees live in hives with thousands of other bees.",
+     "ok": false,
+     "why": "Look at the first letter."
+    },
+    {
+     "t": "Honeybees live in hives with thousands of other bees",
+     "ok": false,
+     "why": "Look at the very end. What’s missing?"
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My edit",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My edit",
+  "min": 30,
+  "items": [
+   "I checked for a capital at the start of each sentence.",
+   "I checked the end marks.",
+   "I wrote one fix, before and after."
+  ],
+  "next": "Next time, you’ll publish."
+ },
+ "carryLids": [
+  "24.1",
+  "24.2"
+ ],
+ "carryTitle": "Your paragraph and your fix"
 }

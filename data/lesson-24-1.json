@@ -384,15 +384,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Write your whole paragraph: a topic sentence, two details, and a closing sentence.",
-    "script": "Today you write the whole thing! Clara's first draft had only two short sentences. Her new one has a topic sentence, two details with facts, and a closing sentence. Write your whole paragraph in the box. Borrow a sentence frame if you get stuck."
+    "script": "Today you write the whole thing! Clara's first draft had only two short sentences. Her new one has a topic sentence, two details with facts, and a closing sentence. Write your whole paragraph in the box. Borrow a sentence frame if you get stuck.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -417,5 +412,123 @@
     "why": "Sticking with one job for years is diligence."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara writes her whole paragraph",
+  "doc": "Servants in medieval castles worked hard. They cooked and cleaned.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "My draft has only two sentences. It needs all four parts."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "That’s a start on detail one. What else did servants do?",
+    "find": "They cooked and cleaned."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "They cooked meals, cleaned the castle, and cared for the horses.",
+    "find": "They cooked and cleaned.",
+    "text": "They cooked meals, cleaned the castle, and cared for the horses."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "Detail two, from Servants and Apprentices: many children started helping with work by age seven or eight.",
+    "find": "the horses.",
+    "text": " Many children started helping with work by age seven or eight."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "And my closing: without servants, a castle could not have run.",
+    "find": "seven or eight.",
+    "text": " Without servants, a castle could not have run."
+   },
+   {
+    "who": "opti",
+    "act": "none",
+    "say": "Topic sentence, two details, closing. All four parts."
+   }
+  ],
+  "end": "Now it’s your turn. Write all four parts.",
+  "ask": {
+   "who": "clara",
+   "q": "Which part will you write first?",
+   "opts": [
+    {
+     "t": "The topic sentence",
+     "reply": "Good. It’s already in your plan."
+    },
+    {
+     "t": "A detail",
+     "reply": "Nice. Then write the topic sentence above it."
+    },
+    {
+     "t": "The closing",
+     "reply": "Interesting. Just make sure it doesn’t copy the topic sentence."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Start at the top of your plan and go in order."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Lee has a topic sentence and two details. What does he still need?",
+   "opts": [
+    {
+     "t": "A closing sentence",
+     "ok": true,
+     "why": "Yes! The closing wraps up his big idea."
+    },
+    {
+     "t": "Another topic sentence",
+     "ok": false,
+     "why": "One topic sentence is enough. What wraps it up?"
+    },
+    {
+     "t": "A title for every sentence",
+     "ok": false,
+     "why": "Sentences don’t need titles. What’s missing at the end?"
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My informational paragraph",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My informational paragraph",
+  "min": 60,
+  "items": [
+   "I wrote a topic sentence.",
+   "I wrote two details with facts from the articles.",
+   "I wrote a closing sentence."
+  ],
+  "next": "Next time, you’ll make sure every sentence stays on topic."
+ },
+ "carryLids": [
+  "23.3",
+  "23.4"
+ ],
+ "carryTitle": "Your plan and your start"
 }

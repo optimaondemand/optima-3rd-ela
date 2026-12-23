@@ -382,15 +382,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Check your paragraph with the checklist. Write one mistake you fixed.",
-    "script": "Today you're the editor. Before anyone reads your paragraph, you check it. Go down the checklist one line at a time. Does every sentence start with a capital? Is there a comma before and, but, or so? Are names like Jemmy and Prince Brat capitalized? Fix what you find. Then write one mistake you fixed: what it was, and what it is now."
+    "script": "Today you're the editor. Before anyone reads your paragraph, you check it. Go down the checklist one line at a time. Does every sentence start with a capital? Is there a comma before and, but, or so? Are names like Jemmy and Prince Brat capitalized? Fix what you find. Then write one mistake you fixed: what it was, and what it is now.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -415,5 +410,123 @@
     "why": "He could ride away free, but he goes back for the prince."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara edits",
+  "doc": "prince Brat wants Jemmy whipped hard but Jemmy never cries.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "Time to edit. I go down my checklist, one line at a time."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Check one: names get capitals. Is this one right?",
+    "find": "prince Brat"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "Prince is part of his name, so it needs a capital P.",
+    "find": "prince Brat",
+    "text": "Prince Brat"
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Check two: when but joins two sentences, it needs a comma in front.",
+    "find": " but "
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "So I put a comma before but.",
+    "find": "hard but",
+    "text": "hard, but"
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Two mistakes found, two fixed.",
+    "find": "Prince Brat wants"
+   }
+  ],
+  "end": "Now it’s your turn. Go down the checklist and fix what you find.",
+  "ask": {
+   "who": "clara",
+   "q": "Which checklist line will you check first?",
+   "opts": [
+    {
+     "t": "Capitals",
+     "reply": "Good. Look at the start of every sentence and every name."
+    },
+    {
+     "t": "Commas before and, but, so",
+     "reply": "Nice. Find each and, but, and so first."
+    },
+    {
+     "t": "End marks",
+     "reply": "Great. Every sentence needs a period or a question mark."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Start with capitals. They’re the easiest to spot."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which sentence has no mistakes?",
+   "opts": [
+    {
+     "t": "Goldilocks was tired, so she took a nap.",
+     "ok": true,
+     "why": "Yes! A capital G, a comma before so, and a period."
+    },
+    {
+     "t": "goldilocks was tired, so she took a nap.",
+     "ok": false,
+     "why": "Look at the first letter. A name needs a capital."
+    },
+    {
+     "t": "Goldilocks was tired so she took a nap.",
+     "ok": false,
+     "why": "Two sentences are joined with so. What goes in front of so?"
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My edit",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My edit",
+  "min": 30,
+  "items": [
+   "I checked capitals and end marks.",
+   "I checked for a comma before and, but, or so.",
+   "I wrote one fix, before and after."
+  ],
+  "next": "Next time, you’ll do a final check."
+ },
+ "carryLids": [
+  "19.4",
+  "20.2"
+ ],
+ "carryTitle": "Your paragraph and your new ending"
 }

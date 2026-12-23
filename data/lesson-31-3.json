@@ -431,15 +431,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Write one paragraph for each text, and one sentence that connects them.",
-    "script": "Today you write the middle. Clara wrote one paragraph about Text 1 and one about Text 2, then showed how they connect. Write yours."
+    "script": "Today you write the middle. Clara wrote one paragraph about Text 1 and one about Text 2, then showed how they connect. Write yours.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -464,5 +459,123 @@
     "why": "Every brave choice makes the next one easier."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara writes her evidence",
+  "doc": "Text 1 says courage is a choice. Text 2 shows Mira being brave.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "My notes are short. Now I need real evidence."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "The informational text says that most courageous acts involve fear, and that what makes them courageous is choosing to act anyway.",
+    "find": "Text 1 says courage is a choice.",
+    "text": "The informational text says that most courageous acts involve fear, and that what makes them courageous is choosing to act anyway."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "The story shows this when Mira’s feet want to turn around, but she walks onto the bridge. She says, “I just decided that he mattered more than my fear did.”",
+    "find": "Text 2 shows Mira being brave.",
+    "text": "The story shows this when Mira’s feet want to turn around, but she walks onto the bridge. She says, “I just decided that he mattered more than my fear did.”"
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "A detail and Mira’s own words. Now connect them.",
+    "find": "he mattered more than my fear did"
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "Mira’s words match the informational text almost exactly.",
+    "find": "fear did.”",
+    "text": " Mira’s words match the informational text almost exactly."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "That’s the connecting sentence. It shows one text proves the other.",
+    "find": "match the informational text"
+   }
+  ],
+  "end": "Now it’s your turn. Evidence from each text, then connect them.",
+  "ask": {
+   "who": "clara",
+   "q": "Which part of Mira’s story will you use?",
+   "opts": [
+    {
+     "t": "Her feet want to turn around",
+     "reply": "Good. That shows she’s afraid."
+    },
+    {
+     "t": "She walks onto the bridge",
+     "reply": "Nice. That’s her choice."
+    },
+    {
+     "t": "What she says at the end",
+     "reply": "Great. Her words connect to Text 1."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Find where she’s scared but does it anyway."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which sentence connects two texts?",
+   "opts": [
+    {
+     "t": "The poem’s humming bees match the article’s fact that bees share jobs.",
+     "ok": true,
+     "why": "Yes! It shows how one text matches the other."
+    },
+    {
+     "t": "The article has facts.",
+     "ok": false,
+     "why": "That’s about one text. Connect it to the other."
+    },
+    {
+     "t": "The poem rhymes.",
+     "ok": false,
+     "why": "True, but it doesn’t connect the two texts."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My evidence",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My evidence",
+  "min": 60,
+  "items": [
+   "I wrote about Text 1.",
+   "I wrote about Text 2, with a detail.",
+   "I wrote a sentence that connects them."
+  ],
+  "next": "Next time, you’ll finish your comparison."
+ },
+ "carryLids": [
+  "31.2"
+ ],
+ "carryTitle": "Your opening"
 }

@@ -323,15 +323,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Put your opening, evidence and closing together into one paragraph.",
-    "script": "Today you put it all together. Clara had three separate pieces. She joined them into one paragraph with words like because and as a result. Put yours together the same way."
+    "script": "Today you put it all together. Clara had three separate pieces. She joined them into one paragraph with words like because and as a result. Put yours together the same way.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -356,5 +351,118 @@
     "why": "She owns up to her part, even though it means danger."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara puts it together",
+  "doc": "In The Lion, the Witch and the Wardrobe, C.S. Lewis shows that Edmund’s choice to trust the White Witch puts his whole family in danger.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "I start with my opening. It names the book and the choice."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "Edmund trusts the White Witch because she gives him enchanted Turkish Delight. As a result, he promises to bring his brother and sisters to her.",
+    "find": "in danger.",
+    "text": " Edmund trusts the White Witch because she gives him enchanted Turkish Delight. As a result, he promises to bring his brother and sisters to her."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "Even after Lucy says the Witch is a terrible person, he still wants more.",
+    "find": "sisters to her.",
+    "text": " Even after Lucy says the Witch is a terrible person, he still wants more."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "One bad choice, made for a box of sweets, changes everything for the Pevensies.",
+    "find": "still wants more.",
+    "text": " One bad choice, made for a box of sweets, changes everything for the Pevensies."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Opening, evidence, closing. And the connecting words hold it together.",
+    "find": "As a result"
+   }
+  ],
+  "end": "Now it’s your turn. Put your pieces into one paragraph.",
+  "ask": {
+   "who": "clara",
+   "q": "Which part do you feel best about?",
+   "opts": [
+    {
+     "t": "My opening",
+     "reply": "Good. Put it first."
+    },
+    {
+     "t": "My evidence",
+     "reply": "Nice. It goes in the middle."
+    },
+    {
+     "t": "My closing",
+     "reply": "Great. It goes last."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Write the evidence first. Then add an opening and a closing around it."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Lee has an opening, evidence, and a closing. Where does the evidence go?",
+   "opts": [
+    {
+     "t": "In the middle",
+     "ok": true,
+     "why": "Yes! The opening says what you’ll show, and the evidence proves it."
+    },
+    {
+     "t": "First",
+     "ok": false,
+     "why": "The opening goes first. It tells what you’ll show."
+    },
+    {
+     "t": "Last",
+     "ok": false,
+     "why": "The closing goes last. It wraps everything up."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My complete paragraph",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My complete paragraph",
+  "min": 70,
+  "items": [
+   "My opening comes first.",
+   "My evidence is in the middle.",
+   "I used connecting words."
+  ],
+  "next": "Next time, you’ll polish your words."
+ },
+ "carryLids": [
+  "26.1",
+  "26.2"
+ ],
+ "carryTitle": "Your choice paragraph"
 }

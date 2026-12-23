@@ -347,15 +347,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Read your comparison paragraph out loud. Then write what you noticed.",
-    "script": "Today you publish, which means you share your writing. Clara read her paragraph out loud at home, and her listener asked her a good question. Read your comparison paragraph out loud to someone, or to yourself. Then write what you noticed when you heard it."
+    "script": "Today you publish, which means you share your writing. Clara read her paragraph out loud at home, and her listener asked her a good question. Read your comparison paragraph out loud to someone, or to yourself. Then write what you noticed when you heard it.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -380,5 +375,116 @@
     "why": "He trusts his friend, even though it is a big risk."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara shares her comparison",
+  "doc": "At the start of The Whipping Boy, Jemmy wants to escape the castle, and Prince Brat doesn’t care about anyone but himself. But on the road, both boys start to change.\n…\nIn the end, Jemmy and Prince Brat come into the story as enemies and leave as friends.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "I read my comparison out loud to my grandma."
+   },
+   {
+    "who": "clara",
+    "act": "highlight",
+    "say": "She liked my last sentence.",
+    "find": "as enemies and leave as friends"
+   },
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "Then she asked me: was Chapter 16 the moment the prince really changed, or was it the sewer in Chapter 19?"
+   },
+   {
+    "who": "opti",
+    "act": "none",
+    "say": "What a good question. When a listener asks something, it means your writing made them think."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "So I wrote her question down.",
+    "find": "leave as friends.",
+    "text": "\nMy listener’s question: Which moment really changed the prince?"
+   }
+  ],
+  "end": "Now it’s your turn. Read yours out loud, and write what you noticed.",
+  "ask": {
+   "who": "clara",
+   "q": "Who will you share your comparison with?",
+   "opts": [
+    {
+     "t": "Someone at home",
+     "reply": "Good. Ask them which boy they liked better."
+    },
+    {
+     "t": "A friend",
+     "reply": "Nice. Ask what part they remember."
+    },
+    {
+     "t": "Myself, out loud",
+     "reply": "Great. Listen for the sentence you like most."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Reading it to yourself counts. Read slowly."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Clara’s grandma asked her a question. What does that tell Clara?",
+   "opts": [
+    {
+     "t": "Her writing made her listener think.",
+     "ok": true,
+     "why": "Yes! A question means the listener was paying attention."
+    },
+    {
+     "t": "Her writing was bad.",
+     "ok": false,
+     "why": "A question isn’t a bad sign. It means they were thinking."
+    },
+    {
+     "t": "She should stop writing.",
+     "ok": false,
+     "why": "No way! Questions help writers grow."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "What I noticed",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "What I noticed",
+  "min": 30,
+  "items": [
+   "I read my comparison out loud.",
+   "I wrote what I noticed.",
+   "I wrote what my listener said, or one thing I’d change."
+  ],
+  "next": "Next week, you start a new kind of writing: teaching facts."
+ },
+ "carryLids": [
+  "21.2",
+  "21.3",
+  "22.1",
+  "22.2"
+ ],
+ "carryTitle": "Your comparison paragraph"
 }

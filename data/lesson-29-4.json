@@ -321,15 +321,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Write your whole response: theme, proof from three chapters, and a closing.",
-    "script": "Last step: put it all together. Clara put her proof in order, earliest first and strongest last. Write your whole response, with a closing sentence."
+    "script": "Last step: put it all together. Clara put her proof in order, earliest first and strongest last. Write your whole response, with a closing sentence.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -354,5 +349,111 @@
     "why": "He does exactly what he said he would do."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara puts it in order",
+  "doc": "Even more importantly, in Chapter 15, Aslan comes back to life because of the Deeper Magic. This shows that love is stronger than the Witch’s law.\nIn Chapter 4, Edmund promises to bring his family to the White Witch for more Turkish Delight.\nIn Chapter 14, Aslan gives his own life to set Edmund free.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "I have my three pieces of proof, but they’re jumbled."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "This is your strongest proof. Should it go first?",
+    "find": "in Chapter 15"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "No. I’ll put them in story order: Chapter 4, then 14, then 15. Strongest last.",
+    "find": "Even more importantly, in Chapter 15, Aslan comes back to life because of the Deeper Magic. This shows that love is stronger than the Witch’s law.\nIn Chapter 4, Edmund promises to bring his family to the White Witch for more Turkish Delight.\nIn Chapter 14, Aslan gives his own life to set Edmund free.",
+    "text": "The central theme of The Lion, the Witch and the Wardrobe is that even serious mistakes can be forgiven.\nIn Chapter 4, Edmund promises to bring his family to the White Witch for more Turkish Delight.\nIn Chapter 14, Aslan gives his own life to set Edmund free.\nEven more importantly, in Chapter 15, Aslan comes back to life because of the Deeper Magic. This shows that love is stronger than the Witch’s law."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "And my closing: From Chapter 4 to Chapter 15, Lewis shows that no one is too far gone to be forgiven.",
+    "find": "Witch’s law.",
+    "text": "\nFrom Chapter 4 to Chapter 15, Lewis shows that no one is too far gone to be forgiven."
+   }
+  ],
+  "end": "Now it’s your turn. Story order, then a closing.",
+  "ask": {
+   "who": "clara",
+   "q": "Which proof will go last?",
+   "opts": [
+    {
+     "t": "Chapter 15",
+     "reply": "Good. Save the strongest for last."
+    },
+    {
+     "t": "Chapter 14",
+     "reply": "Nice. Then check: is anything after it?"
+    },
+    {
+     "t": "Another chapter",
+     "reply": "Great. Just keep them in story order."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Put them in the order they happen in the book."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Lee’s proof comes from Chapters 2, 9, and 5. Which order works best?",
+   "opts": [
+    {
+     "t": "2, 5, 9",
+     "ok": true,
+     "why": "Yes! Story order, from earliest to latest."
+    },
+    {
+     "t": "9, 5, 2",
+     "ok": false,
+     "why": "That’s backward. Start with the earliest chapter."
+    },
+    {
+     "t": "5, 2, 9",
+     "ok": false,
+     "why": "That jumps around. Put them in the order they happen."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My theme response",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My theme response",
+  "min": 80,
+  "items": [
+   "My theme comes first.",
+   "My proof is in story order, from three chapters.",
+   "I wrote a closing sentence."
+  ],
+  "next": "Next week, you’ll finish and publish your response."
+ },
+ "carryLids": [
+  "29.2",
+  "29.3"
+ ],
+ "carryTitle": "Your draft and your Chapter 15 proof"
 }

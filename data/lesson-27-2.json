@@ -306,15 +306,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Write your comparison in full sentences.",
-    "script": "Today you draft. Clara's first try said Lucy is good and Edmund is bad. Her draft says how each one feels, and uses the word reveals. Write your draft in full sentences."
+    "script": "Today you draft. Clara's first try said Lucy is good and Edmund is bad. Her draft says how each one feels, and uses the word reveals. Write your draft in full sentences.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -339,5 +334,109 @@
     "why": "Sneaking away in secret is not being honest with his family."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara drafts her comparison",
+  "doc": "Edmund and Lucy are different. Lucy is good and Edmund is bad.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "Here’s my rough draft. Good and bad don’t say much."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "Edmund and Lucy react to Aslan’s name very differently. Lucy feels like summer is beginning, which shows she is ready for hope. Edmund feels a “mysterious horror,” which reveals he is closer to the Witch’s side than he knows.",
+    "find": "Edmund and Lucy are different. Lucy is good and Edmund is bad.",
+    "text": "Edmund and Lucy react to Aslan’s name very differently. Lucy feels like summer is beginning, which shows she is ready for hope. Edmund feels a “mysterious horror,” which reveals he is closer to the Witch’s side than he knows."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Shows tells what Lucy’s feeling means.",
+    "find": "which shows"
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "And reveals tells something hidden about Edmund.",
+    "find": "which reveals"
+   }
+  ],
+  "end": "Now it’s your turn. Draft it with shows or reveals.",
+  "ask": {
+   "who": "clara",
+   "q": "Which word will you use?",
+   "opts": [
+    {
+     "t": "Shows",
+     "reply": "Good. Put it right after the feeling."
+    },
+    {
+     "t": "Reveals",
+     "reply": "Nice. Use it for something hidden."
+    },
+    {
+     "t": "Suggests",
+     "reply": "Great. Use it when the book hints."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Try shows first. It works almost everywhere."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which sentence uses a strong word to explain?",
+   "opts": [
+    {
+     "t": "The wolf’s big teeth reveal what he really wants.",
+     "ok": true,
+     "why": "Yes! Reveal tells us what’s hidden."
+    },
+    {
+     "t": "The wolf has big teeth.",
+     "ok": false,
+     "why": "That’s a detail. What does it show?"
+    },
+    {
+     "t": "The wolf is bad.",
+     "ok": false,
+     "why": "Bad is fuzzy. Use shows or reveals to explain."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My comparison draft",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My comparison draft",
+  "min": 50,
+  "items": [
+   "I wrote how each character feels.",
+   "I used shows or reveals.",
+   "I explained what each reaction tells us."
+  ],
+  "next": "Next time, you’ll make your words more precise."
+ },
+ "carryLids": [
+  "27.1"
+ ],
+ "carryTitle": "Your plan"
 }

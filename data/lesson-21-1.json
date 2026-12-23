@@ -354,15 +354,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Fill in the chart for each boy: beginning, end, and what changed him.",
-    "script": "This week you compare Jemmy and the prince. Clara started with rough notes. Then she made them better: for each boy, she wrote how he acted at the beginning, how he acts later, and the chapter where she saw it. Now fill in the chart for both boys. Beginning, end, and what changed him."
+    "script": "This week you compare Jemmy and the prince. Clara started with rough notes. Then she made them better: for each boy, she wrote how he acted at the beginning, how he acts later, and the chapter where she saw it. Now fill in the chart for both boys. Beginning, end, and what changed him.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {
@@ -392,5 +387,112 @@
     "why": "He runs to save himself and leaves the boy behind."
    }
   ]
+ },
+ "demo": {
+  "title": "Clara makes a change chart",
+  "doc": "Jemmy — tough.\nPrince Brat — awful.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "This week I’m comparing Jemmy and the prince. Here are my rough notes."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Tough when? A good chart says how each boy starts, how he is later, and what changed him.",
+    "find": "tough"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "Jemmy. At the beginning, he wants to escape, and he calls the prince Your Royal Awfulness in his head. Later, he tells Captain Nips to stop for his friend.",
+    "find": "Jemmy — tough.",
+    "text": "Jemmy\nBeginning: wants to escape and calls the prince Your Royal Awfulness in his head (Ch. 1).\nLater: tells Captain Nips to stop for his friend (Ch. 15)."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "Prince Brat. At the beginning, he gets Jemmy whipped and doesn’t care. Later, he takes a whipping himself without a sound.",
+    "find": "Prince Brat — awful.",
+    "text": "Prince Brat\nBeginning: gets Jemmy whipped and doesn’t care (Ch. 2).\nLater: takes a whipping himself without a sound (Ch. 16)."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Now you can see each change, with a chapter for each part. What changed them? That’s your last note.",
+    "find": "Later: takes"
+   }
+  ],
+  "end": "Now it’s your turn. Fill in your chart for both boys.",
+  "ask": {
+   "who": "clara",
+   "q": "Which boy has changed more, so far?",
+   "opts": [
+    {
+     "t": "Jemmy",
+     "reply": "Interesting. Look for when he stops wanting to leave the prince."
+    },
+    {
+     "t": "Prince Brat",
+     "reply": "Good. Look at how he acts in Chapter 16."
+    },
+    {
+     "t": "Both the same",
+     "reply": "Nice. Find one change for each."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Compare Chapter 1 with Chapter 16. Who acts most differently?"
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which note shows a change?",
+   "opts": [
+    {
+     "t": "Beginning: Cinderella cleans all day. Later: she dances at the ball.",
+     "ok": true,
+     "why": "Yes! It shows how she starts and how she is later."
+    },
+    {
+     "t": "Cinderella has two stepsisters.",
+     "ok": false,
+     "why": "That’s a fact, but it doesn’t show a change."
+    },
+    {
+     "t": "Cinderella loses a glass slipper.",
+     "ok": false,
+     "why": "That’s one moment. A change needs a beginning and a later."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My change chart",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My change chart",
+  "min": 60,
+  "items": [
+   "I wrote a beginning and a later for Jemmy.",
+   "I wrote a beginning and a later for Prince Brat.",
+   "I put a chapter with my notes."
+  ],
+  "next": "Next time, you’ll write the opening sentence."
  }
 }

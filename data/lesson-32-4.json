@@ -536,15 +536,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Read Clara's title. Type your title. Then share your response out loud.",
-    "script": "Clara gave her response a title that tells her big idea. Give yours a title, then share it out loud. Then save your certificate."
+    "script": "Clara gave her response a title that tells her big idea. Give yours a title, then share it out loud. Then save your certificate.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -569,5 +564,108 @@
     "why": "Calling names is not respect. The prince changes by the end."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara titles her project",
+  "doc": "Title: Edmund",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "My title is just his name. It doesn’t tell my big idea."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "One Choice at a Time: Edmund and the Pillars of Virtue.",
+    "find": "Title: Edmund",
+    "text": "Title: One Choice at a Time: Edmund and the Pillars of Virtue"
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "One choice at a time. That’s your big idea, right in the title.",
+    "find": "One Choice at a Time"
+   },
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "Now I’m reading it out loud to my family."
+   }
+  ],
+  "end": "Now it’s your turn. Title it, then share it.",
+  "ask": {
+   "who": "clara",
+   "q": "Who will you share your project with?",
+   "opts": [
+    {
+     "t": "My family",
+     "reply": "Good. Show them your one thing, too."
+    },
+    {
+     "t": "A friend",
+     "reply": "Nice. Ask what pillar they’d pick."
+    },
+    {
+     "t": "Myself, out loud",
+     "reply": "Great. Look up at the end, like a real speaker."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Anyone who will listen for two minutes is perfect."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which title is strongest?",
+   "opts": [
+    {
+     "t": "Small but Mighty: Charlotte and Kindness",
+     "ok": true,
+     "why": "Yes! It tells the big idea and makes you curious."
+    },
+    {
+     "t": "Charlotte",
+     "ok": false,
+     "why": "Just a name. What’s your big idea?"
+    },
+    {
+     "t": "My Project",
+     "ok": false,
+     "why": "Every project is yours. What is this one about?"
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My title",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My title",
+  "min": 8,
+  "items": [
+   "I wrote a title.",
+   "My title tells my big idea.",
+   "I shared my project out loud."
+  ],
+  "next": "You finished third grade ELA. Be proud of every page in your notebook!"
+ },
+ "carryLids": [
+  "32.3"
+ ],
+ "carryTitle": "Your sharing notes"
 }

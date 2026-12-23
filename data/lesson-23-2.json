@@ -374,15 +374,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Write your research question. Then write two notes from each of two articles, with their titles.",
-    "script": "Clara's first notes were fuzzy, and they came from just one place. So she asked a research question first. Then she took notes from two articles, and wrote each title. Write your research question. Then take two notes from today's article and two from another one this week."
+    "script": "Clara's first notes were fuzzy, and they came from just one place. So she asked a research question first. Then she took notes from two articles, and wrote each title. Write your research question. Then take two notes from today's article and two from another one this week.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -407,5 +402,123 @@
     "why": "Weaving and sewing take patient, careful work."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara takes notes",
+  "doc": "servants did lots of stuff, worked hard, cooked and cleaned",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "These were my first notes. They’re fuzzy, and they came from just one place."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Lots of stuff doesn’t teach anyone anything. Start with a question, so you know what to look for.",
+    "find": "lots of stuff"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "My question: What work did servants do in a medieval castle?",
+    "find": "servants did lots of stuff, worked hard, cooked and cleaned",
+    "text": "My question: What work did servants do in a medieval castle?"
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "From Life in a Medieval Castle: they cooked, cleaned, and cared for the horses.",
+    "find": "castle?",
+    "text": "\nLife in a Medieval Castle: cooked, cleaned, cared for the horses."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "From Servants and Apprentices: many children helped with work by age seven or eight.",
+    "find": "the horses.",
+    "text": "\nServants and Apprentices: many children helped with work by age seven or eight."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Two articles, and each note says where it came from. Short notes, in your own words.",
+    "find": "Servants and Apprentices:"
+   }
+  ],
+  "end": "Now it’s your turn. Write your question, then notes from two articles.",
+  "ask": {
+   "who": "clara",
+   "q": "Where will you look for your second source?",
+   "opts": [
+    {
+     "t": "Yesterday’s article",
+     "reply": "Good. Look back at its facts."
+    },
+    {
+     "t": "An article later this week",
+     "reply": "Nice. Come back and add notes when you read it."
+    },
+    {
+     "t": "Today’s article again",
+     "reply": "Use today’s for one source. Pick a different one for the second."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Pick the article that answers your question best."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Lee’s question: How do honeybees make honey? Which one is a good note?",
+   "opts": [
+    {
+     "t": "Bees carry nectar back to the hive. (Busy Bees)",
+     "ok": true,
+     "why": "Yes! Short, about his question, and it says where it came from."
+    },
+    {
+     "t": "Bees are cool and stuff.",
+     "ok": false,
+     "why": "That’s not a fact, and there’s no source."
+    },
+    {
+     "t": "My cousin likes honey on toast.",
+     "ok": false,
+     "why": "Maybe true, but it doesn’t answer his question."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My question and notes",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My question and notes",
+  "min": 40,
+  "items": [
+   "I wrote a research question.",
+   "I wrote notes from two articles.",
+   "Each note says which article it came from."
+  ],
+  "next": "Next time, you’ll plan your paragraph."
+ },
+ "carryLids": [
+  "23.1"
+ ],
+ "carryTitle": "Your topic"
 }

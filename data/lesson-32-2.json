@@ -405,15 +405,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Read Clara's two paragraphs. Your draft is your answers on the Reading tab.",
-    "script": "Clara wrote two paragraphs about Edmund: a pillar, an example, and what it shows. Your draft is on the Reading tab, so there's nothing more to write here."
+    "script": "Clara wrote two paragraphs about Edmund: a pillar, an example, and what it shows. Your draft is on the Reading tab, so there's nothing more to write here.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -438,5 +433,88 @@
     "why": "Calling names is not respect. Mrs. Lambchop says it is wrong to dislike people for their shapes."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara drafts",
+  "doc": "Edmund shows courage in the battle.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "This is the start of my courage paragraph."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "Edmund shows courage in the final battle. Peter says he fought his way through three ogres to break the Witch’s wand.",
+    "find": "Edmund shows courage in the battle.",
+    "text": "Edmund shows courage in the final battle. Peter says he fought his way through three ogres to break the Witch’s wand (Chapter 17)."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "The pillar and the example. What does it show?",
+    "find": "three ogres"
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "Earlier, Edmund helped the Witch. Now he is the one who stops her.",
+    "find": "(Chapter 17).",
+    "text": " Earlier, Edmund helped the Witch. Now he is the one who stops her."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "That’s what it shows: how far he has come.",
+    "find": "Now he is the one who stops her"
+   }
+  ],
+  "end": "Now it’s your turn. Answer Q1 and Q2 on the Reading tab. That’s your draft.",
+  "ask": {
+   "who": "clara",
+   "q": "Which pillar will you write about first?",
+   "opts": [
+    {
+     "t": "Courage",
+     "reply": "Good. Find the bravest moment."
+    },
+    {
+     "t": "Responsibility",
+     "reply": "Nice. Find when they own a mistake."
+    },
+    {
+     "t": "Another pillar",
+     "reply": "Great. Find one clear moment."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Start with the pillar you have the best example for."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Lee wrote a pillar and an example. What comes next?",
+   "opts": [
+    {
+     "t": "What the example shows about the character",
+     "ok": true,
+     "why": "Yes! Explain what the moment tells us."
+    },
+    {
+     "t": "A new character",
+     "ok": false,
+     "why": "Stay with one character. Explain the example first."
+    },
+    {
+     "t": "The end",
+     "ok": false,
+     "why": "Not yet! Tell what the example shows."
+    }
+   ]
+  }
+ ]
 }

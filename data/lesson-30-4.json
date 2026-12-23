@@ -420,15 +420,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Write your finished response: title, theme, proof from three chapters, closing.",
-    "script": "Last step: publish. Clara read hers out loud one more time and changed one last word. Read yours, fix one thing, and write your finished response."
+    "script": "Last step: publish. Clara read hers out loud one more time and changed one last word. Read yours, fix one thing, and write your finished response.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -453,5 +448,106 @@
     "why": "He owns his part, instead of blaming only Edmund."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara publishes",
+  "doc": "Forgiveness and the Deeper Magic\nThe central theme of The Lion, the Witch and the Wardrobe is that even serious mistakes can be forgiven. … no one is too far gone to be forgiven.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "I read it out loud one last time."
+   },
+   {
+    "who": "clara",
+    "act": "highlight",
+    "say": "I like my last line the best.",
+    "find": "no one is too far gone to be forgiven"
+   },
+   {
+    "who": "opti",
+    "act": "none",
+    "say": "When you’d be glad for a reader to see it, it’s ready. That’s publishing."
+   },
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "I’m glad. It’s done."
+   }
+  ],
+  "end": "Now it’s your turn. Read it out loud, then publish it.",
+  "ask": {
+   "who": "clara",
+   "q": "Who will hear your finished response?",
+   "opts": [
+    {
+     "t": "Someone at home",
+     "reply": "Good. Ask them what lesson they heard."
+    },
+    {
+     "t": "A friend",
+     "reply": "Nice. Ask which proof they liked best."
+    },
+    {
+     "t": "Myself, out loud",
+     "reply": "Great. Listen for your favorite line."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Reading it to yourself counts."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "When is a piece of writing ready to publish?",
+   "opts": [
+    {
+     "t": "When you’d be glad for a reader to see it",
+     "ok": true,
+     "why": "Yes! That’s the real test."
+    },
+    {
+     "t": "When it has the most words",
+     "ok": false,
+     "why": "Longer isn’t always better. Is it your best work?"
+    },
+    {
+     "t": "When you’re tired of it",
+     "ok": false,
+     "why": "Being tired isn’t the test. Would you be glad for someone to read it?"
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My published response",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My published response",
+  "min": 100,
+  "items": [
+   "My title is at the top.",
+   "I have my theme and proof from three chapters.",
+   "I read it out loud one last time."
+  ],
+  "next": "Next week, you’ll compare two texts about courage."
+ },
+ "carryLids": [
+  "30.3"
+ ],
+ "carryTitle": "Your titled response"
 }

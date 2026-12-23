@@ -401,12 +401,12 @@
     "script": "Now show what you understood, in full sentences with details from the book. One, how does Jemmy know who Hold-Your-Nose Billy is, and what does that tell us about how famous Billy is? Two, when the prince says who he is, the outlaws don't bow. What do they do instead? Three, Jemmy jabbed the prince to keep him quiet. Was that the right thing to do? Use a detail to back up your answer. For a challenge, pick Scholar and add one more detail."
    },
    {
-    "id": "wwgoal",
+    "id": "write",
     "find": "Writer.s Workshop",
     "fold": [],
-    "label": "Opti: today’s goal",
-    "todo": "Tap Opti: today’s goal and listen. Then find Example on the path below. That’s your step today.",
-    "script": "You have a claim and a reason. Today, you prove the reason with an example from the book, and you name the chapter. For example: the wolf huffs and puffs and blows the straw house in. That’s a real moment from the story. When you name where it happens, a reader can go find it. Watch Clara find her example."
+    "todo": "Write one example from the book. Start with: For example, in Chapter.",
+    "script": "You have a claim and a reason. Today you'll prove your reason with an example from the book. Clara's reason was, Prince Brat enjoys watching Jemmy get whipped. To prove it, she found a real moment. For example, in Chapter 2, the prince tells the tutor, ten whacks at least. Always name the chapter, so your reader can find it. Now write one example of your own. Start with, For example, in Chapter. Then copy it into your document.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}

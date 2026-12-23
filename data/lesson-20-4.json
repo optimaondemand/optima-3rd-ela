@@ -364,15 +364,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Label the five parts of your paragraph. Write one thing you are proud of and one thing you would make better.",
-    "script": "Today you finish your opinion paragraph. Clara checked hers by labeling every part: claim, reason, example, the other side, and conclusion. All five were there, so she was ready. Now label the parts in yours. Is anything missing? Then write one thing you're proud of, and one thing you'd make better next time."
+    "script": "Today you finish your opinion paragraph. Clara checked hers by labeling every part: claim, reason, example, the other side, and conclusion. All five were there, so she was ready. Now label the parts in yours. Is anything missing? Then write one thing you're proud of, and one thing you'd make better next time.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -397,5 +392,122 @@
     "why": "Going back for someone who hurt you takes courage."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara’s final check",
+  "doc": "Prince Brat is the most unfair character because he uses his power to hurt others. One reason is that he wants Jemmy whipped hard for things the prince did. For example, in Chapter 2, the prince tells the tutor to give ten whacks at least, good and hard. Some people might think Jemmy is unfair because he tricks the outlaws and calls the prince a servant boy. But I believe Prince Brat is worse, because he started everything by running away. In the end, a prince who never thinks about others hurts everyone around him. If no one ever teaches a prince to care about others, what kind of king will he become?",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "Here’s my paragraph. I’ll find each part."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Claim?",
+    "find": "Prince Brat is the most unfair character because"
+   },
+   {
+    "who": "clara",
+    "act": "highlight",
+    "say": "Yes. Reason and example are right after it.",
+    "find": "For example, in Chapter 2"
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "The other side?",
+    "find": "Some people might think"
+   },
+   {
+    "who": "clara",
+    "act": "highlight",
+    "say": "Yes. And my conclusion ends with a question.",
+    "find": "what kind of king will he become?"
+   },
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "I’m proudest of my question. Next time, I’d add a second example."
+   }
+  ],
+  "end": "Now it’s your turn. Find all five parts. Then write what you’re proud of and what you’d make better.",
+  "ask": {
+   "who": "clara",
+   "q": "What are you proudest of?",
+   "opts": [
+    {
+     "t": "My claim",
+     "reply": "Nice. A clear claim makes everything else easier."
+    },
+    {
+     "t": "My example",
+     "reply": "Great. Proof from the book is what makes an opinion strong."
+    },
+    {
+     "t": "My ending",
+     "reply": "Good. Endings are hard, so be proud."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Read it out loud. The sentence you like hearing most is your answer."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Lee’s paragraph has a claim, a reason, an example and a conclusion. What’s missing?",
+   "opts": [
+    {
+     "t": "The other side",
+     "ok": true,
+     "why": "Yes! Lee never tells what someone who disagrees might think."
+    },
+    {
+     "t": "A claim",
+     "ok": false,
+     "why": "Lee has a claim. Read his list again."
+    },
+    {
+     "t": "A conclusion",
+     "ok": false,
+     "why": "That’s on Lee’s list too. Which part isn’t?"
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My final check",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My final check",
+  "min": 30,
+  "items": [
+   "I found all five parts.",
+   "I wrote one thing I’m proud of.",
+   "I wrote one thing I’d make better."
+  ],
+  "next": "Next week, you’ll compare Jemmy and the prince."
+ },
+ "carryLids": [
+  "19.4",
+  "20.1",
+  "20.2",
+  "20.3"
+ ],
+ "carryTitle": "Your paragraph and your fixes"
 }

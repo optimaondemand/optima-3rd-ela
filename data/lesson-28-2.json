@@ -395,15 +395,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Make one vague phrase in your symbol paragraph more precise.",
-    "script": "Today you make it precise. Clara swapped things are getting better for hope overcoming despair. Find one vague phrase in yours, and make it sharper."
+    "script": "Today you make it precise. Clara swapped things are getting better for hope overcoming despair. Find one vague phrase in yours, and make it sharper.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -428,5 +423,116 @@
     "why": "He is finally being honest with himself."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara makes her words precise",
+  "doc": "The thaw is a symbol. It means things are getting better.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "This one is about the snow melting. But it’s fuzzy."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Getting better how? Say exactly what the thaw stands for.",
+    "find": "things are getting better"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "The thaw is a symbol of hope beating fear.",
+    "find": "The thaw is a symbol. It means things are getting better.",
+    "text": "The thaw is a symbol of hope beating fear."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "When the snow melts as Aslan comes near, Lewis suggests that goodness and warmth go together.",
+    "find": "beating fear.",
+    "text": " When the snow melts as Aslan comes near, Lewis suggests that goodness and warmth go together."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Suggests is a strong word. It means the book hints at it.",
+    "find": "Lewis suggests"
+   }
+  ],
+  "end": "Now it’s your turn. Make one fuzzy phrase precise.",
+  "ask": {
+   "who": "clara",
+   "q": "Which word will you use?",
+   "opts": [
+    {
+     "t": "Represents",
+     "reply": "Good. The thing represents the bigger idea."
+    },
+    {
+     "t": "Suggests",
+     "reply": "Nice. Use it when the book hints."
+    },
+    {
+     "t": "Symbolizes",
+     "reply": "Great. It means the same as stands for."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Try represents. It fits almost every symbol."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which phrase is more precise than things got better?",
+   "opts": [
+    {
+     "t": "hope returned to the kingdom",
+     "ok": true,
+     "why": "Yes! It says exactly what got better."
+    },
+    {
+     "t": "stuff changed",
+     "ok": false,
+     "why": "What stuff? Changed how?"
+    },
+    {
+     "t": "it was nice",
+     "ok": false,
+     "why": "Nice is fuzzy. What exactly happened?"
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My precise symbol paragraph",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My precise symbol paragraph",
+  "min": 30,
+  "items": [
+   "I found a fuzzy phrase.",
+   "I replaced it with a precise idea.",
+   "I used represents, suggests, or symbolizes."
+  ],
+  "next": "Next time, you’ll join your symbol paragraph to your response."
+ },
+ "carryLids": [
+  "28.1"
+ ],
+ "carryTitle": "Your symbol paragraph"
 }

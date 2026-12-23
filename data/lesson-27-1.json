@@ -328,15 +328,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Plan your response: two characters, how each one sees Aslan or Narnia, and the big difference.",
-    "script": "Today you plan a short response. Clara's first plan just said Edmund thinks one thing and Lucy thinks another. Her new plan says how each one feels, and why. Plan yours the same way."
+    "script": "Today you plan a short response. Clara's first plan just said Edmund thinks one thing and Lucy thinks another. Her new plan says how each one feels, and why. Plan yours the same way.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -361,5 +356,119 @@
     "why": "He is keeping a secret that matters to everyone."
    }
   ]
+ },
+ "demo": {
+  "title": "Clara plans her comparison",
+  "doc": "Edmund thinks one thing. Lucy thinks another.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "I’m comparing how Edmund and Lucy react when they hear Aslan’s name. Here’s my rough plan."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "One thing and another? Tell how each one feels, and why.",
+    "find": "one thing"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "Edmund feels a mysterious horror, because he has already sided with the Witch.",
+    "find": "Edmund thinks one thing.",
+    "text": "Edmund: feels a mysterious horror, because he has already sided with the Witch."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "Lucy feels like summer is beginning. She’s hopeful and happy.",
+    "find": "Lucy thinks another.",
+    "text": "\nLucy: feels like summer is beginning, hopeful and happy."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "The difference: Edmund is pulled toward the Witch, while Lucy is pulled toward hope.",
+    "find": "hopeful and happy.",
+    "text": "\nThe difference: Edmund is pulled toward the Witch, while Lucy is pulled toward hope."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Not just different. You said why they’re different.",
+    "find": "The difference:"
+   }
+  ],
+  "end": "Now it’s your turn. Plan how two characters react, and why.",
+  "ask": {
+   "who": "clara",
+   "q": "Which two characters will you compare?",
+   "opts": [
+    {
+     "t": "Edmund and Lucy",
+     "reply": "Good. Look at Chapter 7, when they hear Aslan’s name."
+    },
+    {
+     "t": "Peter and Edmund",
+     "reply": "Nice. Think about how each brother acts."
+    },
+    {
+     "t": "Mr. Beaver and Edmund",
+     "reply": "Great. One trusts Aslan, and one doesn’t."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Reread the part where the Beavers first say Aslan’s name."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which plan line tells how a character feels, and why?",
+   "opts": [
+    {
+     "t": "Little Red Riding Hood feels scared because Grandma’s teeth look so big.",
+     "ok": true,
+     "why": "Yes! How she feels, and why."
+    },
+    {
+     "t": "Little Red Riding Hood is in the story.",
+     "ok": false,
+     "why": "That doesn’t say how she feels."
+    },
+    {
+     "t": "Little Red Riding Hood feels something.",
+     "ok": false,
+     "why": "Feels what? And why?"
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My comparison plan",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My comparison plan",
+  "min": 30,
+  "items": [
+   "I named two characters.",
+   "I wrote how each one feels, and why.",
+   "I wrote the big difference."
+  ],
+  "next": "Next time, you’ll draft your comparison."
  }
 }

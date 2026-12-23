@@ -350,15 +350,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Write your opening sentence: the book, the author, and what you will show.",
-    "script": "Today you write one sentence: your opening. Clara's rough try didn't say much. Her new one names the book, the author, and what she will prove. Do the same for yours."
+    "script": "Today you write one sentence: your opening. Clara's rough try didn't say much. Her new one names the book, the author, and what she will prove. Do the same for yours.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -383,5 +378,115 @@
     "why": "She keeps telling the truth, even when no one believes her."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara writes her opening",
+  "doc": "C.S. Lewis describes Narnia with details.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "Here’s my rough try. It’s true, but it doesn’t say much."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Which book? And what will the details show?",
+    "find": "with details"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "In The Lion, the Witch and the Wardrobe, C.S. Lewis makes Narnia feel like a real place by telling exactly what Lucy hears, feels, and sees.",
+    "find": "C.S. Lewis describes Narnia with details.",
+    "text": "In The Lion, the Witch and the Wardrobe, C.S. Lewis makes Narnia feel like a real place by telling exactly what Lucy hears, feels, and sees."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Book and author, right up front.",
+    "find": "In The Lion, the Witch and the Wardrobe, C.S. Lewis"
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "And this tells the reader what you’ll prove.",
+    "find": "hears, feels, and sees"
+   }
+  ],
+  "end": "Now it’s your turn. Name the book and author, and say what you’ll show.",
+  "ask": {
+   "who": "clara",
+   "q": "What will your opening say Lewis does?",
+   "opts": [
+    {
+     "t": "Makes Narnia feel real",
+     "reply": "Good. Then say how: what Lucy sees, hears, or feels."
+    },
+    {
+     "t": "Makes Narnia feel cold",
+     "reply": "Nice. Your details about snow will prove it."
+    },
+    {
+     "t": "Makes Narnia feel magical",
+     "reply": "Great. Think of the lamp-post."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Look at your details. What do they all make you feel?"
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which opening is strongest?",
+   "opts": [
+    {
+     "t": "In Hansel and Gretel, the Brothers Grimm make the woods feel scary by describing how dark and lonely they are.",
+     "ok": true,
+     "why": "Yes! Story, authors, and what it will show."
+    },
+    {
+     "t": "This is about a story.",
+     "ok": false,
+     "why": "Which story? What will you show?"
+    },
+    {
+     "t": "I liked the woods part.",
+     "ok": false,
+     "why": "That’s your feeling. Name the story, and say what you’ll show."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My opening",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My opening",
+  "min": 30,
+  "items": [
+   "I named the book.",
+   "I named the author.",
+   "I said what I’ll show about the setting."
+  ],
+  "next": "Next time, you’ll add evidence."
+ },
+ "carryLids": [
+  "25.1"
+ ],
+ "carryTitle": "Your setting details"
 }

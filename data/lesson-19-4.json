@@ -343,15 +343,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Write your paragraph with all five parts: claim, reason, example, the other side, and conclusion.",
-    "script": "Today you put it all together. Clara had five pieces: her claim, a reason, an example, the other side, and a conclusion. Then she put them in order to make one paragraph. Read hers and listen to how it flows. It starts with her claim, gives a reason, proves it with an example from Chapter 2, answers the other side, and ends with a conclusion. Now write your own paragraph in the box, with all five parts. Use your work from this week to help."
+    "script": "Today you put it all together. Clara had five pieces: her claim, a reason, an example, the other side, and a conclusion. Then she put them in order to make one paragraph. Read hers and listen to how it flows. It starts with her claim, gives a reason, proves it with an example from Chapter 2, answers the other side, and ends with a conclusion. Now write your own paragraph in the box, with all five parts. Use your work from this week to help.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -376,5 +371,123 @@
     "why": "He is scared, but he speaks up to stop it."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara puts her paragraph together",
+  "doc": "Prince Brat is the most unfair character because he uses his power to hurt others. One reason is that he wants Jemmy whipped hard for things the prince did. For example, in Chapter 2, the prince tells the tutor to give ten whacks at least, good and hard. Some people might think Jemmy is unfair because he tricks the outlaws and calls the prince a servant boy. But I believe Prince Brat is worse, because he started everything by running away. In the end, a prince who never thinks about others hurts everyone around him.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "I had five pieces in my notebook. Now they go in one paragraph, in order."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "First, the claim.",
+    "find": "Prince Brat is the most unfair character"
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Then a reason.",
+    "find": "One reason is that"
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Then proof from the book.",
+    "find": "For example, in Chapter 2"
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Then the other side, and Clara’s answer.",
+    "find": "Some people might think"
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "And last, the conclusion. Five parts, one paragraph.",
+    "find": "In the end"
+   }
+  ],
+  "end": "Now it’s your turn. Line up your five parts in one paragraph.",
+  "ask": {
+   "who": "clara",
+   "q": "Which part are you proudest of?",
+   "opts": [
+    {
+     "t": "My claim",
+     "reply": "Nice. Put it first, loud and clear."
+    },
+    {
+     "t": "My example",
+     "reply": "Great. Make sure the chapter is in it."
+    },
+    {
+     "t": "The other side",
+     "reply": "That’s the hardest part, so be proud!"
+    },
+    {
+     "t": "My conclusion",
+     "reply": "Good. End with it, and you’re done."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Lee is putting his paragraph in order. What comes right after the claim?",
+   "opts": [
+    {
+     "t": "A reason",
+     "ok": true,
+     "why": "Yes! The reason comes right after the claim and tells why."
+    },
+    {
+     "t": "The conclusion",
+     "ok": false,
+     "why": "The conclusion comes last. It wraps everything up."
+    },
+    {
+     "t": "The other side",
+     "ok": false,
+     "why": "The other side comes after the reason and the example."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My opinion paragraph",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My opinion paragraph",
+  "min": 80,
+  "items": [
+   "My claim comes first.",
+   "I have a reason and an example from the book.",
+   "I wrote the other side and a conclusion."
+  ],
+  "next": "Next week, you’ll make your paragraph stronger, one part at a time."
+ },
+ "carryLids": [
+  "18.2",
+  "18.3",
+  "19.1",
+  "19.3"
+ ],
+ "carryTitle": "Your five pieces"
 }

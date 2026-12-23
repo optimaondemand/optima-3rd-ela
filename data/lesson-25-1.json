@@ -362,15 +362,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Look back at Chapter 1. Write two or three details Lewis uses to describe Narnia.",
-    "script": "Today you brainstorm. Clara's first try just said Narnia has snow and a lamp-post. Then she looked back at the book and found what the snow felt like and sounded like. Look back at Chapter 1. Write two or three details Lewis uses to describe Narnia."
+    "script": "Today you brainstorm. Clara's first try just said Narnia has snow and a lamp-post. Then she looked back at the book and found what the snow felt like and sounded like. Look back at Chapter 1. Write two or three details Lewis uses to describe Narnia.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -395,5 +390,119 @@
     "why": "Pretending is not honest. That is why he felt so bad."
    }
   ]
+ },
+ "demo": {
+  "title": "Clara collects details",
+  "doc": "Narnia has snow and a lamp-post.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "I’m writing about how Lewis makes Narnia feel real. My first note is pretty plain."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Look back at Chapter 1. What does the snow feel like? What does Lucy hear?",
+    "find": "snow and a lamp-post"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "Lucy hears something crunching under her feet.",
+    "find": "Narnia has snow and a lamp-post.",
+    "text": "Lucy hears something crunching under her feet."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "She feels something soft and powdery and extremely cold.",
+    "find": "her feet.",
+    "text": "\nShe feels something soft and powdery and extremely cold."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "And she sees a lamp-post standing in the middle of a wood.",
+    "find": "extremely cold.",
+    "text": "\nShe sees a lamp-post in the middle of a wood."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Now we can feel it. Hear, feel, see: that’s how Lewis makes a place real.",
+    "find": "soft and powdery and extremely cold"
+   }
+  ],
+  "end": "Now it’s your turn. Look back at Chapter 1 and collect your details.",
+  "ask": {
+   "who": "clara",
+   "q": "Which sense will you look for first?",
+   "opts": [
+    {
+     "t": "What Lucy sees",
+     "reply": "Good. Look around the lamp-post."
+    },
+    {
+     "t": "What Lucy hears",
+     "reply": "Nice. Listen for her feet."
+    },
+    {
+     "t": "What Lucy feels",
+     "reply": "Great. Look at what touches her hands and face."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Reread the part where Lucy pushes through the coats."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which note has a detail you can feel?",
+   "opts": [
+    {
+     "t": "The gingerbread house is sticky and sweet.",
+     "ok": true,
+     "why": "Yes! Sticky is something you can feel with your fingers."
+    },
+    {
+     "t": "There is a house.",
+     "ok": false,
+     "why": "True, but we can’t see, hear, or feel anything about it yet."
+    },
+    {
+     "t": "Hansel and Gretel walk into the woods.",
+     "ok": false,
+     "why": "That tells what happens, not what the place is like."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My setting details",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My setting details",
+  "min": 30,
+  "items": [
+   "I wrote at least two details from the book.",
+   "My details are things Lucy sees, hears, or feels.",
+   "I looked back at Chapter 1 to find them."
+  ],
+  "next": "Next time, you’ll write your opening sentence."
  }
 }

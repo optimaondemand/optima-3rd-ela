@@ -291,15 +291,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Write your final response. End with what the difference shows.",
-    "script": "Last step: publish. Clara ended with a big idea about choices. Write your final response, and end with what the difference between your two characters shows."
+    "script": "Last step: publish. Clara ended with a big idea about choices. Write your final response, and end with what the difference between your two characters shows.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -324,5 +319,104 @@
     "why": "Pretending to believe something is not being honest with yourself."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara publishes",
+  "doc": "Edmund and Lucy react to Aslan’s name very differently. Lucy feels like summer is beginning, which shows she is ready for hope. Edmund feels a “mysterious horror,” which reveals he is closer to the Witch’s side than he knows.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "My response is almost done. It needs a strong closing."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "Lewis uses these opposite reactions to show that each character’s choices shape what they see.",
+    "find": "than he knows.",
+    "text": " Lewis uses these opposite reactions to show that each character’s choices shape what they see."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "That’s a big idea. It’s not just about Edmund and Lucy. It’s about choices.",
+    "find": "choices shape what they see"
+   }
+  ],
+  "end": "Now it’s your turn. Write your final response and end with a big idea.",
+  "ask": {
+   "who": "clara",
+   "q": "What big idea will you end with?",
+   "opts": [
+    {
+     "t": "Choices",
+     "reply": "Good. How do the characters’ choices change what they feel?"
+    },
+    {
+     "t": "Hope",
+     "reply": "Nice. Who has it, and why?"
+    },
+    {
+     "t": "Fear",
+     "reply": "Great. What makes a character afraid?"
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Ask: what does the difference teach me?"
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which one is a big-idea closing?",
+   "opts": [
+    {
+     "t": "The story shows that what you choose changes how you see the world.",
+     "ok": true,
+     "why": "Yes! A lesson that’s bigger than two characters."
+    },
+    {
+     "t": "That is the end.",
+     "ok": false,
+     "why": "That stops, but it doesn’t say a big idea."
+    },
+    {
+     "t": "Lucy and Edmund are brother and sister.",
+     "ok": false,
+     "why": "That’s a fact. What does the difference show?"
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My final comparison",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My final comparison",
+  "min": 70,
+  "items": [
+   "I named both characters and how each reacts.",
+   "I used details from the book.",
+   "My last sentence tells what the difference shows."
+  ],
+  "next": "Next week, you’ll write about a symbol."
+ },
+ "carryLids": [
+  "27.1",
+  "27.3"
+ ],
+ "carryTitle": "Your plan and your precise response"
 }

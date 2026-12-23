@@ -361,15 +361,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Write your conclusion again. End with a question or a challenge.",
-    "script": "Endings matter. Listen to Clara's first conclusion. It's fine, but it doesn't make you think. Her new one ends with a question: if no one ever teaches a prince to care about others, what kind of king will he become? Now that's an ending! Write your conclusion again. End with a question, or a challenge that starts with, If he never learns."
+    "script": "Endings matter. Listen to Clara's first conclusion. It's fine, but it doesn't make you think. Her new one ends with a question: if no one ever teaches a prince to care about others, what kind of king will he become? Now that's an ending! Write your conclusion again. End with a question, or a challenge that starts with, If he never learns.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {
@@ -399,5 +394,109 @@
     "why": "He doesn’t know who she is, but he speaks up to get help."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara makes her ending stronger",
+  "doc": "In the end, a prince who never thinks about others hurts everyone around him.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "This is my conclusion. It’s fine, but it doesn’t make you think."
+   },
+   {
+    "who": "opti",
+    "act": "none",
+    "say": "Try ending with a question. A question keeps the reader thinking after they stop reading."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "If no one ever teaches a prince to care about others, what kind of king will he become?",
+    "find": "around him.",
+    "text": " If no one ever teaches a prince to care about others, what kind of king will he become?"
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Now that’s an ending. It makes the reader wonder.",
+    "find": "what kind of king will he become?"
+   }
+  ],
+  "end": "Now it’s your turn. End with a question or an If sentence.",
+  "ask": {
+   "who": "clara",
+   "q": "How will you end yours?",
+   "opts": [
+    {
+     "t": "With a question",
+     "reply": "Good. Ask something your reader will keep thinking about."
+    },
+    {
+     "t": "With an If sentence",
+     "reply": "Nice. If he never learns this, then what happens?"
+    },
+    {
+     "t": "With a big idea",
+     "reply": "Great. Tell what the whole story shows."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Try a question. What do you wonder about your character?"
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which ending keeps a reader thinking?",
+   "opts": [
+    {
+     "t": "If Goldilocks never learns to knock, whose house will she walk into next?",
+     "ok": true,
+     "why": "Yes! A question that keeps you thinking."
+    },
+    {
+     "t": "The end.",
+     "ok": false,
+     "why": "That stops the reader, but it doesn’t make them think."
+    },
+    {
+     "t": "Goldilocks ran home.",
+     "ok": false,
+     "why": "That tells what happened. It doesn’t end an opinion."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My stronger ending",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My stronger ending",
+  "min": 30,
+  "items": [
+   "I ended with a question or an If sentence.",
+   "My ending is about my character.",
+   "It gives a reader something to think about."
+  ],
+  "next": "Next time, you’ll edit your paragraph."
+ },
+ "carryLids": [
+  "19.4",
+  "20.1"
+ ],
+ "carryTitle": "Your paragraph and your new example"
 }

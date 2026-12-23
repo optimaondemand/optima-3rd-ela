@@ -340,15 +340,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Write your conclusion again. Add a sentence that says what the story teaches.",
-    "script": "A conclusion can do more than end. It can say what the story teaches. Clara's first try was: both boys learned to trust each other. Then she added the lesson the whole book shows. Write your conclusion again, and add a sentence that says what The Whipping Boy teaches."
+    "script": "A conclusion can do more than end. It can say what the story teaches. Clara's first try was: both boys learned to trust each other. Then she added the lesson the whole book shows. Write your conclusion again, and add a sentence that says what The Whipping Boy teaches.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {
@@ -378,5 +373,116 @@
     "why": "A bear is right next to him, and he stays calm."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara connects to the theme",
+  "doc": "In the end, both boys learn to trust each other.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "Here’s my conclusion. It tells what happened, but not what it teaches."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "This shows that real courage means standing up for someone, even when it hurts.",
+    "find": "each other.",
+    "text": " This shows that real courage means standing up for someone, even when it hurts."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "This shows that connects what happened to the lesson.",
+    "find": "This shows that"
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "The prince proves it in Chapter 16, when he takes a whipping and never gives Jemmy away.",
+    "find": "when it hurts.",
+    "text": " The prince proves it in Chapter 16, when he takes a whipping and never gives Jemmy away."
+   },
+   {
+    "who": "opti",
+    "act": "none",
+    "say": "And now the lesson has proof from the book."
+   }
+  ],
+  "end": "Now it’s your turn. Add a This shows that sentence to your conclusion.",
+  "ask": {
+   "who": "clara",
+   "q": "What lesson will your conclusion show?",
+   "opts": [
+    {
+     "t": "Friendship",
+     "reply": "Good. Find the moment the boys become friends."
+    },
+    {
+     "t": "Courage",
+     "reply": "Nice. Find the moment someone is brave for someone else."
+    },
+    {
+     "t": "Trust",
+     "reply": "Great. Find the moment one boy trusts the other."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Ask yourself: what did both boys learn?"
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which sentence connects to a lesson?",
+   "opts": [
+    {
+     "t": "In the end, the tortoise wins. This shows that slow and steady can win the race.",
+     "ok": true,
+     "why": "Yes! It tells what happened, then the lesson."
+    },
+    {
+     "t": "In the end, the tortoise wins.",
+     "ok": false,
+     "why": "That’s what happened. What lesson does it show?"
+    },
+    {
+     "t": "The race was on a sunny day.",
+     "ok": false,
+     "why": "That’s a detail. It doesn’t tell a lesson."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My conclusion with a theme",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My conclusion with a theme",
+  "min": 30,
+  "items": [
+   "I wrote my conclusion again.",
+   "I added This shows that.",
+   "I said what the story teaches."
+  ],
+  "next": "Next time, you’ll check your pronouns."
+ },
+ "carryLids": [
+  "21.4",
+  "22.1"
+ ],
+ "carryTitle": "Your conclusion and your specific sentence"
 }

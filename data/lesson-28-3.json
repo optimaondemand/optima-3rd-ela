@@ -310,15 +310,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Add your symbol paragraph to your response, with a joining phrase.",
-    "script": "Today you put it together. Clara used a joining phrase, in addition to, to add her symbol paragraph to her response. Add yours the same way."
+    "script": "Today you put it together. Clara used a joining phrase, in addition to, to add her symbol paragraph to her response. Add yours the same way.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -343,5 +338,104 @@
     "why": "He does not pretend it will be easy."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara joins her pieces",
+  "doc": "Edmund’s choice to trust the White Witch puts his whole family in danger.\n\nLewis uses Father Christmas as a symbol of hope. The Witch made it always winter and never Christmas. When he arrives in Chapter 10, he says her magic is weakening. His arrival shows that her power is starting to crack.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "I have two separate pieces. They don’t connect yet."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "In addition to showing a character’s choice, Lewis fills Narnia with symbols. He uses Father Christmas as a symbol of hope.",
+    "find": "Lewis uses Father Christmas as a symbol of hope.",
+    "text": "In addition to showing a character’s choice, Lewis fills Narnia with symbols. He uses Father Christmas as a symbol of hope."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "In addition to tells the reader: here comes a new, connected idea.",
+    "find": "In addition to"
+   }
+  ],
+  "end": "Now it’s your turn. Join your symbol paragraph with a joining phrase.",
+  "ask": {
+   "who": "clara",
+   "q": "Which joining phrase will you use?",
+   "opts": [
+    {
+     "t": "In addition",
+     "reply": "Good. Then name your symbol."
+    },
+    {
+     "t": "Lewis also uses",
+     "reply": "Nice. Then say what it stands for."
+    },
+    {
+     "t": "Another way Lewis",
+     "reply": "Great. Finish the sentence with your symbol."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Try In addition. It’s the easiest."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which phrase joins two connected ideas?",
+   "opts": [
+    {
+     "t": "In addition",
+     "ok": true,
+     "why": "Yes! It tells the reader another idea is coming."
+    },
+    {
+     "t": "The end",
+     "ok": false,
+     "why": "That stops the writing. It doesn’t join anything."
+    },
+    {
+     "t": "Once upon a time",
+     "ok": false,
+     "why": "That starts a story, not a new paragraph in a response."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My joined response",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My joined response",
+  "min": 60,
+  "items": [
+   "I used a joining phrase.",
+   "My symbol paragraph comes after my other paragraph.",
+   "The two parts connect."
+  ],
+  "next": "Next time, you’ll polish your whole response."
+ },
+ "carryLids": [
+  "26.4",
+  "28.2"
+ ],
+ "carryTitle": "Your choice paragraph and your symbol paragraph"
 }

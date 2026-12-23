@@ -321,15 +321,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Polish your response. Add a closing sentence about what the symbols do.",
-    "script": "Last step: polish. Clara ended with what the symbols do for the reader. Read your whole response, and add your own closing sentence."
+    "script": "Last step: polish. Clara ended with what the symbols do for the reader. Read your whole response, and add your own closing sentence.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -354,5 +349,109 @@
     "why": "Peter does not make excuses. He fixes it."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara polishes her response",
+  "doc": "Opening ✓\nChoice paragraph ✓\nSymbol paragraph ✓\nClosing: ?",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "I checked my response. Opening, choice paragraph, symbol paragraph. All there."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "What about the closing?",
+    "find": "Closing: ?"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "Lewis lets readers figure out his symbols, and that makes reading feel like solving a puzzle.",
+    "find": "Closing: ?",
+    "text": "Closing: Lewis lets readers figure out his symbols, and that makes reading feel like solving a puzzle."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "That says what the symbols do for the reader. Strong ending.",
+    "find": "solving a puzzle"
+   }
+  ],
+  "end": "Now it’s your turn. Polish it and add your closing.",
+  "ask": {
+   "who": "clara",
+   "q": "What do symbols do for a reader?",
+   "opts": [
+    {
+     "t": "Make you think",
+     "reply": "Good. Say that in your closing."
+    },
+    {
+     "t": "Make you feel something",
+     "reply": "Nice. Name the feeling."
+    },
+    {
+     "t": "Make the story bigger",
+     "reply": "Great. Say what bigger idea it gives you."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Think about how you felt when the snow started melting."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which sentence tells what a symbol does for the reader?",
+   "opts": [
+    {
+     "t": "The dove helps the reader feel that peace has finally come.",
+     "ok": true,
+     "why": "Yes! It says what the symbol does for the reader."
+    },
+    {
+     "t": "The dove is white.",
+     "ok": false,
+     "why": "That’s a detail. What does it do for the reader?"
+    },
+    {
+     "t": "There is a dove.",
+     "ok": false,
+     "why": "That names the symbol, but not what it does."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My polished response",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My polished response",
+  "min": 80,
+  "items": [
+   "I read my whole response.",
+   "I fixed one thing.",
+   "My closing tells what the symbols do for the reader."
+  ],
+  "next": "Next week, you’ll write about the theme."
+ },
+ "carryLids": [
+  "28.3"
+ ],
+ "carryTitle": "Your joined response"
 }

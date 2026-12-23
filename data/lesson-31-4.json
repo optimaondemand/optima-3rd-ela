@@ -420,15 +420,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Write your whole comparison: opening, two paragraphs and a closing.",
-    "script": "Last step: finish. Clara wrote a closing that says her claim in a new way. Put your whole comparison together, and check your capitals and end marks."
+    "script": "Last step: finish. Clara wrote a closing that says her claim in a new way. Put your whole comparison together, and check your capitals and end marks.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -453,5 +448,104 @@
     "why": "Trying again when you might fail takes courage too."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara finishes her comparison",
+  "doc": "Both “What Is Courage?” and “The Choice at the Bridge” show that courage is choosing to act even when you are afraid. The informational text explains this idea, while the story shows it through one girl’s choice.\nThe informational text says that most courageous acts involve fear, and that what makes them courageous is choosing to act anyway.\nThe story shows this when Mira’s feet want to turn around, but she walks onto the bridge. She says, “I just decided that he mattered more than my fear did.” Mira’s words match the informational text almost exactly.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "I have my opening and my evidence. I need a closing."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "Both texts remind us that courage isn’t something you have or don’t have. It’s something you build, one choice at a time.",
+    "find": "almost exactly.",
+    "text": "\nBoth texts remind us that courage isn’t something you have or don’t have. It’s something you build, one choice at a time."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Your claim in new words, and something to think about.",
+    "find": "one choice at a time"
+   }
+  ],
+  "end": "Now it’s your turn. Put it all together and check it.",
+  "ask": {
+   "who": "clara",
+   "q": "What will your closing remind the reader?",
+   "opts": [
+    {
+     "t": "Courage is a choice",
+     "reply": "Good. Say it in new words."
+    },
+    {
+     "t": "Anyone can be brave",
+     "reply": "Nice. Connect it to both texts."
+    },
+    {
+     "t": "Something else",
+     "reply": "Great. Make it something to think about."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Start with Both texts remind us that."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which closing leaves the reader thinking?",
+   "opts": [
+    {
+     "t": "Both texts remind us that a hive only works when every bee does its part.",
+     "ok": true,
+     "why": "Yes! A big idea to think about."
+    },
+    {
+     "t": "That is my comparison.",
+     "ok": false,
+     "why": "That stops, but it doesn’t leave an idea."
+    },
+    {
+     "t": "Bees make honey.",
+     "ok": false,
+     "why": "That’s a fact, not a closing thought."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My comparison response",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My comparison response",
+  "min": 100,
+  "items": [
+   "I have an opening, evidence, and a closing.",
+   "My closing says my claim in a new way.",
+   "I checked capitals and end marks."
+  ],
+  "next": "Next week, you’ll start your year-end project."
+ },
+ "carryLids": [
+  "31.2",
+  "31.3"
+ ],
+ "carryTitle": "Your opening and your evidence"
 }

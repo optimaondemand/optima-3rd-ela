@@ -391,15 +391,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Plan your paragraph in the box: a topic sentence, two details, and a closing sentence.",
-    "script": "Today you plan. Clara put her notes in order. A topic sentence. Two details. And a closing sentence that doesn't just say the first one again. Plan your own paragraph the same way, in the box."
+    "script": "Today you plan. Clara put her notes in order. A topic sentence. Two details. And a closing sentence that doesn't just say the first one again. Plan your own paragraph the same way, in the box.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -424,5 +419,130 @@
     "why": "Learning all those rules took care and effort."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara plans her paragraph",
+  "doc": "servants cooked, cleaned, cared for horses, started young",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "Here are my notes. Now I put them in order."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "Topic sentence: Servants in medieval castles had many important jobs.",
+    "find": "servants cooked, cleaned, cared for horses, started young",
+    "text": "Topic sentence: Servants in medieval castles had many important jobs."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "Detail one: they cooked, cleaned, and cared for the horses.",
+    "find": "important jobs.",
+    "text": "\nDetail 1: They cooked, cleaned, and cared for the horses."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "Detail two: many children helped with work by age seven or eight.",
+    "find": "the horses.",
+    "text": "\nDetail 2: Many children helped with work by age seven or eight."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "The topic sentence tells the big idea. Each detail proves it.",
+    "find": "Topic sentence:"
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "Closing: Without servants, a castle could not have run.",
+    "find": "seven or eight.",
+    "text": "\nClosing: Without servants, a castle could not have run."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "And the closing wraps it up without copying the first sentence.",
+    "find": "Closing:"
+   }
+  ],
+  "end": "Now it’s your turn. Plan your four parts.",
+  "ask": {
+   "who": "clara",
+   "q": "Which part of your plan will be easiest?",
+   "opts": [
+    {
+     "t": "The topic sentence",
+     "reply": "Good. Say your big idea in one sentence."
+    },
+    {
+     "t": "The details",
+     "reply": "Nice. Your notes already have them."
+    },
+    {
+     "t": "The closing",
+     "reply": "Great. Say why your topic matters."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Start with your details. Then ask: what big idea do they prove?"
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Lee’s topic sentence: Honeybees work hard to make honey. Which detail belongs?",
+   "opts": [
+    {
+     "t": "Bees visit hundreds of flowers to collect nectar.",
+     "ok": true,
+     "why": "Yes! That proves bees work hard to make honey."
+    },
+    {
+     "t": "Ants live in anthills.",
+     "ok": false,
+     "why": "That’s about ants. Does it prove anything about bees?"
+    },
+    {
+     "t": "I like honey on pancakes.",
+     "ok": false,
+     "why": "That’s about Lee, not the bees."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My plan",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My plan",
+  "min": 40,
+  "items": [
+   "I wrote a topic sentence with my big idea.",
+   "I wrote two details that prove it.",
+   "I wrote a closing sentence."
+  ],
+  "next": "Next time, you’ll start writing."
+ },
+ "carryLids": [
+  "23.2"
+ ],
+ "carryTitle": "Your notes"
 }

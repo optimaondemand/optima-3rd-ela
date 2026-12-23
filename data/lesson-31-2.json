@@ -400,15 +400,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Write your opening: name both texts, what they agree on, and how they differ.",
-    "script": "Today you write your opening. Clara named both texts, said what they agree on, and said how they are different. Write yours."
+    "script": "Today you write your opening. Clara named both texts, said what they agree on, and said how they are different. Write yours.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -433,5 +428,109 @@
     "why": "It takes courage to admit you were scared."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara writes her opening",
+  "doc": "Text 1 is about courage. Text 2 shows courage in a story.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "This opening doesn’t name the texts or say what they agree on."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "Both “What Is Courage?” and “The Choice at the Bridge” show that courage is choosing to act even when you are afraid. The informational text explains this idea, while the story shows it through one girl’s choice.",
+    "find": "Text 1 is about courage. Text 2 shows courage in a story.",
+    "text": "Both “What Is Courage?” and “The Choice at the Bridge” show that courage is choosing to act even when you are afraid. The informational text explains this idea, while the story shows it through one girl’s choice."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Both titles, and what they agree on.",
+    "find": "show that courage is choosing to act"
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "And while shows how they’re different.",
+    "find": "while the story shows"
+   }
+  ],
+  "end": "Now it’s your turn. Name both texts, what they agree on, and how they differ.",
+  "ask": {
+   "who": "clara",
+   "q": "How are your two texts different?",
+   "opts": [
+    {
+     "t": "One explains, one shows",
+     "reply": "Good. Use while to put them side by side."
+    },
+    {
+     "t": "One is true, one is made up",
+     "reply": "Nice. Say that in your opening."
+    },
+    {
+     "t": "Something else",
+     "reply": "Great. Name the difference in a few words."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "One has facts. The other has a character. Start there."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which opening is strongest?",
+   "opts": [
+    {
+     "t": "Both the poem and the article show that bees work as a team, but the article uses facts while the poem uses pictures.",
+     "ok": true,
+     "why": "Yes! Both texts, what they agree on, and how they differ."
+    },
+    {
+     "t": "This is about two texts.",
+     "ok": false,
+     "why": "Which texts? What do they agree on?"
+    },
+    {
+     "t": "Bees are cool.",
+     "ok": false,
+     "why": "That’s an opinion. Name both texts and what they show."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My comparison opening",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My comparison opening",
+  "min": 30,
+  "items": [
+   "I named both texts.",
+   "I said what they agree on.",
+   "I said how they are different."
+  ],
+  "next": "Next time, you’ll write your evidence."
+ },
+ "carryLids": [
+  "31.1"
+ ],
+ "carryTitle": "Your plan"
 }

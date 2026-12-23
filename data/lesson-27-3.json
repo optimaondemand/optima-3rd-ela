@@ -297,15 +297,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Swap one vague phrase for more precise words.",
-    "script": "Today you make it precise. Clara swapped a vague phrase for words that say exactly what Edmund's horror shows. Find one vague phrase in yours, and make it sharper."
+    "script": "Today you make it precise. Clara swapped a vague phrase for words that say exactly what Edmund's horror shows. Find one vague phrase in yours, and make it sharper.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -330,5 +325,109 @@
     "why": "He tells the truth, but he uses it to help the Witch. Honest words can still hurt people."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara makes it precise",
+  "doc": "Edmund and Lucy see things differently because of what they have done.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "This sentence is fuzzy."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "See things differently how? What have they done?",
+    "find": "see things differently"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "Edmund’s horror at Aslan’s name reveals that his choice to side with the Witch has already pulled him away from his family.",
+    "find": "Edmund and Lucy see things differently because of what they have done.",
+    "text": "Edmund’s horror at Aslan’s name reveals that his choice to side with the Witch has already pulled him away from his family."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Now it says exactly what the horror shows.",
+    "find": "pulled him away from his family"
+   }
+  ],
+  "end": "Now it’s your turn. Find a fuzzy phrase and make it precise.",
+  "ask": {
+   "who": "clara",
+   "q": "How will you find your fuzzy phrase?",
+   "opts": [
+    {
+     "t": "Look for different",
+     "reply": "Good. Different how?"
+    },
+    {
+     "t": "Look for good or bad",
+     "reply": "Nice. Those are often fuzzy."
+    },
+    {
+     "t": "Read it out loud",
+     "reply": "Great. Listen for a phrase that could mean anything."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Find the sentence a reader would ask How? about."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which sentence is the most precise?",
+   "opts": [
+    {
+     "t": "Red Riding Hood’s question about Grandma’s big teeth shows she is starting to feel afraid.",
+     "ok": true,
+     "why": "Yes! It says exactly what the question shows."
+    },
+    {
+     "t": "Red Riding Hood felt stuff.",
+     "ok": false,
+     "why": "Felt what? That’s fuzzy."
+    },
+    {
+     "t": "Things were different.",
+     "ok": false,
+     "why": "What things? Different how?"
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My precise response",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My precise response",
+  "min": 50,
+  "items": [
+   "I found a fuzzy phrase.",
+   "I replaced it with precise words.",
+   "I wrote my response again."
+  ],
+  "next": "Next time, you’ll publish your response."
+ },
+ "carryLids": [
+  "27.2"
+ ],
+ "carryTitle": "Your comparison draft"
 }

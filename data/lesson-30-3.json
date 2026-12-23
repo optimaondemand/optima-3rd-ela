@@ -431,15 +431,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Give your response a title, and make one last improvement.",
-    "script": "Today you get ready to publish. Clara changed one weak word and gave her response a title. Give yours a title, and make one last improvement."
+    "script": "Today you get ready to publish. Clara changed one weak word and gave her response a title. Give yours a title, and make one last improvement.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -464,5 +459,116 @@
     "why": "He tells the truth, not just what sounds nice."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara adds a title",
+  "doc": "Title: ?\nThe central theme of The Lion, the Witch and the Wardrobe is that even serious mistakes can be forgiven. … In Chapter 14, Aslan does a good thing for Edmund.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "I read my response start to finish."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "A good thing is fuzzy. What kind of thing?",
+    "find": "a good thing"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "A selfless thing. He gives up his own life.",
+    "find": "does a good thing for Edmund",
+    "text": "does a selfless thing for Edmund"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "And my title: Forgiveness and the Deeper Magic.",
+    "find": "Title: ?",
+    "text": "Title: Forgiveness and the Deeper Magic"
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Now a reader knows what it’s about before the first sentence.",
+    "find": "Forgiveness and the Deeper Magic"
+   }
+  ],
+  "end": "Now it’s your turn. Add a title and make one last change.",
+  "ask": {
+   "who": "clara",
+   "q": "What will your title name?",
+   "opts": [
+    {
+     "t": "My theme",
+     "reply": "Good. Say it in a few words."
+    },
+    {
+     "t": "My character",
+     "reply": "Nice. Add what happens to them."
+    },
+    {
+     "t": "Both",
+     "reply": "Great. Use a colon between them."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Try your theme word, a colon, then the book."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which title tells a reader what they’re about to read?",
+   "opts": [
+    {
+     "t": "Kindness Wins: The Lion and the Mouse",
+     "ok": true,
+     "why": "Yes! It names the big idea and the story."
+    },
+    {
+     "t": "My Writing",
+     "ok": false,
+     "why": "Every piece is your writing. What is this one about?"
+    },
+    {
+     "t": "Untitled",
+     "ok": false,
+     "why": "That means no title. Name your big idea."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My titled response",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My titled response",
+  "min": 80,
+  "items": [
+   "I gave my response a title.",
+   "My title tells my big idea.",
+   "I made one last improvement."
+  ],
+  "next": "Next time, you’ll publish."
+ },
+ "carryLids": [
+  "30.2"
+ ],
+ "carryTitle": "Your edited response"
 }

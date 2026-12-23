@@ -363,15 +363,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Write two or three possible themes, each as a full sentence.",
-    "script": "Today you brainstorm themes. Clara's first try was just: being good. Her new list says each theme as a full sentence that starts, The story shows that. Write two or three of your own."
+    "script": "Today you brainstorm themes. Clara's first try was just: being good. Her new list says each theme as a full sentence that starts, The story shows that. Write two or three of your own.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -396,5 +391,119 @@
     "why": "She tricks them by making things look like what they are not."
    }
   ]
+ },
+ "demo": {
+  "title": "Clara brainstorms themes",
+  "doc": "The theme is about being good.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "My first idea is pretty fuzzy."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Being good is a topic. A theme is a full sentence about what the story teaches.",
+    "find": "being good"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "The story shows that forgiveness can give someone a fresh start.",
+    "find": "The theme is about being good.",
+    "text": "The story shows that forgiveness can give someone a fresh start."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "The story shows that love is stronger than the Witch’s law.",
+    "find": "a fresh start.",
+    "text": "\nThe story shows that love is stronger than the Witch’s law."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "I’ll write about the first one. It goes all the way from Edmund’s choice in Chapter 4 to Aslan.",
+    "find": "Witch’s law.",
+    "text": "\nI’ll write about forgiveness. It goes from Edmund’s choice in Chapter 4 all the way to Aslan."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Smart. Pick the theme with the most proof.",
+    "find": "I’ll write about forgiveness"
+   }
+  ],
+  "end": "Now it’s your turn. Write two or three themes, then pick one.",
+  "ask": {
+   "who": "clara",
+   "q": "Which theme are you leaning toward?",
+   "opts": [
+    {
+     "t": "Forgiveness",
+     "reply": "Good. Find who gets forgiven, and when."
+    },
+    {
+     "t": "Love or sacrifice",
+     "reply": "Nice. Think about Chapter 14."
+    },
+    {
+     "t": "Courage",
+     "reply": "Great. Find who is brave, and when."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Ask yourself: what did Edmund learn?"
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which one is a theme written as a full sentence?",
+   "opts": [
+    {
+     "t": "The story shows that being kind matters more than being clever.",
+     "ok": true,
+     "why": "Yes! A full sentence about a lesson for everyone."
+    },
+    {
+     "t": "Kindness",
+     "ok": false,
+     "why": "That’s a topic word. Say it as a full sentence: The story shows that..."
+    },
+    {
+     "t": "The fox is clever.",
+     "ok": false,
+     "why": "That’s about one character. A theme is a lesson for everyone."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My theme ideas",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My theme ideas",
+  "min": 30,
+  "items": [
+   "I wrote at least two themes.",
+   "Each one starts The story shows that.",
+   "I picked the one with the most proof."
+  ],
+  "next": "Next time, you’ll draft your theme response."
  }
 }

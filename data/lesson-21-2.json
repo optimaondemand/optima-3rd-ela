@@ -338,15 +338,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Write the opening sentence of your comparison. Name both boys.",
-    "script": "A comparison needs a strong first sentence. Clara's first try was: Jemmy and Prince Brat both changed. True, but short! Her new one tells how each boy started, and says they both changed. Now write your opening sentence. Name both boys, and say how each one started."
+    "script": "A comparison needs a strong first sentence. Clara's first try was: Jemmy and Prince Brat both changed. True, but short! Her new one tells how each boy started, and says they both changed. Now write your opening sentence. Name both boys, and say how each one started.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {
@@ -376,5 +371,109 @@
     "why": "He acts fast to send the outlaws the wrong way."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara writes her opening",
+  "doc": "Jemmy and Prince Brat both changed.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "This is my opening sentence. It’s true, but it’s short."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Changed from what? Your reader hasn’t met these boys yet.",
+    "find": "both changed"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "At the start of The Whipping Boy, Jemmy wants to escape the castle, and Prince Brat doesn’t care about anyone but himself. But on the road, both boys start to change.",
+    "find": "Jemmy and Prince Brat both changed.",
+    "text": "At the start of The Whipping Boy, Jemmy wants to escape the castle, and Prince Brat doesn’t care about anyone but himself. But on the road, both boys start to change."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Now we know how each boy starts. And the last part tells us what the paragraph is about.",
+    "find": "Jemmy wants to escape the castle"
+   }
+  ],
+  "end": "Now it’s your turn. Name both boys and tell how each one starts.",
+  "ask": {
+   "who": "clara",
+   "q": "Which boy will you name first?",
+   "opts": [
+    {
+     "t": "Jemmy",
+     "reply": "Good. Then tell how the prince starts."
+    },
+    {
+     "t": "Prince Brat",
+     "reply": "Nice. Then tell how Jemmy starts."
+    },
+    {
+     "t": "Both together",
+     "reply": "Great. Just give each one his own part."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Start with the boy you wrote the most notes about."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which opening sentence is strongest?",
+   "opts": [
+    {
+     "t": "At the start, Cinderella cleans for her stepsisters, but the stepsisters only care about themselves.",
+     "ok": true,
+     "why": "Yes! It names both and tells how each one starts."
+    },
+    {
+     "t": "This is about Cinderella.",
+     "ok": false,
+     "why": "That names a topic. How does she start?"
+    },
+    {
+     "t": "Cinderella and the stepsisters are in a story.",
+     "ok": false,
+     "why": "True, but it doesn’t tell the reader anything about them."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My opening",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My opening",
+  "min": 30,
+  "items": [
+   "I named both boys.",
+   "I told how each boy starts.",
+   "My opening tells what my paragraph is about."
+  ],
+  "next": "Next time, you’ll write how they are alike and different."
+ },
+ "carryLids": [
+  "21.1"
+ ],
+ "carryTitle": "Your change chart"
 }

@@ -349,15 +349,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Write one sentence: Some people might think ___, but I believe ___ because ___.",
-    "script": "Strong writers think about the other side. That means, what would someone who disagrees with you say? Listen to Clara. Her opinion is, Prince Brat is the most unfair character. Then she thought, someone might say Jemmy is more unfair, because he tricked the outlaws. But she still thinks she's right, because Prince Brat started everything by running away. Now you try. Write one sentence. Start with, Some people might think. Then add, but I believe, and tell why."
+    "script": "Strong writers think about the other side. That means, what would someone who disagrees with you say? Listen to Clara. Her opinion is, Prince Brat is the most unfair character. Then she thought, someone might say Jemmy is more unfair, because he tricked the outlaws. But she still thinks she's right, because Prince Brat started everything by running away. Now you try. Write one sentence. Start with, Some people might think. Then add, but I believe, and tell why.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {
@@ -387,5 +382,122 @@
     "why": "If the outlaws find out, he will be in big trouble. He does it anyway."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara tells the other side",
+  "doc": "Prince Brat is the most unfair character because he uses his power to hurt others.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "My claim is about Prince Brat. But what would someone who disagrees say?"
+   },
+   {
+    "who": "opti",
+    "act": "none",
+    "say": "Good question. Strong writers think about the other side before a reader does."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "Some people might think Jemmy is unfair, because he tricks the outlaws and calls the prince a servant boy.",
+    "find": "Prince Brat is the most unfair character because he uses his power to hurt others.",
+    "text": "\nSome people might think Jemmy is unfair because he tricks the outlaws and calls the prince a servant boy."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "That’s the other side. Now tell why you still believe your claim.",
+    "find": "Some people might think"
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "But I believe Prince Brat is worse, because he started everything by running away.",
+    "find": "servant boy.",
+    "text": "\nBut I believe Prince Brat is worse, because he started everything by running away."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "But I believe turns the reader back to your side.",
+    "find": "But I believe"
+   }
+  ],
+  "end": "Now it’s your turn. Tell what someone who disagrees might think. Then answer it.",
+  "ask": {
+   "who": "clara",
+   "q": "Who do you think would disagree with you?",
+   "opts": [
+    {
+     "t": "A friend",
+     "reply": "Picture them. What would they say about your character?"
+    },
+    {
+     "t": "Someone who likes my character",
+     "reply": "Good. What do they like about him?"
+    },
+    {
+     "t": "Someone who picked another character",
+     "reply": "Nice. Which character would they pick, and why?"
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Ask yourself: what is one good thing someone could say about my character?"
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Lee’s claim: Goldilocks is rude. Which sentence tells the other side?",
+   "opts": [
+    {
+     "t": "Some people might think she was just hungry and lost.",
+     "ok": true,
+     "why": "Yes! That’s what someone who disagrees with Lee could say."
+    },
+    {
+     "t": "Goldilocks breaks Baby Bear’s chair.",
+     "ok": false,
+     "why": "That backs up Lee’s claim. The other side disagrees with it."
+    },
+    {
+     "t": "The three bears live in the woods.",
+     "ok": false,
+     "why": "That’s true, but it doesn’t argue anything. What would someone who disagrees say?"
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My other side",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My other side",
+  "min": 30,
+  "items": [
+   "I wrote what someone who disagrees might think.",
+   "I answered with But I believe.",
+   "I told why I still believe my claim."
+  ],
+  "next": "Next time, you’ll read your writing out loud and add transition words."
+ },
+ "carryLids": [
+  "18.2",
+  "18.3"
+ ],
+ "carryTitle": "Your opinion so far"
 }

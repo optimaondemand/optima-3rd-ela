@@ -432,15 +432,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Read Clara's plan. Your plan is your answers on the Reading tab.",
-    "script": "Clara chose Edmund and two pillars. Your plan is your answers on the Reading tab, so there's nothing more to write here."
+    "script": "Clara chose Edmund and two pillars. Your plan is your answers on the Reading tab, so there's nothing more to write here.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -465,5 +460,81 @@
     "why": "Service: he helps the museum and asks for nothing back."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara plans her project",
+  "doc": "Edmund is my character. He shows courage and responsibility.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "I picked Edmund. But my plan needs examples."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Shows them when? Each pillar needs a real moment from the book.",
+    "find": "courage and responsibility"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "Responsibility: he says I’m sorry to each of his brother and sisters.",
+    "find": "He shows courage and responsibility.",
+    "text": "\nResponsibility: he says “I’m sorry” to each of his brother and sisters (Chapter 13).\nCourage: in the battle, he breaks the Witch’s wand (Chapter 17)."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "A pillar and a moment, with a chapter. That’s a plan.",
+    "find": "Chapter 13"
+   }
+  ],
+  "end": "Now it’s your turn. Answer Q1 to Q3 on the Reading tab. That’s your plan.",
+  "ask": {
+   "who": "clara",
+   "q": "Which book will your character come from?",
+   "opts": [
+    {
+     "t": "The Whipping Boy",
+     "reply": "Good. Jemmy and the prince both change a lot."
+    },
+    {
+     "t": "The Tale of Despereaux",
+     "reply": "Nice. Despereaux has plenty of courage."
+    },
+    {
+     "t": "The Lion, the Witch and the Wardrobe",
+     "reply": "Great. Think about Edmund or Lucy."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Pick the character you remember best."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which plan line has a pillar and a real example?",
+   "opts": [
+    {
+     "t": "Kindness: Charlotte spins words in her web to save Wilbur.",
+     "ok": true,
+     "why": "Yes! A pillar and a real moment."
+    },
+    {
+     "t": "Charlotte is a spider.",
+     "ok": false,
+     "why": "That’s a fact. Which pillar does she show?"
+    },
+    {
+     "t": "Kindness is important.",
+     "ok": false,
+     "why": "True, but which character shows it, and when?"
+    }
+   ]
+  }
+ ]
 }

@@ -348,15 +348,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Name a character's choice, the reason, and what happened because of it.",
-    "script": "Today you draft a paragraph about a choice. Clara's first try just said Edmund made a bad choice. Her draft names the choice, gives the reason, and tells what happened next. Choice, reason, consequence. Write yours."
+    "script": "Today you draft a paragraph about a choice. Clara's first try just said Edmund made a bad choice. Her draft names the choice, gives the reason, and tells what happened next. Choice, reason, consequence. Write yours.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -381,5 +376,124 @@
     "why": "Hiding what happened is not being honest."
    }
   ]
+ },
+ "demo": {
+  "title": "Clara writes about Edmund’s choice",
+  "doc": "Edmund made a bad choice because he wanted sweets.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "This week I’m writing about Edmund’s choice. Here’s my first try."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "What choice, exactly? And what happened because of it?",
+    "find": "a bad choice"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "Edmund chooses to trust the White Witch because the enchanted Turkish Delight makes him want more and more.",
+    "find": "Edmund made a bad choice because he wanted sweets.",
+    "text": "Edmund chooses to trust the White Witch because the enchanted Turkish Delight makes him want more and more."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "That’s the choice.",
+    "find": "Edmund chooses to trust the White Witch"
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "And that’s the reason.",
+    "find": "because the enchanted Turkish Delight"
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "As a result, he promises to bring his brother and sisters to her house.",
+    "find": "more and more.",
+    "text": " As a result, he promises to bring his brother and sisters to her house."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "And what happened because of it. Choice, reason, result.",
+    "find": "As a result"
+   }
+  ],
+  "end": "Now it’s your turn. Choice, reason, result.",
+  "ask": {
+   "who": "clara",
+   "q": "Whose choice will you write about?",
+   "opts": [
+    {
+     "t": "Edmund",
+     "reply": "Good. Think about what he wants most."
+    },
+    {
+     "t": "Lucy",
+     "reply": "Nice. Think about what she does when no one believes her."
+    },
+    {
+     "t": "Mr. Tumnus",
+     "reply": "Great. Think about what he decides to do with Lucy."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Pick the choice that surprised you most."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which sentence has a choice, a reason, and a result?",
+   "opts": [
+    {
+     "t": "Jack trades the cow for magic beans because he believes the man. As a result, his mother is furious.",
+     "ok": true,
+     "why": "Yes! The choice, why, and what happened next."
+    },
+    {
+     "t": "Jack has a cow.",
+     "ok": false,
+     "why": "That’s a fact. What does Jack choose?"
+    },
+    {
+     "t": "Jack trades the cow.",
+     "ok": false,
+     "why": "That’s the choice. Why? And what happens next?"
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My choice paragraph",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My choice paragraph",
+  "min": 30,
+  "items": [
+   "I named the choice.",
+   "I gave the reason with because.",
+   "I told the result with As a result."
+  ],
+  "next": "Next time, you’ll make the connections clearer."
  }
 }

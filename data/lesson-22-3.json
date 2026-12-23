@@ -366,15 +366,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Find one pronoun in your comparison paragraph. Check it, and write the sentence the right way.",
-    "script": "Today you check your pronouns. Clara found this: Both him and Jemmy changed. Cover Jemmy. Him changed? No. He changed. So she fixed it. Find one pronoun in your comparison paragraph. Check it the same way, and write the sentence the right way."
+    "script": "Today you check your pronouns. Clara found this: Both him and Jemmy changed. Cover Jemmy. Him changed? No. He changed. So she fixed it. Find one pronoun in your comparison paragraph. Check it the same way, and write the sentence the right way.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -399,5 +394,117 @@
     "why": "She stands up to two bullies to help a boy she doesn’t even know."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara checks her pronouns",
+  "doc": "Both him and Jemmy changed.\nBetsy helped he and Jemmy.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "Today I check my pronouns."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Try the cover trick. Cover and Jemmy. Does him changed sound right?",
+    "find": "Both him and Jemmy"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "No. He changed. So it’s Both he and Jemmy changed.",
+    "find": "Both him and Jemmy",
+    "text": "Both he and Jemmy"
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Cover and Jemmy again. Betsy helped he?",
+    "find": "helped he and Jemmy"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "No. Betsy helped him. So it’s him here.",
+    "find": "helped he and Jemmy",
+    "text": "helped him and Jemmy"
+   }
+  ],
+  "end": "Now it’s your turn. Find one pronoun next to a name and use the cover trick.",
+  "ask": {
+   "who": "clara",
+   "q": "Which pronoun will you look for first?",
+   "opts": [
+    {
+     "t": "He or him",
+     "reply": "Good. Most sentences about the boys use those."
+    },
+    {
+     "t": "They or them",
+     "reply": "Nice. Look where you talk about both boys."
+    },
+    {
+     "t": "I or me",
+     "reply": "Great. Look for sentences about you."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Look for the word and. A pronoun is often right next to it."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Use the cover trick. Which sentence is right?",
+   "opts": [
+    {
+     "t": "Mom and I baked bread.",
+     "ok": true,
+     "why": "Yes! Cover Mom and. I baked bread sounds right."
+    },
+    {
+     "t": "Mom and me baked bread.",
+     "ok": false,
+     "why": "Cover Mom and. Me baked bread? Try another one."
+    },
+    {
+     "t": "Me and Mom baked bread.",
+     "ok": false,
+     "why": "Cover and Mom. Me baked bread doesn’t sound right."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My pronoun check",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My pronoun check",
+  "min": 30,
+  "items": [
+   "I found a pronoun next to a name.",
+   "I used the cover trick.",
+   "I wrote the sentence the right way."
+  ],
+  "next": "Next time, you’ll share your comparison."
+ },
+ "carryLids": [
+  "22.1",
+  "22.2"
+ ],
+ "carryTitle": "Your newest sentences"
 }

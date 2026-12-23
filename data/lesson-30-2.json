@@ -396,15 +396,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Edit your response for capitals, apostrophes and commas.",
-    "script": "Today you edit. Check your capitals, your apostrophes and your commas, like an editor. Then read your response out loud once, and write the fixed version."
+    "script": "Today you edit. Check your capitals, your apostrophes and your commas, like an editor. Then read your response out loud once, and write the fixed version.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
@@ -429,5 +424,130 @@
     "why": "They explain what really happened, even though it sounds hard to believe."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara edits",
+  "doc": "In narnia, aslans friends fight together, the Witch’s wand breaks.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "I found three mistakes in one sentence."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Narnia is the name of a place.",
+    "find": "narnia"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "Capital N.",
+    "find": "narnia",
+    "text": "Narnia"
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Whose friends? They belong to Aslan.",
+    "find": "aslans"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "Capital A, and an apostrophe before the s.",
+    "find": "aslans",
+    "text": "Aslan’s"
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Two sentences are stuck together with just a comma.",
+    "find": "together, the"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "So I added and.",
+    "find": "together, the",
+    "text": "together, and the"
+   }
+  ],
+  "end": "Now it’s your turn. Check capitals, apostrophes, and commas.",
+  "ask": {
+   "who": "clara",
+   "q": "Which mistake do you make most often?",
+   "opts": [
+    {
+     "t": "Capitals",
+     "reply": "Good. Check every name: Narnia, Aslan, Edmund."
+    },
+    {
+     "t": "Apostrophes",
+     "reply": "Nice. Look for words that show who owns something."
+    },
+    {
+     "t": "Commas",
+     "reply": "Great. Look for two sentences stuck together."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Read it out loud. Where you stumble, look closer."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which sentence is correct?",
+   "opts": [
+    {
+     "t": "The dog’s bone was buried in the yard.",
+     "ok": true,
+     "why": "Yes! The bone belongs to the dog, so dog’s gets an apostrophe."
+    },
+    {
+     "t": "The dogs bone was buried in the yard.",
+     "ok": false,
+     "why": "Whose bone? It needs an apostrophe."
+    },
+    {
+     "t": "the dog’s bone was buried in the yard.",
+     "ok": false,
+     "why": "Look at the first letter."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My edited response",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My edited response",
+  "min": 80,
+  "items": [
+   "I checked capitals on names like Narnia and Aslan.",
+   "I checked apostrophes, like Aslan’s.",
+   "I read it out loud once."
+  ],
+  "next": "Next time, you’ll add a title."
+ },
+ "carryLids": [
+  "29.4",
+  "30.1"
+ ],
+ "carryTitle": "Your response and your ending"
 }

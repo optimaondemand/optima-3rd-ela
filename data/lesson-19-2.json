@@ -385,15 +385,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Read your writing out loud. Write one sentence again with a transition word, like For example.",
-    "script": "Today, read your opinion out loud, like a real writer. Your ears catch things your eyes miss. Clara read hers out loud. She noticed that her sentences all started with He. She also noticed her example needed a transition word in front of it. Transition words help a reader follow you, like One reason is, Another reason is, and For example. Read your writing out loud. Then pick one sentence and write it again with a transition word."
+    "script": "Today, read your opinion out loud, like a real writer. Your ears catch things your eyes miss. Clara read hers out loud. She noticed that her sentences all started with He. She also noticed her example needed a transition word in front of it. Transition words help a reader follow you, like One reason is, Another reason is, and For example. Read your writing out loud. Then pick one sentence and write it again with a transition word.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {
@@ -423,5 +418,118 @@
     "why": "One slip could ruin his plan. He keeps calm and does it."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara reads her writing out loud",
+  "doc": "Prince Brat is the most unfair character because he uses his power to hurt others.\nHe wants Jemmy whipped hard for things the prince did.\nHe tells the tutor to give ten whacks at least, good and hard, in Chapter 2.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "I’m reading my writing out loud. Listen to how it sounds."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Did you hear it? Two sentences in a row start with He. And nothing tells us a reason is coming.",
+    "find": "He wants"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "So I’ll start the reason with One reason is that.",
+    "find": "He wants",
+    "text": "One reason is that he wants"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "And my example gets For example in front.",
+    "find": "He tells the tutor to give ten whacks at least, good and hard, in Chapter 2.",
+    "text": "For example, in Chapter 2, he tells the tutor to give ten whacks at least, good and hard."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Now a reader knows where they are: the claim, a reason, then proof.",
+    "find": "For example"
+   }
+  ],
+  "end": "Now it’s your turn. Read yours out loud. Then add a transition word to one sentence.",
+  "ask": {
+   "who": "clara",
+   "q": "Who will you read your writing to?",
+   "opts": [
+    {
+     "t": "Myself, out loud",
+     "reply": "Good. Read slowly, so your ears can catch the bumps."
+    },
+    {
+     "t": "Someone at home",
+     "reply": "Nice. Ask them which sentence was hardest to follow."
+    },
+    {
+     "t": "A pet",
+     "reply": "Pets are great listeners! Read it slowly."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Reading it out loud to yourself works just fine."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Lee is giving proof. Which words fit? “___, Goldilocks eats all of Baby Bear’s porridge.”",
+   "opts": [
+    {
+     "t": "For example",
+     "ok": true,
+     "why": "Yes! For example tells the reader that proof is coming."
+    },
+    {
+     "t": "In the end",
+     "ok": false,
+     "why": "In the end starts a conclusion. Lee is giving proof."
+    },
+    {
+     "t": "Some people might think",
+     "ok": false,
+     "why": "That starts the other side. Lee is proving his claim."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My sentence with a transition",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My sentence with a transition",
+  "min": 30,
+  "items": [
+   "I read my writing out loud.",
+   "I wrote one sentence before and after.",
+   "My new sentence has a transition word."
+  ],
+  "next": "Next time, you’ll write a conclusion."
+ },
+ "carryLids": [
+  "18.2",
+  "18.3",
+  "19.1"
+ ],
+ "carryTitle": "Your opinion so far"
 }

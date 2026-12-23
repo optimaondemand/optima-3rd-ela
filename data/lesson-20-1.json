@@ -366,15 +366,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Find one example in your paragraph. Write it again with the chapter number in it.",
-    "script": "Good writers prove what they say. Listen to Clara. Her weak example was: the prince watches Jemmy get whipped. Which chapter? What exactly happened? Her strong example names Chapter 2, and gives the prince's own words. Now find one example in your paragraph that needs a chapter number. Write it again with the chapter and a clear detail."
+    "script": "Good writers prove what they say. Listen to Clara. Her weak example was: the prince watches Jemmy get whipped. Which chapter? What exactly happened? Her strong example names Chapter 2, and gives the prince's own words. Now find one example in your paragraph that needs a chapter number. Write it again with the chapter and a clear detail.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {
@@ -404,5 +399,116 @@
     "why": "He gives Jemmy away instead of helping him."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara anchors her example",
+  "doc": "For example, the prince watches Jemmy get whipped.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "This is my example. But something’s missing."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Which chapter? And what exactly does he do? A reader can’t go find it.",
+    "find": "the prince watches Jemmy get whipped"
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "say": "So I named the chapter and said exactly what he does.",
+    "find": "For example, the prince watches Jemmy get whipped.",
+    "text": "For example, in Chapter 2, the prince tells the tutor to give ten whacks at least, good and hard."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "say": "And I added what happens next. Then he gets angry when Jemmy won’t cry.",
+    "find": "good and hard.",
+    "text": " Then he gets angry when Jemmy won’t cry."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "say": "Now any reader can open the book to Chapter 2 and check.",
+    "find": "in Chapter 2"
+   }
+  ],
+  "end": "Now it’s your turn. Find one example and anchor it to a chapter.",
+  "ask": {
+   "who": "clara",
+   "q": "How will you find the chapter for your example?",
+   "opts": [
+    {
+     "t": "Flip through my book",
+     "reply": "Good. Each chapter starts with a number and a title."
+    },
+    {
+     "t": "Check my notes",
+     "reply": "Smart. Your notebook might already have it."
+    },
+    {
+     "t": "Remember it",
+     "reply": "Nice. Then flip back to make sure you’re right."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Look for your character’s name in the chapters you read."
+    }
+   ]
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which example could a reader find in the book?",
+   "opts": [
+    {
+     "t": "In Chapter 3, Max hides his sister’s shoes, which shows he likes tricks.",
+     "ok": true,
+     "why": "Yes! It names the chapter and says exactly what happens."
+    },
+    {
+     "t": "Max likes to play tricks.",
+     "ok": false,
+     "why": "That’s an idea, not proof. Which chapter? What does he do?"
+    },
+    {
+     "t": "Max is in the story a lot.",
+     "ok": false,
+     "why": "That doesn’t prove anything. Look for a chapter and a detail."
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My anchored example",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My anchored example",
+  "min": 30,
+  "items": [
+   "I named the chapter.",
+   "I told exactly what happens.",
+   "My example still matches my reason."
+  ],
+  "next": "Next time, you’ll make your ending stronger."
+ },
+ "carryLids": [
+  "19.4"
+ ],
+ "carryTitle": "Your opinion paragraph"
 }

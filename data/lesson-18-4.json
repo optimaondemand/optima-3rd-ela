@@ -350,12 +350,12 @@
     "script": "Now look back and answer in full sentences, with details from the book. One, describe Jemmy's life at the castle. What is good about it, and what is hard? Two, what are two pranks the prince has pulled, and why does no one ever punish him? Three, both boys are captives now. Who is more responsible for that? Use one detail. For a challenge, pick Scholar, and add one more detail to each answer."
    },
    {
-    "id": "wwgoal",
+    "id": "write",
     "find": "Writer.s Workshop",
     "fold": [],
-    "label": "Opti: today’s goal",
-    "todo": "Tap Opti: today’s goal and listen. Then find Check on the path below. That’s your step today.",
-    "script": "This week, you wrote a claim, a reason and an example. Today, you check your work with three questions. Is my claim clear? Does my reason tell why? Is my example from the book? If one answer is no, that’s your fix. Watch Clara check hers, and find the one thing she adds."
+    "todo": "Read your claim, reason and example. Write one thing you will add or fix.",
+    "script": "This week you wrote a claim, a reason, and an example. Today you'll check your work, like a real writer. Clara read her draft and asked three questions. Is my claim clear? Does my reason tell why? Is my example from the book? Then she found one thing to add. Now read your own claim, reason, and example. Ask the same three questions. Then write one thing you'll add or fix to make your opinion stronger.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {}
