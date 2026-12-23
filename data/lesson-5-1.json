@@ -405,7 +405,14 @@
      "text": "\n= it already happened",
      "say": "Ed tells you it already happened. I cook means now. I cooked means it’s done. Dinner is on the table."
     }
-   ]
+   ],
+   "clips": [
+    "assets/audio/guide/demo/g3ela-5-1-morph-1.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-morph-2.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-morph-3.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-morph-4.mp3"
+   ],
+   "endClip": "assets/audio/guide/demo/g3ela-5-1-morph-end.mp3"
   },
   {
    "id": "vocab",
@@ -438,7 +445,14 @@
      "text": "\nmarvel = to be amazed or surprised by something",
      "say": "So marvel means to be amazed by something."
     }
-   ]
+   ],
+   "clips": [
+    "assets/audio/guide/demo/g3ela-5-1-vocab-1.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-vocab-2.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-vocab-3.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-vocab-4.mp3"
+   ],
+   "endClip": "assets/audio/guide/demo/g3ela-5-1-vocab-end.mp3"
   },
   {
    "id": "gram",
@@ -478,7 +492,15 @@
      "find": "chased",
      "say": "Now the whole story happened yesterday. Your verbs match the time."
     }
-   ]
+   ],
+   "clips": [
+    "assets/audio/guide/demo/g3ela-5-1-gram-1.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-gram-2.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-gram-3.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-gram-4.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-gram-5.mp3"
+   ],
+   "endClip": "assets/audio/guide/demo/g3ela-5-1-gram-end.mp3"
   },
   {
    "id": "spell",
@@ -510,7 +532,14 @@
      "act": "none",
      "say": "All three end with the same two letters, e and d. But they make three different sounds."
     }
-   ]
+   ],
+   "clips": [
+    "assets/audio/guide/demo/g3ela-5-1-spell-1.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-spell-2.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-spell-3.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-spell-4.mp3"
+   ],
+   "endClip": "assets/audio/guide/demo/g3ela-5-1-spell-end.mp3"
   }
  ],
  "clues": {
@@ -715,8 +744,25 @@
      "t": "Names",
      "reply": "Look for people, pets, places and days. Each one gets a capital."
     }
+   ],
+   "clip": "assets/audio/guide/demo/g3ela-5-1-ww-ask.mp3",
+   "clips": [
+    "assets/audio/guide/demo/g3ela-5-1-ww-reply-1.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-ww-reply-2.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-ww-reply-3.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-ww-reply-4.mp3"
    ]
-  }
+  },
+  "clips": [
+   "assets/audio/guide/demo/g3ela-5-1-ww-1.mp3",
+   "assets/audio/guide/demo/g3ela-5-1-ww-2.mp3",
+   "assets/audio/guide/demo/g3ela-5-1-ww-3.mp3",
+   "assets/audio/guide/demo/g3ela-5-1-ww-4.mp3",
+   "assets/audio/guide/demo/g3ela-5-1-ww-5.mp3",
+   "assets/audio/guide/demo/g3ela-5-1-ww-6.mp3",
+   "assets/audio/guide/demo/g3ela-5-1-ww-7.mp3"
+  ],
+  "endClip": "assets/audio/guide/demo/g3ela-5-1-ww-end.mp3"
  },
  "studio": {
   "boxes": [
