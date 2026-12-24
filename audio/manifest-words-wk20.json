@@ -1,0 +1,78 @@
+{
+ "week": 20,
+ "model": "eleven_v4",
+ "takes": 1,
+ "clips": [
+  {
+   "lesson": "20.1",
+   "kind": "word",
+   "key": "bewildered",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "bewildered",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-bewildered.mp3"
+  },
+  {
+   "lesson": "20.1",
+   "kind": "word",
+   "key": "trifle",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "trifle",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-trifle.mp3"
+  },
+  {
+   "lesson": "20.1",
+   "kind": "word",
+   "key": "truss",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "truss",
+   "chars": 5,
+   "file": "assets/audio/words/g3ela-word-truss.mp3"
+  },
+  {
+   "lesson": "20.2",
+   "kind": "word",
+   "key": "instinct",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "instinct",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-instinct.mp3"
+  },
+  {
+   "lesson": "20.2",
+   "kind": "word",
+   "key": "foliage",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "foliage",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-foliage.mp3"
+  },
+  {
+   "lesson": "20.2",
+   "kind": "word",
+   "key": "tilt",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "tilt",
+   "chars": 4,
+   "file": "assets/audio/words/g3ela-word-tilt.mp3"
+  },
+  {
+   "lesson": "20.2",
+   "kind": "word",
+   "key": "bramble",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "bramble",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-bramble.mp3"
+  }
+ ],
+ "total_chars": 47
+}

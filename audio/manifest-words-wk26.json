@@ -1,0 +1,28 @@
+{
+ "week": 26,
+ "model": "eleven_v4",
+ "takes": 1,
+ "clips": [
+  {
+   "lesson": "26.1",
+   "kind": "word",
+   "key": "consequence",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "consequence",
+   "chars": 11,
+   "file": "assets/audio/words/g3ela-word-consequence.mp3"
+  },
+  {
+   "lesson": "26.1",
+   "kind": "word",
+   "key": "tense",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "tense",
+   "chars": 5,
+   "file": "assets/audio/words/g3ela-word-tense.mp3"
+  }
+ ],
+ "total_chars": 16
+}

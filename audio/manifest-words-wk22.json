@@ -1,0 +1,88 @@
+{
+ "week": 22,
+ "model": "eleven_v4",
+ "takes": 1,
+ "clips": [
+  {
+   "lesson": "22.1",
+   "kind": "word",
+   "key": "transform",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "transform",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-transform.mp3"
+  },
+  {
+   "lesson": "22.1",
+   "kind": "word",
+   "key": "compare",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "compare",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-compare.mp3"
+  },
+  {
+   "lesson": "22.1",
+   "kind": "word",
+   "key": "contrast",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "contrast",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-contrast.mp3"
+  },
+  {
+   "lesson": "22.1",
+   "kind": "word",
+   "key": "develop",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "develop",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-develop.mp3"
+  },
+  {
+   "lesson": "22.2",
+   "kind": "word",
+   "key": "theme",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "theme",
+   "chars": 5,
+   "file": "assets/audio/words/g3ela-word-theme.mp3"
+  },
+  {
+   "lesson": "22.2",
+   "kind": "word",
+   "key": "evidence",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "evidence",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-evidence.mp3"
+  },
+  {
+   "lesson": "22.2",
+   "kind": "word",
+   "key": "resolution",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "resolution",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-resolution.mp3"
+  },
+  {
+   "lesson": "22.2",
+   "kind": "word",
+   "key": "character-development",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "character development",
+   "chars": 21,
+   "file": "assets/audio/words/g3ela-word-character-development.mp3"
+  }
+ ],
+ "total_chars": 75
+}

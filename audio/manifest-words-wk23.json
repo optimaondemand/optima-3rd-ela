@@ -1,0 +1,48 @@
+{
+ "week": 23,
+ "model": "eleven_v4",
+ "takes": 1,
+ "clips": [
+  {
+   "lesson": "23.1",
+   "kind": "word",
+   "key": "central-idea",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "central idea",
+   "chars": 12,
+   "file": "assets/audio/words/g3ela-word-central-idea.mp3"
+  },
+  {
+   "lesson": "23.1",
+   "kind": "word",
+   "key": "medieval",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "medieval",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-medieval.mp3"
+  },
+  {
+   "lesson": "23.1",
+   "kind": "word",
+   "key": "hyperbole",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "hyperbole",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-hyperbole.mp3"
+  },
+  {
+   "lesson": "23.1",
+   "kind": "word",
+   "key": "diligence",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "diligence",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-diligence.mp3"
+  }
+ ],
+ "total_chars": 38
+}

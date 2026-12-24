@@ -1,0 +1,38 @@
+{
+ "week": 29,
+ "model": "eleven_v4",
+ "takes": 1,
+ "clips": [
+  {
+   "lesson": "29.1",
+   "kind": "word",
+   "key": "dialogue",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "dialogue",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-dialogue.mp3"
+  },
+  {
+   "lesson": "29.1",
+   "kind": "word",
+   "key": "quotation-marks",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "quotation marks",
+   "chars": 15,
+   "file": "assets/audio/words/g3ela-word-quotation-marks.mp3"
+  },
+  {
+   "lesson": "29.1",
+   "kind": "word",
+   "key": "root",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "root",
+   "chars": 4,
+   "file": "assets/audio/words/g3ela-word-root.mp3"
+  }
+ ],
+ "total_chars": 27
+}

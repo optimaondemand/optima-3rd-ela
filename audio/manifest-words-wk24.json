@@ -1,0 +1,18 @@
+{
+ "week": 24,
+ "model": "eleven_v4",
+ "takes": 1,
+ "clips": [
+  {
+   "lesson": "24.1",
+   "kind": "word",
+   "key": "main-idea",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "main idea",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-main-idea.mp3"
+  }
+ ],
+ "total_chars": 9
+}
