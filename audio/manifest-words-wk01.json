@@ -1,0 +1,1688 @@
+{
+ "week": 1,
+ "model": "eleven_v4",
+ "takes": 1,
+ "clips": [
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "accustomed",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "accustomed",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-accustomed.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "admiringly",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "admiringly",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-admiringly.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "adoring",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "adoring",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-adoring.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "adoringly",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "adoringly",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-adoringly.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "airmail",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "airmail",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-airmail.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "altered",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "altered",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-altered.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "annoyed",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "annoyed",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-annoyed.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "anxiously",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "anxiously",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-anxiously.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "apologize",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "apologize",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-apologize.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "appreciate",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "appreciate",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-appreciate.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "aspirations",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "aspirations",
+   "chars": 11,
+   "file": "assets/audio/words/g3ela-word-aspirations.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "assistance",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "assistance",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-assistance.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "assurance",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "assurance",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-assurance.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "atone",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "atone",
+   "chars": 5,
+   "file": "assets/audio/words/g3ela-word-atone.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "banquet",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "banquet",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-banquet.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "beckoning",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "beckoning",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-beckoning.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "billowing",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "billowing",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-billowing.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "brave",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "brave",
+   "chars": 5,
+   "file": "assets/audio/words/g3ela-word-brave.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "bravery",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "bravery",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-bravery.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "breeze",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "breeze",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-breeze.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "brilliant",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "brilliant",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-brilliant.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "bulletin",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "bulletin",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-bulletin.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "bungle",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "bungle",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-bungle.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "canyon",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "canyon",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-canyon.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "caption",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "caption",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-caption.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "carrier",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "carrier",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-carrier.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "celebrate",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "celebrate",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-celebrate.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "cheerfully",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "cheerfully",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-cheerfully.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "civilized",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "civilized",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-civilized.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "climate",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "climate",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-climate.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "closing",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "closing",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-closing.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "collect",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "collect",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-collect.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "comfort",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "comfort",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-comfort.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "commanding",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "commanding",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-commanding.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "compass-rose",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "compass rose",
+   "chars": 12,
+   "file": "assets/audio/words/g3ela-word-compass-rose.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "contemplate",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "contemplate",
+   "chars": 11,
+   "file": "assets/audio/words/g3ela-word-contemplate.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "council",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "council",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-council.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "covert",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "covert",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-covert.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "crooked",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "crooked",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-crooked.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "cross",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "cross",
+   "chars": 5,
+   "file": "assets/audio/words/g3ela-word-cross.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "cupped",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "cupped",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-cupped.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "daintily",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "daintily",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-daintily.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "defiance",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "defiance",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-defiance.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "deliver",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "deliver",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-deliver.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "depths",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "depths",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-depths.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "desert",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "desert",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-desert.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "despair",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "despair",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-despair.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "despicable",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "despicable",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-despicable.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "determined",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "determined",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-determined.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "diabolical",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "diabolical",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-diabolical.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "diagram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "diagram",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-diagram.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "dire",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "dire",
+   "chars": 4,
+   "file": "assets/audio/words/g3ela-word-dire.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "disagreeable",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "disagreeable",
+   "chars": 12,
+   "file": "assets/audio/words/g3ela-word-disagreeable.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "disappointment",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "disappointment",
+   "chars": 14,
+   "file": "assets/audio/words/g3ela-word-disappointment.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "discovered",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "discovered",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-discovered.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "disguise",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "disguise",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-disguise.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "dismay",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "dismay",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-dismay.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "dour",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "dour",
+   "chars": 4,
+   "file": "assets/audio/words/g3ela-word-dour.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "drooping",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "drooping",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-drooping.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "duty",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "duty",
+   "chars": 4,
+   "file": "assets/audio/words/g3ela-word-duty.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "emboldened",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "emboldened",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-emboldened.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "empathy",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "empathy",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-empathy.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "enchanted",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "enchanted",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-enchanted.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "endangers",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "endangers",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-endangers.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "enemy",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "enemy",
+   "chars": 5,
+   "file": "assets/audio/words/g3ela-word-enemy.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "enormous",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "enormous",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-enormous.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "envelope",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "envelope",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-envelope.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "examined",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "examined",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-examined.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "exhausted",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "exhausted",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-exhausted.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "exhaustion",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "exhaustion",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-exhaustion.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "expensive",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "expensive",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-expensive.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "explore",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "explore",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-explore.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "extraordinary",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "extraordinary",
+   "chars": 13,
+   "file": "assets/audio/words/g3ela-word-extraordinary.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "farewell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "farewell",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-farewell.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "ferocious",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "ferocious",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-ferocious.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "foolish",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "foolish",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-foolish.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "forgiveness",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "forgiveness",
+   "chars": 11,
+   "file": "assets/audio/words/g3ela-word-forgiveness.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "fragile",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "fragile",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-fragile.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "frightened",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "frightened",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-frightened.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "glimmered",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "glimmered",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-glimmered.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "gloomy",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "gloomy",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-gloomy.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "glossary",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "glossary",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-glossary.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "grating",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "grating",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-grating.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "gratitude",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "gratitude",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-gratitude.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "greeting",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "greeting",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-greeting.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "gusto",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "gusto",
+   "chars": 5,
+   "file": "assets/audio/words/g3ela-word-gusto.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "heading",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "heading",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-heading.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "honor",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "honor",
+   "chars": 5,
+   "file": "assets/audio/words/g3ela-word-honor.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "horizon",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "horizon",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-horizon.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "illumination",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "illumination",
+   "chars": 12,
+   "file": "assets/audio/words/g3ela-word-illumination.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "indicator",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "indicator",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-indicator.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "innumerable",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "innumerable",
+   "chars": 11,
+   "file": "assets/audio/words/g3ela-word-innumerable.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "instant",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "instant",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-instant.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "instructed",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "instructed",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-instructed.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "insult",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "insult",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-insult.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "insurance",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "insurance",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-insurance.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "invention",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "invention",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-invention.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "jealous",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "jealous",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-jealous.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "key",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "key",
+   "chars": 3,
+   "file": "assets/audio/words/g3ela-word-key.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "knight",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "knight",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-knight.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "light",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "light",
+   "chars": 5,
+   "file": "assets/audio/words/g3ela-word-light.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "limber",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "limber",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-limber.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "located",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "located",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-located.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "longingly",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "longingly",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-longingly.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "marvel",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "marvel",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-marvel.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "masterwork",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "masterwork",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-masterwork.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "measurements",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "measurements",
+   "chars": 12,
+   "file": "assets/audio/words/g3ela-word-measurements.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "mend",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "mend",
+   "chars": 4,
+   "file": "assets/audio/words/g3ela-word-mend.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "message",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "message",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-message.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "museum",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "museum",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-museum.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "nearsighted",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "nearsighted",
+   "chars": 11,
+   "file": "assets/audio/words/g3ela-word-nearsighted.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "nonsense",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "nonsense",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-nonsense.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "obsession",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "obsession",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-obsession.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "ominous",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "ominous",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-ominous.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "opportunity",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "opportunity",
+   "chars": 11,
+   "file": "assets/audio/words/g3ela-word-opportunity.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "organize",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "organize",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-organize.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "ornate",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "ornate",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-ornate.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "outlaw",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "outlaw",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-outlaw.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "paralyzed",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "paralyzed",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-paralyzed.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "perfidy",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "perfidy",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-perfidy.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "politeness",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "politeness",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-politeness.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "pondering",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "pondering",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-pondering.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "popular",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "popular",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-popular.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "possessions",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "possessions",
+   "chars": 11,
+   "file": "assets/audio/words/g3ela-word-possessions.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "postcard",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "postcard",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-postcard.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "proclaimed",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "proclaimed",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-proclaimed.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "pump",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "pump",
+   "chars": 4,
+   "file": "assets/audio/words/g3ela-word-pump.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "purpose",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "purpose",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-purpose.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "quest",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "quest",
+   "chars": 5,
+   "file": "assets/audio/words/g3ela-word-quest.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "region",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "region",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-region.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "released",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "released",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-released.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "renounce",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "renounce",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-renounce.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "repent",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "repent",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-repent.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "reputation",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "reputation",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-reputation.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "resemble",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "resemble",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-resemble.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "revenge",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "revenge",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-revenge.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "ridiculous",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "ridiculous",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-ridiculous.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "scale",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "scale",
+   "chars": 5,
+   "file": "assets/audio/words/g3ela-word-scale.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "scroll",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "scroll",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-scroll.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "scurried",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "scurried",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-scurried.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "seamstress",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "seamstress",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-seamstress.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "sentiment",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "sentiment",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-sentiment.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "sickly",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "sickly",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-sickly.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "signature",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "signature",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-signature.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "skedaddle",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "skedaddle",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-skedaddle.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "slumbering",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "slumbering",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-slumbering.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "sneak",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "sneak",
+   "chars": 5,
+   "file": "assets/audio/words/g3ela-word-sneak.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "sorrow",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "sorrow",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-sorrow.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "sort",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "sort",
+   "chars": 4,
+   "file": "assets/audio/words/g3ela-word-sort.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "souvenir",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "souvenir",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-souvenir.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "spectacle",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "spectacle",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-spectacle.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "spool",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "spool",
+   "chars": 5,
+   "file": "assets/audio/words/g3ela-word-spool.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "suspended",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "suspended",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-suspended.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "sympathy",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "sympathy",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-sympathy.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "tapestries",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "tapestries",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-tapestries.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "telegraph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "telegraph",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-telegraph.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "torment",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "torment",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-torment.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "trembling",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "trembling",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-trembling.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "triumph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "triumph",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-triumph.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "unbearable",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "unbearable",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-unbearable.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "unconcerned",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "unconcerned",
+   "chars": 11,
+   "file": "assets/audio/words/g3ela-word-unconcerned.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "unpleasant",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "unpleasant",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-unpleasant.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "valuable",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "valuable",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-valuable.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "velvet",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "velvet",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-velvet.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "vengeful",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "vengeful",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-vengeful.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "vivid",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "vivid",
+   "chars": 5,
+   "file": "assets/audio/words/g3ela-word-vivid.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "wafted",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "wafted",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-wafted.mp3"
+  },
+  {
+   "lesson": "word",
+   "kind": "word",
+   "key": "zip-code",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "ZIP code",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-zip-code.mp3"
+  }
+ ],
+ "total_chars": 1327
+}

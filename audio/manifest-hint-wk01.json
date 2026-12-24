@@ -1,0 +1,5328 @@
+{
+ "week": 1,
+ "model": "eleven_v4",
+ "takes": 1,
+ "clips": [
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "9ad0254c",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "A story tells you how it felt. A map shows you where it went.",
+   "chars": 61,
+   "file": "assets/audio/guide/opti/g3ela-hint-9ad0254c.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "e1ae0da2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "A theme is a whole sentence about people. Try starting with: Being brave means…, or Forgiving someone can…",
+   "chars": 106,
+   "file": "assets/audio/guide/opti/g3ela-hint-e1ae0da2.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "d54d5746",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "A turning point changes where the story goes. Ask: what happened because of it?",
+   "chars": 79,
+   "file": "assets/audio/guide/opti/g3ela-hint-d54d5746.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "698e891d",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Add a title. Then write your whole explanation neatly, with every fix.",
+   "chars": 70,
+   "file": "assets/audio/guide/opti/g3ela-hint-698e891d.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "ec7653ce",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "After an event, ask: and because of that, what happened?",
+   "chars": 56,
+   "file": "assets/audio/guide/opti/g3ela-hint-ec7653ce.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "e3d41e5b",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "An event is something that happens. Find one, then ask: how did the character feel right after?",
+   "chars": 95,
+   "file": "assets/audio/guide/opti/g3ela-hint-e3d41e5b.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "dade5dd9",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask how Roscuro feels about the light. Then ask how Botticelli feels about it. Same light, different eyes.",
+   "chars": 106,
+   "file": "assets/audio/guide/opti/g3ela-hint-dade5dd9.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "b24499d5",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask two questions about each word group: Who or what? What happened? If it answers both, it’s a sentence.",
+   "chars": 105,
+   "file": "assets/audio/guide/opti/g3ela-hint-b24499d5.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "3216787a",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask two questions: Who or what? What happened? The one you can’t answer is what’s missing.",
+   "chars": 90,
+   "file": "assets/audio/guide/opti/g3ela-hint-3216787a.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "bb7ea5b0",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask two questions: why did this happen? And what happened because of it?",
+   "chars": 72,
+   "file": "assets/audio/guide/opti/g3ela-hint-bb7ea5b0.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "a0f2bdb8",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask: could this word name any one, or just one special one? Names get capitals.",
+   "chars": 79,
+   "file": "assets/audio/guide/opti/g3ela-hint-a0f2bdb8.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "1c5fc138",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask: did this already happen? If yes, the verb usually ends with ed.",
+   "chars": 68,
+   "file": "assets/audio/guide/opti/g3ela-hint-1c5fc138.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "b52e1ac1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask: did this take courage, or was someone hiding from something hard?",
+   "chars": 70,
+   "file": "assets/audio/guide/opti/g3ela-hint-b52e1ac1.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "5e93a1ed",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask: does it own something? Only owners get an apostrophe.",
+   "chars": 58,
+   "file": "assets/audio/guide/opti/g3ela-hint-5e93a1ed.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "703006dc",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask: does it own something? Then it needs an apostrophe.",
+   "chars": 56,
+   "file": "assets/audio/guide/opti/g3ela-hint-703006dc.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "10a43272",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask: does it show who owns something, or just more than one?",
+   "chars": 60,
+   "file": "assets/audio/guide/opti/g3ela-hint-10a43272.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "995236d9",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask: does it show who owns something? Look for the apostrophe.",
+   "chars": 62,
+   "file": "assets/audio/guide/opti/g3ela-hint-995236d9.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "cce31af7",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask: does this help someone feel cared for, or not?",
+   "chars": 51,
+   "file": "assets/audio/guide/opti/g3ela-hint-cce31af7.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "0a8e749f",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask: does this help someone, or hurt them?",
+   "chars": 42,
+   "file": "assets/audio/guide/opti/g3ela-hint-0a8e749f.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "bfe52299",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask: does this pronoun do the action, or get the action?",
+   "chars": 56,
+   "file": "assets/audio/guide/opti/g3ela-hint-bfe52299.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "9797f58e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask: does this word describe a noun? Then it’s an adjective.",
+   "chars": 60,
+   "file": "assets/audio/guide/opti/g3ela-hint-9797f58e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "9733516b",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask: if I left this out, would the story still make sense? If yes, it’s a small detail.",
+   "chars": 87,
+   "file": "assets/audio/guide/opti/g3ela-hint-9733516b.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "8b2efcf2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask: is it one, or more than one? Then look at the end of the word.",
+   "chars": 67,
+   "file": "assets/audio/guide/opti/g3ela-hint-8b2efcf2.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "ccd5f38e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask: is this really kind, or does it only look kind?",
+   "chars": 52,
+   "file": "assets/audio/guide/opti/g3ela-hint-ccd5f38e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "d9697162",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask: is this the name of one special person, place or day? If yes, it’s the proper noun.",
+   "chars": 88,
+   "file": "assets/audio/guide/opti/g3ela-hint-d9697162.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "63e2423d",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask: is this the name of one special person, place or pet?",
+   "chars": 58,
+   "file": "assets/audio/guide/opti/g3ela-hint-63e2423d.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "f7e3edaf",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask: is this the name of one special person, place or thing? If yes, it gets a capital.",
+   "chars": 87,
+   "file": "assets/audio/guide/opti/g3ela-hint-f7e3edaf.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "f34979a2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask: what did they do? The word that answers is the verb.",
+   "chars": 57,
+   "file": "assets/audio/guide/opti/g3ela-hint-f34979a2.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "c3a6e682",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask: what is the whole article about? That’s the central idea.",
+   "chars": 62,
+   "file": "assets/audio/guide/opti/g3ela-hint-c3a6e682.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "39605cff",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask: who or what is this about? That’s the subject. Then ask: what did they do? That’s the predicate.",
+   "chars": 101,
+   "file": "assets/audio/guide/opti/g3ela-hint-39605cff.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "86904edc",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask: who or what is this sentence about? Tap that word.",
+   "chars": 55,
+   "file": "assets/audio/guide/opti/g3ela-hint-86904edc.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "bbf0e0c6",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Being brave doesn’t mean not being scared. It means doing the hard thing anyway.",
+   "chars": 80,
+   "file": "assets/audio/guide/opti/g3ela-hint-bbf0e0c6.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "41e2dae1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Book titles and people’s names both get capital letters.",
+   "chars": 56,
+   "file": "assets/audio/guide/opti/g3ela-hint-41e2dae1.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "3922851f",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Characters are the people in the story. The setting is where it happens. The problem is what goes wrong.",
+   "chars": 104,
+   "file": "assets/audio/guide/opti/g3ela-hint-3922851f.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "3df00961",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Check each comma: between the day and the year, between the city and the state, and after the state.",
+   "chars": 100,
+   "file": "assets/audio/guide/opti/g3ela-hint-3df00961.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "13a805f1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Check each word with the the test. The board works, so board is a noun. The fell doesn’t, so fell is a verb.",
+   "chars": 108,
+   "file": "assets/audio/guide/opti/g3ela-hint-13a805f1.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "5d8802fa",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Check every comma. Is one missing? Is one where it doesn’t belong?",
+   "chars": 66,
+   "file": "assets/audio/guide/opti/g3ela-hint-5d8802fa.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "3531694a",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Check the capital, the comma and both quotation marks.",
+   "chars": 54,
+   "file": "assets/audio/guide/opti/g3ela-hint-3531694a.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "50b8a895",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Check the capital, the comma and both quotation marks. Which line has them all?",
+   "chars": 79,
+   "file": "assets/audio/guide/opti/g3ela-hint-50b8a895.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "1784e427",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Check the capitals, the commas and both quotation marks. Tap the part that’s wrong.",
+   "chars": 83,
+   "file": "assets/audio/guide/opti/g3ela-hint-1784e427.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "a802a941",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Check the end of the word. Does it end in sh or y? Or is it one that changes in the middle?",
+   "chars": 91,
+   "file": "assets/audio/guide/opti/g3ela-hint-a802a941.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "50e30819",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Check three things: quotation marks on both sides, a capital on the first spoken word, and a comma or end mark inside.",
+   "chars": 118,
+   "file": "assets/audio/guide/opti/g3ela-hint-50e30819.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "29ef507c",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Clap the word slowly. Each clap is one beat. The split goes between the beats.",
+   "chars": 78,
+   "file": "assets/audio/guide/opti/g3ela-hint-29ef507c.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "7a950d91",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Close your eyes and picture the dungeon. What would you hear?",
+   "chars": 61,
+   "file": "assets/audio/guide/opti/g3ela-hint-7a950d91.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "6e2dc2a9",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Close your eyes and picture your character. What do you see first?",
+   "chars": 66,
+   "file": "assets/audio/guide/opti/g3ela-hint-6e2dc2a9.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "aecc5e4a",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Close your eyes and picture your moment. What happened first? Say it out loud, then type it.",
+   "chars": 92,
+   "file": "assets/audio/guide/opti/g3ela-hint-aecc5e4a.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "06fea72a",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Close your eyes. What colors do you see? What sounds? How did your body feel?",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-hint-06fea72a.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "6f9e067d",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Copy one word at a time. Count the commas in the list.",
+   "chars": 54,
+   "file": "assets/audio/guide/opti/g3ela-hint-6f9e067d.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "d3c2e2ac",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Copy one word at a time. Look back after each word to check it.",
+   "chars": 63,
+   "file": "assets/audio/guide/opti/g3ela-hint-d3c2e2ac.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "a9c32ead",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Copy one word at a time. Look back at your book after each word to check it.",
+   "chars": 76,
+   "file": "assets/audio/guide/opti/g3ela-hint-a9c32ead.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "0f61e303",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Copy your heading, greeting and body from last time. Then add your closing and your name.",
+   "chars": 89,
+   "file": "assets/audio/guide/opti/g3ela-hint-0f61e303.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "acd1319b",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Copy your sections from last time. Then add a title on top and a strong last sentence.",
+   "chars": 86,
+   "file": "assets/audio/guide/opti/g3ela-hint-acd1319b.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "2b4a8aa7",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Count how many things are being compared. Two? Use er. Three or more? Use est.",
+   "chars": 78,
+   "file": "assets/audio/guide/opti/g3ela-hint-2b4a8aa7.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "ec822d46",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Count how many things are compared. Two? Add er. Three or more? Add est.",
+   "chars": 72,
+   "file": "assets/audio/guide/opti/g3ela-hint-ec822d46.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "90108b43",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Count how many things are compared. Two? er. Three or more? est. And never more with er.",
+   "chars": 88,
+   "file": "assets/audio/guide/opti/g3ela-hint-90108b43.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "0d3c3b20",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Count the commas you need: city and state, after the state, and day and year.",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-hint-0d3c3b20.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "a7931ed6",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Count the first word. Then count every name: people, places and months.",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-hint-a7931ed6.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "a63f9f40",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Count the parts the article explains. Each one gets its own few sentences.",
+   "chars": 74,
+   "file": "assets/audio/guide/opti/g3ela-hint-a63f9f40.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "89f7b20a",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Count the things in the list. Put a comma after each one, except the last.",
+   "chars": 74,
+   "file": "assets/audio/guide/opti/g3ela-hint-89f7b20a.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "88ad116e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Count the things in the list. Three or more? Then it needs commas.",
+   "chars": 66,
+   "file": "assets/audio/guide/opti/g3ela-hint-88ad116e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "b23929d3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Count the things in the list. Which one doesn’t have a comma after it?",
+   "chars": 70,
+   "file": "assets/audio/guide/opti/g3ela-hint-b23929d3.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "c83b7adc",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the base word. What’s left at the end? That’s the suffix.",
+   "chars": 63,
+   "file": "assets/audio/guide/opti/g3ela-hint-c83b7adc.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "591d15c7",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the dis at the front. Is the word that’s left a real word?",
+   "chars": 64,
+   "file": "assets/audio/guide/opti/g3ela-hint-591d15c7.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "bad4ebd0",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the dis. If a real word is left, it’s the prefix. If not, it’s just letters.",
+   "chars": 82,
+   "file": "assets/audio/guide/opti/g3ela-hint-bad4ebd0.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "5cb2ba7c",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the dis. Say the word that’s left. Then think of its opposite.",
+   "chars": 68,
+   "file": "assets/audio/guide/opti/g3ela-hint-5cb2ba7c.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "ab189b68",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the ed at the end. The word that’s left is the base word.",
+   "chars": 63,
+   "file": "assets/audio/guide/opti/g3ela-hint-ab189b68.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "c3daec92",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the ending or the beginning with your finger. What word is left? That’s the base word.",
+   "chars": 92,
+   "file": "assets/audio/guide/opti/g3ela-hint-c3daec92.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "e9e3ad1c",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the ending with your finger. What real word is left?",
+   "chars": 58,
+   "file": "assets/audio/guide/opti/g3ela-hint-e9e3ad1c.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "311bd3ad",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the ending with your finger. What word is left? Check that it’s a real word.",
+   "chars": 82,
+   "file": "assets/audio/guide/opti/g3ela-hint-311bd3ad.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "b78bfe8e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the ending. Find the base word. Did it lose an e, or get a double letter?",
+   "chars": 79,
+   "file": "assets/audio/guide/opti/g3ela-hint-b78bfe8e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "9eb90318",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the ending. Look at the base word. One short vowel and one consonant at the end? Then it doubled.",
+   "chars": 103,
+   "file": "assets/audio/guide/opti/g3ela-hint-9eb90318.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "378a9a6e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the er at the end. Is the word that’s left a real word?",
+   "chars": 61,
+   "file": "assets/audio/guide/opti/g3ela-hint-378a9a6e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "c5c17c21",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the er. Is the word that’s left an action or a describing word?",
+   "chars": 69,
+   "file": "assets/audio/guide/opti/g3ela-hint-c5c17c21.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "0c3f0f7f",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the ful with your finger. The word that’s left is the base word.",
+   "chars": 70,
+   "file": "assets/audio/guide/opti/g3ela-hint-0c3f0f7f.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "4d356132",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the ing with your finger. The word that’s left is the base word.",
+   "chars": 70,
+   "file": "assets/audio/guide/opti/g3ela-hint-4d356132.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "8a0bc306",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the ing. If a real word is left, ing is a real ending.",
+   "chars": 60,
+   "file": "assets/audio/guide/opti/g3ela-hint-8a0bc306.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "2a7ed348",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the less at the end. Is the word that’s left a real word?",
+   "chars": 63,
+   "file": "assets/audio/guide/opti/g3ela-hint-2a7ed348.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "51c0dd96",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the less. Say the word that’s left. Then say without in front of it.",
+   "chars": 74,
+   "file": "assets/audio/guide/opti/g3ela-hint-51c0dd96.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "9464904e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the mis at the front. Is the word that’s left a real word?",
+   "chars": 64,
+   "file": "assets/audio/guide/opti/g3ela-hint-9464904e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "92f66181",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the mis. Is a real word left? If not, mis is just letters.",
+   "chars": 64,
+   "file": "assets/audio/guide/opti/g3ela-hint-92f66181.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "796d76c1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the mis. Say the word that’s left. Then add wrong to it.",
+   "chars": 62,
+   "file": "assets/audio/guide/opti/g3ela-hint-796d76c1.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "5d0b4a42",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the ness at the end. Is the word that’s left a real word?",
+   "chars": 63,
+   "file": "assets/audio/guide/opti/g3ela-hint-5d0b4a42.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "d39a27d2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the ness. Say the word that’s left. Then add the state of being.",
+   "chars": 70,
+   "file": "assets/audio/guide/opti/g3ela-hint-d39a27d2.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "f55334aa",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the non at the front. Is the word that’s left a real word?",
+   "chars": 64,
+   "file": "assets/audio/guide/opti/g3ela-hint-f55334aa.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "ae23b0c6",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the non. Say the base word. Then add not in front of it.",
+   "chars": 62,
+   "file": "assets/audio/guide/opti/g3ela-hint-ae23b0c6.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "aa034847",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the over at the front. Is the word that’s left a real word?",
+   "chars": 65,
+   "file": "assets/audio/guide/opti/g3ela-hint-aa034847.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "96d62e65",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the over. Say the base word. Then add too much.",
+   "chars": 53,
+   "file": "assets/audio/guide/opti/g3ela-hint-96d62e65.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "7c5de077",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the part at the front or the end. The word that’s left is the base word.",
+   "chars": 78,
+   "file": "assets/audio/guide/opti/g3ela-hint-7c5de077.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "c9dadd53",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the pre with your finger. Say the word that’s left. Then add before.",
+   "chars": 74,
+   "file": "assets/audio/guide/opti/g3ela-hint-c9dadd53.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "79ec01c1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the pre. Is a real word left? If yes, pre means before.",
+   "chars": 61,
+   "file": "assets/audio/guide/opti/g3ela-hint-79ec01c1.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "0194e2e0",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the r and the e with your finger. Tap the word that’s left.",
+   "chars": 65,
+   "file": "assets/audio/guide/opti/g3ela-hint-0194e2e0.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "f4a4299b",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the r and the e with your finger. The word that’s left is the base word.",
+   "chars": 78,
+   "file": "assets/audio/guide/opti/g3ela-hint-f4a4299b.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "010eba6c",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the suffix at the end. Is the word that’s left a real word?",
+   "chars": 65,
+   "file": "assets/audio/guide/opti/g3ela-hint-010eba6c.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "e99eeaad",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the suffix. Say the base word. Then think about what the suffix means.",
+   "chars": 76,
+   "file": "assets/audio/guide/opti/g3ela-hint-e99eeaad.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "5a96e8a7",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the un with your finger. Is a real word left? If yes, un means not.",
+   "chars": 73,
+   "file": "assets/audio/guide/opti/g3ela-hint-5a96e8a7.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "8c5234cf",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the un with your finger. Say the word that’s left. Then say its opposite.",
+   "chars": 79,
+   "file": "assets/audio/guide/opti/g3ela-hint-8c5234cf.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "002d17dd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover the un with your finger. The word that’s left is the base word.",
+   "chars": 69,
+   "file": "assets/audio/guide/opti/g3ela-hint-002d17dd.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "e3d603bb",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Despereaux wants help from his family. Watch what his mother and Furlough do.",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-hint-e3d603bb.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "5d51d3bc",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Do the steps in order. Stuck on your list? Think of a time you were surprised, scared or proud. That’s a small moment.",
+   "chars": 118,
+   "file": "assets/audio/guide/opti/g3ela-hint-5d51d3bc.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "ae48caf5",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Evidence is something that happens in the book. Can a reader go check it?",
+   "chars": 73,
+   "file": "assets/audio/guide/opti/g3ela-hint-ae48caf5.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "7a20d541",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Fiction is made up. Informational text gives true facts. Think about one of each.",
+   "chars": 81,
+   "file": "assets/audio/guide/opti/g3ela-hint-7a20d541.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "1e901e72",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find Chapter 2 on the contents page. Read its title, then finish this: I wonder…",
+   "chars": 80,
+   "file": "assets/audio/guide/opti/g3ela-hint-1e901e72.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "5144c38b",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find a sentence where something happens. Ask: why? Then add the reason.",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-hint-5144c38b.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "1cc971f5",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find a spot where someone talked. Write their exact words, then put quotation marks around them.",
+   "chars": 96,
+   "file": "assets/audio/guide/opti/g3ela-hint-1cc971f5.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "49ac932b",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find a tired word, like went or said. Ask: how did it really happen?",
+   "chars": 68,
+   "file": "assets/audio/guide/opti/g3ela-hint-49ac932b.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "5af50079",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find each verb. Ask: did it already happen? Then make it past tense.",
+   "chars": 68,
+   "file": "assets/audio/guide/opti/g3ela-hint-5af50079.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "c316f536",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find every line of talking. Check: quotation marks, a capital, and a comma.",
+   "chars": 75,
+   "file": "assets/audio/guide/opti/g3ela-hint-c316f536.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "02973977",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find every name in the correct sentence. Names of people and places start with capitals.",
+   "chars": 88,
+   "file": "assets/audio/guide/opti/g3ela-hint-02973977.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "4cae9413",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the action word first. Then ask: does this word tell how, or when?",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-hint-4cae9413.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "ec958ae4",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the action word first. Then find the word that tells how or when it happened.",
+   "chars": 82,
+   "file": "assets/audio/guide/opti/g3ela-hint-ec958ae4.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "7fbd2280",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the action word. Then ask: does the word that tells how end in ly?",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-hint-7fbd2280.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "9aa4b38c",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the base word first. Does it end with a silent e? Does it have one short vowel and one last letter?",
+   "chars": 104,
+   "file": "assets/audio/guide/opti/g3ela-hint-9aa4b38c.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "cb13e8c7",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the base word first. One short vowel and one consonant at the end? Look for the double letter.",
+   "chars": 99,
+   "file": "assets/audio/guide/opti/g3ela-hint-cb13e8c7.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "640d11a6",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the base word first. Then check the letter before the y, and the ending.",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-hint-640d11a6.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "f27c99aa",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the base word. Is the letter before the y a vowel or a consonant?",
+   "chars": 70,
+   "file": "assets/audio/guide/opti/g3ela-hint-f27c99aa.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "4dea7d57",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the base word. Look at the letter right before the y. Is it a vowel or a consonant?",
+   "chars": 88,
+   "file": "assets/audio/guide/opti/g3ela-hint-4dea7d57.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "677fafab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the bold words. Each one names a region.",
+   "chars": 45,
+   "file": "assets/audio/guide/opti/g3ela-hint-677fafab.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "8e432f63",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the choice Despereaux makes when the king won’t help.",
+   "chars": 58,
+   "file": "assets/audio/guide/opti/g3ela-hint-8e432f63.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "4c61bf12",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the city and state, and the date. Each one needs a comma.",
+   "chars": 62,
+   "file": "assets/audio/guide/opti/g3ela-hint-4c61bf12.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "c5658989",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the city and the state, or the day and the year. One comma is missing between them.",
+   "chars": 88,
+   "file": "assets/audio/guide/opti/g3ela-hint-c5658989.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "6890cb67",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the city and the state. A comma goes between them.",
+   "chars": 55,
+   "file": "assets/audio/guide/opti/g3ela-hint-6890cb67.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "86fea820",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the comma, the apostrophe and the period in the correct sentence. Put yours in the same spots.",
+   "chars": 99,
+   "file": "assets/audio/guide/opti/g3ela-hint-86fea820.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "6a2e8f54",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the day and the year, or the city and the state. The comma goes between them.",
+   "chars": 82,
+   "file": "assets/audio/guide/opti/g3ela-hint-6a2e8f54.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "86f914ac",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the describing word in the meaning. Then add ness to the end.",
+   "chars": 66,
+   "file": "assets/audio/guide/opti/g3ela-hint-86f914ac.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "cbcab278",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the exact words someone says. Those go inside quotation marks.",
+   "chars": 67,
+   "file": "assets/audio/guide/opti/g3ela-hint-cbcab278.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "8bb2b101",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the names of people and places. Each one gets a capital letter.",
+   "chars": 68,
+   "file": "assets/audio/guide/opti/g3ela-hint-8bb2b101.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "18f95b03",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the names. Each name gets a capital letter.",
+   "chars": 48,
+   "file": "assets/audio/guide/opti/g3ela-hint-18f95b03.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "5783af11",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the noun first. Then find the word that tells what kind.",
+   "chars": 61,
+   "file": "assets/audio/guide/opti/g3ela-hint-5783af11.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "86901ea0",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the page first. Read it once to yourself, then read it out loud with feeling.",
+   "chars": 82,
+   "file": "assets/audio/guide/opti/g3ela-hint-86901ea0.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "a32383fd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the question that comes back. Then say the last word of each line out loud.",
+   "chars": 80,
+   "file": "assets/audio/guide/opti/g3ela-hint-a32383fd.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "c5e9afdf",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the subject. Is it one, or more than one? Then check the verb.",
+   "chars": 67,
+   "file": "assets/audio/guide/opti/g3ela-hint-c5e9afdf.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "90d39b49",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the two consonants in the middle. The first syllable ends right before the second one.",
+   "chars": 91,
+   "file": "assets/audio/guide/opti/g3ela-hint-90d39b49.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "21b3968f",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the two consonants in the middle. The split goes between them.",
+   "chars": 67,
+   "file": "assets/audio/guide/opti/g3ela-hint-21b3968f.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "259cbc95",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the two places: the dungeon stairs and the kitchen. What light is in each one?",
+   "chars": 83,
+   "file": "assets/audio/guide/opti/g3ela-hint-259cbc95.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "9b9dfc6c",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the two verbs. One is past. Which one slipped into now?",
+   "chars": 60,
+   "file": "assets/audio/guide/opti/g3ela-hint-9b9dfc6c.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "0d5aea18",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the vowel with an r right after it. The first syllable ends right after that r.",
+   "chars": 84,
+   "file": "assets/audio/guide/opti/g3ela-hint-0d5aea18.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "1e82b11e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the vowel with the r right after it. Keep them together in one syllable.",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-hint-1e82b11e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "3d257c63",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the word that owns the next thing. That’s the one that needs the apostrophe.",
+   "chars": 81,
+   "file": "assets/audio/guide/opti/g3ela-hint-3d257c63.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "0a57d49d",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find three things the wind does. Then say the rhyming pairs out loud.",
+   "chars": 69,
+   "file": "assets/audio/guide/opti/g3ela-hint-0a57d49d.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "ba483bcc",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find what Despereaux thinks about when he feels like giving up.",
+   "chars": 63,
+   "file": "assets/audio/guide/opti/g3ela-hint-ba483bcc.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "ecdfe77a",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find what Mig sees. Then find how it makes her feel. The first one causes the second.",
+   "chars": 85,
+   "file": "assets/audio/guide/opti/g3ela-hint-ecdfe77a.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "cb4b9f55",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find when Mig climbs the stairs. Then think: why would a sneaky plan happen then?",
+   "chars": 81,
+   "file": "assets/audio/guide/opti/g3ela-hint-cb4b9f55.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "6471249d",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find where a new part of your story starts. Ask: when is this, and where?",
+   "chars": 73,
+   "file": "assets/audio/guide/opti/g3ela-hint-6471249d.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "31067bf6",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find who does the action first. The object pronoun is the one who gets it.",
+   "chars": 74,
+   "file": "assets/audio/guide/opti/g3ela-hint-31067bf6.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "7fefa751",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find who is asleep in the castle. Then find the one light. How does it make you feel?",
+   "chars": 85,
+   "file": "assets/audio/guide/opti/g3ela-hint-7fefa751.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "09b69173",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find who is doing it. One person? Look for an s on the verb.",
+   "chars": 60,
+   "file": "assets/audio/guide/opti/g3ela-hint-09b69173.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "4685019c",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find who the sentence is about. Then look for a little word that says it again, like he or she.",
+   "chars": 95,
+   "file": "assets/audio/guide/opti/g3ela-hint-4685019c.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "079857a2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Finish the sentence: A book is a … Pick something that carries you somewhere.",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-hint-079857a2.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "2a022dd8",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Flip back through your book. You don’t need to read every page again.",
+   "chars": 69,
+   "file": "assets/audio/guide/opti/g3ela-hint-2a022dd8.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "81c4a1c2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Flip back to Chapter 1. What did you know then? Now think about Chapter 7.",
+   "chars": 74,
+   "file": "assets/audio/guide/opti/g3ela-hint-81c4a1c2.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "d0faed3c",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Flip each card and say the word in a sentence. Then play the match.",
+   "chars": 67,
+   "file": "assets/audio/guide/opti/g3ela-hint-d0faed3c.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "41fdc894",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "For each character, ask two questions: what do they want, and what is in the way?",
+   "chars": 81,
+   "file": "assets/audio/guide/opti/g3ela-hint-41fdc894.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "dc4f50ec",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "For each tip, ask yourself: why? Then write the because.",
+   "chars": 56,
+   "file": "assets/audio/guide/opti/g3ela-hint-dc4f50ec.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "7f6c8bf5",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "For each word with an s, ask: does it own something? Only owners get an apostrophe.",
+   "chars": 83,
+   "file": "assets/audio/guide/opti/g3ela-hint-7f6c8bf5.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "109b787c",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ful means full of. Less means without. Read both words, then tap the without word.",
+   "chars": 82,
+   "file": "assets/audio/guide/opti/g3ela-hint-109b787c.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "65c7ea57",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Give a reason with because. For example: Arthur shows he cares because…",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-hint-65c7ea57.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "64711264",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Give one example from each chapter. For example: In Chapter 1, his parents… In Chapter 2, his mother…",
+   "chars": 101,
+   "file": "assets/audio/guide/opti/g3ela-hint-64711264.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "6aafb68c",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Gregory wants something, and Despereaux wants something. How does their deal help both of them?",
+   "chars": 95,
+   "file": "assets/audio/guide/opti/g3ela-hint-6aafb68c.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "54a2196e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "How did you feel at the very end of your story? Write that feeling down.",
+   "chars": 72,
+   "file": "assets/audio/guide/opti/g3ela-hint-54a2196e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "cb32b139",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "How does your character feel? Now make the place feel that way, too.",
+   "chars": 68,
+   "file": "assets/audio/guide/opti/g3ela-hint-cb32b139.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "4954e75f",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Imagine Stanley crying under the board. How would the story feel then?",
+   "chars": 70,
+   "file": "assets/audio/guide/opti/g3ela-hint-4954e75f.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "abf556a7",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let one character talk. Put their words inside quotation marks.",
+   "chars": 63,
+   "file": "assets/audio/guide/opti/g3ela-hint-abf556a7.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "9c20a5e3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let your character solve the problem. Then read the whole story out loud.",
+   "chars": 73,
+   "file": "assets/audio/guide/opti/g3ela-hint-9c20a5e3.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "fb5cc69a",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Line one: something you saw. Line two: something in nature it looks like. No rhyme needed.",
+   "chars": 90,
+   "file": "assets/audio/guide/opti/g3ela-hint-fb5cc69a.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "06f0f3ca",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at Clara’s heading. Copy her shape: street, then city and state, then the date.",
+   "chars": 84,
+   "file": "assets/audio/guide/opti/g3ela-hint-06f0f3ca.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "c442358b",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at the correct sentence first. Then find the same spots in your sentence: names, Mrs., and the words someone says.",
+   "chars": 119,
+   "file": "assets/audio/guide/opti/g3ela-hint-c442358b.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "b036451c",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at the correct sentence. Find the comma before but. Then find the joining word in your sentence and put a comma before it.",
+   "chars": 127,
+   "file": "assets/audio/guide/opti/g3ela-hint-b036451c.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "ddb9fb1d",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at the correct sentence. Stanley’s words end with a comma inside the closing mark. When someone shouts, use an exclamation point instead.",
+   "chars": 142,
+   "file": "assets/audio/guide/opti/g3ela-hint-ddb9fb1d.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "23d17fa8",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at the correct sentence. The comma goes inside the closing quotation mark, right before said.",
+   "chars": 98,
+   "file": "assets/audio/guide/opti/g3ela-hint-23d17fa8.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "846bbdf6",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at the correct sentence. The exclamation point goes inside the closing quotation mark.",
+   "chars": 91,
+   "file": "assets/audio/guide/opti/g3ela-hint-846bbdf6.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "a2ca765a",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at the correct sentence. When you talk to someone by name, a comma goes before the name.",
+   "chars": 93,
+   "file": "assets/audio/guide/opti/g3ela-hint-a2ca765a.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "628d5661",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at the correct sentence. Which nouns mean more than one? How did they change?",
+   "chars": 82,
+   "file": "assets/audio/guide/opti/g3ela-hint-628d5661.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "d5af6f7e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at the cover picture of your book. What is strange about the boy? That’s a clue about the whole story.",
+   "chars": 107,
+   "file": "assets/audio/guide/opti/g3ela-hint-d5af6f7e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "311dbdc0",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at the end of the base word. One short vowel and one consonant? Double it.",
+   "chars": 79,
+   "file": "assets/audio/guide/opti/g3ela-hint-311dbdc0.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "59fa30ae",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at the ending. Is it ing? Then the y stays. If not, check the letter before the y.",
+   "chars": 87,
+   "file": "assets/audio/guide/opti/g3ela-hint-59fa30ae.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "71e29116",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at the first letter of the ending. A vowel? Drop the e. A consonant? Keep it.",
+   "chars": 82,
+   "file": "assets/audio/guide/opti/g3ela-hint-71e29116.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "a23849fb",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at the first things the author tells you about Despereaux. How does he look? What do others say?",
+   "chars": 101,
+   "file": "assets/audio/guide/opti/g3ela-hint-a23849fb.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "eba55d45",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at the headings first. They tell what each part is about.",
+   "chars": 62,
+   "file": "assets/audio/guide/opti/g3ela-hint-eba55d45.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "ea4b69f2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at the last letters of the base word. Silent e? Short vowel and one consonant? Or neither?",
+   "chars": 95,
+   "file": "assets/audio/guide/opti/g3ela-hint-ea4b69f2.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "2a9f35b5",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at the last letters. Ends in s, x, ch or sh? Ends in a consonant and y?",
+   "chars": 76,
+   "file": "assets/audio/guide/opti/g3ela-hint-2a9f35b5.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "fa6da603",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at the slanted words. Do they tell who, or what they did?",
+   "chars": 62,
+   "file": "assets/audio/guide/opti/g3ela-hint-fa6da603.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "429dc717",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at where the question mark sits in the correct sentence. Put yours in the same spot.",
+   "chars": 89,
+   "file": "assets/audio/guide/opti/g3ela-hint-429dc717.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "3432ed50",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at your map from last time. Put First in front of the beginning and Finally in front of the end.",
+   "chars": 101,
+   "file": "assets/audio/guide/opti/g3ela-hint-3432ed50.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "5e08a73c",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at your plan. Turn each line into two or three sentences.",
+   "chars": 62,
+   "file": "assets/audio/guide/opti/g3ela-hint-5e08a73c.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "194c873c",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at your plan. Write one thing you want to tell them. Then ask them a question.",
+   "chars": 83,
+   "file": "assets/audio/guide/opti/g3ela-hint-194c873c.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "65d6af3b",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at your story map. What did you do first? Start your story right there.",
+   "chars": 76,
+   "file": "assets/audio/guide/opti/g3ela-hint-65d6af3b.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "d3a78dc4",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at your three checks. Turn each one into a sentence: My moment is small because…",
+   "chars": 85,
+   "file": "assets/audio/guide/opti/g3ela-hint-d3a78dc4.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "e40a00b1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapter 30. Find each job, and what went wrong.",
+   "chars": 60,
+   "file": "assets/audio/guide/opti/g3ela-hint-e40a00b1.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "edf3c859",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapter 45. Find what Cook says about soup.",
+   "chars": 56,
+   "file": "assets/audio/guide/opti/g3ela-hint-edf3c859.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "66910c96",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapter 49. Find what Mig says she wants, and what she does next.",
+   "chars": 78,
+   "file": "assets/audio/guide/opti/g3ela-hint-66910c96.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "12972e52",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 1 and 16. Use a detail from the book in each answer.",
+   "chars": 74,
+   "file": "assets/audio/guide/opti/g3ela-hint-12972e52.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "250cf8ef",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 1 and 2. Use a detail from the book in each answer.",
+   "chars": 73,
+   "file": "assets/audio/guide/opti/g3ela-hint-250cf8ef.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "bf6d793a",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 10 and 11. Find what Despereaux says, and what the threadmaster whispers.",
+   "chars": 95,
+   "file": "assets/audio/guide/opti/g3ela-hint-bf6d793a.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "b6ff1627",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 12 and 13. Tell what each character says or does.",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-hint-b6ff1627.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "609b98cd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 16 and 17. Use a detail from the book in each answer.",
+   "chars": 75,
+   "file": "assets/audio/guide/opti/g3ela-hint-609b98cd.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "3a1bc896",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 18 and 19. Find what Roscuro thinks when he looks at the cloth.",
+   "chars": 85,
+   "file": "assets/audio/guide/opti/g3ela-hint-3a1bc896.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "7183e21e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 20 and 21. Find the word the Pea shouts, and the look she gives him.",
+   "chars": 90,
+   "file": "assets/audio/guide/opti/g3ela-hint-7183e21e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "39054a5a",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 20 and 51. Find the soup in each one.",
+   "chars": 59,
+   "file": "assets/audio/guide/opti/g3ela-hint-39054a5a.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "6a884883",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 22 and 23. Find what Roscuro makes, and what the king does.",
+   "chars": 81,
+   "file": "assets/audio/guide/opti/g3ela-hint-6a884883.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "f9d9f7cf",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 24 and 25. Use a detail from the book in each answer.",
+   "chars": 75,
+   "file": "assets/audio/guide/opti/g3ela-hint-f9d9f7cf.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "42e44422",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 26 and 27. Find the feeling Mig has for the first time.",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-hint-42e44422.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "78898ec9",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 28 and 29. Follow the chain from the soup law to the castle.",
+   "chars": 82,
+   "file": "assets/audio/guide/opti/g3ela-hint-78898ec9.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "d02c2ef7",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 3 and 4. Use because to tell why.",
+   "chars": 55,
+   "file": "assets/audio/guide/opti/g3ela-hint-d02c2ef7.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "1d642071",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 31 and 32. Use a detail from the book in each answer.",
+   "chars": 75,
+   "file": "assets/audio/guide/opti/g3ela-hint-1d642071.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "453b4ea1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 33 and 34. Find one detail about the dark and one about the light.",
+   "chars": 88,
+   "file": "assets/audio/guide/opti/g3ela-hint-453b4ea1.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "e3774848",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 35 and 36. Find what Mig thinks will happen, and what Roscuro really plans.",
+   "chars": 97,
+   "file": "assets/audio/guide/opti/g3ela-hint-e3774848.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "f03147cb",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 37 and 38. The author tells you about the Pea’s heart near the end.",
+   "chars": 89,
+   "file": "assets/audio/guide/opti/g3ela-hint-f03147cb.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "0b9d5828",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 39 and 40. Use a detail from the book in each answer.",
+   "chars": 75,
+   "file": "assets/audio/guide/opti/g3ela-hint-0b9d5828.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "728ca84a",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 41 and 42. Find what the king does, and what Hovis gives.",
+   "chars": 79,
+   "file": "assets/audio/guide/opti/g3ela-hint-728ca84a.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "19ce6aa3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 43 and 44. The author tells you exactly how much the mouse weighs.",
+   "chars": 88,
+   "file": "assets/audio/guide/opti/g3ela-hint-19ce6aa3.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "36a561eb",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 46 and 47. Use a detail from the book in each answer.",
+   "chars": 75,
+   "file": "assets/audio/guide/opti/g3ela-hint-36a561eb.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "dc58557c",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 5 to 7. Tell what each character says or does.",
+   "chars": 68,
+   "file": "assets/audio/guide/opti/g3ela-hint-dc58557c.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "23609473",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 50 to 52. Find what the princess offers, and what happens to Mig.",
+   "chars": 87,
+   "file": "assets/audio/guide/opti/g3ela-hint-23609473.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "146e65f9",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 8 and 9. Use a detail from the book in each answer.",
+   "chars": 73,
+   "file": "assets/audio/guide/opti/g3ela-hint-146e65f9.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "6090e3f2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at First, Second and Third. Those are the three parts.",
+   "chars": 64,
+   "file": "assets/audio/guide/opti/g3ela-hint-6090e3f2.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "325bc725",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at the article. Find the sentence that answers the question.",
+   "chars": 70,
+   "file": "assets/audio/guide/opti/g3ela-hint-325bc725.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "b5249771",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at the article. Find the words First, Next and Then.",
+   "chars": 62,
+   "file": "assets/audio/guide/opti/g3ela-hint-b5249771.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "f4d9921e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at the bold words in the article. Each one is a part of a letter.",
+   "chars": 75,
+   "file": "assets/audio/guide/opti/g3ela-hint-f4d9921e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "0145f480",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at the bold words in the article. Each one is a text feature.",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-hint-0145f480.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "69e9474b",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at the bold words. Each one is a way to send a message.",
+   "chars": 65,
+   "file": "assets/audio/guide/opti/g3ela-hint-69e9474b.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "07df420f",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at the dates in the article: 1869, the early 1900s and today.",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-hint-07df420f.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "2b0566c2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at the pages you read. Put one detail from the book in each answer.",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-hint-2b0566c2.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "697698e7",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at the whole book. Find one thing from the beginning and one from the end.",
+   "chars": 84,
+   "file": "assets/audio/guide/opti/g3ela-hint-697698e7.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "b38b096f",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look for First, Second and Third in the article.",
+   "chars": 48,
+   "file": "assets/audio/guide/opti/g3ela-hint-b38b096f.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "a190697c",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look for a city and a state, and a date. Each one needs a comma.",
+   "chars": 64,
+   "file": "assets/audio/guide/opti/g3ela-hint-a190697c.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "443f73c9",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look for a name of a person, pet, place, day or month that starts with a small letter.",
+   "chars": 86,
+   "file": "assets/audio/guide/opti/g3ela-hint-443f73c9.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "5e1a2494",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look for a sentence that doesn’t add a new fact, but sums up the facts before it.",
+   "chars": 81,
+   "file": "assets/audio/guide/opti/g3ela-hint-5e1a2494.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "2cb21569",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look for a word that shows who owns something. Does it have an apostrophe and s?",
+   "chars": 80,
+   "file": "assets/audio/guide/opti/g3ela-hint-2cb21569.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "271de32a",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look for dates and time words, like 1869 and today.",
+   "chars": 51,
+   "file": "assets/audio/guide/opti/g3ela-hint-271de32a.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "02a05da8",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look for names and the first word. Each one gets a capital.",
+   "chars": 59,
+   "file": "assets/audio/guide/opti/g3ela-hint-02a05da8.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "f5adbd23",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look for names of cities and states. Put a comma between a city and its state.",
+   "chars": 78,
+   "file": "assets/audio/guide/opti/g3ela-hint-f5adbd23.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "085427ed",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look for names of people and places. Each one starts with a capital letter.",
+   "chars": 75,
+   "file": "assets/audio/guide/opti/g3ela-hint-085427ed.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "7dbc2945",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look for names of people, cities and months. And remember, I is always a capital.",
+   "chars": 81,
+   "file": "assets/audio/guide/opti/g3ela-hint-7dbc2945.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "d388653d",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look for names of places and months. Each one gets a capital.",
+   "chars": 61,
+   "file": "assets/audio/guide/opti/g3ela-hint-d388653d.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "c8e4e891",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look for names: people, places and days of the week. Each one gets a capital.",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-hint-c8e4e891.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "a3e683e5",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look for the apostrophe before the s. That’s the one that shows who owns it.",
+   "chars": 76,
+   "file": "assets/audio/guide/opti/g3ela-hint-a3e683e5.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "2dac1669",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look for the ful at the end. That’s the one that means full of.",
+   "chars": 63,
+   "file": "assets/audio/guide/opti/g3ela-hint-2dac1669.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "7f55a000",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look for the name of a person or place that starts with a small letter.",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-hint-7f55a000.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "949cd40f",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look for the noun that means more than one. It usually ends in s.",
+   "chars": 65,
+   "file": "assets/audio/guide/opti/g3ela-hint-949cd40f.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "670f6bcd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look for the word like. That’s the sign of a simile.",
+   "chars": 52,
+   "file": "assets/audio/guide/opti/g3ela-hint-670f6bcd.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "aa8c5222",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look for the word with an apostrophe and s. Then ask: who owns what?",
+   "chars": 68,
+   "file": "assets/audio/guide/opti/g3ela-hint-aa8c5222.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "84a1610f",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look for the words First, Next and Then in the article. Each one starts a new step.",
+   "chars": 83,
+   "file": "assets/audio/guide/opti/g3ela-hint-84a1610f.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "553da04f",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Make it something that happens, not just a feeling. Then show how your character feels about it.",
+   "chars": 96,
+   "file": "assets/audio/guide/opti/g3ela-hint-553da04f.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "3f914213",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Mig wanted to be a princess. What does she say she wants now?",
+   "chars": 61,
+   "file": "assets/audio/guide/opti/g3ela-hint-3f914213.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "ce01efb7",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Most verbs just add ed. Watch for a doubled letter or a y that changes to i.",
+   "chars": 76,
+   "file": "assets/audio/guide/opti/g3ela-hint-ce01efb7.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "58fdaca0",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "One sentence: who, the big problem and how it ends.",
+   "chars": 51,
+   "file": "assets/audio/guide/opti/g3ela-hint-58fdaca0.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "8a923147",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Open to the chapters in your plan. Reread each scene. Does your explanation match the book?",
+   "chars": 91,
+   "file": "assets/audio/guide/opti/g3ela-hint-8a923147.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "e11251ac",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Pause a tiny bit at the end of every line. The short lines make the fog feel slow.",
+   "chars": 82,
+   "file": "assets/audio/guide/opti/g3ela-hint-e11251ac.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "c3ac8265",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Pick Despereaux, the princess or Roscuro. What do they choose to do?",
+   "chars": 68,
+   "file": "assets/audio/guide/opti/g3ela-hint-c3ac8265.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "026310e8",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Pick a place you’ve been many times. You know it better than a visitor does.",
+   "chars": 76,
+   "file": "assets/audio/guide/opti/g3ela-hint-026310e8.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "b51c5c92",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Pick one character at the banquet. What do they see, and how do they feel?",
+   "chars": 74,
+   "file": "assets/audio/guide/opti/g3ela-hint-b51c5c92.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "36545aa7",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Pick one character. What did they say? What did they do? Those are your clues about what they’re like.",
+   "chars": 102,
+   "file": "assets/audio/guide/opti/g3ela-hint-36545aa7.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "b3849ddf",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Pick one job Mig tries. What does she do wrong? What happens because of it?",
+   "chars": 75,
+   "file": "assets/audio/guide/opti/g3ela-hint-b3849ddf.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "5f4fb702",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Pick one scene for each part. Write the chapter next to it, so you can find it again.",
+   "chars": 85,
+   "file": "assets/audio/guide/opti/g3ela-hint-5f4fb702.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "f94a847b",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Pick the article you remember best. Then tell one same and one different.",
+   "chars": 73,
+   "file": "assets/audio/guide/opti/g3ela-hint-f94a847b.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "92c929c0",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Pick the most important moment. Then tell one small thing you saw, and one thing your body did.",
+   "chars": 95,
+   "file": "assets/audio/guide/opti/g3ela-hint-92c929c0.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "ccd6cbd2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Pick the one sentence you love most. Then read your whole story out loud, title first.",
+   "chars": 86,
+   "file": "assets/audio/guide/opti/g3ela-hint-ccd6cbd2.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "6b820eb5",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Pick the scene you like best. Read it three times before you record.",
+   "chars": 68,
+   "file": "assets/audio/guide/opti/g3ela-hint-6b820eb5.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "0bb64322",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Pick the two words you like best. Then think of a time in your own life you could use each one.",
+   "chars": 95,
+   "file": "assets/audio/guide/opti/g3ela-hint-0bb64322.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "c5c76b6b",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Pick the word you remember best. Then use it in a sentence about you.",
+   "chars": 69,
+   "file": "assets/audio/guide/opti/g3ela-hint-c5c76b6b.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "7dec3732",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Pick two words you know well. Write a sentence about Despereaux with each one.",
+   "chars": 78,
+   "file": "assets/audio/guide/opti/g3ela-hint-7dec3732.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "f225d222",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Picture a bird that can’t fly. What is the poet calling life?",
+   "chars": 61,
+   "file": "assets/audio/guide/opti/g3ela-hint-f225d222.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "82316c95",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Picture a dark, crowded train station. Then picture pale petals on a wet, black branch.",
+   "chars": 87,
+   "file": "assets/audio/guide/opti/g3ela-hint-82316c95.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "3cb316af",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Picture a letter from top to bottom. Which part is at the top? Which part is at the bottom?",
+   "chars": 91,
+   "file": "assets/audio/guide/opti/g3ela-hint-3cb316af.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "f33635cd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Picture a little bird inside you, singing. What is the poet really talking about?",
+   "chars": 81,
+   "file": "assets/audio/guide/opti/g3ela-hint-f33635cd.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "3ef97675",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Picture the arrow flying away. Can the poet see where it lands?",
+   "chars": 63,
+   "file": "assets/audio/guide/opti/g3ela-hint-3ef97675.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "c300cdf8",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Picture the place in your story. What would you see, hear and smell there?",
+   "chars": 74,
+   "file": "assets/audio/guide/opti/g3ela-hint-c300cdf8.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "c8bb6c8e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Pretend a visitor has never been there. Tell them where it is and what they’ll see.",
+   "chars": 83,
+   "file": "assets/audio/guide/opti/g3ela-hint-c8bb6c8e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "24914c9b",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Put ed on the end. Say the new word. Did it already happen?",
+   "chars": 59,
+   "file": "assets/audio/guide/opti/g3ela-hint-24914c9b.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "608dffb3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Put so before the effect. Put because before the cause.",
+   "chars": 55,
+   "file": "assets/audio/guide/opti/g3ela-hint-608dffb3.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "2df36349",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Put the in front of the word. If it works, it’s a noun. If someone can do it, it’s a verb.",
+   "chars": 90,
+   "file": "assets/audio/guide/opti/g3ela-hint-2df36349.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "2f795275",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read a line out loud two ways, loud and soft. Which one sounds more like the character?",
+   "chars": 87,
+   "file": "assets/audio/guide/opti/g3ela-hint-2f795275.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "8e848e04",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read both choices out loud. Which one sounds right? You can scroll up to look at today’s rules again.",
+   "chars": 101,
+   "file": "assets/audio/guide/opti/g3ela-hint-8e848e04.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "955cdf88",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read both choices out loud. You can scroll up to look at the rules again.",
+   "chars": 73,
+   "file": "assets/audio/guide/opti/g3ela-hint-955cdf88.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "d5572cf6",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read both choices out loud. You can scroll up to look at today’s rules again.",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-hint-d5572cf6.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "2c4111d7",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read both sentences out loud. Does the word that tells how end the right way?",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-hint-2c4111d7.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "4131acc4",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read both sentences out loud. Your ear will help you hear the one that matches.",
+   "chars": 79,
+   "file": "assets/audio/guide/opti/g3ela-hint-4131acc4.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "a526b352",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read both sentences out loud. Your ear will help you hear the right one.",
+   "chars": 72,
+   "file": "assets/audio/guide/opti/g3ela-hint-a526b352.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "bfeb5338",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read both sentences. Check: a comma after each thing, one before and, none after and.",
+   "chars": 85,
+   "file": "assets/audio/guide/opti/g3ela-hint-bfeb5338.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "a487a98d",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read each one out loud. Which word at the front leaves you waiting?",
+   "chars": 67,
+   "file": "assets/audio/guide/opti/g3ela-hint-a487a98d.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "d13f8836",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read each sentence out loud. Find the subject. Does the verb match?",
+   "chars": 67,
+   "file": "assets/audio/guide/opti/g3ela-hint-d13f8836.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "5b0d9a7f",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read each sentence out loud. Find the word that tells how. Is it written the right way?",
+   "chars": 87,
+   "file": "assets/audio/guide/opti/g3ela-hint-5b0d9a7f.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "18efb76e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read each sentence out loud. Which noun sounds wrong?",
+   "chars": 53,
+   "file": "assets/audio/guide/opti/g3ela-hint-18efb76e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "c421c890",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read each sentence out loud. Which pronoun sounds wrong? Does it do the action, or get it?",
+   "chars": 90,
+   "file": "assets/audio/guide/opti/g3ela-hint-c421c890.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "6f08d48b",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read it like you are the letter. Where did you go?",
+   "chars": 50,
+   "file": "assets/audio/guide/opti/g3ela-hint-6f08d48b.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "00c29551",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read it like you’re inviting a friend to come along.",
+   "chars": 52,
+   "file": "assets/audio/guide/opti/g3ela-hint-00c29551.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "0e5fa9d8",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read it once to know the words. Then read it again, like you’re telling a friend about a trip.",
+   "chars": 94,
+   "file": "assets/audio/guide/opti/g3ela-hint-0e5fa9d8.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "59855a11",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read it once to know the words. Then read it again, like you’re telling a friend something funny.",
+   "chars": 97,
+   "file": "assets/audio/guide/opti/g3ela-hint-59855a11.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "96550c7d",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read it once to know the words. Then read it again, like you’re telling a friend.",
+   "chars": 81,
+   "file": "assets/audio/guide/opti/g3ela-hint-96550c7d.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "1c573870",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read it once to know the words. Then read it again, proudly.",
+   "chars": 60,
+   "file": "assets/audio/guide/opti/g3ela-hint-1c573870.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "0bd14cc0",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read it once to know the words. Then read it again, slowly, like you’re holding very still.",
+   "chars": 91,
+   "file": "assets/audio/guide/opti/g3ela-hint-0bd14cc0.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "df92646b",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read it once to know the words. Then read it again, slowly, on the last line.",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-hint-df92646b.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "6e34a077",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read it once to know the words. Then read it again, slowly.",
+   "chars": 59,
+   "file": "assets/audio/guide/opti/g3ela-hint-6e34a077.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "40e18401",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read it slowly the first time. Then read it again, like you’re telling a little kid about two mice.",
+   "chars": 99,
+   "file": "assets/audio/guide/opti/g3ela-hint-40e18401.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "9b81e312",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read it slowly, so every line is easy to hear.",
+   "chars": 46,
+   "file": "assets/audio/guide/opti/g3ela-hint-9b81e312.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "53930766",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read it slowly. Look at how short the first line is, and how long the third one is.",
+   "chars": 83,
+   "file": "assets/audio/guide/opti/g3ela-hint-53930766.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "c287d798",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read it softly, like a letter to a friend far away.",
+   "chars": 51,
+   "file": "assets/audio/guide/opti/g3ela-hint-c287d798.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "3919d9be",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read one sentence at a time. Check the capital, the end mark, and any list.",
+   "chars": 75,
+   "file": "assets/audio/guide/opti/g3ela-hint-3919d9be.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "d9d04fd8",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read one sentence at a time. Check the first letter, every name, every I and the end mark.",
+   "chars": 90,
+   "file": "assets/audio/guide/opti/g3ela-hint-d9d04fd8.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "4d8b40d7",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question before you start, so you know where to stop.",
+   "chars": 78,
+   "file": "assets/audio/guide/opti/g3ela-hint-4d8b40d7.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "e9f83ab3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first, so you know where to stop.",
+   "chars": 67,
+   "file": "assets/audio/guide/opti/g3ela-hint-e9f83ab3.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "9d22d875",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first, so you know where to stop. Some parts of these chapters are sad.",
+   "chars": 105,
+   "file": "assets/audio/guide/opti/g3ela-hint-9d22d875.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "e675622a",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. Chapter 48 is scary, and it’s short.",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-hint-e675622a.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "dca17861",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. It comes at the end of Chapter 1.",
+   "chars": 74,
+   "file": "assets/audio/guide/opti/g3ela-hint-dca17861.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "d8461d9e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. It comes at the end of Chapter 20.",
+   "chars": 75,
+   "file": "assets/audio/guide/opti/g3ela-hint-d8461d9e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "ce6004ce",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. It’s at the end of Chapter 18.",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-hint-ce6004ce.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "2ab5404f",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. It’s at the end of Chapter 33.",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-hint-2ab5404f.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "67909bd2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. It’s at the end of Chapter 43.",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-hint-67909bd2.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "5b019b8e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. It’s at the trial.",
+   "chars": 59,
+   "file": "assets/audio/guide/opti/g3ela-hint-5b019b8e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "a642f61e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. It’s at the very end of Chapter 14.",
+   "chars": 76,
+   "file": "assets/audio/guide/opti/g3ela-hint-a642f61e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "21422043",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. It’s in Chapter 20, when the Pea shouts.",
+   "chars": 81,
+   "file": "assets/audio/guide/opti/g3ela-hint-21422043.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "89ba213d",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. It’s in Chapter 22, when Roscuro finds the spoon.",
+   "chars": 90,
+   "file": "assets/audio/guide/opti/g3ela-hint-89ba213d.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "f45c8e36",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. It’s in Chapter 26.",
+   "chars": 60,
+   "file": "assets/audio/guide/opti/g3ela-hint-f45c8e36.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "d12278af",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. It’s in Chapter 28, with the soldier.",
+   "chars": 78,
+   "file": "assets/audio/guide/opti/g3ela-hint-d12278af.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "c0e7a338",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. It’s in Chapter 37.",
+   "chars": 60,
+   "file": "assets/audio/guide/opti/g3ela-hint-c0e7a338.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "68a24da7",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. It’s in Chapter 41.",
+   "chars": 60,
+   "file": "assets/audio/guide/opti/g3ela-hint-68a24da7.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "66af1674",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. It’s in Chapter 46.",
+   "chars": 60,
+   "file": "assets/audio/guide/opti/g3ela-hint-66af1674.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "d3351728",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. It’s in Chapter 51.",
+   "chars": 60,
+   "file": "assets/audio/guide/opti/g3ela-hint-d3351728.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "0666086c",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. It’s in Despereaux’s dream, in Chapter 35.",
+   "chars": 83,
+   "file": "assets/audio/guide/opti/g3ela-hint-0666086c.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "50bdc169",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. It’s in the library.",
+   "chars": 61,
+   "file": "assets/audio/guide/opti/g3ela-hint-50bdc169.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "d3c320ad",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. It’s near the end of Chapter 30.",
+   "chars": 73,
+   "file": "assets/audio/guide/opti/g3ela-hint-d3c320ad.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "f4ef14e9",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. It’s near the end of Chapter 45.",
+   "chars": 73,
+   "file": "assets/audio/guide/opti/g3ela-hint-f4ef14e9.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "dbd51ac7",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. It’s when Despereaux finds out who is under a hood.",
+   "chars": 92,
+   "file": "assets/audio/guide/opti/g3ela-hint-dbd51ac7.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "58a9455e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. It’s when Furlough sees his brother.",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-hint-58a9455e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "35beec81",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. Look for how museums keep art safe.",
+   "chars": 76,
+   "file": "assets/audio/guide/opti/g3ela-hint-35beec81.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "32ea880e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. Some news in Chapter 39 is sad.",
+   "chars": 72,
+   "file": "assets/audio/guide/opti/g3ela-hint-32ea880e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "0ce4c014",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. Stop when the ring falls.",
+   "chars": 66,
+   "file": "assets/audio/guide/opti/g3ela-hint-0ce4c014.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "332670b2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. Then listen for what each character says.",
+   "chars": 82,
+   "file": "assets/audio/guide/opti/g3ela-hint-332670b2.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "02550a96",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. Then read until the family lifts the board off Stanley’s bed.",
+   "chars": 102,
+   "file": "assets/audio/guide/opti/g3ela-hint-02550a96.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "8611a113",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. Think about the story and the articles.",
+   "chars": 80,
+   "file": "assets/audio/guide/opti/g3ela-hint-8611a113.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "f8325288",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. Watch for the number of miles.",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-hint-f8325288.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "6d753b89",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. Watch how Stanley’s feelings change.",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-hint-6d753b89.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "77fa0fff",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. Watch who helps Stanley, and how.",
+   "chars": 74,
+   "file": "assets/audio/guide/opti/g3ela-hint-77fa0fff.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "1441ef2a",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the What’s happening line first. Then look for a clue in the sentence.",
+   "chars": 75,
+   "file": "assets/audio/guide/opti/g3ela-hint-1441ef2a.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "7dc2cac8",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the What’s happening line first. Then look for a comparison or a clue.",
+   "chars": 75,
+   "file": "assets/audio/guide/opti/g3ela-hint-7dc2cac8.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "94107349",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the What’s happening line first. Then look for clue words.",
+   "chars": 63,
+   "file": "assets/audio/guide/opti/g3ela-hint-94107349.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "5c3b676a",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the What’s happening line first. Then look for the clue in the sentence.",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-hint-5c3b676a.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "2cb95a67",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the What’s happening line first. Then picture the sentence like a movie.",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-hint-2cb95a67.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "cb567baf",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the What’s happening line first. Then read the sentence. Which words help you most?",
+   "chars": 88,
+   "file": "assets/audio/guide/opti/g3ela-hint-cb567baf.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "b81e0c00",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the What’s happening line. Then look for the clue in the sentence.",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-hint-b81e0c00.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "db3e230b",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the base word and er out loud. Push them together.",
+   "chars": 55,
+   "file": "assets/audio/guide/opti/g3ela-hint-db3e230b.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "a29aed28",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the change on the rung. Change just that one letter. Then say the new word out loud.",
+   "chars": 89,
+   "file": "assets/audio/guide/opti/g3ela-hint-a29aed28.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "8ebcd199",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the chapter title. Then finish this question: I wonder why…",
+   "chars": 64,
+   "file": "assets/audio/guide/opti/g3ela-hint-8ebcd199.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "f0cd66ac",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the meaning. Does it say one who, or more? Pick the word with er.",
+   "chars": 70,
+   "file": "assets/audio/guide/opti/g3ela-hint-f0cd66ac.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "e0d371ac",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the meaning. Find the base word in it. Then add the suffix.",
+   "chars": 64,
+   "file": "assets/audio/guide/opti/g3ela-hint-e0d371ac.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "393e3109",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the meaning. Find the base word in it. Then put mis in front.",
+   "chars": 66,
+   "file": "assets/audio/guide/opti/g3ela-hint-393e3109.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "582f9f89",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the meaning. Find the base word. Then put non in front.",
+   "chars": 60,
+   "file": "assets/audio/guide/opti/g3ela-hint-582f9f89.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "6b137f30",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the meaning. Find the base word. Then put over in front.",
+   "chars": 61,
+   "file": "assets/audio/guide/opti/g3ela-hint-6b137f30.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "cdd4f18e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the meaning. Then look at the end of each word. Which suffix matches?",
+   "chars": 74,
+   "file": "assets/audio/guide/opti/g3ela-hint-cdd4f18e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "82f4e0d4",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the meaning. Which word has non, meaning not?",
+   "chars": 50,
+   "file": "assets/audio/guide/opti/g3ela-hint-82f4e0d4.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "a8bce10d",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the meaning. Which word has over, meaning too much?",
+   "chars": 56,
+   "file": "assets/audio/guide/opti/g3ela-hint-a8bce10d.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "de96deb5",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the meanings in the box first. Then read each sentence and try each word in the blank.",
+   "chars": 91,
+   "file": "assets/audio/guide/opti/g3ela-hint-de96deb5.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "52926bb4",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the question before you start, so you know where to stop.",
+   "chars": 62,
+   "file": "assets/audio/guide/opti/g3ela-hint-52926bb4.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "5992fc21",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the sentence and try each word in the blank. Which one makes sense?",
+   "chars": 72,
+   "file": "assets/audio/guide/opti/g3ela-hint-5992fc21.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "4b97b427",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the sentence first. Then flip the card. Does the meaning fit the sentence?",
+   "chars": 79,
+   "file": "assets/audio/guide/opti/g3ela-hint-4b97b427.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "a5466d93",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the sentence first. Then flip the card. Does the meaning fit?",
+   "chars": 66,
+   "file": "assets/audio/guide/opti/g3ela-hint-a5466d93.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "a2f5c7cf",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the sentence out loud. Find where the city meets the state, or the day meets the year.",
+   "chars": 91,
+   "file": "assets/audio/guide/opti/g3ela-hint-a2f5c7cf.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "7cc6e7ce",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the subject first. One, or more than one? Then pick the verb.",
+   "chars": 66,
+   "file": "assets/audio/guide/opti/g3ela-hint-7cc6e7ce.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "263ba38f",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the whole sentence first. Then try each word in the blank.",
+   "chars": 63,
+   "file": "assets/audio/guide/opti/g3ela-hint-263ba38f.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "818b8f10",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the whole sentence first. Then try each word in the blank. Which one makes sense?",
+   "chars": 86,
+   "file": "assets/audio/guide/opti/g3ela-hint-818b8f10.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "8aeb63ed",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the whole sentence the word sits in. What is happening around it? That’s your clue.",
+   "chars": 88,
+   "file": "assets/audio/guide/opti/g3ela-hint-8aeb63ed.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "efe9de6e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read what it means. Then put dis on the front of the word that’s being turned around.",
+   "chars": 85,
+   "file": "assets/audio/guide/opti/g3ela-hint-efe9de6e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "db8ec27f",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read what the word means. Then put less on the end of the thing it’s without.",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-hint-db8ec27f.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "8232f6de",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read your beginning again. Then ask: what happened right after that?",
+   "chars": 68,
+   "file": "assets/audio/guide/opti/g3ela-hint-8232f6de.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "976194c8",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read your draft out loud. Stop at any part that sounds empty, and name the scene.",
+   "chars": 81,
+   "file": "assets/audio/guide/opti/g3ela-hint-976194c8.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "d0f8b817",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read your draft out loud. Stop where you can’t picture it. That’s where your detail goes.",
+   "chars": 89,
+   "file": "assets/audio/guide/opti/g3ela-hint-d0f8b817.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "03f5db97",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read your events. Which one makes you feel the most? That’s your heart.",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-hint-03f5db97.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "3957665a",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read your notebook pages from this week. Then put the four parts together.",
+   "chars": 74,
+   "file": "assets/audio/guide/opti/g3ela-hint-3957665a.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "3ff4382b",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read your notebook pages from this week. Then put them in order: beginning, middle, end.",
+   "chars": 88,
+   "file": "assets/audio/guide/opti/g3ela-hint-3ff4382b.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "64fe04c1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read your paragraph out loud. Does your evidence show the exact thing your theme says?",
+   "chars": 86,
+   "file": "assets/audio/guide/opti/g3ela-hint-64fe04c1.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "f510ef2d",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read your plan out loud, slowly. Did you skip a part? Is anything out of order?",
+   "chars": 79,
+   "file": "assets/audio/guide/opti/g3ela-hint-f510ef2d.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "01cc5302",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read your story out loud, slowly. When you hear a bump, stop and fix it.",
+   "chars": 72,
+   "file": "assets/audio/guide/opti/g3ela-hint-01cc5302.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "00f7d222",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read your story to yourself first. Which sentence makes you smile? That’s the one.",
+   "chars": 82,
+   "file": "assets/audio/guide/opti/g3ela-hint-00f7d222.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "d7778ca3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read your whole story out loud. After each event, ask: why did that happen?",
+   "chars": 75,
+   "file": "assets/audio/guide/opti/g3ela-hint-d7778ca3.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "ea259993",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read your whole story out loud. At each new part, ask: where am I? When is it?",
+   "chars": 78,
+   "file": "assets/audio/guide/opti/g3ela-hint-ea259993.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "2aaa5396",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read your work from last week. What happened first? That goes in the beginning box.",
+   "chars": 83,
+   "file": "assets/audio/guide/opti/g3ela-hint-2aaa5396.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "cf7fdef0",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Roscuro has only seen the dark dungeon. Imagine seeing bright windows and gold for the very first time.",
+   "chars": 103,
+   "file": "assets/audio/guide/opti/g3ela-hint-cf7fdef0.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "4ea4def6",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Same means it’s true in both. Different means it only happens in one.",
+   "chars": 69,
+   "file": "assets/audio/guide/opti/g3ela-hint-4ea4def6.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "9bc7e301",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say all three words out loud. Listen to the very end. Which one sounds different?",
+   "chars": 81,
+   "file": "assets/audio/guide/opti/g3ela-hint-9bc7e301.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "a299d03b",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say each word in a sentence about mail. Then match it.",
+   "chars": 54,
+   "file": "assets/audio/guide/opti/g3ela-hint-a299d03b.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "c3f39973",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say each word out loud and clap it. Listen for t, d or an extra beat.",
+   "chars": 69,
+   "file": "assets/audio/guide/opti/g3ela-hint-c3f39973.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "41f760fc",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say each word slowly. Then look at the end. The word with a silent e has the vowel that says its name.",
+   "chars": 102,
+   "file": "assets/audio/guide/opti/g3ela-hint-41f760fc.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "94d64f2e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say each word. Middle long sound: ai or oa. End long sound: ay or ow. Which one breaks the rule?",
+   "chars": 96,
+   "file": "assets/audio/guide/opti/g3ela-hint-94d64f2e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "47335ae5",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the last word of each line out loud. Which ones sound alike?",
+   "chars": 64,
+   "file": "assets/audio/guide/opti/g3ela-hint-47335ae5.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "7c69fd56",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the last word of each line. Which two rhyme? Tap your foot to the beat.",
+   "chars": 75,
+   "file": "assets/audio/guide/opti/g3ela-hint-7c69fd56.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "2d29bfc3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the plural out loud. Hear an extra beat at the end? That’s es.",
+   "chars": 66,
+   "file": "assets/audio/guide/opti/g3ela-hint-2d29bfc3.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "5e449cbe",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the plural out loud. Look at the last letters of the base word.",
+   "chars": 67,
+   "file": "assets/audio/guide/opti/g3ela-hint-5e449cbe.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "eb59db85",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the plural out loud. Look at the last letters of the word.",
+   "chars": 62,
+   "file": "assets/audio/guide/opti/g3ela-hint-eb59db85.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "2d5254c2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the word in a sentence from Chapter 5. Then ask yourself what it means there.",
+   "chars": 81,
+   "file": "assets/audio/guide/opti/g3ela-hint-2d5254c2.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "cece634a",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the word in a sentence from the story. Then ask yourself what it means there.",
+   "chars": 81,
+   "file": "assets/audio/guide/opti/g3ela-hint-cece634a.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "4483d2a9",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the word out loud. Is the last sound t, d, or a whole extra beat?",
+   "chars": 69,
+   "file": "assets/audio/guide/opti/g3ela-hint-4483d2a9.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "688a9a6b",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the word out loud. Listen to the very end. Clap it if you need to.",
+   "chars": 70,
+   "file": "assets/audio/guide/opti/g3ela-hint-688a9a6b.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "7f68e811",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the word out loud. Look at the end. A silent e, or a vowel at the very end, means the vowel says its name.",
+   "chars": 110,
+   "file": "assets/audio/guide/opti/g3ela-hint-7f68e811.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "1ddaec9a",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the word out loud. Then look at the very end. Is there a silent e?",
+   "chars": 70,
+   "file": "assets/audio/guide/opti/g3ela-hint-1ddaec9a.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "94e85915",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the word slowly and clap each beat.",
+   "chars": 39,
+   "file": "assets/audio/guide/opti/g3ela-hint-94e85915.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "ff7a124b",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the word slowly. Does the first part end with a consonant? Then the vowel is short.",
+   "chars": 87,
+   "file": "assets/audio/guide/opti/g3ela-hint-ff7a124b.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "a4cf7e03",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the word slowly. Does the first vowel say its name? Then the syllable is open.",
+   "chars": 82,
+   "file": "assets/audio/guide/opti/g3ela-hint-a4cf7e03.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "8f56d711",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the word slowly. Does the vowel say its name, or a short, quick sound? Is there a consonant right after it?",
+   "chars": 111,
+   "file": "assets/audio/guide/opti/g3ela-hint-8f56d711.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "93fcd7d6",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the word slowly. Does the vowel sound short and quick? Is there a consonant right after it?",
+   "chars": 95,
+   "file": "assets/audio/guide/opti/g3ela-hint-93fcd7d6.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "ab3b823e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the word slowly. If the first vowel says its name, split right after it.",
+   "chars": 76,
+   "file": "assets/audio/guide/opti/g3ela-hint-ab3b823e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "5c824a6d",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the word slowly. Is the long sound in the middle or at the end?",
+   "chars": 67,
+   "file": "assets/audio/guide/opti/g3ela-hint-5c824a6d.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "0482b09a",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the word slowly. Is there an r right after the vowel? Then the r changes the sound.",
+   "chars": 87,
+   "file": "assets/audio/guide/opti/g3ela-hint-0482b09a.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "f18d8cb1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the word slowly. Listen to the first vowel and the r together.",
+   "chars": 66,
+   "file": "assets/audio/guide/opti/g3ela-hint-f18d8cb1.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "ae384aee",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the word slowly. Which vowel says its name? Then tap that column.",
+   "chars": 69,
+   "file": "assets/audio/guide/opti/g3ela-hint-ae384aee.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "ecd4b6cd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the word with ful on the end. Does it mean full of?",
+   "chars": 55,
+   "file": "assets/audio/guide/opti/g3ela-hint-ecd4b6cd.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "af7c4273",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the word with ing on the end. Does it sound like it’s going on right now?",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-hint-af7c4273.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "d0b54d5b",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the word with pre in front. Then ask: does it mean before?",
+   "chars": 62,
+   "file": "assets/audio/guide/opti/g3ela-hint-d0b54d5b.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "dbcd1400",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the word with re in front. Then ask: does it mean do it again?",
+   "chars": 66,
+   "file": "assets/audio/guide/opti/g3ela-hint-dbcd1400.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "24f2ddca",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the word with un in front. Then ask: does it mean the opposite now?",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-hint-24f2ddca.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "751f3589",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the word. Does the first vowel say its name? Then the first syllable is open.",
+   "chars": 81,
+   "file": "assets/audio/guide/opti/g3ela-hint-751f3589.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "6ce1792e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the word. If the first vowel says its name, the first syllable ends right there.",
+   "chars": 84,
+   "file": "assets/audio/guide/opti/g3ela-hint-6ce1792e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "5b7b8739",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the word. Is the long sound in the middle or at the end? Middle means ai or oa. End means ay or ow.",
+   "chars": 103,
+   "file": "assets/audio/guide/opti/g3ela-hint-5b7b8739.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "2d318558",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the word. Is the long sound in the middle or at the end? Then look for the two letters that make it.",
+   "chars": 104,
+   "file": "assets/audio/guide/opti/g3ela-hint-2d318558.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "5f153f7d",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the word. Tap it. Say the new word. Listen to the vowel change.",
+   "chars": 67,
+   "file": "assets/audio/guide/opti/g3ela-hint-5f153f7d.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "1c75f9a1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Scroll to any activity, then tap me. I’ll give you a hint about that part.",
+   "chars": 74,
+   "file": "assets/audio/guide/opti/g3ela-hint-1c75f9a1.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "4f341d1b",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Show what the helper does, not just that they help.",
+   "chars": 51,
+   "file": "assets/audio/guide/opti/g3ela-hint-4f341d1b.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "52d93b51",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Show, don’t tell. Write what a character says or does, not just how they feel.",
+   "chars": 78,
+   "file": "assets/audio/guide/opti/g3ela-hint-52d93b51.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "a7f3b136",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Skim Chapter 4. Who wanted something, and what was the problem?",
+   "chars": 63,
+   "file": "assets/audio/guide/opti/g3ela-hint-a7f3b136.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "a66deccd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Skim Chapter 5. Find who wanted what, and what the problem was.",
+   "chars": 63,
+   "file": "assets/audio/guide/opti/g3ela-hint-a66deccd.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "6acfb59f",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Skim means read fast to find the big parts. You don’t need every word today.",
+   "chars": 76,
+   "file": "assets/audio/guide/opti/g3ela-hint-6acfb59f.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "d1b8c85d",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Skim means read fast, just to find the big parts. Stop when Stanley gets mailed.",
+   "chars": 80,
+   "file": "assets/audio/guide/opti/g3ela-hint-d1b8c85d.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "d1ef18ef",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Slow it down. What does your character see? Hear? Feel in their body?",
+   "chars": 69,
+   "file": "assets/audio/guide/opti/g3ela-hint-d1ef18ef.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "f26bc1f6",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Somebody, wanted, but, so, then. Fill in one part at a time.",
+   "chars": 60,
+   "file": "assets/audio/guide/opti/g3ela-hint-f26bc1f6.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "b461c90f",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Soup was in Chapter 1, too. What does it do for Despereaux now?",
+   "chars": 63,
+   "file": "assets/audio/guide/opti/g3ela-hint-b461c90f.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "4b624a3f",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Spell the base word first. Then check the suffix: ful has one l, less and ness have two s’s.",
+   "chars": 92,
+   "file": "assets/audio/guide/opti/g3ela-hint-4b624a3f.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "46a27b2c",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Spell the base word. Then add the suffix. Ful has one l. Less has two s’s.",
+   "chars": 74,
+   "file": "assets/audio/guide/opti/g3ela-hint-46a27b2c.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "c4535c45",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Start at the very beginning of the chapter. What was happening before anyone came into the bedroom?",
+   "chars": 99,
+   "file": "assets/audio/guide/opti/g3ela-hint-c4535c45.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "19956145",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Start each event with an order word: first, next or last.",
+   "chars": 57,
+   "file": "assets/audio/guide/opti/g3ela-hint-19956145.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "5dfcf749",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Start with a person or thing, then use the word. For example: My brother marveled at…",
+   "chars": 85,
+   "file": "assets/audio/guide/opti/g3ela-hint-5dfcf749.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "62a74309",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Start with a regular kid or animal. Then ask: what if they were different in one big way?",
+   "chars": 89,
+   "file": "assets/audio/guide/opti/g3ela-hint-62a74309.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "2b8a9fd6",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Start with the soup law. What did it cause? Then what did that cause?",
+   "chars": 69,
+   "file": "assets/audio/guide/opti/g3ela-hint-2b8a9fd6.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "0956c767",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Start with what fell. What did Stanley do to help? Who walked by?",
+   "chars": 65,
+   "file": "assets/audio/guide/opti/g3ela-hint-0956c767.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "ac4a30aa",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Start with what your character loves. Then ask: what could put it in danger?",
+   "chars": 76,
+   "file": "assets/audio/guide/opti/g3ela-hint-ac4a30aa.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "1f841cae",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Start with who it’s about. Then tell the problem, the big events and the ending.",
+   "chars": 80,
+   "file": "assets/audio/guide/opti/g3ela-hint-1f841cae.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "a16093ba",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Start with your character doing something. What are their hands doing? Where are they?",
+   "chars": 86,
+   "file": "assets/audio/guide/opti/g3ela-hint-a16093ba.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "c3375802",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Start your answer with words from the question. For example: Mr. Lambchop says… This shows that he…",
+   "chars": 99,
+   "file": "assets/audio/guide/opti/g3ela-hint-c3375802.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "b1091f99",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Start your answer with words from the question. For example: Mr. and Mrs. Lambchop care about…",
+   "chars": 94,
+   "file": "assets/audio/guide/opti/g3ela-hint-b1091f99.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "d07a4156",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Start your answer with words from the question. For example: The problem in Chapter 1 is…",
+   "chars": 89,
+   "file": "assets/audio/guide/opti/g3ela-hint-d07a4156.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "137406c7",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Take away the other person and say the sentence. Me fed the ducks, or I fed the ducks?",
+   "chars": 86,
+   "file": "assets/audio/guide/opti/g3ela-hint-137406c7.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "1cf37296",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Take off the ending. Then ask: did the base word end in a silent e?",
+   "chars": 67,
+   "file": "assets/audio/guide/opti/g3ela-hint-1cf37296.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "5940ab9f",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Take the ending off each word. Did the base word end in a silent e?",
+   "chars": 67,
+   "file": "assets/audio/guide/opti/g3ela-hint-5940ab9f.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "a6868ea9",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Take the ending off. Did the base word lose its silent e, or keep it?",
+   "chars": 69,
+   "file": "assets/audio/guide/opti/g3ela-hint-a6868ea9.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "673c8d1b",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tell the big things that happened, in order. Use First, Next and Then.",
+   "chars": 70,
+   "file": "assets/audio/guide/opti/g3ela-hint-673c8d1b.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "4087008d",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tell the kite steps in order. Use First, Next, Then and Finally.",
+   "chars": 64,
+   "file": "assets/audio/guide/opti/g3ela-hint-4087008d.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "a78ffa50",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tell the plan in order, one step at a time. Start with First.",
+   "chars": 61,
+   "file": "assets/audio/guide/opti/g3ela-hint-a78ffa50.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "51385c0f",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tell who, the big problem and how it ended. One or two sentences.",
+   "chars": 65,
+   "file": "assets/audio/guide/opti/g3ela-hint-51385c0f.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "2f28e008",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "The Coda is only one page. Read the Pause and Think question first.",
+   "chars": 67,
+   "file": "assets/audio/guide/opti/g3ela-hint-2f28e008.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "39029384",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "The Head Mouse and the threadmaster want very different things. Listen to what each one says.",
+   "chars": 93,
+   "file": "assets/audio/guide/opti/g3ela-hint-39029384.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "45d352e6",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "The king and Roscuro are both sad after the banquet. Look at what each one does next.",
+   "chars": 85,
+   "file": "assets/audio/guide/opti/g3ela-hint-45d352e6.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "4d0b0caa",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "The name is a proper noun. Find the other noun, the one that could be any one.",
+   "chars": 78,
+   "file": "assets/audio/guide/opti/g3ela-hint-4d0b0caa.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "bf4ffbf1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Theme, then evidence, then This shows. Three parts, in that order.",
+   "chars": 66,
+   "file": "assets/audio/guide/opti/g3ela-hint-bf4ffbf1.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "3b3b60dc",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no new chapter today. Use your book to look back.",
+   "chars": 57,
+   "file": "assets/audio/guide/opti/g3ela-hint-3b3b60dc.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "188f0d58",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. A coda is a short ending.",
+   "chars": 49,
+   "file": "assets/audio/guide/opti/g3ela-hint-188f0d58.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "e30c60f7",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Botticelli wants the mouse to see what he loves. What does Despereaux love most?",
+   "chars": 104,
+   "file": "assets/audio/guide/opti/g3ela-hint-e30c60f7.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "7779d125",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Roscuro doesn’t want anyone to take the princess away.",
+   "chars": 78,
+   "file": "assets/audio/guide/opti/g3ela-hint-7779d125.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "f671f91a",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about Clara’s letter.",
+   "chars": 51,
+   "file": "assets/audio/guide/opti/g3ela-hint-f671f91a.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "4ae03fa3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about Mig’s ears and how hard it is for her to hear.",
+   "chars": 82,
+   "file": "assets/audio/guide/opti/g3ela-hint-4ae03fa3.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "49abbb5b",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about how Stanley might feel after being famous for a while.",
+   "chars": 90,
+   "file": "assets/audio/guide/opti/g3ela-hint-49abbb5b.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "c1e2933d",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about how far a letter might have to go.",
+   "chars": 70,
+   "file": "assets/audio/guide/opti/g3ela-hint-c1e2933d.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "4c2a682e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about how his mother has acted so far.",
+   "chars": 68,
+   "file": "assets/audio/guide/opti/g3ela-hint-4c2a682e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "eb159d9d",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about how long a car trip across the country might take.",
+   "chars": 86,
+   "file": "assets/audio/guide/opti/g3ela-hint-eb159d9d.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "c568a83e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about how loud and busy the party is.",
+   "chars": 67,
+   "file": "assets/audio/guide/opti/g3ela-hint-c568a83e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "1c47ea4b",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about how much Despereaux loves the princess.",
+   "chars": 75,
+   "file": "assets/audio/guide/opti/g3ela-hint-1c47ea4b.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "049ba40d",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about how much Roscuro wants something beautiful.",
+   "chars": 79,
+   "file": "assets/audio/guide/opti/g3ela-hint-049ba40d.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "2972931a",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about how the Pea treated Mig when they first met.",
+   "chars": 80,
+   "file": "assets/audio/guide/opti/g3ela-hint-2972931a.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "b257aefb",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about how the king feels about rats.",
+   "chars": 66,
+   "file": "assets/audio/guide/opti/g3ela-hint-b257aefb.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "cbddb333",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about how the princess acted when she first saw him.",
+   "chars": 82,
+   "file": "assets/audio/guide/opti/g3ela-hint-cbddb333.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "2d36e093",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about how tired and hurt Despereaux is.",
+   "chars": 69,
+   "file": "assets/audio/guide/opti/g3ela-hint-2d36e093.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "80524e28",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about the law the king made in Chapter 23.",
+   "chars": 72,
+   "file": "assets/audio/guide/opti/g3ela-hint-80524e28.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "76ee2bab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about the top of a book cover.",
+   "chars": 60,
+   "file": "assets/audio/guide/opti/g3ela-hint-76ee2bab.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "1d0c141e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about the word guide.",
+   "chars": 51,
+   "file": "assets/audio/guide/opti/g3ela-hint-1d0c141e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "088785e2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about what Botticelli told Roscuro to do.",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-hint-088785e2.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "74a949d2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about what Cook was making, and who she might want to share it with.",
+   "chars": 98,
+   "file": "assets/audio/guide/opti/g3ela-hint-74a949d2.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "91a4cbf8",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about what Despereaux cares about more than crumbs.",
+   "chars": 81,
+   "file": "assets/audio/guide/opti/g3ela-hint-91a4cbf8.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "cd3830e7",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about what Roscuro whispers at the end of Chapter 32.",
+   "chars": 83,
+   "file": "assets/audio/guide/opti/g3ela-hint-cd3830e7.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "2e3e3558",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about what a card looks like with no envelope.",
+   "chars": 76,
+   "file": "assets/audio/guide/opti/g3ela-hint-2e3e3558.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "bc6d2437",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about what a family would do if this happened to their child.",
+   "chars": 91,
+   "file": "assets/audio/guide/opti/g3ela-hint-bc6d2437.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "d89f6055",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about what being flat helped Stanley do before.",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-hint-d89f6055.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "dbe69113",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about what has been glowing all through this book.",
+   "chars": 80,
+   "file": "assets/audio/guide/opti/g3ela-hint-dbe69113.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "bfeb013e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about what people had long ago, before electricity.",
+   "chars": 81,
+   "file": "assets/audio/guide/opti/g3ela-hint-bfeb013e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "dd6cef20",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about what you could do if you were flat.",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-hint-dd6cef20.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "2a1a0c47",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about what you’ve seen at a museum.",
+   "chars": 65,
+   "file": "assets/audio/guide/opti/g3ela-hint-2a1a0c47.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "363f77b2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about where the desert is.",
+   "chars": 56,
+   "file": "assets/audio/guide/opti/g3ela-hint-363f77b2.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "d70c06c1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think about who might be down in a castle dungeon.",
+   "chars": 74,
+   "file": "assets/audio/guide/opti/g3ela-hint-d70c06c1.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "f9fdf26e",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Think small. Very small.",
+   "chars": 48,
+   "file": "assets/audio/guide/opti/g3ela-hint-f9fdf26e.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "f7638fa9",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Which one sounds like yesterday?",
+   "chars": 56,
+   "file": "assets/audio/guide/opti/g3ela-hint-f7638fa9.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "2a2566a8",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "There’s no wrong guess. Who works in the kitchen, even late at night?",
+   "chars": 69,
+   "file": "assets/audio/guide/opti/g3ela-hint-2a2566a8.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "c5f85793",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "These base words end in y. Change the y to i before you add ness.",
+   "chars": 65,
+   "file": "assets/audio/guide/opti/g3ela-hint-c5f85793.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "7aec05f9",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "These stars show your first try on each activity. Doing an activity again is great practice, but the stars stay the same.",
+   "chars": 121,
+   "file": "assets/audio/guide/opti/g3ela-hint-7aec05f9.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "209d5042",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about Chapter 1 and Chapter 2 side by side. What’s different about being flat?",
+   "chars": 84,
+   "file": "assets/audio/guide/opti/g3ela-hint-209d5042.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "8be62464",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about Despereaux on the first page, and on the last page. What changed?",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-hint-8be62464.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "c111d1fb",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about Stanley at the very start, and Stanley at the very end. What happened in between?",
+   "chars": 93,
+   "file": "assets/audio/guide/opti/g3ela-hint-c111d1fb.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "3407c3c3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about Stanley on the first page and on the last page. What’s different?",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-hint-3407c3c3.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "0b005457",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about how each person treats a special place and the people there.",
+   "chars": 72,
+   "file": "assets/audio/guide/opti/g3ela-hint-0b005457.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "cd1d5536",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about how each person treats a visitor or a newcomer.",
+   "chars": 59,
+   "file": "assets/audio/guide/opti/g3ela-hint-cd1d5536.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "99d01c93",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about how each person treats someone else, or someone else’s things.",
+   "chars": 74,
+   "file": "assets/audio/guide/opti/g3ela-hint-99d01c93.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "ac8f6262",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about how each person treats someone else.",
+   "chars": 48,
+   "file": "assets/audio/guide/opti/g3ela-hint-ac8f6262.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "c942bc51",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about how messages traveled. Which word is a machine? Which word means right away?",
+   "chars": 88,
+   "file": "assets/audio/guide/opti/g3ela-hint-c942bc51.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "9fee31d0",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about how the mouse on the other end would feel. Would it make them feel good, or bad?",
+   "chars": 92,
+   "file": "assets/audio/guide/opti/g3ela-hint-9fee31d0.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "e7393913",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about postcards. Which word is about keeping one from a trip?",
+   "chars": 67,
+   "file": "assets/audio/guide/opti/g3ela-hint-e7393913.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "2945a54d",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about the article. Which word is about weather? Which is about a deep valley?",
+   "chars": 83,
+   "file": "assets/audio/guide/opti/g3ela-hint-2945a54d.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "4c827efe",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about the moment that changed him most. What could he do after it that he couldn’t do before?",
+   "chars": 99,
+   "file": "assets/audio/guide/opti/g3ela-hint-4c827efe.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "b3aeef08",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about the trip a letter takes. Which job or step does each word name?",
+   "chars": 75,
+   "file": "assets/audio/guide/opti/g3ela-hint-b3aeef08.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "e42e78d5",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about what the Lambchops say about careful speech. Did the person speak or act politely?",
+   "chars": 94,
+   "file": "assets/audio/guide/opti/g3ela-hint-e42e78d5.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "96e538d2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about what the Lambchops say about good manners. Did the person speak or act politely?",
+   "chars": 92,
+   "file": "assets/audio/guide/opti/g3ela-hint-96e538d2.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "c1d46de3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about what the Lambchops say about polite words. Did the person speak or act politely?",
+   "chars": 92,
+   "file": "assets/audio/guide/opti/g3ela-hint-c1d46de3.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "1532fddb",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about where Stanley goes in Chapter 2. Is it the same place as Chapter 1?",
+   "chars": 79,
+   "file": "assets/audio/guide/opti/g3ela-hint-1532fddb.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "7922b549",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about your scene. Which character feels the most? Find the words that show it.",
+   "chars": 84,
+   "file": "assets/audio/guide/opti/g3ela-hint-7922b549.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "9693d56b",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about your travel guide. Which word means putting it in order? Which means where something is?",
+   "chars": 100,
+   "file": "assets/audio/guide/opti/g3ela-hint-9693d56b.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "465cecc8",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think back to Chapter 1. What was Despereaux like then? What is he like now?",
+   "chars": 76,
+   "file": "assets/audio/guide/opti/g3ela-hint-465cecc8.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "46be9be0",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think back to Lesson 1.1. What did you guess the book would be about?",
+   "chars": 69,
+   "file": "assets/audio/guide/opti/g3ela-hint-46be9be0.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "e3e01d21",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think back to the start of the book. What was Despereaux like then?",
+   "chars": 67,
+   "file": "assets/audio/guide/opti/g3ela-hint-e3e01d21.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "9019c646",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think back to the story. What happened first, after Stanley told Arthur how he felt?",
+   "chars": 84,
+   "file": "assets/audio/guide/opti/g3ela-hint-9019c646.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "360675a2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think back to where each word was in the story. Then match it.",
+   "chars": 62,
+   "file": "assets/audio/guide/opti/g3ela-hint-360675a2.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "cd5d8697",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think of Despereaux in Chapter 1, then at the end. What’s the biggest difference?",
+   "chars": 81,
+   "file": "assets/audio/guide/opti/g3ela-hint-cd5d8697.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "6a4375b9",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think of someone who would love to get mail from you. Start your plan with their name.",
+   "chars": 86,
+   "file": "assets/audio/guide/opti/g3ela-hint-6a4375b9.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "2039b4ed",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Title first. Then your whole story, neatly, with all your fixes.",
+   "chars": 64,
+   "file": "assets/audio/guide/opti/g3ela-hint-2039b4ed.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "001bc532",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Title first. Then your whole story, with every fix. Don’t add anything new.",
+   "chars": 75,
+   "file": "assets/audio/guide/opti/g3ela-hint-001bc532.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "38a671c5",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Try each word from the word bank in the blank. Read the sentence out loud. Which one makes sense?",
+   "chars": 97,
+   "file": "assets/audio/guide/opti/g3ela-hint-38a671c5.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "d30d27d9",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Try putting the in front of the word. The nurse works, so nurse is a noun. Then ask: can someone do it? Pointed works, so it’s a verb.",
+   "chars": 134,
+   "file": "assets/audio/guide/opti/g3ela-hint-d30d27d9.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "727b7fe2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Two consonants in the middle? Split between them. Just one? Listen to the vowel.",
+   "chars": 80,
+   "file": "assets/audio/guide/opti/g3ela-hint-727b7fe2.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "3cb64028",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Use Somebody, wanted, but, so, then. Three or four sentences is enough.",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-hint-3cb64028.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "2784faa9",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Use Somebody, wanted, but, so, then. Three sentences is enough.",
+   "chars": 63,
+   "file": "assets/audio/guide/opti/g3ela-hint-2784faa9.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "6698c3ec",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Use the bold words to find each region fast.",
+   "chars": 44,
+   "file": "assets/audio/guide/opti/g3ela-hint-6698c3ec.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "0b11bc32",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Use time-order words in your first answer: First, Next, Then, Finally.",
+   "chars": 70,
+   "file": "assets/audio/guide/opti/g3ela-hint-0b11bc32.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "a31d7db6",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Watch each character who sees Despereaux. What do they say? What do they do?",
+   "chars": 76,
+   "file": "assets/audio/guide/opti/g3ela-hint-a31d7db6.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "b7dc04e5",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Watch what Despereaux chooses. A big choice is often a clue to the theme.",
+   "chars": 73,
+   "file": "assets/audio/guide/opti/g3ela-hint-b7dc04e5.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "296472bc",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Watch what Despereaux does when the other mice want him to scurry or nibble. What does he do instead?",
+   "chars": 101,
+   "file": "assets/audio/guide/opti/g3ela-hint-296472bc.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "ccf6877a",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Where does the song land at the end of the poem? Can a song really land there?",
+   "chars": 78,
+   "file": "assets/audio/guide/opti/g3ela-hint-ccf6877a.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "4edd91e3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Who was the book about? What was his problem? How did it end?",
+   "chars": 61,
+   "file": "assets/audio/guide/opti/g3ela-hint-4edd91e3.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "3ff873ab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "You know the ending now. Look for a small detail that means more this time.",
+   "chars": 75,
+   "file": "assets/audio/guide/opti/g3ela-hint-3ff873ab.mp3"
+  },
+  {
+   "lesson": "hint",
+   "kind": "hint",
+   "key": "f241157f",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "You met these words before. Read the sentence, then flip the card to check.",
+   "chars": 75,
+   "file": "assets/audio/guide/opti/g3ela-hint-f241157f.mp3"
+  }
+ ],
+ "total_chars": 40280
+}
