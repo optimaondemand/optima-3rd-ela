@@ -7378,7 +7378,14 @@ function buildSayDo() {
     a.addEventListener('play', function () { b.classList.add('on'); });
     a.addEventListener('pause', function () { b.classList.remove('on'); });
     a.addEventListener('ended', function () { b.classList.remove('on'); });
-    a.src = MEDIA.audioBase + 'guide/opti/g3ela-how-' + p.getAttribute('data-say') + '.mp3';
+    /* Ask for the clip one tick later: a line Opti's teaching covers has lost its button by then. */
+    setTimeout(function () {
+      if (!b.isConnected) return;
+      var slug = p.getAttribute('data-say');
+      /* weeks 6-7 stamp a plain envelope, not Stanley's, so that line has its own recording */
+      if (slug === 'mail' && p.textContent.indexOf('Stanley') < 0) slug = 'mail-nonfiction';
+      a.src = MEDIA.audioBase + 'guide/opti/g3ela-how-' + slug + '.mp3';
+    }, 0);
     b.onclick = function () {
       if (!a.paused) { a.pause(); return; }
       if (typeof audioStopAll === 'function') audioStopAll(a);
