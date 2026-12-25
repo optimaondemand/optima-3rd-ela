@@ -2768,12 +2768,13 @@ function morphMatchClick(item){var g=item.closest('.match-grid');if(!g)return;if
 
 <!-- spell-notice-first -->
 
-<div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">&#x1F9D0;</span><p><strong>Look at the words below, then work through these:</strong></p>
+<div class="callout callout-info" style="margin-top:14px;"><span class="callout-icon">&#x1F9D0;</span><div style="flex:1;"><p><strong>Look at the words below, then work through these:</strong></p>
+<p class="look-words" style="margin:10px 0;font-family:Georgia,serif;font-size:19px;line-height:1.9;color:#0E1C42;">mice &nbsp;&middot;&nbsp; prince &nbsp;&middot;&nbsp; magic &nbsp;&middot;&nbsp; gentle<br>Cook &nbsp;&middot;&nbsp; candle &nbsp;&middot;&nbsp; gold &nbsp;&middot;&nbsp; garlic</p>
 <ul style="margin:6px 0 0 20px;font-size:15px;color:#3A4A6B;line-height:1.8;">
 <li>What sound does the <em>c</em> make in each word?</li>
 <li>What sound does the <em>g</em> make?</li>
 <li>Look at the letter right after them. Can you predict the sound from it?</li>
-</ul></div>
+</ul></div></div>
 <button class="dol-check-btn" onclick="document.getElementById('softcgNotice').classList.toggle('show')">&#x1F442; Now name the pattern</button>
 <div class="dol-answer" id="softcgNotice">
 <p><strong>The Rule:</strong> The letters <strong>c</strong> and <strong>g</strong> have two voices. Before <strong>e, i,</strong> or <strong>y</strong> they go soft: c says <strong>/s/</strong> (city) and g says <strong>/j/</strong> (giant). Before any other letter they stay hard: <em>cave</em>, <em>goat</em>.</p>
