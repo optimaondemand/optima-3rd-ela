@@ -553,7 +553,7 @@
   "items": [
    "I checked for a capital at the start of each sentence.",
    "I checked the end marks.",
-   "I wrote one fix, before and after."
+   "I fixed at least one mistake right in the box."
   ],
   "next": "Next time, you’ll publish."
  },
@@ -561,5 +561,8 @@
   "24.1",
   "24.2"
  ],
- "carryTitle": "Your paragraph and your fix"
+ "carryTitle": "Your paragraph and your fix",
+ "wwFill": [
+  "24.2"
+ ]
 }

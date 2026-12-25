@@ -536,8 +536,8 @@
   "min": 30,
   "items": [
    "I read my writing out loud.",
-   "I wrote one sentence before and after.",
-   "My new sentence has a transition word."
+   "I added a transition word right in the box.",
+   "My writing sounds smoother when I read it out loud."
   ],
   "next": "Next time, you’ll write a conclusion."
  },
@@ -546,5 +546,10 @@
   "18.3",
   "19.1"
  ],
- "carryTitle": "Your opinion so far"
+ "carryTitle": "Your opinion so far",
+ "wwFill": [
+  "18.2",
+  "18.3",
+  "19.1"
+ ]
 }

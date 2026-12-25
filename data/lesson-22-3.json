@@ -513,7 +513,7 @@
   "items": [
    "I found a pronoun next to a name.",
    "I used the cover trick.",
-   "I wrote the sentence the right way."
+   "I fixed it right in the box."
   ],
   "next": "Next time, you’ll share your comparison."
  },
@@ -521,5 +521,8 @@
   "22.1",
   "22.2"
  ],
- "carryTitle": "Your newest sentences"
+ "carryTitle": "Your newest sentences",
+ "wwFill": [
+  "22.2"
+ ]
 }

@@ -430,12 +430,15 @@
   "items": [
    "I found a weak word like good, bad, or nice.",
    "I swapped it for a stronger word.",
-   "I wrote my paragraph again with the new word."
+   "I read my paragraph out loud with the new word."
   ],
   "next": "Next week, you’ll compare two characters."
  },
  "carryLids": [
   "26.3"
  ],
- "carryTitle": "Your complete paragraph"
+ "carryTitle": "Your complete paragraph",
+ "wwFill": [
+  "26.3"
+ ]
 }

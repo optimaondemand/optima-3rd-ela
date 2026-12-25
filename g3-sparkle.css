@@ -2637,3 +2637,11 @@ mark.g3-sw { background: transparent; border-bottom: 3px dotted #3B6EA5; cursor:
 .g3-yn-btns { display: flex; gap: 8px; } .g3-yn-btns .g3-guess-btn { min-width: 110px; text-align: center; }
 .g3-pick-btns { flex-wrap: wrap; } .g3-pick-btns .g3-guess-btn { min-width: 96px; }
 .g3-pick-btns .g3-guess-btn[disabled] { opacity: 1; cursor: default; }
+
+/* "Your writing from last time:" right above the Writer's Workshop box (Dec 25 2026) */
+.g3-lasttime { margin: 14px 0 8px; }
+.g3-lasttime-text { background: #fff; border: 1.5px solid #E2C26B; border-radius: 10px; padding: 10px 14px; margin-top: 8px; font: 600 18px/1.5 Nunito, sans-serif; color: #14213D; white-space: normal; }
+.g3-lasttime-note { margin: 8px 0 0; font: 700 16px/1.4 Nunito, sans-serif; color: #5A4A1A; }
+.g3-lasttime-none { margin: 8px 0 0; font: 600 16px/1.45 Nunito, sans-serif; color: #5A4A1A; }
+.g3-lasttime .g3-seed-carry-more { margin-top: 8px; }
+.g3-lasttime .g3-seed-carry-more summary { cursor: pointer; font: 700 15px Nunito, sans-serif; color: #2E5A94; }

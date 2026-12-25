@@ -465,12 +465,15 @@
   "items": [
    "I used at least one connecting word.",
    "My connecting word fits the idea.",
-   "I wrote the new version."
+   "I added it right in the box."
   ],
   "next": "Next time, you’ll put your whole paragraph together."
  },
  "carryLids": [
   "26.1"
  ],
- "carryTitle": "Your choice paragraph"
+ "carryTitle": "Your choice paragraph",
+ "wwFill": [
+  "26.1"
+ ]
 }

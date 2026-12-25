@@ -7278,23 +7278,67 @@ function buildSeed3() {
   if (seedText(st)) save();
 }
 
-/* layer_wk06: after the narrative (friendly letter and on), the day's earlier notebook pages come back on their own. */
+/* "Your writing from last time:" (Bethany, Dec 25 2026: copying last time's writing didn't work).
+   The earlier writing now sits right on the page where the student writes:
+   - add-on days (DATA.carryLids): a card right above the box, "Your writing from last time:", with the newest
+     earlier page in full and older ones folded underneath;
+   - editing and revising days (DATA.wwFill = [lids]): last time's writing is put IN the box, so the student
+     edits it right there (only when the box is still empty, so nothing they typed is ever replaced).
+   Text comes from the keystroke mirror (oao.g3ela.writing, saved on every lesson since Nov 2026), then from
+   the notebook page saved by the checklist. This computer and browser only. The old "Your writing so far"
+   step (heading + .g3-carry-host) leaves the page, because the writing now shows where it's used. */
+function g3EarlierText(lid) {
+  lid = String(lid);
+  var w = (Sparkle.get('oao.g3ela.writing', {}) || {})[lid];
+  if (w && w.text && w.text.trim()) return w.text.trim();
+  var nb = (Sparkle.get(NB_KEY, []) || []).filter(function (p) { return String(p.lid) === lid; })[0];
+  return nb && nb.text && nb.text.trim() ? nb.text.trim() : '';
+}
+function g3DropCarryStep(body) {
+  var h = body.querySelector('.g3-carry-host'); if (!h) return;
+  var p = h.previousElementSibling, t = p && p.previousElementSibling;
+  if (p && p.classList.contains('g3-ww-say')) { if (t && t.classList.contains('g3-seed-title')) t.remove(); p.remove(); }
+  h.remove();
+}
 function buildPageCarry(box) {
   var act = box.closest('.activity'), body = act && act.querySelector('.activity-body'); if (!body) return;
-  var pages = (Sparkle.get(NB_KEY, []) || []).filter(function (p) { return p.lid !== LID && DATA.carryLids.indexOf(String(p.lid)) >= 0; });
-  if (!pages.length) return;
-  var c = document.createElement('div'); c.className = 'g3-seed-carry g3-page-carry';
-  c.innerHTML = '<div class="g3-seed-carry-k">📒 ' + esc(DATA.carryTitle || 'Your writing so far') + '</div><div class="g3-carry-pages">' + pages.map(function (p) {
-    return '<div class="g3-carry-page"><b>Lesson ' + esc(p.lid) + ' · ' + esc(p.title) + '</b><p>' + esc(p.text).replace(/\n/g, '<br>') + '</p></div>'; }).join('') + '</div>' +
-    '<p class="g3-seed-carry-note">This only remembers work done on this computer.</p>';
-  var hostEl = body.querySelector('.g3-carry-host'); if (hostEl) hostEl.appendChild(c); else body.insertBefore(c, body.firstChild);
+  if (body.querySelector('.g3-lasttime')) return;
+  g3DropCarryStep(body);
+  var wrap = box.closest('.g3-wbox') || box;
+  var fill = DATA.wwFill && DATA.wwFill.length ? DATA.wwFill.map(String) : null;
+  var lids = (fill || DATA.carryLids || []).map(String).filter(function (l) { return l !== String(LID); });
+  var got = lids.map(function (l) { return { lid: l, text: g3EarlierText(l) }; }).filter(function (x) { return x.text; });
+  var c = document.createElement('div'); c.className = 'g3-seed-carry g3-lasttime';
+  var none = '<p class="g3-lasttime-none">We couldn’t find your writing from last time on this computer. Type it in, or copy it from your own document.</p>';
+  if (fill) {
+    c.innerHTML = '<div class="g3-seed-carry-k">✏️ Your writing from last time</div>' +
+      (got.length ? '<p class="g3-lasttime-note">It’s already in the box below. Make your changes right there.</p>' : none);
+    /* the page has already put back anything typed here (restoreJournals runs inline), and the Studio keeps its own
+       copy: fill only a box with nothing in either, and before the Studio is built, so its editor starts with the text */
+    var st = Sparkle.get('oao.g3ela.st.' + LID + '.' + box.id, null);
+    if (!box.value.trim() && !(st && st.text && st.text.trim()) && got.length) {
+      box.value = got.map(function (x) { return x.text; }).join('\n\n');
+      try { box.dispatchEvent(new Event('input', { bubbles: true })); } catch (e) {}
+    }
+  } else {
+    var last = got[got.length - 1], older = got.slice(0, -1);
+    c.innerHTML = '<div class="g3-seed-carry-k">📒 Your writing from last time:</div>' +
+      (last ? '<div class="g3-lasttime-text">' + esc(last.text).replace(/\n/g, '<br>') + '</div>' +
+        (older.length ? '<details class="g3-seed-carry-more"><summary>Your earlier pages (' + older.length + ')</summary><div class="g3-carry-pages">' + older.map(function (p) {
+          return '<div class="g3-carry-page"><b>Lesson ' + esc(p.lid) + '</b><p>' + esc(p.text).replace(/\n/g, '<br>') + '</p></div>'; }).join('') + '</div></details>' : '') +
+        '<p class="g3-lasttime-note">Add on in the box below.</p>' : none);
+  }
+  /* inside the box's wrapper, so onestep keeps the card, the Your turn direction and the box on one step */
+  if (wrap !== box) wrap.insertBefore(c, wrap.firstChild); else box.parentNode.insertBefore(c, box);
+  /* every keystroke here is saved for the next lesson, even on pages where the older Workshop card isn't built */
+  if (typeof writingSaveEntry === 'function' && !box._lt) { box._lt = 1; box.addEventListener('input', function () { writingSaveEntry(box.value); }); }
 }
 
 /* Later lessons of the personal narrative: the starred moment comes back. */
 function buildSeedCarry() {
   if (document.querySelector('.g3-seed')) return;
   var box = document.getElementById('journal-writing') || document.getElementById('journal-wp'); if (!box || document.querySelector('.g3-seed-carry')) return;
-  var arc = writingArc(LESSON.week); if (arc && arc.weeks[0] !== 1 && DATA.carryLids && DATA.carryLids.length) return buildPageCarry(box);   /* layer_wk06 */
+  var arc = writingArc(LESSON.week); if ((DATA.carryLids && DATA.carryLids.length) || (DATA.wwFill && DATA.wwFill.length)) return buildPageCarry(box);   /* Dec 25 2026: last time's writing sits by the box */
   if (!arc || arc.weeks[0] !== 1) return;
   var st = Sparkle.get(SEED_KEY, null); if (!st || st.pick < 0 || !st.ideas || !(st.ideas[st.pick] || '').trim()) return;
   var act = box.closest('.activity'), body = act && act.querySelector('.activity-body'); if (!body) return;

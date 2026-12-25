@@ -436,12 +436,15 @@
   "items": [
    "I found a fuzzy phrase.",
    "I replaced it with precise words.",
-   "I wrote my response again."
+   "I read my response out loud with the new words."
   ],
   "next": "Next time, you’ll publish your response."
  },
  "carryLids": [
   "27.2"
  ],
- "carryTitle": "Your comparison draft"
+ "carryTitle": "Your comparison draft",
+ "wwFill": [
+  "27.2"
+ ]
 }

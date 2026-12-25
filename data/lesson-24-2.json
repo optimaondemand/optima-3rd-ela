@@ -519,12 +519,15 @@
   "items": [
    "I read my paragraph out loud.",
    "I asked each sentence if it proves my big idea.",
-   "I wrote the sentence I cut or fixed."
+   "I cut or fixed it right in the box."
   ],
   "next": "Next time, you’ll edit."
  },
  "carryLids": [
   "24.1"
  ],
- "carryTitle": "Your paragraph"
+ "carryTitle": "Your paragraph",
+ "wwFill": [
+  "24.1"
+ ]
 }
