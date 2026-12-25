@@ -1228,8 +1228,8 @@
 "chars": 224,
 "kind": "speech",
 "script_source": "data\\lesson-19-4.json",
-"bytes": 333993,
-"md5": "cde93e68bf07ccfbfed7a6d421c39685"
+"bytes": 339795,
+"md5": "154b6763ac62cd30a83249b7f389de9f"
 },
 {
 "repo": "optima-3rd-ela-fresh",
@@ -1704,8 +1704,8 @@
 "chars": 361,
 "kind": "speech",
 "script_source": "data\\lesson-21-1.json",
-"bytes": 534184,
-"md5": "b6eba0c3b25ddc3b65f4751b964d9c5b"
+"bytes": 522861,
+"md5": "3438dcb39d33b92c9df3bdfe7cba1021"
 },
 {
 "repo": "optima-3rd-ela-fresh",
@@ -2040,8 +2040,8 @@
 "chars": 364,
 "kind": "speech",
 "script_source": "data\\lesson-22-1.json",
-"bytes": 468564,
-"md5": "f69440e77dd546a7fa8d399002de0aaf"
+"bytes": 457241,
+"md5": "a929ea968115405c0c0d2dcd3be07b3b"
 },
 {
 "repo": "optima-3rd-ela-fresh",
@@ -2334,8 +2334,8 @@
 "chars": 426,
 "kind": "speech",
 "script_source": "data\\lesson-23-1.json",
-"bytes": 553410,
-"md5": "f9809f27bc5c61b84b89da52b879074a"
+"bytes": 542087,
+"md5": "5e4d51733c03775dc20e70f3b592a497"
 },
 {
 "repo": "optima-3rd-ela-fresh",
