@@ -149,3 +149,9 @@ Downloaded from Wikimedia Commons at 900 px wide (smaller originals kept at full
 - `desp/desp-wedding-feast.jpg` (15.2): The Peasant Wedding · Pieter Bruegel the Elder, 1567 · Kunsthistorisches Museum, Vienna · Public domain. Wikimedia Commons: File:Pieter Bruegel the Elder - Peasant Wedding - Google Art Project 2.jpg
 - `desp/desp-drama.jpg` (15.3): The Drama · Honoré Daumier, about 1860 · Neue Pinakothek, Munich · Public domain. Wikimedia Commons: File:Honoré Daumier - The Drama - WGA5961.jpg
 - `desp/desp-saint-george.jpg` (15.4): Saint George and the Dragon · Paolo Uccello, about 1470 · The National Gallery, London · Public domain. Wikimedia Commons: File:Paolo Uccello - Saint George and the Dragon (National Gallery).jpg
+
+## Semester Refresh 1 plates, week 16 (Dec 23 2026)
+- `desp/desp-music-lesson.jpg` (16.1): The Music Lesson · Johannes Vermeer, about 1662–1665 · Royal Collection, London · Public domain. Wikimedia Commons: File:Johannes Vermeer - Lady at the Virginal with a Gentleman, 'The Music Lesson' - Google Art Project.jpg
+- `desp/desp-blacksmith.jpg` (16.2): The Blacksmith’s Shop · Joseph Wright of Derby, 1771 · Yale Center for British Art, New Haven · Public domain. Wikimedia Commons: File:Joseph Wright of Derby - The Blacksmith's Shop - Google Art Project.jpg
+- `desp/desp-boating-party.jpg` (16.3): Luncheon of the Boating Party · Pierre-Auguste Renoir, 1880–1881 · The Phillips Collection, Washington, D.C. · Public domain. Wikimedia Commons: File:Pierre-Auguste Renoir - Luncheon of the Boating Party - Google Art Project.jpg
+- `desp/desp-woman-reading.jpg` (16.4, and the week 16 family guide): Old Woman Reading · Gerrit Dou, about 1631–1632 · Rijksmuseum, Amsterdam · Public domain. Wikimedia Commons: File:Lezende oude vrouw … SK-A-2627.jpg

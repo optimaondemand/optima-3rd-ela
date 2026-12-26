@@ -1,0 +1,1033 @@
+{
+ "week": 16,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "_note": "ElevenLabs voices for G3 ELA (eleven_v4, one take, no filter). Clara chosen by Bethany Dec 17 2026 after a test line on two voices (flow xMmHAzDA7o671ivVhxmS). Child voices can't be designed from a prompt, so Clara uses an existing library voice.",
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "16.1",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! This is the last week with Despereaux. This week, you’ll put Despereaux and Roscuro side by side. A mouse and a rat sound like opposites. Here’s something to watch for: what do they both love?",
+   "chars": 206,
+   "file": "assets/audio/guide/opti/g3ela-16-1-welcome.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] This week, you’ll compare two characters, Despereaux and Roscuro. To compare, ask how they’re alike and how they’re different. For example, a cat and a dog are both pets, but one purrs and one barks. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 270,
+   "file": "assets/audio/guide/opti/g3ela-16-1-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. This week, the sentences have talking and lists, so the commas have two jobs. For example: Pass the salt, please, said Grandpa, with quotation marks around the talking. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 282,
+   "file": "assets/audio/guide/opti/g3ela-16-1-teach-dol.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn the suffix e, s, t. It means the most. For example: a mountain, a hill and a bump. The mountain is the highest, the most high of all three. Watch me compare three words. Then you’ll find some base words.",
+   "chars": 234,
+   "file": "assets/audio/guide/opti/g3ela-16-1-teach-morph.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn four words from Chapters 4 and 16. Here’s a detective trick: look for a smaller word you know inside the big word. For example, in the word thankful, I see thank. Watch me try dreamily.",
+   "chars": 216,
+   "file": "assets/audio/guide/opti/g3ela-16-1-teach-vocab.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll review commas. They have two jobs. One job: a comma goes between the talking and said, like this: Let’s eat, said Dad. The other job: a comma goes after each thing in a list. Watch Clara fix a sentence that needs both.",
+   "chars": 243,
+   "file": "assets/audio/guide/opti/g3ela-16-1-teach-gram.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll name three kinds of syllables. Look at how the syllable ends. For example, hat ends with t, so it’s closed and the a is short. But go ends with o, so it’s open and the o says its name. Watch me try a long word.",
+   "chars": 235,
+   "file": "assets/audio/guide/opti/g3ela-16-1-teach-spell.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll reread Chapter 4 and the start of Chapter 16. Chapter 4 is when Despereaux finds the music and the princess. In Chapter 16, Roscuro sees light for the first time. Read the Pause and Think question first. It’s in Chapter 4. Stop there and say your answer out loud.",
+   "chars": 276,
+   "file": "assets/audio/guide/opti/g3ela-16-1-teach-read.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you noticed. First, say out loud what Roscuro sees that makes him love light. Then answer the two questions in full sentences. When you compare, use both for what’s the same, and but for what’s different. For example: Both twins love soccer, but Max plays goalie and Sam plays forward.",
+   "chars": 299,
+   "file": "assets/audio/guide/opti/g3ela-16-1-teach-chq.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] This week, you’ll write a paragraph comparing Despereaux and Roscuro. Today, you make two lists: how they’re alike, and how they’re different. For example, if you compared pizza and tacos, you could say both are yummy, but one is round and one is folded. Watch Clara make her lists.",
+   "chars": 291,
+   "file": "assets/audio/guide/opti/g3ela-16-1-teach-write.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This week I’m comparing Despereaux and Roscuro. First, I make two lists: how they’re alike, and how they’re different.",
+   "chars": 118,
+   "file": "assets/audio/guide/demo/g3ela-16-1-ww-1.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Alike: both of them love light. Baby Despereaux smiles at it in Chapter 1, and Roscuro falls in love with it in Chapter 16.",
+   "chars": 123,
+   "file": "assets/audio/guide/demo/g3ela-16-1-ww-2.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Good. What else is the same? Think about how other characters treat them.",
+   "chars": 73,
+   "file": "assets/audio/guide/demo/g3ela-16-1-ww-3.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Both get hurt. Despereaux’s own brother takes him to the dungeon, and the Pea calls Roscuro a rat.",
+   "chars": 98,
+   "file": "assets/audio/guide/demo/g3ela-16-1-ww-4.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Different: Despereaux forgives his father, but Roscuro wants revenge.",
+   "chars": 69,
+   "file": "assets/audio/guide/demo/g3ela-16-1-ww-5.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "See the word but? It shows the two characters going different ways.",
+   "chars": 67,
+   "file": "assets/audio/guide/demo/g3ela-16-1-ww-6.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write two ways they’re alike and two ways they’re different, with a chapter for each.",
+   "chars": 105,
+   "file": "assets/audio/guide/demo/g3ela-16-1-ww-end.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which list will be easier for you?",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-16-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Start with what they both love.",
+   "chars": 37,
+   "file": "assets/audio/guide/demo/g3ela-16-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Think about where each one starts, and what each one chooses.",
+   "chars": 67,
+   "file": "assets/audio/guide/demo/g3ela-16-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Fill in one of each, then go back for more.",
+   "chars": 50,
+   "file": "assets/audio/guide/demo/g3ela-16-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Think about Chapter 1 and Chapter 16. What do they both see and love?",
+   "chars": 69,
+   "file": "assets/audio/guide/demo/g3ela-16-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demos[0].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here are three words. Dark. Darker means more dark. Er compares two things, like a night that’s darker than the day.",
+   "chars": 116,
+   "file": "assets/audio/guide/demo/g3ela-16-1-morph-1.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demos[0].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Darkest has e, s, t at the end. Cover it, and dark is left. Est means the most, so darkest means the most dark of all.",
+   "chars": 118,
+   "file": "assets/audio/guide/demo/g3ela-16-1-morph-2.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demos[0].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So when you compare three or more things, use est to pick the one at the very top. The dungeon is the darkest place in the castle.",
+   "chars": 130,
+   "file": "assets/audio/guide/demo/g3ela-16-1-morph-3.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demos[0].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now try one with me.",
+   "chars": 20,
+   "file": "assets/audio/guide/demo/g3ela-16-1-morph-end.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demos[1].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a word: dreamily. Look inside it. I see the word dream.",
+   "chars": 62,
+   "file": "assets/audio/guide/demo/g3ela-16-1-vocab-1.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demos[1].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Despereaux is staring at the colored light. He isn’t busy. He’s wandering and looking, the way you look when you’re daydreaming.",
+   "chars": 128,
+   "file": "assets/audio/guide/demo/g3ela-16-1-vocab-2.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demos[1].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So dreamily means in a happy, faraway way, like in a dream. The l, y tells how he stares.",
+   "chars": 89,
+   "file": "assets/audio/guide/demo/g3ela-16-1-vocab-3.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demos[1].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s the trick. Look for a smaller word you know inside the big word. Now try one with me.",
+   "chars": 92,
+   "file": "assets/audio/guide/demo/g3ela-16-1-vocab-end.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demos[2].clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Here’s a sentence from my story. Grandpa Joe is talking, and he lists three things. It needs a lot of fixing.",
+   "chars": 109,
+   "file": "assets/audio/guide/demo/g3ela-16-1-gram-1.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demos[2].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "First, the talking. These are Grandpa Joe’s exact words. They need quotation marks, and a comma after said.",
+   "chars": 107,
+   "file": "assets/audio/guide/demo/g3ela-16-1-gram-2.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demos[2].clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Said, comma, quotation marks, and a capital B on Bring.",
+   "chars": 55,
+   "file": "assets/audio/guide/demo/g3ela-16-1-gram-3.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demos[2].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now count the things he asks for. Seeds, a shovel, a hose. Three. That’s a list.",
+   "chars": 80,
+   "file": "assets/audio/guide/demo/g3ela-16-1-gram-4.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demos[2].clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "So a comma after seeds, and a comma after shovel. Two jobs in one sentence!",
+   "chars": 75,
+   "file": "assets/audio/guide/demo/g3ela-16-1-gram-5.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demos[2].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Talking and a list in one sentence? Use commas for both jobs.",
+   "chars": 61,
+   "file": "assets/audio/guide/demo/g3ela-16-1-gram-end.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demos[3].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a word: cupcake. I split it into two syllables: cup, cake.",
+   "chars": 65,
+   "file": "assets/audio/guide/demo/g3ela-16-1-spell-1.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demos[3].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cup ends with p, a consonant. The p closes in the u, so it’s short. That’s a closed syllable.",
+   "chars": 93,
+   "file": "assets/audio/guide/demo/g3ela-16-1-spell-2.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demos[3].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cake ends with k and an e. The e is quiet, but it makes the a say its name. That’s a silent e syllable.",
+   "chars": 103,
+   "file": "assets/audio/guide/demo/g3ela-16-1-spell-3.mp3"
+  },
+  {
+   "lesson": "16.1",
+   "kind": "demo",
+   "key": "demos[3].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at how each syllable ends. A consonant? Closed. A vowel? Open. A consonant and a quiet e? Silent e.",
+   "chars": 104,
+   "file": "assets/audio/guide/demo/g3ela-16-1-spell-end.mp3"
+  },
+  {
+   "lesson": "16.2",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, you found out that Despereaux and Roscuro both love the light. Today, you’ll reread two chapters where each one is badly hurt. Here’s something to watch for: what does each one choose to do next?",
+   "chars": 220,
+   "file": "assets/audio/guide/opti/g3ela-16-2-welcome.mp3"
+  },
+  {
+   "lesson": "16.2",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today, compare choices. Two characters can face the same problem and choose different things. For example, two kids both lose a game. One kicks the ball away, and one asks to play again. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 257,
+   "file": "assets/audio/guide/opti/g3ela-16-2-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "16.2",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. When said comes first, the comma goes after said, before the talking. For example: Jay said, come in. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 215,
+   "file": "assets/audio/guide/opti/g3ela-16-2-teach-dol.mp3"
+  },
+  {
+   "lesson": "16.2",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll match each e, s, t word to what it means. Cover the e, s, t, say the base word, then add the most. For example, slowest. Cover the e, s, t, and slow is left. Slowest means the most slow.",
+   "chars": 211,
+   "file": "assets/audio/guide/opti/g3ela-16-2-teach-morph.mp3"
+  },
+  {
+   "lesson": "16.2",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll meet four words from Chapters 22 and 40. First, read each sentence and flip its card. Then match each word to its meaning. Here’s a tip: act the word out. For example, if the word is clasped, squeeze your hands together.",
+   "chars": 245,
+   "file": "assets/audio/guide/opti/g3ela-16-2-teach-vocab.mp3"
+  },
+  {
+   "lesson": "16.2",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Each sentence is missing one comma, in the talking or in a list. Find the talking or the list, then find the word that needs a comma after it. For example: Cats dogs, and fish. Cats needs a comma. Then you’ll explain both comma jobs in your own words.",
+   "chars": 269,
+   "file": "assets/audio/guide/opti/g3ela-16-2-teach-gram.mp3"
+  },
+  {
+   "lesson": "16.2",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll name the kind of syllable in bold. Look at how it ends. For example, in pumpkin, pump ends with p, so it’s closed.",
+   "chars": 139,
+   "file": "assets/audio/guide/opti/g3ela-16-2-teach-spell.mp3"
+  },
+  {
+   "lesson": "16.2",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll reread Chapters 22 and 40. In Chapter 22, Roscuro’s heart is broken. In Chapter 40, Despereaux comes home to his father. Read the Pause and Think question first. It’s at the end of Chapter 22. Stop there and say your answer out loud.",
+   "chars": 246,
+   "file": "assets/audio/guide/opti/g3ela-16-2-teach-read.mp3"
+  },
+  {
+   "lesson": "16.2",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud what Roscuro puts on his head. Then answer the two questions in full sentences. When you compare choices, tell what each one chose. For example: Lily shared her lunch, but Max kept his.",
+   "chars": 235,
+   "file": "assets/audio/guide/opti/g3ela-16-2-teach-chq.mp3"
+  },
+  {
+   "lesson": "16.2",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Last time, you made two lists. Today, you turn them into a paragraph. Start with how they’re alike, using both. Then flip to how they’re different, using but. For example: Both pizza and tacos are yummy. But pizza is round, and tacos are folded. Watch Clara draft hers.",
+   "chars": 278,
+   "file": "assets/audio/guide/opti/g3ela-16-2-teach-write.mp3"
+  },
+  {
+   "lesson": "16.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Today I turn my lists into a paragraph. First how they’re alike, then how they’re different.",
+   "chars": 92,
+   "file": "assets/audio/guide/demo/g3ela-16-2-ww-1.mp3"
+  },
+  {
+   "lesson": "16.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Despereaux and Roscuro are alike in some ways. Both of them love light. Both of them get hurt by others.",
+   "chars": 104,
+   "file": "assets/audio/guide/demo/g3ela-16-2-ww-2.mp3"
+  },
+  {
+   "lesson": "16.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Nice start. That first sentence tells the reader what’s coming.",
+   "chars": 63,
+   "file": "assets/audio/guide/demo/g3ela-16-2-ww-3.mp3"
+  },
+  {
+   "lesson": "16.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "But they are different. When Despereaux is hurt, he forgives his father. When Roscuro is hurt, he wants revenge.",
+   "chars": 112,
+   "file": "assets/audio/guide/demo/g3ela-16-2-ww-4.mp3"
+  },
+  {
+   "lesson": "16.2",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "And that sentence flips to the differences. The reader always knows where they are.",
+   "chars": 83,
+   "file": "assets/audio/guide/demo/g3ela-16-2-ww-5.mp3"
+  },
+  {
+   "lesson": "16.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Start with how they’re alike, using both. Then flip to how they’re different, using but.",
+   "chars": 108,
+   "file": "assets/audio/guide/demo/g3ela-16-2-ww-end.mp3"
+  },
+  {
+   "lesson": "16.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What will your first sentence say?",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-16-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "16.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Try: Despereaux and Roscuro are alike in some ways.",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-16-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "16.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Start with both, and name it.",
+   "chars": 35,
+   "file": "assets/audio/guide/demo/g3ela-16-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "16.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "You can! Just save the alike part for right after.",
+   "chars": 50,
+   "file": "assets/audio/guide/demo/g3ela-16-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "16.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Look at your alike list. Turn the first line into a sentence with both.",
+   "chars": 71,
+   "file": "assets/audio/guide/demo/g3ela-16-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "16.3",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, you saw that Despereaux forgave and Roscuro wanted revenge. Today, you’ll reread the very last chapter. The author asks: did they live happily ever after? Here’s something to watch for: her answer is yes, and no.",
+   "chars": 237,
+   "file": "assets/audio/guide/opti/g3ela-16-3-welcome.mp3"
+  },
+  {
+   "lesson": "16.3",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today, compare how two stories end. Ask: where does each character end up? Is he happy? Does he belong? For example, two lost puppies: one finds a home, and one keeps wandering. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 248,
+   "file": "assets/audio/guide/opti/g3ela-16-3-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "16.3",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. This one has talking and a list. Put the commas in the list, then a comma after the talking, inside the marks. For example: I want pie, cake, and tea, said Gran. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 275,
+   "file": "assets/audio/guide/opti/g3ela-16-3-teach-dol.mp3"
+  },
+  {
+   "lesson": "16.3",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll build e, s, t words. Read the base word and the meaning. Then put them together. For example: fresh plus e, s, t is freshest, the most fresh.",
+   "chars": 166,
+   "file": "assets/audio/guide/opti/g3ela-16-3-teach-morph.mp3"
+  },
+  {
+   "lesson": "16.3",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll meet four words from Chapter 52. Read each sentence, flip the card, and then match each word to its meaning. Here’s a tip: think about where the word is in the story. For example, a word at the very end might tell how things turned out.",
+   "chars": 261,
+   "file": "assets/audio/guide/opti/g3ela-16-3-teach-vocab.mp3"
+  },
+  {
+   "lesson": "16.3",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll pick the sentence with the commas in the right places. Check the talking, then check the list. For example: Ed said, I see a hen, a cow, and a pig. That one has all its commas.",
+   "chars": 201,
+   "file": "assets/audio/guide/opti/g3ela-16-3-teach-gram.mp3"
+  },
+  {
+   "lesson": "16.3",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll find the first syllable in long words. Clap the word, and type the first clap. For example, cactus: cac, tus. The first syllable is cac, and it’s closed. Then you’ll explain all three kinds of syllables in your own words.",
+   "chars": 246,
+   "file": "assets/audio/guide/opti/g3ela-16-3-teach-spell.mp3"
+  },
+  {
+   "lesson": "16.3",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll reread Chapter 52, the last chapter. The author tells how things end for Roscuro, for Mig, and for Despereaux. Read the Pause and Think question first. Stop after the part about Roscuro, and say your answer out loud.",
+   "chars": 229,
+   "file": "assets/audio/guide/opti/g3ela-16-3-teach-read.mp3"
+  },
+  {
+   "lesson": "16.3",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud what Roscuro does for Mig. Then answer the two questions in full sentences. When you compare endings, tell where each one ends up. For example: One bird flew south, but the other stayed home all year.",
+   "chars": 250,
+   "file": "assets/audio/guide/opti/g3ela-16-3-teach-chq.mp3"
+  },
+  {
+   "lesson": "16.3",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Last time, you drafted. Today, you revise your last sentence. Start it with So, and tell what your comparison shows. For example: So the twins show that two kids can grow up together and still like different things. Watch Clara revise hers.",
+   "chars": 249,
+   "file": "assets/audio/guide/opti/g3ela-16-3-teach-write.mp3"
+  },
+  {
+   "lesson": "16.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I read my paragraph out loud. My last sentence just says they’re different. That feels weak.",
+   "chars": 92,
+   "file": "assets/audio/guide/demo/g3ela-16-3-ww-1.mp3"
+  },
+  {
+   "lesson": "16.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Your reader already knows they’re different. Ask yourself: so what? What does it show?",
+   "chars": 86,
+   "file": "assets/audio/guide/demo/g3ela-16-3-ww-2.mp3"
+  },
+  {
+   "lesson": "16.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Despereaux forgives, and he ends up friends with the princess. Roscuro wants revenge, and he never belongs anywhere.",
+   "chars": 116,
+   "file": "assets/audio/guide/demo/g3ela-16-3-ww-3.mp3"
+  },
+  {
+   "lesson": "16.3",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "So the book shows that what you do with a hurting heart matters.",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-16-3-ww-4.mp3"
+  },
+  {
+   "lesson": "16.3",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now your last sentence tells the reader why the comparison is important.",
+   "chars": 72,
+   "file": "assets/audio/guide/demo/g3ela-16-3-ww-5.mp3"
+  },
+  {
+   "lesson": "16.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Read your draft out loud. Then write a last sentence that starts with So and tells what the comparison shows.",
+   "chars": 129,
+   "file": "assets/audio/guide/demo/g3ela-16-3-ww-end.mp3"
+  },
+  {
+   "lesson": "16.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What does your comparison show?",
+   "chars": 31,
+   "file": "assets/audio/guide/demo/g3ela-16-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "16.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Say which choice, and where it led.",
+   "chars": 41,
+   "file": "assets/audio/guide/demo/g3ela-16-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "16.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Say how forgiving helped Despereaux.",
+   "chars": 42,
+   "file": "assets/audio/guide/demo/g3ela-16-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "16.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ooh. Say how it changed each of them.",
+   "chars": 37,
+   "file": "assets/audio/guide/demo/g3ela-16-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "16.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Look at how each one’s story ends. What’s the big difference?",
+   "chars": 61,
+   "file": "assets/audio/guide/demo/g3ela-16-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "16.4",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! This is the very last lesson with Despereaux. You read the whole book, you wrote a story, and you compared a mouse and a rat. Today, we celebrate. Here’s something to think about: which character will you miss the most?",
+   "chars": 233,
+   "file": "assets/audio/guide/opti/g3ela-16-4-welcome.mp3"
+  },
+  {
+   "lesson": "16.4",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] You finished the whole book! Today, try comparing two more characters. You can pick any two. For example, a teacher and a coach are both helpers, but one helps in a classroom and one helps on a field. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 271,
+   "file": "assets/audio/guide/opti/g3ela-16-4-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "16.4",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix one last sentence. Said comes first, so the comma goes after said, and the list inside gets its commas, too. For example: Nan said, buy milk, eggs, and bread. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 260,
+   "file": "assets/audio/guide/opti/g3ela-16-4-teach-dol.mp3"
+  },
+  {
+   "lesson": "16.4",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Read each meaning, and pick e, r or e, s, t. If it says than one other, that’s two things, so pick e, r. If it says of all, that’s three or more, so pick e, s, t. For example: the shortest of all four cousins.",
+   "chars": 227,
+   "file": "assets/audio/guide/opti/g3ela-16-4-teach-morph.mp3"
+  },
+  {
+   "lesson": "16.4",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll meet four big words again, all about light and hearts. Match each word to its meaning. Then use two of them to compare Despereaux and Roscuro. Here’s a tip: some long words have a small word inside, like light in delight.",
+   "chars": 246,
+   "file": "assets/audio/guide/opti/g3ela-16-4-teach-vocab.mp3"
+  },
+  {
+   "lesson": "16.4",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Each sentence has one comma mistake. A comma is missing, or one is where it doesn’t belong. Tap the word with the mistake. For example: I like pie, cake, and, tea. The comma after and doesn’t belong.",
+   "chars": 217,
+   "file": "assets/audio/guide/opti/g3ela-16-4-teach-gram.mp3"
+  },
+  {
+   "lesson": "16.4",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll sort long words by their first syllable: closed, open, or silent e. Say the word, and look at how the first syllable ends. For example, in hotdog, hot ends with t, so it’s closed.",
+   "chars": 204,
+   "file": "assets/audio/guide/opti/g3ela-16-4-teach-spell.mp3"
+  },
+  {
+   "lesson": "16.4",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today is a celebration! Pick the chapter you liked best in the whole book, and read it out loud to someone. Give each character a voice, the way you did in Reader’s Theater. Read the Pause and Think question first, and say your answer before you start.",
+   "chars": 252,
+   "file": "assets/audio/guide/opti/g3ela-16-4-teach-read.mp3"
+  },
+  {
+   "lesson": "16.4",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you’ll remember. First, say out loud who your favorite character is. Then answer the two questions in full sentences. When you compare two characters, use both and but. For example: Both kittens love yarn, but one likes to nap and one likes to pounce.",
+   "chars": 265,
+   "file": "assets/audio/guide/opti/g3ela-16-4-teach-chq.mp3"
+  },
+  {
+   "lesson": "16.4",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] It’s publish day! Today, you write the final copy of your comparison, with a title. Then you read it out loud and celebrate. For example, a title can name the two things you compared, like The Cat and the Dog. Watch Clara celebrate.",
+   "chars": 241,
+   "file": "assets/audio/guide/opti/g3ela-16-4-teach-write.mp3"
+  },
+  {
+   "lesson": "16.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This is my final copy. I gave it a title: The Mouse and the Rat. Here’s how it starts.",
+   "chars": 86,
+   "file": "assets/audio/guide/demo/g3ela-16-4-ww-1.mp3"
+  },
+  {
+   "lesson": "16.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Despereaux and Roscuro are alike in some ways. Both of them love light.",
+   "chars": 71,
+   "file": "assets/audio/guide/demo/g3ela-16-4-ww-2.mp3"
+  },
+  {
+   "lesson": "16.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "And here’s how it ends. So the book shows that what you do with a hurting heart matters.",
+   "chars": 88,
+   "file": "assets/audio/guide/demo/g3ela-16-4-ww-3.mp3"
+  },
+  {
+   "lesson": "16.4",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Back in week eight, you were just picking a character for a story. Now you can compare two characters across a whole book. That’s a lot of growing.",
+   "chars": 147,
+   "file": "assets/audio/guide/demo/g3ela-16-4-ww-4.mp3"
+  },
+  {
+   "lesson": "16.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write your final copy with a title. Then read it out loud to someone, and celebrate.",
+   "chars": 104,
+   "file": "assets/audio/guide/demo/g3ela-16-4-ww-end.mp3"
+  },
+  {
+   "lesson": "16.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "How will you celebrate finishing the book?",
+   "chars": 42,
+   "file": "assets/audio/guide/demo/g3ela-16-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "16.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Perfect! Despereaux would be proud.",
+   "chars": 35,
+   "file": "assets/audio/guide/demo/g3ela-16-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "16.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Ask them which character they’d want to meet.",
+   "chars": 52,
+   "file": "assets/audio/guide/demo/g3ela-16-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "16.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ooh. Every good reader needs a next book.",
+   "chars": 41,
+   "file": "assets/audio/guide/demo/g3ela-16-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "16.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Whatever it is, you earned it!",
+   "chars": 30,
+   "file": "assets/audio/guide/demo/g3ela-16-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 14438
+}

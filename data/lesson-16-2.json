@@ -1,0 +1,526 @@
+{
+ "refresh": 1,
+ "wsprog": 1,
+ "writingFocus": "response",
+ "carryLids": [
+  "16.1"
+ ],
+ "carryTitle": "Your alike and different lists",
+ "connector": "Last time, you found what Despereaux and Roscuro both love. Today you reread how each one handles a hurting heart, and you turn your lists into a paragraph.",
+ "transcripts": {
+  "welcome": "Welcome back! Last time, you found out that Despereaux and Roscuro both love the light. Today, you’ll reread two chapters where each one is badly hurt. Here’s something to watch for: what does each one choose to do next?"
+ },
+ "glossary": [
+  {
+   "w": "compare",
+   "m": "to tell how two things are alike and how they are different"
+  },
+  {
+   "w": "alike",
+   "m": "the same in some way"
+  },
+  {
+   "w": "different",
+   "m": "not the same"
+  },
+  {
+   "w": "perspective",
+   "m": "how one character sees things"
+  },
+  {
+   "w": "suffix",
+   "m": "a word part added to the end of a word, like est in darkest"
+  },
+  {
+   "w": "closed syllable",
+   "m": "a syllable that ends with a consonant, so the vowel is short: nap"
+  },
+  {
+   "w": "open syllable",
+   "m": "a syllable that ends with a vowel, so the vowel says its name: ti in tiger"
+  },
+  {
+   "w": "silent e syllable",
+   "m": "a syllable that ends with a consonant and an e, so the vowel says its name: home"
+  },
+  {
+   "w": "free verse",
+   "m": "a poem with no rhymes and no steady beat"
+  }
+ ],
+ "sayWords": [
+  "encountered",
+  "lopsided",
+  "clasped",
+  "ignored"
+ ],
+ "notes": {
+  "wgrd": "Good readers compare two characters: how are they alike, and how are they different?",
+  "vocab": [
+   [
+    "encountered",
+    "came upon; met by surprise"
+   ],
+   [
+    "lopsided",
+    "crooked, with one side higher or bigger than the other"
+   ],
+   [
+    "clasped",
+    "held tightly together"
+   ],
+   [
+    "ignored",
+    "paid no attention to"
+   ]
+  ],
+  "wordParts": "The suffix est means the most. It compares three or more things: dark, darker, darkest.",
+  "grammar": "Commas have two jobs: between the talking and said (“Sit,” said Mom.), and after each thing in a list except the last (red, blue, and green).",
+  "spelling": "Closed syllables end with a consonant (short vowel). Open syllables end with a vowel (long vowel). Silent e syllables end with a consonant and a quiet e (long vowel)."
+ },
+ "dol": {
+  "a": {
+   "raw": "mom said bring your hat gloves and boots",
+   "fixed": "<strong>M</strong>om said<strong>, &ldquo;B</strong>ring your hat<strong>,</strong> gloves<strong>,</strong> and boots<strong>.&rdquo;</strong>",
+   "why": "Mom is used as a name, so it gets a capital. A comma goes after said, then the quotation marks, and the talking starts with a capital B. Hat, gloves and boots are a list, so a comma goes after hat and after gloves. The period goes inside the closing marks."
+  },
+  "b": {
+   "raw": "dad asked do you want rice beans or corn",
+   "fixed": "<strong>D</strong>ad asked<strong>, &ldquo;D</strong>o you want rice<strong>,</strong> beans<strong>,</strong> or corn<strong>?&rdquo;</strong>",
+   "why": "Dad is used as a name, so it gets a capital. A comma goes after asked, then the quotation marks, and the talking starts with a capital D. Rice, beans and corn are a list, so a comma goes after rice and after beans. It’s a question, so the question mark goes inside the closing marks."
+  }
+ },
+ "flags": {
+  "journal-q2": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q3": {
+   "quote": false,
+   "count": 2
+  }
+ },
+ "scholar": {
+  "journal-q2": "… and tell where each choice leads him by the end of the book.",
+  "journal-q3": "… and tell what the author says happens to hearts that mend crooked."
+ },
+ "virtue": {
+  "name": "kindness",
+  "title": "Kindness Watch: Was it kind?",
+  "items": [
+   {
+    "t": "Roscuro puts the queen’s spoon on his head and says he will have revenge.",
+    "ok": false,
+    "why": "He wants to hurt someone because he was hurt."
+   },
+   {
+    "t": "Lester tells his son he was wrong, and says he destroyed the drum.",
+    "ok": true,
+    "why": "He’s sorry for what he did, and he tries to make it right."
+   },
+   {
+    "t": "Despereaux says, “I forgive you, Pa.”",
+    "ok": true,
+    "why": "His father hurt him badly, and he forgives him anyway."
+   }
+  ]
+ },
+ "wordgame": {
+  "type": "tower",
+  "title": "Light and Dark",
+  "sub": "A mouse who loves music and a rat who loves light. Every right answer lights a candle in the castle.",
+  "look": "This is a castle tower at night. Tiny stairs zig-zag up the stone wall. You light 8 steps each day this week. On Day 4 you reach the glowing window at the top.",
+  "todo": "Read the question. Tap the answer you think is right. A right answer lights the next step.",
+  "win": "Today’s 8 steps are lit. Come back next lesson to climb higher.",
+  "winWeek": "You lit every candle, from the dungeon to the banquet hall!",
+  "items": [
+   {
+    "title": "Find the base word",
+    "q": "What is the base word in <b>widest</b>?",
+    "opts": [
+     "wid",
+     "wide"
+    ],
+    "a": 1,
+    "why": "wide + est = widest. The e at the end of wide and the e in est share.",
+    "miss": {
+     "0": "Wid isn’t a word. Put the e back on. What’s the real word?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "What does it mean?",
+    "q": "What does <b>lowest</b> mean?",
+    "opts": [
+     "more low",
+     "the most low"
+    ],
+    "a": 1,
+    "why": "Est means the most. The lowest is the most low of all.",
+    "miss": {
+     "0": "More low would be lower, with er. What does est mean?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Pick the word",
+    "q": "Which word means <b>the most rich</b>?",
+    "opts": [
+     "richest",
+     "riches"
+    ],
+    "a": 0,
+    "why": "rich + est = richest, the most rich of all.",
+    "miss": {
+     "1": "Riches means lots of money and treasure. Which word has est?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Fill the blank",
+    "q": "Of all the apples in the bowl, this one is the ___.",
+    "opts": [
+     "riper",
+     "ripest"
+    ],
+    "a": 1,
+    "why": "All the apples in the bowl is more than two, so it’s ripest.",
+    "miss": {
+     "0": "Riper compares just two. There’s a whole bowl. Which word picks the top one?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Where does it split?",
+    "q": "How do you split <b>lemon</b> into syllables?",
+    "opts": [
+     "lem · on",
+     "le · mon"
+    ],
+    "a": 0,
+    "why": "Say it. The e is short, so the m stays with it: lem · on.",
+    "miss": {
+     "1": "Say lemon. Is the e long, like in me? If it’s short, the m closes it in."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "What kind?",
+    "q": "What kind of syllable is the first syllable of <b>paper</b>?",
+    "opts": [
+     "open, so the a says its name",
+     "closed, so the a is short"
+    ],
+    "a": 0,
+    "why": "Pa ends with the vowel, so it’s open, and the a says its name.",
+    "miss": {
+     "1": "Say paper. Is the a short, like in cat? Look at how pa ends."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Silent e",
+    "q": "Which word starts with a silent e syllable?",
+    "opts": [
+     "sadly",
+     "safety"
+    ],
+    "a": 1,
+    "why": "Safe ends with f and a quiet e, so the a says its name: safe · ty.",
+    "miss": {
+     "0": "Sad ends with d, so the a is short. There’s no quiet e."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Where does it split?",
+    "q": "How do you split <b>rabbit</b> into syllables?",
+    "opts": [
+     "ra · bbit",
+     "rab · bit"
+    ],
+    "a": 1,
+    "why": "Two b’s in the middle? Split between them: rab · bit.",
+    "miss": {
+     "0": "When the middle has two of the same consonant, split between them."
+    },
+    "s": "spell"
+   }
+  ]
+ },
+ "miss": {
+  "match": {
+   "encountered": "Roscuro comes upon the queen’s spoon lying on the floor. Which meaning is about coming upon something?",
+   "lopsided": "Roscuro’s heart heals crooked, like bad stitching. Which meaning is about crooked?",
+   "clasped": "Lester holds his paws tightly together while he begs. Which meaning is about holding tightly?",
+   "ignored": "The Head Mouse keeps talking, but Lester doesn’t listen to him. Which meaning is about paying no attention?"
+  },
+  "morph": {
+   "oldest": "Cover the est. Old is left. Est means the most. Which meaning is about the most old?",
+   "tallest": "Cover the est. Tall is left. Est means the most. Which meaning is about the most tall?",
+   "coldest": "Cover the est. Cold is left. Est means the most. Which meaning is about the most cold?",
+   "quickest": "Cover the est. Quick is left. Est means the most. Which meaning is about the most quick?"
+  },
+  "spot": {
+   "gspot1": "Find the talking first: Stories are light. What comes right before it? Does it need a comma?",
+   "gspot2": "Count the things the king had: a guitar, a crown, a castle. Which one is missing its comma?",
+   "gspot3": "The talking comes first: I want a crown. What goes right after crown, inside the marks?",
+   "gspot4": "Count the things the Pea saw: mice, rats, a knight. Which one is missing its comma?",
+   "spell1": "Look at can. It ends with n, a consonant. What kind of syllable ends with a consonant?",
+   "spell2": "Look at ro. It ends with o, a vowel. What kind of syllable ends with a vowel?",
+   "spell3": "Look at hope. It ends with p and a quiet e. What kind of syllable has a quiet e?",
+   "spell4": "Look at ze. It ends with e, a vowel, and the e says its name. What kind of syllable ends with a vowel?"
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Clara’s sentence: Despereaux and Roscuro ___ love light. Which word fits?",
+   "opts": [
+    {
+     "t": "both",
+     "ok": true,
+     "why": "Yes! Both shows something is the same for the two of them."
+    },
+    {
+     "t": "but",
+     "ok": false,
+     "why": "But shows a difference. Is loving light different for them, or the same?"
+    }
+   ]
+  }
+ ],
+ "demo": {
+  "title": "Clara drafts her paragraph",
+  "doc": "Alike: Both love light. Both get hurt by others.\nDifferent: Despereaux forgives, but Roscuro wants revenge.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "Today I turn my lists into a paragraph. First how they’re alike, then how they’re different."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "find": "Alike: Both love light. Both get hurt by others.",
+    "text": "Despereaux and Roscuro are alike in some ways. Both of them love light. Both of them get hurt by others.",
+    "say": "Despereaux and Roscuro are alike in some ways. Both of them love light. Both of them get hurt by others."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "alike in some ways",
+    "say": "Nice start. That first sentence tells the reader what’s coming."
+   },
+   {
+    "who": "clara",
+    "act": "replace",
+    "find": "Different: Despereaux forgives, but Roscuro wants revenge.",
+    "text": "But they are different. When Despereaux is hurt, he forgives his father. When Roscuro is hurt, he wants revenge.",
+    "say": "But they are different. When Despereaux is hurt, he forgives his father. When Roscuro is hurt, he wants revenge."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "But they are different.",
+    "say": "And that sentence flips to the differences. The reader always knows where they are."
+   }
+  ],
+  "end": "Now it’s your turn. Start with how they’re alike, using both. Then flip to how they’re different, using but.",
+  "ask": {
+   "who": "clara",
+   "q": "What will your first sentence say?",
+   "opts": [
+    {
+     "t": "How they’re alike",
+     "reply": "Good. Try: Despereaux and Roscuro are alike in some ways."
+    },
+    {
+     "t": "What they both love",
+     "reply": "Nice. Start with both, and name it."
+    },
+    {
+     "t": "How they’re different",
+     "reply": "You can! Just save the alike part for right after."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Look at your alike list. Turn the first line into a sentence with both."
+    }
+   ]
+  }
+ },
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My comparison draft",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My comparison draft",
+  "min": 60,
+  "items": [
+   "I told how they’re alike, using both.",
+   "I told how they’re different, using but.",
+   "I put in a detail from the book for each part."
+  ],
+  "next": "Next time, you’ll add a strong last sentence."
+ },
+ "helper": {
+  "idle": "Scroll to any activity, then tap me. I’ll give you a hint about that part.",
+  "spots": [
+   {
+    "find": "Daily Oral",
+    "say": "Find the talking first, then the list. Each one needs its own commas."
+   },
+   {
+    "find": "Copywork",
+    "say": "Copy one word at a time. Look back at your book after each word to check it."
+   },
+   {
+    "find": "Light and Dark",
+    "say": "Read both choices out loud. You can scroll up to look at today’s rules again."
+   },
+   {
+    "find": "My Word Study Week",
+    "say": "These stars show your first try on each activity. Doing an activity again is great practice, but the stars stay the same."
+   },
+   {
+    "find": "Kindness Watch",
+    "say": "Ask: is this really kind, or does it only look kind?"
+   },
+   {
+    "find": "What Good Readers",
+    "say": "Both characters are hurt. Look for what each one does right after."
+   },
+   {
+    "find": "Poetry",
+    "say": "Look at the last word of each line. Do any of them sound alike?"
+   },
+   {
+    "find": "Morphology",
+    "say": "Cover the est. Say the base word. Then add the most."
+   },
+   {
+    "find": "Vocabulary",
+    "say": "Read the sentence first. Then flip the card. Does the meaning fit the sentence?"
+   },
+   {
+    "find": "Grammar",
+    "say": "Find the talking or the list. Which word is missing the comma right after it?"
+   },
+   {
+    "find": "Spelling",
+    "say": "Look at how the bold syllable ends. A consonant, a vowel, or a quiet e?"
+   },
+   {
+    "find": "Read:",
+    "say": "Read the Pause and Think question first. Chapter 22 is short."
+   },
+   {
+    "find": "Chapter Thinking",
+    "say": "Look back at Chapters 22 and 40. Find what each one chooses after he’s hurt."
+   },
+   {
+    "find": "Writer",
+    "say": "Alike first, with both. Then different, with but.",
+    "ask": [
+     {
+      "q": "How long should it be?",
+      "a": "Four to six sentences is plenty: one to start, one or two alike, one or two different."
+     }
+    ]
+   }
+  ]
+ },
+ "teach": {
+  "dropTurnNotes": true,
+  "mods": [
+   {
+    "id": "wgrd",
+    "find": "What Good Readers",
+    "fold": [
+     ":scope > p:not(.g3-do)",
+     ":scope > .key-concept"
+    ],
+    "todo": "Listen to Opti. Then tap the lens you will use today.",
+    "script": "[warmly] Today, compare choices. Two characters can face the same problem and choose different things. For example, two kids both lose a game. One kicks the ball away, and one asks to play again. Pick one of the two lenses below. Then write in your journal."
+   },
+   {
+    "id": "dol",
+    "find": "Daily Oral",
+    "fold": [],
+    "todo": "Tap the yellow parts. Then pick Sentence A or B and type it the right way.",
+    "script": "Let’s fix a sentence. When said comes first, the comma goes after said, before the talking. For example: Jay said, come in. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way."
+   },
+   {
+    "id": "morph",
+    "find": "Morphology",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll match each e, s, t word to what it means. Cover the e, s, t, say the base word, then add the most. For example, slowest. Cover the e, s, t, and slow is left. Slowest means the most slow.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "vocab",
+    "find": "Vocabulary",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll meet four words from Chapters 22 and 40. First, read each sentence and flip its card. Then match each word to its meaning. Here’s a tip: act the word out. For example, if the word is clasped, squeeze your hands together.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "gram",
+    "find": "Grammar",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. Each sentence is missing one comma, in the talking or in a list. Find the talking or the list, then find the word that needs a comma after it. For example: Cats dogs, and fish. Cats needs a comma. Then you’ll explain both comma jobs in your own words.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "spell",
+    "find": "Spelling",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll name the kind of syllable in bold. Look at how it ends. For example, in pumpkin, pump ends with p, so it’s closed.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "read",
+    "find": "^\\s*\\S*\\s*Read:",
+    "fold": [],
+    "todo": "Read the question first. Then reread Chapters 22 and 40 in your book.",
+    "script": "Today you’ll reread Chapters 22 and 40. In Chapter 22, Roscuro’s heart is broken. In Chapter 40, Despereaux comes home to his father. Read the Pause and Think question first. It’s at the end of Chapter 22. Stop there and say your answer out loud."
+   },
+   {
+    "id": "chq",
+    "find": "Chapter Thinking",
+    "fold": [],
+    "todo": "Say your answer to the first question out loud. Then answer the two questions in full sentences.",
+    "script": "Now show what you understood. First, say out loud what Roscuro puts on his head. Then answer the two questions in full sentences. When you compare choices, tell what each one chose. For example: Lily shared her lunch, but Max kept his."
+   },
+   {
+    "id": "write",
+    "find": "Writer.s Workshop",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen. Then find Draft on the path below. That’s your step today.",
+    "script": "[warmly] Last time, you made two lists. Today, you turn them into a paragraph. Start with how they’re alike, using both. Then flip to how they’re different, using but. For example: Both pizza and tacos are yummy. But pizza is round, and tacos are folded. Watch Clara draft hers.",
+    "label": "Opti: today’s goal"
+   }
+  ]
+ },
+ "plate": {
+  "src": "art/desp/desp-blacksmith.jpg",
+  "alt": "A dark painting of men gathered around a glowing piece of iron in a blacksmith’s shop at night",
+  "credit": "The Blacksmith’s Shop · Joseph Wright of Derby, 1771 · Yale Center for British Art, New Haven · Public domain",
+  "look": "Men mending metal in the dark by one bright glow. Roscuro’s heart mends crooked, but Despereaux chooses to forgive."
+ }
+}

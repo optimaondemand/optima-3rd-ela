@@ -314,3 +314,23 @@ VOCAB_MISS_W15D = {
  "bravery": "Despereaux says no to the whole Mouse Council. Which meaning is about doing something scary?",
  "forgiveness": "Despereaux chooses to stop being angry at his father. Which meaning is about forgiving?",
  "knight": "The princess calls Despereaux her protector, with a needle for a sword. Which meaning is about a brave fighter?"}
+VOCAB_MISS_W16A = {
+ "dreamily": "Despereaux stares at the colored light as if he’s in a happy dream. Which meaning is about a dreamy way?",
+ "revealed": "Despereaux comes out of his hiding hole, and the princess sees him. Which meaning is about showing something hidden?",
+ "glimmer": "Roscuro will take even the tiniest bit of light. Which meaning is about a tiny bit of light?",
+ "longed": "Roscuro wants light more than anything. Which meaning is about wanting very much?"}
+VOCAB_MISS_W16B = {
+ "encountered": "Roscuro comes upon the queen’s spoon lying on the floor. Which meaning is about coming upon something?",
+ "lopsided": "Roscuro’s heart heals crooked, like bad stitching. Which meaning is about crooked?",
+ "clasped": "Lester holds his paws tightly together while he begs. Which meaning is about holding tightly?",
+ "ignored": "The Head Mouse keeps talking, but Lester doesn’t listen to him. Which meaning is about paying no attention?"}
+VOCAB_MISS_W16C = {
+ "access": "The princess lets Roscuro go upstairs whenever he wants. Which meaning is about being allowed in?",
+ "belonged": "Roscuro never feels at home upstairs or downstairs. Which meaning is about fitting in?",
+ "adventures": "Despereaux and the princess do exciting things together. Which meaning is about exciting trips?",
+ "glowing": "The princess shines with happiness at the banquet. Which meaning is about shining?"}
+VOCAB_MISS_W16D = {
+ "chiaroscuro": "Roscuro’s full name means light and dark together. Which meaning is about light and dark?",
+ "illumination": "Roscuro loves light of all kinds. Which meaning is about light?",
+ "mend": "Some broken hearts never get fixed. Which meaning is about fixing?",
+ "perfidy": "Despereaux’s own father and brother turned against him. Which meaning is about breaking trust?"}

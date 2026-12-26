@@ -175,6 +175,7 @@ FICTION = (['Seed Ideas', 'Develop', 'Draft', 'Revise', 'Publish'], 'Your made-u
 LETTER = (['Learn the Parts', 'Heading and Greeting', 'Body', 'Closing and Check'], 'Your friendly letter, step by step')
 RESPONSE = (['Pick a Theme', 'Find Evidence', 'Draft', 'Revise'], 'Your literary response, step by step')
 SYNTHESIS = (['Plan', 'Draft', 'Revise', 'Final Copy'], 'How Despereaux changes, step by step')
+COMPARE = (['Alike and Different', 'Draft', 'Revise', 'Publish'], 'Comparing Despereaux and Roscuro, step by step')
 
 def ww_head(today, step=0, arc=NARRATIVE):
     steps, k = arc
