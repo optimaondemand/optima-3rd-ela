@@ -397,8 +397,24 @@
      "t": "I’m not sure yet",
      "reply": "Finish your story first. Then pick a title that fits the big moment."
     }
+   ],
+   "clip": "assets/audio/guide/demo/g3ela-5-3-ww-ask.mp3",
+   "clips": [
+    "assets/audio/guide/demo/g3ela-5-3-ww-reply-1.mp3",
+    "assets/audio/guide/demo/g3ela-5-3-ww-reply-2.mp3",
+    "assets/audio/guide/demo/g3ela-5-3-ww-reply-3.mp3",
+    "assets/audio/guide/demo/g3ela-5-3-ww-reply-4.mp3"
    ]
-  }
+  },
+  "clips": [
+   "assets/audio/guide/demo/g3ela-5-3-ww-1.mp3",
+   "assets/audio/guide/demo/g3ela-5-3-ww-2.mp3",
+   "assets/audio/guide/demo/g3ela-5-3-ww-3.mp3",
+   "assets/audio/guide/demo/g3ela-5-3-ww-4.mp3",
+   "assets/audio/guide/demo/g3ela-5-3-ww-5.mp3",
+   "assets/audio/guide/demo/g3ela-5-3-ww-6.mp3"
+  ],
+  "endClip": "assets/audio/guide/demo/g3ela-5-3-ww-end.mp3"
  },
  "studio": {
   "boxes": [
@@ -575,5 +591,8 @@
   "alt": "A painting of a very long museum hall with a curved glass ceiling and paintings on both walls",
   "credit": "Project for the Grande Galerie of the Louvre · Hubert Robert, 1796 · Musée du Louvre · Public domain",
   "look": "Hubert Robert painted a plan for the long hall of the Louvre museum in Paris, with light coming in from the ceiling. Today you’ll look back at Chapter 4, when Stanley stands still in a frame in the Famous Museum of Art."
- }
+ },
+ "wwFill": [
+  "5.2"
+ ]
 }

@@ -1,0 +1,148 @@
+{
+ "week": 1,
+ "model": "eleven_v4",
+ "takes": 1,
+ "clips": [
+  {
+   "lesson": "gap",
+   "kind": "how",
+   "key": "how-copy",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the sentence in your book. Copy it into your journal in your best handwriting.",
+   "chars": 83,
+   "file": "assets/audio/guide/opti/g3ela-how-copy.mp3"
+  },
+  {
+   "lesson": "gap",
+   "kind": "how",
+   "key": "how-wk01-copy",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Open your book to the first page of Chapter 1. Copy the first two sentences into your journal, in your best handwriting.",
+   "chars": 120,
+   "file": "assets/audio/guide/opti/g3ela-how-wk01-copy.mp3"
+  },
+  {
+   "lesson": "gap",
+   "kind": "how",
+   "key": "how-mail",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the question. Tap the answer you think is right. A right answer adds a stamp to Stanley’s envelope.",
+   "chars": 104,
+   "file": "assets/audio/guide/opti/g3ela-how-mail.mp3"
+  },
+  {
+   "lesson": "gap",
+   "kind": "how",
+   "key": "how-mail-nonfiction",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the question. Tap the answer you think is right. A right answer adds a stamp to the envelope.",
+   "chars": 98,
+   "file": "assets/audio/guide/opti/g3ela-how-mail-nonfiction.mp3"
+  },
+  {
+   "lesson": "gap",
+   "kind": "how",
+   "key": "how-read-review",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the Pause and Think question first. Then flip back through your book. Stop at the question and say your answer out loud.",
+   "chars": 125,
+   "file": "assets/audio/guide/opti/g3ela-how-read-review.mp3"
+  },
+  {
+   "lesson": "gap",
+   "kind": "how",
+   "key": "how-qbook",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Answer the question in full sentences. Use details from the book.",
+   "chars": 65,
+   "file": "assets/audio/guide/opti/g3ela-how-qbook.mp3"
+  },
+  {
+   "lesson": "gap",
+   "kind": "how",
+   "key": "how-qboth",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Answer the question in full sentences. Use details from both texts.",
+   "chars": 67,
+   "file": "assets/audio/guide/opti/g3ela-how-qboth.mp3"
+  },
+  {
+   "lesson": "gap",
+   "kind": "how",
+   "key": "how-qchar",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Answer the question in full sentences. Use a detail from your character’s book.",
+   "chars": 79,
+   "file": "assets/audio/guide/opti/g3ela-how-qchar.mp3"
+  },
+  {
+   "lesson": "gap",
+   "kind": "how",
+   "key": "how-qtext",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Answer the question in full sentences. Use details from the text.",
+   "chars": 65,
+   "file": "assets/audio/guide/opti/g3ela-how-qtext.mp3"
+  },
+  {
+   "lesson": "gap",
+   "kind": "how",
+   "key": "proj-lww-welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "A museum keeps important objects safe and tells their stories. Today you are the curator, the person in charge of the museum. You will choose three objects from Narnia and write a label for each one. Then you will write a note about what the ending of the book shows. Your work saves as you go.",
+   "chars": 294,
+   "file": "assets/audio/guide/opti/g3ela-proj-lww-welcome.mp3"
+  },
+  {
+   "lesson": "gap",
+   "kind": "how",
+   "key": "proj-lww-step1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the six objects from the book. Tap the three you want in your museum. Tap one again to take it out.",
+   "chars": 104,
+   "file": "assets/audio/guide/opti/g3ela-proj-lww-step1.mp3"
+  },
+  {
+   "lesson": "gap",
+   "kind": "how",
+   "key": "proj-lww-step2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap the quote you like best. Then write what happens with this object, and why it matters in the story.",
+   "chars": 103,
+   "file": "assets/audio/guide/opti/g3ela-proj-lww-step2.mp3"
+  },
+  {
+   "lesson": "gap",
+   "kind": "how",
+   "key": "proj-lww-step5",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Write what the ending of the book shows. Give one detail from the book. Then tell how one of your objects shows it too.",
+   "chars": 119,
+   "file": "assets/audio/guide/opti/g3ela-proj-lww-step5.mp3"
+  },
+  {
+   "lesson": "gap",
+   "kind": "how",
+   "key": "proj-lww-step6",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap each box when your project has it. Then tap Open my PDF page, and save it as one PDF to turn in on Canvas.",
+   "chars": 110,
+   "file": "assets/audio/guide/opti/g3ela-proj-lww-step6.mp3"
+  }
+ ],
+ "total_chars": 1536
+}

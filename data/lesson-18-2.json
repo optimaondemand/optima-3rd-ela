@@ -351,15 +351,10 @@
    {
     "id": "write",
     "find": "Writer.s Workshop",
-    "fold": [
-     ":scope > .callout"
-    ],
-    "foldText": [
-     "watch how",
-     "today.s tool"
-    ],
+    "fold": [],
     "todo": "Copy your claim from Day 1. Write one reason under it.",
-    "script": "On Day 1 you wrote a claim. Today you'll give it a reason. A reason tells why your claim is true. Listen to Clara. Her claim was, Prince Brat is the most unfair character. Then she added, One reason is that Prince Brat wants Jemmy whipped hard for things the prince did. See how the reason backs up the claim? Copy your claim from Day 1 into the box. Then write one reason under it. You can start with, One reason is that."
+    "script": "On Day 1 you wrote a claim. Today you'll give it a reason. A reason tells why your claim is true. Listen to Clara. Her claim was, Prince Brat is the most unfair character. Then she added, One reason is that Prince Brat wants Jemmy whipped hard for things the prince did. See how the reason backs up the claim? Copy your claim from Day 1 into the box. Then write one reason under it. You can start with, One reason is that.",
+    "label": "Opti: today’s goal"
    }
   ],
   "cards": {
@@ -389,5 +384,126 @@
     "why": "Giving orders is not brave. Jemmy is the one walking into the fog."
    }
   ]
- }
+ },
+ "demo": {
+  "title": "Clara adds a reason",
+  "doc": "Prince Brat is the most unfair character because he uses his power to hurt others.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "My claim says the prince is unfair. Now I have to prove it. A reason tells why."
+   },
+   {
+    "who": "clara",
+    "act": "type",
+    "find": "Prince Brat is the most unfair character because he uses his power to hurt others.",
+    "text": "\nOne reason is that he wants Jemmy whipped hard for things the prince did.",
+    "say": "One reason is that he wants Jemmy whipped hard for things the prince did."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "One reason is that",
+    "say": "One reason is that tells the reader: here comes the why."
+   },
+   {
+    "who": "opti",
+    "act": "highlight",
+    "find": "for things the prince did",
+    "say": "And this part ties back to unfair. Jemmy gets hurt for someone else’s mistakes."
+   }
+  ],
+  "end": "Now it’s your turn. Copy your claim, then add one reason under it.",
+  "ask": {
+   "who": "clara",
+   "q": "Where will you look for your reason?",
+   "opts": [
+    {
+     "t": "Chapter 1",
+     "reply": "The feast is full of clues. What happens after the wigs fly?"
+    },
+    {
+     "t": "Chapter 2",
+     "reply": "Good. Watch the lesson with the tutor closely."
+    },
+    {
+     "t": "Chapters 3 and 4",
+     "reply": "Smart. Today’s chapters might give you a brand-new reason."
+    },
+    {
+     "t": "I’m not sure yet",
+     "reply": "Reread your claim. Then ask: what did my character do that made me think that?"
+    }
+   ],
+   "clip": "assets/audio/guide/demo/g3ela-18-2-ww-ask.mp3",
+   "clips": [
+    "assets/audio/guide/demo/g3ela-18-2-ww-reply-1.mp3",
+    "assets/audio/guide/demo/g3ela-18-2-ww-reply-2.mp3",
+    "assets/audio/guide/demo/g3ela-18-2-ww-reply-3.mp3",
+    "assets/audio/guide/demo/g3ela-18-2-ww-reply-4.mp3"
+   ]
+  },
+  "clips": [
+   "assets/audio/guide/demo/g3ela-18-2-ww-1.mp3",
+   "assets/audio/guide/demo/g3ela-18-2-ww-2.mp3",
+   "assets/audio/guide/demo/g3ela-18-2-ww-3.mp3",
+   "assets/audio/guide/demo/g3ela-18-2-ww-4.mp3"
+  ],
+  "endClip": "assets/audio/guide/demo/g3ela-18-2-ww-end.mp3"
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Claim: Goldilocks is rude. Which reason proves it?",
+   "opts": [
+    {
+     "t": "She walks into the bears’ house without knocking.",
+     "ok": true,
+     "why": "Yes! Walking in without asking is rude. That proves the claim."
+    },
+    {
+     "t": "She has golden hair.",
+     "ok": false,
+     "why": "That’s true, but is hair rude? A reason has to prove the claim."
+    },
+    {
+     "t": "The bears go for a walk.",
+     "ok": false,
+     "why": "That’s about the bears. Does it show anything about Goldilocks?"
+    }
+   ]
+  }
+ ],
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My claim and reason",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My claim and reason",
+  "min": 40,
+  "items": [
+   "I put my claim at the top.",
+   "I wrote one reason under it.",
+   "My reason tells why my claim is true."
+  ],
+  "next": "Next time, you’ll prove your reason with an example from the book."
+ },
+ "carryLids": [
+  "18.1"
+ ],
+ "carryTitle": "Your claim",
+ "wwFill": [
+  "18.1"
+ ]
 }

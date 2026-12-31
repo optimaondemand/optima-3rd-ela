@@ -1,0 +1,491 @@
+{
+ "week": 32,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ"
+ },
+ "clips": [
+  {
+   "lesson": "32.1",
+   "kind": "teach",
+   "key": "g3ela-32-1-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions, in full sentences. One, your character, and why you chose them. Two, two pillars your character shows, with an example for each. Three, the one pillar that matters most for your character.",
+   "chars": 205,
+   "file": "assets/audio/guide/opti/g3ela-32-1-teach-chq.mp3"
+  },
+  {
+   "lesson": "32.1",
+   "kind": "teach",
+   "key": "g3ela-32-1-teach-copia",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's copia: one idea, said many ways. Let me try a different sentence first. Lucy told the truth. Box one, change the opener: Even when no one believed her, Lucy told the truth. Box two, a stronger verb: Lucy insisted it was true. Box three, add a detail: Lucy told the truth about the lamp-post in the snowy wood. Now you try it with the sentence about courage.",
+   "chars": 373,
+   "file": "assets/audio/guide/opti/g3ela-32-1-teach-copia.mp3"
+  },
+  {
+   "lesson": "32.1",
+   "kind": "teach",
+   "key": "g3ela-32-1-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. Kindness costs nothing, and it's the one thing everybody remembers. It's joins it and is. A comma goes before and, because and joins two complete thoughts. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 285,
+   "file": "assets/audio/guide/opti/g3ela-32-1-teach-dol.mp3"
+  },
+  {
+   "lesson": "32.1",
+   "kind": "teach",
+   "key": "g3ela-32-1-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read about the 7 pillars with your lens in mind. Each one has a real example from a book we read. Then try the Pillar Watch and the three questions.",
+   "chars": 148,
+   "file": "assets/audio/guide/opti/g3ela-32-1-teach-read.mp3"
+  },
+  {
+   "lesson": "32.1",
+   "kind": "teach",
+   "key": "g3ela-32-1-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's this week's reading tip. Look back at how your reading has grown. Think about all four books, and one skill that is easy for you now. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 243,
+   "file": "assets/audio/guide/opti/g3ela-32-1-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "32.1",
+   "kind": "teach",
+   "key": "g3ela-32-1-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Clara chose Edmund and two pillars. Your plan is your answers on the Reading tab, so there's nothing more to write here.",
+   "chars": 120,
+   "file": "assets/audio/guide/opti/g3ela-32-1-teach-write.mp3"
+  },
+  {
+   "lesson": "32.2",
+   "kind": "teach",
+   "key": "g3ela-32-2-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Two questions today, in full sentences. One, your opening: your character, the book, and your most important pillar. Two, two body paragraphs, one for each pillar.",
+   "chars": 163,
+   "file": "assets/audio/guide/opti/g3ela-32-2-teach-chq.mp3"
+  },
+  {
+   "lesson": "32.2",
+   "kind": "teach",
+   "key": "g3ela-32-2-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. Edmund's choices in The Lion, the Witch and the Wardrobe weren't easy to forgive. Edmund's shows belonging. A book title gets capitals. Weren't joins were and not. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 293,
+   "file": "assets/audio/guide/opti/g3ela-32-2-teach-dol.mp3"
+  },
+  {
+   "lesson": "32.2",
+   "kind": "teach",
+   "key": "g3ela-32-2-teach-poem",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[curious] Here's a poem by Robert Louis Stevenson about riding on a train. Read the first four lines slowly. Now read them fast. Which one sounds like a train?",
+   "chars": 159,
+   "file": "assets/audio/guide/opti/g3ela-32-2-teach-poem.mp3"
+  },
+  {
+   "lesson": "32.2",
+   "kind": "teach",
+   "key": "g3ela-32-2-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you write. Look back at your character's book and the 7 pillars. Then try the Pillar Watch, write your opening and two body paragraphs, and watch my video in the Read Like a Writer box.",
+   "chars": 191,
+   "file": "assets/audio/guide/opti/g3ela-32-2-teach-read.mp3"
+  },
+  {
+   "lesson": "32.2",
+   "kind": "teach",
+   "key": "g3ela-32-2-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. Look back: what can you do now that was hard in the fall? Keep it in mind as you write. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 218,
+   "file": "assets/audio/guide/opti/g3ela-32-2-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "32.2",
+   "kind": "teach",
+   "key": "g3ela-32-2-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Clara wrote two paragraphs about Edmund: a pillar, an example, and what it shows. Your draft is on the Reading tab, so there's nothing more to write here.",
+   "chars": 154,
+   "file": "assets/audio/guide/opti/g3ela-32-2-teach-write.mp3"
+  },
+  {
+   "lesson": "32.3",
+   "kind": "teach",
+   "key": "g3ela-32-3-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions. One, fix your opening so it has your character, the book and your claim. Two, make your weakest paragraph stronger. Three, write your closing.",
+   "chars": 159,
+   "file": "assets/audio/guide/opti/g3ela-32-3-teach-chq.mp3"
+  },
+  {
+   "lesson": "32.3",
+   "kind": "teach",
+   "key": "g3ela-32-3-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. By the last page of the novel, every character had changed in some way. By the last page of the novel is the opening part, so a comma closes it. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 274,
+   "file": "assets/audio/guide/opti/g3ela-32-3-teach-dol.mp3"
+  },
+  {
+   "lesson": "32.3",
+   "kind": "teach",
+   "key": "g3ela-32-3-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "No new reading today. Read your draft and the checklist. Then try the Pillar Watch, make your writing stronger, write your closing, and give out the Bookshelf Awards.",
+   "chars": 166,
+   "file": "assets/audio/guide/opti/g3ela-32-3-teach-read.mp3"
+  },
+  {
+   "lesson": "32.3",
+   "kind": "teach",
+   "key": "g3ela-32-3-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. Give your proof: remember a time this year when you used a reading skill all on your own. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 220,
+   "file": "assets/audio/guide/opti/g3ela-32-3-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "32.3",
+   "kind": "teach",
+   "key": "g3ela-32-3-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Clara wrote a closing people remember. Your closing is on the Reading tab. Here, write three short notes for sharing out loud, and the one thing you'll show.",
+   "chars": 157,
+   "file": "assets/audio/guide/opti/g3ela-32-3-teach-write.mp3"
+  },
+  {
+   "lesson": "32.4",
+   "kind": "teach",
+   "key": "g3ela-32-4-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions today. One, your finished response. Two, the reading skill that grew the most for you. Three, a short letter to a new 3rd grader.",
+   "chars": 145,
+   "file": "assets/audio/guide/opti/g3ela-32-4-teach-chq.mp3"
+  },
+  {
+   "lesson": "32.4",
+   "kind": "teach",
+   "key": "g3ela-32-4-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. This year we read about mice, rats, lions, and one very brave whipping boy. Commas go between the things in a list, even before and. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 262,
+   "file": "assets/audio/guide/opti/g3ela-32-4-teach-dol.mp3"
+  },
+  {
+   "lesson": "32.4",
+   "kind": "teach",
+   "key": "g3ela-32-4-teach-poem",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Last poem of the year. Pick any poem you liked, and read it out loud to someone. Make your voice fit the poem: fast or slow, soft or loud.",
+   "chars": 138,
+   "file": "assets/audio/guide/opti/g3ela-32-4-teach-poem.mp3"
+  },
+  {
+   "lesson": "32.4",
+   "kind": "teach",
+   "key": "g3ela-32-4-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you share. Read how to share your response. Then try the Pillar Watch, look back down the Reading Road, and answer the questions.",
+   "chars": 135,
+   "file": "assets/audio/guide/opti/g3ela-32-4-teach-read.mp3"
+  },
+  {
+   "lesson": "32.4",
+   "kind": "teach",
+   "key": "g3ela-32-4-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Last reading tip of the year. You read four whole books. Think about how much your reading has grown. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 204,
+   "file": "assets/audio/guide/opti/g3ela-32-4-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "32.4",
+   "kind": "teach",
+   "key": "g3ela-32-4-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Clara gave her response a title that tells her big idea. Give yours a title, then share it out loud. Then save your certificate.",
+   "chars": 128,
+   "file": "assets/audio/guide/opti/g3ela-32-4-teach-write.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-awards",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the ribbon. Tap the character you would give it to. Then read what they did.",
+   "chars": 81,
+   "file": "assets/audio/guide/opti/g3ela-how-awards.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-cert",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap the pillar you will take to 4th grade. Check your name. Then save your certificate.",
+   "chars": 87,
+   "file": "assets/audio/guide/opti/g3ela-how-cert.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-yr1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap Now check your thinking. Then tap all seven words that need fixing.",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-yr1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-yr2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the four sentences. Tap Now check your thinking. Then tap the five words that are wrong.",
+   "chars": 93,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-yr2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-yr3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the before and after. Say the gray sentence the right way. Tap Check your sentence.",
+   "chars": 88,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-yr3.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-yr4",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Fix it in passes. Then tap all seven words that need fixing.",
+   "chars": 60,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-yr4.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-look-draft",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Write your opening and two paragraphs. Then try the Pillar Watch below.",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-how-look-draft.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-look-revise",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read your draft and the checklist. Then try the Pillar Watch below.",
+   "chars": 67,
+   "file": "assets/audio/guide/opti/g3ela-how-look-revise.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-look-share",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read how to share. Then try the Pillar Watch below.",
+   "chars": 51,
+   "file": "assets/audio/guide/opti/g3ela-how-look-share.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-lookback",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap each stop on the road to see what you learned there. Then tap your favorite book.",
+   "chars": 85,
+   "file": "assets/audio/guide/opti/g3ela-how-lookback.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-morph-yr1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about the questions. Tap See if you were right. Type the missing part in each box.",
+   "chars": 88,
+   "file": "assets/audio/guide/opti/g3ela-how-morph-yr1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-pillars",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the word on the temple. Tap the right answer. Each right answer raises the pillars.",
+   "chars": 88,
+   "file": "assets/audio/guide/opti/g3ela-how-pillars.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-poem-perform",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Choose a poem from this year. Read it out loud to someone.",
+   "chars": 58,
+   "file": "assets/audio/guide/opti/g3ela-how-poem-perform.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-poem-train",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the first four lines two times: slowly, then fast. Which one sounds like a train?",
+   "chars": 86,
+   "file": "assets/audio/guide/opti/g3ela-how-poem-train.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-qfinal",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Answer each question in full sentences.",
+   "chars": 39,
+   "file": "assets/audio/guide/opti/g3ela-how-qfinal.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-qletter",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Write a short letter to a new 3rd grader: 3 to 5 sentences.",
+   "chars": 59,
+   "file": "assets/audio/guide/opti/g3ela-how-qletter.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-qreflect",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think back over your year of reading. Answer in full sentences.",
+   "chars": 63,
+   "file": "assets/audio/guide/opti/g3ela-how-qreflect.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-read-pillars",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read about the 7 pillars. Then try the Pillar Watch below.",
+   "chars": 58,
+   "file": "assets/audio/guide/opti/g3ela-how-read-pillars.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-dice-rule",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Roll the dice. Say the word and think of its rule. Then check.",
+   "chars": 62,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-dice-rule.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-rules2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read each question. Tap the one word in the row that fits.",
+   "chars": 58,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-rules2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-vsentence-me",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Choose one word. Write one sentence about your character and you.",
+   "chars": 65,
+   "file": "assets/audio/guide/opti/g3ela-how-vsentence-me.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-p1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read Clara's plan. Your plan is your answers on the Reading tab.",
+   "chars": 64,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-p1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-p2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read Clara's two paragraphs. Your draft is your answers on the Reading tab.",
+   "chars": 75,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-p2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-p3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read Clara's closing. Write 3 notes for sharing out loud, and the one thing you will show.",
+   "chars": 90,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-p3.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-p4",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read Clara's title. Type your title. Then share your response out loud.",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-p4.mp3"
+  }
+ ],
+ "total_chars": 6318
+}

@@ -1,0 +1,38 @@
+{
+ "week": 27,
+ "model": "eleven_v4",
+ "takes": 1,
+ "clips": [
+  {
+   "lesson": "27.1",
+   "kind": "word",
+   "key": "perspective",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "perspective",
+   "chars": 11,
+   "file": "assets/audio/words/g3ela-word-perspective.mp3"
+  },
+  {
+   "lesson": "27.1",
+   "kind": "word",
+   "key": "prefix",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "prefix",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-prefix.mp3"
+  },
+  {
+   "lesson": "27.1",
+   "kind": "word",
+   "key": "irregular-verb",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "irregular verb",
+   "chars": 14,
+   "file": "assets/audio/words/g3ela-word-irregular-verb.mp3"
+  }
+ ],
+ "total_chars": 31
+}

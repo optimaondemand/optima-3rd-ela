@@ -1,0 +1,1023 @@
+{
+ "week": 15,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "_note": "ElevenLabs voices for G3 ELA (eleven_v4, one take, no filter). Clara chosen by Bethany Dec 17 2026 after a test line on two voices (flow xMmHAzDA7o671ivVhxmS). Child voices can't be designed from a prompt, so Clara uses an existing library voice.",
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "15.1",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! You finished the whole book last week. This week, you get to read the best parts again. Here’s a secret: a book is different the second time, because now you know the ending. Watch for something you missed the first time.",
+   "chars": 235,
+   "file": "assets/audio/guide/opti/g3ela-15-1-welcome.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] This week, you get to reread! When you read a book again, you notice more, because you know the ending. For example, the second time you watch a mystery movie, you spot the clues you missed. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 261,
+   "file": "assets/audio/guide/opti/g3ela-15-1-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. This week, the sentences have adverbs, words that tell how or when. Many of them end in l, y. For example: The snail moved sleepily. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 246,
+   "file": "assets/audio/guide/opti/g3ela-15-1-teach-dol.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn the suffix e, r. It goes at the end of a word, and it has two jobs. For example, a teacher is one who teaches. And taller means more tall. Watch me take apart two words. Then you’ll find some base words.",
+   "chars": 234,
+   "file": "assets/audio/guide/opti/g3ela-15-1-teach-morph.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn four words from Chapters 1 and 16. Here’s a detective trick: ask what just happened to the character. For example: After the long race, Sam flopped on the grass. Something long and hard just happened, so Sam is very tired. Watch me try exhausted.",
+   "chars": 277,
+   "file": "assets/audio/guide/opti/g3ela-15-1-teach-vocab.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn adverbs. An adverb tells how or when an action happens. For example: The dog ate hungrily. Hungrily tells how the dog ate. Watch Clara add an adverb to her story.",
+   "chars": 193,
+   "file": "assets/audio/guide/opti/g3ela-15-1-teach-gram.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll read r-controlled syllables. When r comes right after a vowel, the r changes the vowel’s sound. For example, in cat the a is short, but in car the r makes it say ar. Watch me try a long word.",
+   "chars": 216,
+   "file": "assets/audio/guide/opti/g3ela-15-1-teach-spell.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll reread Chapters 1 and 16. These are two beginnings: Despereaux is born upstairs, and Roscuro is born down in the dungeon. Read the Pause and Think question first. It’s at the end of Chapter 1. Stop there and say your answer out loud. Then read Chapter 16.",
+   "chars": 268,
+   "file": "assets/audio/guide/opti/g3ela-15-1-teach-read.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you noticed. First, say out loud what baby Despereaux smiles at. Then answer the two questions in full sentences. When you compare two characters, tell one way they’re the same and one way they’re different. For example: Both dogs love bones, but one buries them and one chews them right away.",
+   "chars": 307,
+   "file": "assets/audio/guide/opti/g3ela-15-1-teach-chq.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] This week, you’ll explain how Despereaux changes from the beginning of the book to the end. Today, you plan. Pick one scene for the beginning, one for the middle, and one for the end. For example, a story about a puppy might begin with it chewing shoes and end with it fetching the paper. Watch Clara plan hers.",
+   "chars": 320,
+   "file": "assets/audio/guide/opti/g3ela-15-1-teach-write.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This week, I’m explaining how Despereaux changes. First, I pick one scene for the beginning, one for the middle, and one for the end.",
+   "chars": 133,
+   "file": "assets/audio/guide/demo/g3ela-15-1-ww-1.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Start at the very beginning. What’s Despereaux’s life like in Chapter 1?",
+   "chars": 72,
+   "file": "assets/audio/guide/demo/g3ela-15-1-ww-2.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "His family thinks something is wrong with him. That’s Chapter 1.",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-15-1-ww-3.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "In the middle, he tells the whole Mouse Council no. That’s Chapter 11.",
+   "chars": 70,
+   "file": "assets/audio/guide/demo/g3ela-15-1-ww-4.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "At the end, the princess calls him her knight. That’s Chapter 51.",
+   "chars": 65,
+   "file": "assets/audio/guide/demo/g3ela-15-1-ww-5.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "And you wrote the chapter for each one, so you can find it again. That’s your proof.",
+   "chars": 84,
+   "file": "assets/audio/guide/demo/g3ela-15-1-ww-6.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Pick one scene for the beginning, the middle and the end. Write the chapter for each one.",
+   "chars": 109,
+   "file": "assets/audio/guide/demo/g3ela-15-1-ww-end.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which part will be easiest to find?",
+   "chars": 35,
+   "file": "assets/audio/guide/demo/g3ela-15-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Chapter 1 is a great place to start.",
+   "chars": 42,
+   "file": "assets/audio/guide/demo/g3ela-15-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Look for a moment when he does something brave.",
+   "chars": 53,
+   "file": "assets/audio/guide/demo/g3ela-15-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ooh. Think about what he does in the dungeon.",
+   "chars": 45,
+   "file": "assets/audio/guide/demo/g3ela-15-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Flip through your book and look at the chapter titles. They help you remember.",
+   "chars": 78,
+   "file": "assets/audio/guide/demo/g3ela-15-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demos[0].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a word: singer. Cover the er at the end. Sing is left. Sing is an action, so singer means one who sings.",
+   "chars": 111,
+   "file": "assets/audio/guide/demo/g3ela-15-1-morph-1.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demos[0].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s another: colder. Cover the er. Cold is left. Cold isn’t an action. It describes something. So colder means more cold.",
+   "chars": 124,
+   "file": "assets/audio/guide/demo/g3ela-15-1-morph-2.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demos[0].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So er has two jobs. Look at the base word. An action? Er means one who. A describing word? Er means more.",
+   "chars": 105,
+   "file": "assets/audio/guide/demo/g3ela-15-1-morph-3.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demos[0].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now try one with me.",
+   "chars": 20,
+   "file": "assets/audio/guide/demo/g3ela-15-1-morph-end.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demos[1].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a new word: exhausted. It tells about Despereaux’s mother.",
+   "chars": 65,
+   "file": "assets/audio/guide/demo/g3ela-15-1-vocab-1.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demos[1].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "An ordeal is something long and hard. She just worked very hard to have her babies, and now it’s over.",
+   "chars": 102,
+   "file": "assets/audio/guide/demo/g3ela-15-1-vocab-2.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demos[1].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "After something long and hard, you’d feel very, very tired. So exhausted means very, very tired.",
+   "chars": 96,
+   "file": "assets/audio/guide/demo/g3ela-15-1-vocab-3.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demos[1].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s the trick. Ask what just happened to the character. Now try one with me.",
+   "chars": 79,
+   "file": "assets/audio/guide/demo/g3ela-15-1-vocab-end.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demos[2].clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Here’s a sentence from my story. It’s fine, but I can’t hear how she whispered.",
+   "chars": 79,
+   "file": "assets/audio/guide/demo/g3ela-15-1-gram-1.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demos[2].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Whispered is the action. Ask: how did Wren whisper?",
+   "chars": 51,
+   "file": "assets/audio/guide/demo/g3ela-15-1-gram-2.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demos[2].clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Calmly! Wren whispered calmly to the tomatoes.",
+   "chars": 46,
+   "file": "assets/audio/guide/demo/g3ela-15-1-gram-3.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demos[2].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Calmly tells how she whispered. A word that tells how or when an action happens is an adverb.",
+   "chars": 93,
+   "file": "assets/audio/guide/demo/g3ela-15-1-gram-4.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demos[2].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "An adverb tells more about the action. Ask: how, or when?",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-15-1-gram-end.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demos[3].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a long word: harbor. Look at the a. Right after it comes an r.",
+   "chars": 69,
+   "file": "assets/audio/guide/demo/g3ela-15-1-spell-1.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demos[3].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "The r changes the a. It isn’t short, like in hat. It isn’t long, like in hay. It says ar, like in car. So I keep the a and the r together: har, bor.",
+   "chars": 148,
+   "file": "assets/audio/guide/demo/g3ela-15-1-spell-2.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demos[3].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Bor has an r right after the o, too. It says or, like in corn. Two r-controlled syllables in one word.",
+   "chars": 102,
+   "file": "assets/audio/guide/demo/g3ela-15-1-spell-3.mp3"
+  },
+  {
+   "lesson": "15.1",
+   "kind": "demo",
+   "key": "demos[3].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "A vowel with r right after it? Keep them together. The r changes the sound.",
+   "chars": 75,
+   "file": "assets/audio/guide/demo/g3ela-15-1-spell-end.mp3"
+  },
+  {
+   "lesson": "15.2",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, you reread how Despereaux and Roscuro began. Today, you’ll reread two moments that changed everything. Both of them have soup in them. Here’s something to watch for: how is the soup different the second time?",
+   "chars": 233,
+   "file": "assets/audio/guide/opti/g3ela-15-2-welcome.mp3"
+  },
+  {
+   "lesson": "15.2",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today, reread two turning points. A turning point changes where the whole story goes. For example, in a soccer game, one missed kick can change who wins. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 224,
+   "file": "assets/audio/guide/opti/g3ela-15-2-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "15.2",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. Find the action word. Then ask: does the word that tells how need l, y on the end? For example: The bee buzzed busily. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 232,
+   "file": "assets/audio/guide/opti/g3ela-15-2-teach-dol.mp3"
+  },
+  {
+   "lesson": "15.2",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll match each e, r word to what it means. Cover the e, r, and look at the base word. An action? It means one who. A describing word? It means more. For example, a skater is one who skates.",
+   "chars": 210,
+   "file": "assets/audio/guide/opti/g3ela-15-2-teach-morph.mp3"
+  },
+  {
+   "lesson": "15.2",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll meet four words from Chapters 20 and 51. First, read each sentence and flip its card. Then match each word to its meaning. Here’s a tip: say the word in a sentence about you. For example, if the word is enemy: My cat thinks the vacuum is her enemy.",
+   "chars": 273,
+   "file": "assets/audio/guide/opti/g3ela-15-2-teach-vocab.mp3"
+  },
+  {
+   "lesson": "15.2",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll find the adverb in each sentence. Find the action word first. Then find the word that tells how or when. For example: The baby giggled cheerfully. Giggled is the action. Cheerfully tells how. Then you’ll explain adverbs in your own words.",
+   "chars": 263,
+   "file": "assets/audio/guide/opti/g3ela-15-2-teach-gram.mp3"
+  },
+  {
+   "lesson": "15.2",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll pick the right way to split long words. Find the vowel with an r right after it, and keep them together. For example, garden: gar, den.",
+   "chars": 160,
+   "file": "assets/audio/guide/opti/g3ela-15-2-teach-spell.mp3"
+  },
+  {
+   "lesson": "15.2",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll reread Chapters 20 and 51. Both have Roscuro, the princess, and soup. Read the Pause and Think question first. It’s at the end of Chapter 20, when Roscuro falls. Stop there and say your answer out loud. Then read Chapter 51.",
+   "chars": 237,
+   "file": "assets/audio/guide/opti/g3ela-15-2-teach-read.mp3"
+  },
+  {
+   "lesson": "15.2",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud what the princess offers Roscuro. Then answer the two questions in full sentences. When you tell what something caused, use because. For example: Because the dog chased the cat, the vase fell and broke.",
+   "chars": 252,
+   "file": "assets/audio/guide/opti/g3ela-15-2-teach-chq.mp3"
+  },
+  {
+   "lesson": "15.2",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Last time, you planned. Today, you turn your plan into sentences. Start each part with a time word: at the beginning, in the middle, at the end. For example: At the beginning, the puppy chewed everything. Watch Clara draft hers.",
+   "chars": 237,
+   "file": "assets/audio/guide/opti/g3ela-15-2-teach-write.mp3"
+  },
+  {
+   "lesson": "15.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Today I turn my plan into sentences. I start each part with a time word.",
+   "chars": 72,
+   "file": "assets/audio/guide/demo/g3ela-15-2-ww-1.mp3"
+  },
+  {
+   "lesson": "15.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "At the beginning, his family thinks something is wrong with him. Then I added what they notice: his eyes are open, and his ears are too big. That’s proof from Chapter 1.",
+   "chars": 169,
+   "file": "assets/audio/guide/demo/g3ela-15-2-ww-2.mp3"
+  },
+  {
+   "lesson": "15.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "See her time words? At the beginning tells the reader exactly where we are in the book.",
+   "chars": 87,
+   "file": "assets/audio/guide/demo/g3ela-15-2-ww-3.mp3"
+  },
+  {
+   "lesson": "15.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "In the middle, he is brave.",
+   "chars": 27,
+   "file": "assets/audio/guide/demo/g3ela-15-2-ww-4.mp3"
+  },
+  {
+   "lesson": "15.2",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "At the end, he finds the princess, and she calls him her knight. And my last sentence says how he changes, from what to what.",
+   "chars": 125,
+   "file": "assets/audio/guide/demo/g3ela-15-2-ww-5.mp3"
+  },
+  {
+   "lesson": "15.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write two or three sentences for each part. Start each part with a time word.",
+   "chars": 97,
+   "file": "assets/audio/guide/demo/g3ela-15-2-ww-end.mp3"
+  },
+  {
+   "lesson": "15.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which part will you write first?",
+   "chars": 32,
+   "file": "assets/audio/guide/demo/g3ela-15-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "15.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Start with At the beginning, and add one thing that happens.",
+   "chars": 66,
+   "file": "assets/audio/guide/demo/g3ela-15-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "15.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Start with In the middle, and tell what he does.",
+   "chars": 54,
+   "file": "assets/audio/guide/demo/g3ela-15-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "15.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ooh. Start with At the end, and say how he’s different now.",
+   "chars": 59,
+   "file": "assets/audio/guide/demo/g3ela-15-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "15.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Start at the beginning. Look at your plan, and turn the first line into a sentence.",
+   "chars": 83,
+   "file": "assets/audio/guide/demo/g3ela-15-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "15.3",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Today is Reader’s Theater. You’ll pick one scene and read it out loud, like an actor. You can be the Mouse Council, Despereaux’s father, or the princess. Here’s something to think about: how does each character sound?",
+   "chars": 231,
+   "file": "assets/audio/guide/opti/g3ela-15-3-welcome.mp3"
+  },
+  {
+   "lesson": "15.3",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today is Reader’s Theater! You’ll read one scene out loud, like an actor. Figure out how each character feels, and let your voice show it. For example, a scared character might talk fast and quiet, and a proud one might talk slow and loud. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 310,
+   "file": "assets/audio/guide/opti/g3ela-15-3-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "15.3",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. This one has talking and an adverb. Put quotation marks around the exact words, and a comma inside the closing marks. For example: Let’s go, Kai said eagerly, with quotation marks around Let’s go. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 310,
+   "file": "assets/audio/guide/opti/g3ela-15-3-teach-dol.mp3"
+  },
+  {
+   "lesson": "15.3",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll build e, r words. Read the base word and the meaning. Then put them together. For example: paint plus e, r is painter, one who paints.",
+   "chars": 159,
+   "file": "assets/audio/guide/opti/g3ela-15-3-teach-morph.mp3"
+  },
+  {
+   "lesson": "15.3",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll meet four big words again. You saw them earlier in the book. Read each sentence, flip the card, and then match each word to its meaning. Here’s a tip: think about who says the word. For example, Roscuro says revenge, and Roscuro is angry.",
+   "chars": 263,
+   "file": "assets/audio/guide/opti/g3ela-15-3-teach-vocab.mp3"
+  },
+  {
+   "lesson": "15.3",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll pick the sentence with the adverb written the right way. Read both out loud. For example: The fox ran swift, or the fox ran swiftly? It ran swiftly, because the word tells how it ran.",
+   "chars": 208,
+   "file": "assets/audio/guide/opti/g3ela-15-3-teach-gram.mp3"
+  },
+  {
+   "lesson": "15.3",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll find the first syllable in long words. Find the vowel with an r right after it. The first syllable ends right after the r. For example, barber: bar, ber. The first syllable is bar. Then you’ll explain r-controlled syllables in your own words.",
+   "chars": 267,
+   "file": "assets/audio/guide/opti/g3ela-15-3-teach-spell.mp3"
+  },
+  {
+   "lesson": "15.3",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today is Reader’s Theater. Pick one of the three scenes. Read the Pause and Think question first. Then read your scene three times: once to yourself, and twice out loud. Give each character their own voice. Then record it.",
+   "chars": 222,
+   "file": "assets/audio/guide/opti/g3ela-15-3-teach-read.mp3"
+  },
+  {
+   "lesson": "15.3",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now tell about your performance. First, say out loud which scene you picked. Then answer the two questions in full sentences. When you tell how you used your voice, give the reason. For example: I whispered Lester’s line, because he was scared and sorry.",
+   "chars": 254,
+   "file": "assets/audio/guide/opti/g3ela-15-3-teach-chq.mp3"
+  },
+  {
+   "lesson": "15.3",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Last time, you drafted. Today, you revise. Read your draft out loud, and listen for a part that sounds empty. Then name the real scene. For example, he was nice becomes he shared his lunch with the new kid. Watch Clara revise hers.",
+   "chars": 240,
+   "file": "assets/audio/guide/opti/g3ela-15-3-teach-write.mp3"
+  },
+  {
+   "lesson": "15.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I read my draft out loud. One part sounds kind of empty.",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-15-3-ww-1.mp3"
+  },
+  {
+   "lesson": "15.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Brave how? Brave could mean a hundred things. Which scene shows it?",
+   "chars": 67,
+   "file": "assets/audio/guide/demo/g3ela-15-3-ww-2.mp3"
+  },
+  {
+   "lesson": "15.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "In the middle, he tells the whole Mouse Council he won’t take back his love for the princess, even though they send him to the dungeon. That’s Chapter 11.",
+   "chars": 154,
+   "file": "assets/audio/guide/demo/g3ela-15-3-ww-3.mp3"
+  },
+  {
+   "lesson": "15.3",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now a reader can see it happen. And the chapter shows where to find it.",
+   "chars": 71,
+   "file": "assets/audio/guide/demo/g3ela-15-3-ww-4.mp3"
+  },
+  {
+   "lesson": "15.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Read your draft out loud. Find a part that’s too general, and name the real scene.",
+   "chars": 102,
+   "file": "assets/audio/guide/demo/g3ela-15-3-ww-end.mp3"
+  },
+  {
+   "lesson": "15.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which part of your draft needs a real scene?",
+   "chars": 44,
+   "file": "assets/audio/guide/demo/g3ela-15-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "15.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. What happens in Chapter 1 that shows it?",
+   "chars": 46,
+   "file": "assets/audio/guide/demo/g3ela-15-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "15.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Look for a moment when he chooses something hard.",
+   "chars": 55,
+   "file": "assets/audio/guide/demo/g3ela-15-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "15.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ooh. What does he do in the dungeon? Name it.",
+   "chars": 45,
+   "file": "assets/audio/guide/demo/g3ela-15-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "15.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Then check your last sentence. Does it say from what, to what?",
+   "chars": 69,
+   "file": "assets/audio/guide/demo/g3ela-15-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "15.4",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, you read a scene out loud like an actor. Today, you finish your explanation of how Despereaux changes. Here’s something to think about: if baby Despereaux from Chapter 1 could meet the Despereaux from the end, what would he notice?",
+   "chars": 256,
+   "file": "assets/audio/guide/opti/g3ela-15-4-welcome.mp3"
+  },
+  {
+   "lesson": "15.4",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] You know this whole book now. Today, look across it, from the first page to the last. For example, if you looked at your baby pictures and then a picture of you today, you’d see how much you changed. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 270,
+   "file": "assets/audio/guide/opti/g3ela-15-4-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "15.4",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. Find the word that tells how. Does it need l, y? For example: The wind blew softly. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 197,
+   "file": "assets/audio/guide/opti/g3ela-15-4-teach-dol.mp3"
+  },
+  {
+   "lesson": "15.4",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Read each meaning, and pick the word that matches. If it says one who, look for e, r after an action. If it says more, look for e, r after a describing word. For example: one who skates is a skater.",
+   "chars": 216,
+   "file": "assets/audio/guide/opti/g3ela-15-4-teach-morph.mp3"
+  },
+  {
+   "lesson": "15.4",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll meet four words about how a character changes. Match each word to its meaning. Then you’ll use two of them in sentences about Despereaux. Here’s a tip: say your sentence out loud first, then write it. For example, if the word is loyal: My dog is loyal. He waits for me every day.",
+   "chars": 304,
+   "file": "assets/audio/guide/opti/g3ela-15-4-teach-vocab.mp3"
+  },
+  {
+   "lesson": "15.4",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Each sentence has one adverb mistake. Find the action, then ask how it happened. If the word that tells how is missing its l, y, or is spelled wrong, tap it. For example: She smiled warm. Warm should be warmly.",
+   "chars": 228,
+   "file": "assets/audio/guide/opti/g3ela-15-4-teach-gram.mp3"
+  },
+  {
+   "lesson": "15.4",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll sort long words by their r sound. Say the first syllable. Is it ar, like car? Or, like corn? Or the er sound, like her? For example, garlic starts with gar, so it goes with car.",
+   "chars": 202,
+   "file": "assets/audio/guide/opti/g3ela-15-4-teach-spell.mp3"
+  },
+  {
+   "lesson": "15.4",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll look back across the whole book. Open your book to the chapters in your plan, and reread each scene. Read the Pause and Think question first. Stop after your middle scene, and say your answer out loud.",
+   "chars": 214,
+   "file": "assets/audio/guide/opti/g3ela-15-4-teach-read.mp3"
+  },
+  {
+   "lesson": "15.4",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud what Despereaux’s family thinks of him in Chapter 1. Then answer the two questions in full sentences. When something stands for a bigger idea, tell what it stands for and why. For example: In my favorite movie, the lighthouse stands for home, because it always shows the way back.",
+   "chars": 330,
+   "file": "assets/audio/guide/opti/g3ela-15-4-teach-chq.mp3"
+  },
+  {
+   "lesson": "15.4",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today, you write your final copy. First, add a title that tells the change. Then write your whole explanation neatly, with all your fixes. Your last sentence should say from what, to what. For example: Sam changed from a kid who hated reading to a kid who reads every night. Watch Clara finish hers.",
+   "chars": 308,
+   "file": "assets/audio/guide/opti/g3ela-15-4-teach-write.mp3"
+  },
+  {
+   "lesson": "15.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This is my final copy. I just need a title and a strong last sentence.",
+   "chars": 70,
+   "file": "assets/audio/guide/demo/g3ela-15-4-ww-1.mp3"
+  },
+  {
+   "lesson": "15.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "My Story could be the name of anything. What is your explanation about?",
+   "chars": 71,
+   "file": "assets/audio/guide/demo/g3ela-15-4-ww-2.mp3"
+  },
+  {
+   "lesson": "15.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "The Mouse Who Became a Knight. That tells the whole change in one title.",
+   "chars": 72,
+   "file": "assets/audio/guide/demo/g3ela-15-4-ww-3.mp3"
+  },
+  {
+   "lesson": "15.4",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now the last sentence. Changes from what, to what? Say both.",
+   "chars": 60,
+   "file": "assets/audio/guide/demo/g3ela-15-4-ww-4.mp3"
+  },
+  {
+   "lesson": "15.4",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "So Despereaux changes from a mouse nobody believed in to a brave knight.",
+   "chars": 72,
+   "file": "assets/audio/guide/demo/g3ela-15-4-ww-5.mp3"
+  },
+  {
+   "lesson": "15.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Add a title. Write your final copy neatly, and make your last sentence say from what, to what.",
+   "chars": 114,
+   "file": "assets/audio/guide/demo/g3ela-15-4-ww-end.mp3"
+  },
+  {
+   "lesson": "15.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Who will you read your final copy to?",
+   "chars": 37,
+   "file": "assets/audio/guide/demo/g3ela-15-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "15.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Ask them if they’ve read the book. If not, you just told them the whole story!",
+   "chars": 85,
+   "file": "assets/audio/guide/demo/g3ela-15-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "15.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Perfect. Ask them which part surprised them.",
+   "chars": 44,
+   "file": "assets/audio/guide/demo/g3ela-15-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "15.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "That counts! Pets are great listeners.",
+   "chars": 38,
+   "file": "assets/audio/guide/demo/g3ela-15-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "15.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "That works. Read it out loud, and listen like a reader.",
+   "chars": 55,
+   "file": "assets/audio/guide/demo/g3ela-15-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 14437
+}

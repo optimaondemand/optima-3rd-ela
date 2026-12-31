@@ -1,0 +1,128 @@
+{
+ "week": 19,
+ "model": "eleven_v4",
+ "takes": 1,
+ "clips": [
+  {
+   "lesson": "19.1",
+   "kind": "word",
+   "key": "scheme",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "scheme",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-scheme.mp3"
+  },
+  {
+   "lesson": "19.1",
+   "kind": "word",
+   "key": "flummox",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "flummox",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-flummox.mp3"
+  },
+  {
+   "lesson": "19.1",
+   "kind": "word",
+   "key": "amiss",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "amiss",
+   "chars": 5,
+   "file": "assets/audio/words/g3ela-word-amiss.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "word",
+   "key": "obliged",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "obliged",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-obliged.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "word",
+   "key": "scoundrel",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "scoundrel",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-scoundrel.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "word",
+   "key": "scribblement",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "scribblement",
+   "chars": 12,
+   "file": "assets/audio/words/g3ela-word-scribblement.mp3"
+  },
+  {
+   "lesson": "19.3",
+   "kind": "word",
+   "key": "mulishness",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "mulishness",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-mulishness.mp3"
+  },
+  {
+   "lesson": "19.3",
+   "kind": "word",
+   "key": "defiant",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "defiant",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-defiant.mp3"
+  },
+  {
+   "lesson": "19.3",
+   "kind": "word",
+   "key": "parley",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "parley",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-parley.mp3"
+  },
+  {
+   "lesson": "19.3",
+   "kind": "word",
+   "key": "contrary",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "contrary",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-contrary.mp3"
+  },
+  {
+   "lesson": "19.4",
+   "kind": "word",
+   "key": "fathom",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "fathom",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-fathom.mp3"
+  },
+  {
+   "lesson": "19.4",
+   "kind": "word",
+   "key": "angling",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "angling",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-angling.mp3"
+  }
+ ],
+ "total_chars": 90
+}

@@ -1,0 +1,38 @@
+{
+ "week": 28,
+ "model": "eleven_v4",
+ "takes": 1,
+ "clips": [
+  {
+   "lesson": "28.1",
+   "kind": "word",
+   "key": "symbol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "symbol",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-symbol.mp3"
+  },
+  {
+   "lesson": "28.1",
+   "kind": "word",
+   "key": "contraction",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "contraction",
+   "chars": 11,
+   "file": "assets/audio/words/g3ela-word-contraction.mp3"
+  },
+  {
+   "lesson": "28.1",
+   "kind": "word",
+   "key": "possessive",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "possessive",
+   "chars": 10,
+   "file": "assets/audio/words/g3ela-word-possessive.mp3"
+  }
+ ],
+ "total_chars": 27
+}

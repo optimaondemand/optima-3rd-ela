@@ -1,0 +1,462 @@
+{
+ "week": 20,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "20.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This is my example. But something’s missing.",
+   "chars": 44,
+   "file": "assets/audio/guide/demo/g3ela-20-1-ww-1.mp3"
+  },
+  {
+   "lesson": "20.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Which chapter? And what exactly does he do? A reader can’t go find it.",
+   "chars": 70,
+   "file": "assets/audio/guide/demo/g3ela-20-1-ww-2.mp3"
+  },
+  {
+   "lesson": "20.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "So I named the chapter and said exactly what he does.",
+   "chars": 53,
+   "file": "assets/audio/guide/demo/g3ela-20-1-ww-3.mp3"
+  },
+  {
+   "lesson": "20.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "And I added what happens next. Then he gets angry when Jemmy won’t cry.",
+   "chars": 71,
+   "file": "assets/audio/guide/demo/g3ela-20-1-ww-4.mp3"
+  },
+  {
+   "lesson": "20.1",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now any reader can open the book to Chapter 2 and check.",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-20-1-ww-5.mp3"
+  },
+  {
+   "lesson": "20.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Find one example and anchor it to a chapter.",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-20-1-ww-end.mp3"
+  },
+  {
+   "lesson": "20.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "How will you find the chapter for your example?",
+   "chars": 47,
+   "file": "assets/audio/guide/demo/g3ela-20-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "20.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Each chapter starts with a number and a title.",
+   "chars": 52,
+   "file": "assets/audio/guide/demo/g3ela-20-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "20.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Smart. Your notebook might already have it.",
+   "chars": 43,
+   "file": "assets/audio/guide/demo/g3ela-20-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "20.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Then flip back to make sure you’re right.",
+   "chars": 47,
+   "file": "assets/audio/guide/demo/g3ela-20-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "20.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Look for your character’s name in the chapters you read.",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-20-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "20.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This is my conclusion. It’s fine, but it doesn’t make you think.",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-20-2-ww-1.mp3"
+  },
+  {
+   "lesson": "20.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Try ending with a question. A question keeps the reader thinking after they stop reading.",
+   "chars": 89,
+   "file": "assets/audio/guide/demo/g3ela-20-2-ww-2.mp3"
+  },
+  {
+   "lesson": "20.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "If no one ever teaches a prince to care about others, what kind of king will he become?",
+   "chars": 87,
+   "file": "assets/audio/guide/demo/g3ela-20-2-ww-3.mp3"
+  },
+  {
+   "lesson": "20.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now that’s an ending. It makes the reader wonder.",
+   "chars": 49,
+   "file": "assets/audio/guide/demo/g3ela-20-2-ww-4.mp3"
+  },
+  {
+   "lesson": "20.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. End with a question or an If sentence.",
+   "chars": 58,
+   "file": "assets/audio/guide/demo/g3ela-20-2-ww-end.mp3"
+  },
+  {
+   "lesson": "20.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "How will you end yours?",
+   "chars": 23,
+   "file": "assets/audio/guide/demo/g3ela-20-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "20.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Ask something your reader will keep thinking about.",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-20-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "20.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. If he never learns this, then what happens?",
+   "chars": 49,
+   "file": "assets/audio/guide/demo/g3ela-20-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "20.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Tell what the whole story shows.",
+   "chars": 39,
+   "file": "assets/audio/guide/demo/g3ela-20-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "20.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Try a question. What do you wonder about your character?",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-20-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "20.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Time to edit. I go down my checklist, one line at a time.",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-20-3-ww-1.mp3"
+  },
+  {
+   "lesson": "20.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Check one: names get capitals. Is this one right?",
+   "chars": 49,
+   "file": "assets/audio/guide/demo/g3ela-20-3-ww-2.mp3"
+  },
+  {
+   "lesson": "20.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Prince is part of his name, so it needs a capital P.",
+   "chars": 52,
+   "file": "assets/audio/guide/demo/g3ela-20-3-ww-3.mp3"
+  },
+  {
+   "lesson": "20.3",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Check two: when but joins two sentences, it needs a comma in front.",
+   "chars": 67,
+   "file": "assets/audio/guide/demo/g3ela-20-3-ww-4.mp3"
+  },
+  {
+   "lesson": "20.3",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "So I put a comma before but.",
+   "chars": 28,
+   "file": "assets/audio/guide/demo/g3ela-20-3-ww-5.mp3"
+  },
+  {
+   "lesson": "20.3",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Two mistakes found, two fixed.",
+   "chars": 30,
+   "file": "assets/audio/guide/demo/g3ela-20-3-ww-6.mp3"
+  },
+  {
+   "lesson": "20.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Go down the checklist and fix what you find.",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-20-3-ww-end.mp3"
+  },
+  {
+   "lesson": "20.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which checklist line will you check first?",
+   "chars": 42,
+   "file": "assets/audio/guide/demo/g3ela-20-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "20.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Look at the start of every sentence and every name.",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-20-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "20.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Find each and, but, and so first.",
+   "chars": 39,
+   "file": "assets/audio/guide/demo/g3ela-20-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "20.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Every sentence needs a period or a question mark.",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-20-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "20.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Start with capitals. They’re the easiest to spot.",
+   "chars": 49,
+   "file": "assets/audio/guide/demo/g3ela-20-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "20.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Here’s my paragraph. I’ll find each part.",
+   "chars": 41,
+   "file": "assets/audio/guide/demo/g3ela-20-4-ww-1.mp3"
+  },
+  {
+   "lesson": "20.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Claim?",
+   "chars": 6,
+   "file": "assets/audio/guide/demo/g3ela-20-4-ww-2.mp3"
+  },
+  {
+   "lesson": "20.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Yes. Reason and example are right after it.",
+   "chars": 43,
+   "file": "assets/audio/guide/demo/g3ela-20-4-ww-3.mp3"
+  },
+  {
+   "lesson": "20.4",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "The other side?",
+   "chars": 15,
+   "file": "assets/audio/guide/demo/g3ela-20-4-ww-4.mp3"
+  },
+  {
+   "lesson": "20.4",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Yes. And my conclusion ends with a question.",
+   "chars": 44,
+   "file": "assets/audio/guide/demo/g3ela-20-4-ww-5.mp3"
+  },
+  {
+   "lesson": "20.4",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I’m proudest of my question. Next time, I’d add a second example.",
+   "chars": 65,
+   "file": "assets/audio/guide/demo/g3ela-20-4-ww-6.mp3"
+  },
+  {
+   "lesson": "20.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Find all five parts. Then write what you’re proud of and what you’d make better.",
+   "chars": 100,
+   "file": "assets/audio/guide/demo/g3ela-20-4-ww-end.mp3"
+  },
+  {
+   "lesson": "20.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What are you proudest of?",
+   "chars": 25,
+   "file": "assets/audio/guide/demo/g3ela-20-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "20.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. A clear claim makes everything else easier.",
+   "chars": 49,
+   "file": "assets/audio/guide/demo/g3ela-20-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "20.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Proof from the book is what makes an opinion strong.",
+   "chars": 59,
+   "file": "assets/audio/guide/demo/g3ela-20-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "20.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Endings are hard, so be proud.",
+   "chars": 36,
+   "file": "assets/audio/guide/demo/g3ela-20-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "20.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Read it out loud. The sentence you like hearing most is your answer.",
+   "chars": 68,
+   "file": "assets/audio/guide/demo/g3ela-20-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 2315
+}

@@ -1,0 +1,411 @@
+{
+ "week": 30,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ"
+ },
+ "clips": [
+  {
+   "lesson": "30.1",
+   "kind": "teach",
+   "key": "g3ela-30-1-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions, in full sentences. One, how the statues coming alive connects to the winter and the stone. Two, how Edmund is different in the battle. Three, what the crowning shows about the theme. Start with: the ending shows that.",
+   "chars": 234,
+   "file": "assets/audio/guide/opti/g3ela-30-1-teach-chq.mp3"
+  },
+  {
+   "lesson": "30.1",
+   "kind": "teach",
+   "key": "g3ela-30-1-teach-copia",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's copia: one idea, said many ways. Let me try a different sentence first. Lucy laughed. Box one, change the opener: In the noisy courtyard, Lucy laughed. Box two, a stronger verb: Lucy giggled. Box three, add a detail: Lucy laughed at the giant's tiny handkerchief. Now it's your turn, one box at a time. If you get stuck, tap Show one way.",
+   "chars": 354,
+   "file": "assets/audio/guide/opti/g3ela-30-1-teach-copia.mp3"
+  },
+  {
+   "lesson": "30.1",
+   "kind": "teach",
+   "key": "g3ela-30-1-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. When the four thrones were filled at Cair Paravel, the prophecy of Narnia came true. When starts the sentence with a capital. Cair Paravel and Narnia are names, so they get capitals, and a comma closes the opening part. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 349,
+   "file": "assets/audio/guide/opti/g3ela-30-1-teach-dol.mp3"
+  },
+  {
+   "lesson": "30.1",
+   "kind": "teach",
+   "key": "g3ela-30-1-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read Chapters 16 and 17, the last two chapters of the book, with your lens in mind. There is a battle, but it is short, and it ends well. Then try the Truth Watch and the three questions.",
+   "chars": 187,
+   "file": "assets/audio/guide/opti/g3ela-30-1-teach-read.mp3"
+  },
+  {
+   "lesson": "30.1",
+   "kind": "teach",
+   "key": "g3ela-30-1-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's this week's reading tip. An ending often answers a question the beginning asked. Watch what Chapters 16 and 17 settle, and how that shows the big lesson. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 263,
+   "file": "assets/audio/guide/opti/g3ela-30-1-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "30.1",
+   "kind": "teach",
+   "key": "g3ela-30-1-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you revise with the ending. Clara added proof from the last chapter: Edmund, once a traitor, is crowned a king. Add two sentences from Chapter 16 or 17 to yours.",
+   "chars": 167,
+   "file": "assets/audio/guide/opti/g3ela-30-1-teach-write.mp3"
+  },
+  {
+   "lesson": "30.2",
+   "kind": "teach",
+   "key": "g3ela-30-2-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions, in full sentences. One, three moments from different chapters that prove the same theme. Two, Edmund at the beginning and at the end. Three, the one moment that proves your theme best.",
+   "chars": 201,
+   "file": "assets/audio/guide/opti/g3ela-30-2-teach-chq.mp3"
+  },
+  {
+   "lesson": "30.2",
+   "kind": "teach",
+   "key": "g3ela-30-2-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. The battle was over in a few minutes, and Peter and Aslan shook hands. The starts with a capital. A comma comes before and, because it joins two complete thoughts. Peter and Aslan are names. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 320,
+   "file": "assets/audio/guide/opti/g3ela-30-2-teach-dol.mp3"
+  },
+  {
+   "lesson": "30.2",
+   "kind": "teach",
+   "key": "g3ela-30-2-teach-poem",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[curious] Here's a poem by Sara Teasdale. Read it out loud. Find the fire that sways and sings. What kind of figurative language is that? Answer out loud.",
+   "chars": 154,
+   "file": "assets/audio/guide/opti/g3ela-30-2-teach-poem.mp3"
+  },
+  {
+   "lesson": "30.2",
+   "kind": "teach",
+   "key": "g3ela-30-2-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "No new chapters today. Look back through the whole book, from Lucy's first trip through the wardrobe to the crowning. Then try the Truth Watch, and watch my video in the Read Like a Writer box.",
+   "chars": 193,
+   "file": "assets/audio/guide/opti/g3ela-30-2-teach-read.mp3"
+  },
+  {
+   "lesson": "30.2",
+   "kind": "teach",
+   "key": "g3ela-30-2-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. Look back from the first chapter to the last. What changed? That change points to the theme. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 223,
+   "file": "assets/audio/guide/opti/g3ela-30-2-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "30.2",
+   "kind": "teach",
+   "key": "g3ela-30-2-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you edit. Check your capitals, your apostrophes and your commas, like an editor. Then read your response out loud once, and write the fixed version.",
+   "chars": 154,
+   "file": "assets/audio/guide/opti/g3ela-30-2-teach-write.mp3"
+  },
+  {
+   "lesson": "30.3",
+   "kind": "teach",
+   "key": "g3ela-30-3-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Four questions today. One, a short paragraph about the whole book. Two, why the ending goes back through the wardrobe. Three, the reading skill that helped you most. Four, try a spelling and grammar checker on your writing.",
+   "chars": 223,
+   "file": "assets/audio/guide/opti/g3ela-30-3-teach-chq.mp3"
+  },
+  {
+   "lesson": "30.3",
+   "kind": "teach",
+   "key": "g3ela-30-3-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. The four rulers hunted the White Stag one day, but they never caught it. White Stag is a name, so both words get capitals. A comma comes before but. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 278,
+   "file": "assets/audio/guide/opti/g3ela-30-3-teach-dol.mp3"
+  },
+  {
+   "lesson": "30.3",
+   "kind": "teach",
+   "key": "g3ela-30-3-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "No new chapters today. Look back at the very last pages, when the kings and queens find the lamp-post. Then try the Truth Watch and the four questions.",
+   "chars": 151,
+   "file": "assets/audio/guide/opti/g3ela-30-3-teach-read.mp3"
+  },
+  {
+   "lesson": "30.3",
+   "kind": "teach",
+   "key": "g3ela-30-3-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. The book ends where it began, at the wardrobe. Think about why Lewis brings the children all the way back. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 237,
+   "file": "assets/audio/guide/opti/g3ela-30-3-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "30.3",
+   "kind": "teach",
+   "key": "g3ela-30-3-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you get ready to publish. Clara changed one weak word and gave her response a title. Give yours a title, and make one last improvement.",
+   "chars": 141,
+   "file": "assets/audio/guide/opti/g3ela-30-3-teach-write.mp3"
+  },
+  {
+   "lesson": "30.4",
+   "kind": "teach",
+   "key": "g3ela-30-4-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions to finish the book, in full sentences. One, your best theme statement. Two, the moment that mattered most to you. Three, why readers still love this book.",
+   "chars": 170,
+   "file": "assets/audio/guide/opti/g3ela-30-4-teach-chq.mp3"
+  },
+  {
+   "lesson": "30.4",
+   "kind": "teach",
+   "key": "g3ela-30-4-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. The Magician's Nephew was written by C.S. Lewis, and it tells how Narnia began. The important words in a book title get capitals. C.S. has a capital and a period for each letter. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 308,
+   "file": "assets/audio/guide/opti/g3ela-30-4-teach-dol.mp3"
+  },
+  {
+   "lesson": "30.4",
+   "kind": "teach",
+   "key": "g3ela-30-4-teach-poem",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Your last poem job: be a detective. Find a metaphor, a personification and a hyperbole in Teasdale's poem. Say each one out loud.",
+   "chars": 129,
+   "file": "assets/audio/guide/opti/g3ela-30-4-teach-poem.mp3"
+  },
+  {
+   "lesson": "30.4",
+   "kind": "teach",
+   "key": "g3ela-30-4-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "No new chapters today. This is your last day with the book. Look back for your strongest proof from the beginning, the middle and the end. Then try the Truth Watch and the three questions.",
+   "chars": 188,
+   "file": "assets/audio/guide/opti/g3ela-30-4-teach-read.mp3"
+  },
+  {
+   "lesson": "30.4",
+   "kind": "teach",
+   "key": "g3ela-30-4-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. A strong theme fits the beginning, the middle and the end of a book. Test yours one last time. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 225,
+   "file": "assets/audio/guide/opti/g3ela-30-4-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "30.4",
+   "kind": "teach",
+   "key": "g3ela-30-4-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Last step: publish. Clara read hers out loud one more time and changed one last word. Read yours, fix one thing, and write your finished response.",
+   "chars": 146,
+   "file": "assets/audio/guide/opti/g3ela-30-4-teach-write.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-4rules",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about the four questions. Tap Check yourself. Then tap every word that is wrong.",
+   "chars": 86,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-4rules.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-cap5",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap Now check your thinking. Then tap the five words that need a capital.",
+   "chars": 73,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-cap5.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-edit3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the before and after. Fix the sentence in the gray box.",
+   "chars": 60,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-edit3.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-pass6",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Fix it in passes. Then tap all five words that need fixing.",
+   "chars": 59,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-pass6.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-look-book",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back through the whole book. Then try the Truth Watch below.",
+   "chars": 65,
+   "file": "assets/audio/guide/opti/g3ela-how-look-book.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-morph-rev1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about the question. Tap See if you cracked it. Type the missing part in each box.",
+   "chars": 87,
+   "file": "assets/audio/guide/opti/g3ela-how-morph-rev1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-poem-3tools",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the poem out loud. Find the fire that sings, and name the tool.",
+   "chars": 68,
+   "file": "assets/audio/guide/opti/g3ela-how-poem-3tools.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-poem-label",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find a metaphor, a personification and a hyperbole. Say each one out loud.",
+   "chars": 74,
+   "file": "assets/audio/guide/opti/g3ela-how-poem-label.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-rev1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about the questions. Tap Now name the pattern. Then sort all nine words.",
+   "chars": 78,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-rev1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-syl2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the rule. Tap every silent-e, vowel-team or r-controlled word.",
+   "chars": 67,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-syl2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-syl4",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Roll the dice. Split the word and name its syllable types. Then check.",
+   "chars": 70,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-syl4.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-statues",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the word on the statue. Tap the right answer. A right answer breathes life into the statue, and it fills with color.",
+   "chars": 121,
+   "file": "assets/audio/guide/opti/g3ela-how-statues.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-vsentence-end",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Choose one word. Write one sentence about the ending and the theme.",
+   "chars": 67,
+   "file": "assets/audio/guide/opti/g3ela-how-vsentence-end.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-fin1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Add two sentences from Chapter 16 or 17 to your response.",
+   "chars": 57,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-fin1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-fin2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Edit your response for capitals, apostrophes and commas.",
+   "chars": 56,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-fin2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-fin3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Give your response a title, and make one last improvement.",
+   "chars": 58,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-fin3.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-fin4",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Write your finished response: title, theme, proof from three chapters, closing.",
+   "chars": 79,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-fin4.mp3"
+  }
+ ],
+ "total_chars": 6220
+}

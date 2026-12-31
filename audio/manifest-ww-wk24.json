@@ -1,0 +1,482 @@
+{
+ "week": 24,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "24.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My draft has only two sentences. It needs all four parts.",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-24-1-ww-1.mp3"
+  },
+  {
+   "lesson": "24.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "That’s a start on detail one. What else did servants do?",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-24-1-ww-2.mp3"
+  },
+  {
+   "lesson": "24.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "They cooked meals, cleaned the castle, and cared for the horses.",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-24-1-ww-3.mp3"
+  },
+  {
+   "lesson": "24.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Detail two, from Servants and Apprentices: many children started helping with work by age seven or eight.",
+   "chars": 105,
+   "file": "assets/audio/guide/demo/g3ela-24-1-ww-4.mp3"
+  },
+  {
+   "lesson": "24.1",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "And my closing: without servants, a castle could not have run.",
+   "chars": 62,
+   "file": "assets/audio/guide/demo/g3ela-24-1-ww-5.mp3"
+  },
+  {
+   "lesson": "24.1",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Topic sentence, two details, closing. All four parts.",
+   "chars": 53,
+   "file": "assets/audio/guide/demo/g3ela-24-1-ww-6.mp3"
+  },
+  {
+   "lesson": "24.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write all four parts.",
+   "chars": 41,
+   "file": "assets/audio/guide/demo/g3ela-24-1-ww-end.mp3"
+  },
+  {
+   "lesson": "24.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which part will you write first?",
+   "chars": 32,
+   "file": "assets/audio/guide/demo/g3ela-24-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "24.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. It’s already in your plan.",
+   "chars": 32,
+   "file": "assets/audio/guide/demo/g3ela-24-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "24.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Then write the topic sentence above it.",
+   "chars": 45,
+   "file": "assets/audio/guide/demo/g3ela-24-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "24.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Interesting. Just make sure it doesn’t copy the topic sentence.",
+   "chars": 63,
+   "file": "assets/audio/guide/demo/g3ela-24-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "24.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Start at the top of your plan and go in order.",
+   "chars": 46,
+   "file": "assets/audio/guide/demo/g3ela-24-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "24.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I read my paragraph out loud, and something sounded wrong.",
+   "chars": 58,
+   "file": "assets/audio/guide/demo/g3ela-24-2-ww-1.mp3"
+  },
+  {
+   "lesson": "24.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Is this sentence about servants? Ask it: do you prove my big idea?",
+   "chars": 66,
+   "file": "assets/audio/guide/demo/g3ela-24-2-ww-2.mp3"
+  },
+  {
+   "lesson": "24.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "No. It’s about knights. So I cut it.",
+   "chars": 36,
+   "file": "assets/audio/guide/demo/g3ela-24-2-ww-3.mp3"
+  },
+  {
+   "lesson": "24.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Then I added a detail that does fit: some cared for the horses in the stables.",
+   "chars": 78,
+   "file": "assets/audio/guide/demo/g3ela-24-2-ww-4.mp3"
+  },
+  {
+   "lesson": "24.2",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "That one stays on topic. It’s about servants’ work.",
+   "chars": 51,
+   "file": "assets/audio/guide/demo/g3ela-24-2-ww-5.mp3"
+  },
+  {
+   "lesson": "24.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Ask each sentence if it proves your big idea.",
+   "chars": 65,
+   "file": "assets/audio/guide/demo/g3ela-24-2-ww-end.mp3"
+  },
+  {
+   "lesson": "24.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "How will you check each sentence?",
+   "chars": 33,
+   "file": "assets/audio/guide/demo/g3ela-24-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "24.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. A sentence that doesn’t fit often sounds like a sudden turn.",
+   "chars": 66,
+   "file": "assets/audio/guide/demo/g3ela-24-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "24.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Ask each one: do you prove my big idea?",
+   "chars": 45,
+   "file": "assets/audio/guide/demo/g3ela-24-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "24.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Ask which sentence seemed to be about something else.",
+   "chars": 60,
+   "file": "assets/audio/guide/demo/g3ela-24-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "24.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Read your topic sentence first. Then check each sentence against it.",
+   "chars": 68,
+   "file": "assets/audio/guide/demo/g3ela-24-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "24.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Editing time. One checklist line at a time.",
+   "chars": 43,
+   "file": "assets/audio/guide/demo/g3ela-24-3-ww-1.mp3"
+  },
+  {
+   "lesson": "24.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Line one: every sentence starts with a capital.",
+   "chars": 47,
+   "file": "assets/audio/guide/demo/g3ela-24-3-ww-2.mp3"
+  },
+  {
+   "lesson": "24.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "So servants gets a capital S.",
+   "chars": 29,
+   "file": "assets/audio/guide/demo/g3ela-24-3-ww-3.mp3"
+  },
+  {
+   "lesson": "24.3",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "And some gets a capital S too.",
+   "chars": 30,
+   "file": "assets/audio/guide/demo/g3ela-24-3-ww-4.mp3"
+  },
+  {
+   "lesson": "24.3",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Small numbers in writing look best as words.",
+   "chars": 44,
+   "file": "assets/audio/guide/demo/g3ela-24-3-ww-5.mp3"
+  },
+  {
+   "lesson": "24.3",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Age seven, spelled out.",
+   "chars": 23,
+   "file": "assets/audio/guide/demo/g3ela-24-3-ww-6.mp3"
+  },
+  {
+   "lesson": "24.3",
+   "kind": "demo",
+   "key": "demo.clips[6]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "And a comma after Without servants, so the reader can take a breath.",
+   "chars": 68,
+   "file": "assets/audio/guide/demo/g3ela-24-3-ww-7.mp3"
+  },
+  {
+   "lesson": "24.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Go down the checklist and fix what you find.",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-24-3-ww-end.mp3"
+  },
+  {
+   "lesson": "24.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which line will you check first?",
+   "chars": 32,
+   "file": "assets/audio/guide/demo/g3ela-24-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "24.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Look at the first letter of every sentence.",
+   "chars": 49,
+   "file": "assets/audio/guide/demo/g3ela-24-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "24.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Every sentence needs a period at the end.",
+   "chars": 47,
+   "file": "assets/audio/guide/demo/g3ela-24-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "24.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. England and London need capitals.",
+   "chars": 40,
+   "file": "assets/audio/guide/demo/g3ela-24-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "24.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Start with capitals. They’re the easiest to spot.",
+   "chars": 49,
+   "file": "assets/audio/guide/demo/g3ela-24-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "24.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Here’s my finished paragraph. One last read with the checklist.",
+   "chars": 63,
+   "file": "assets/audio/guide/demo/g3ela-24-4-ww-1.mp3"
+  },
+  {
+   "lesson": "24.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "A clear topic sentence?",
+   "chars": 23,
+   "file": "assets/audio/guide/demo/g3ela-24-4-ww-2.mp3"
+  },
+  {
+   "lesson": "24.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Yes. And two facts from the articles.",
+   "chars": 37,
+   "file": "assets/audio/guide/demo/g3ela-24-4-ww-3.mp3"
+  },
+  {
+   "lesson": "24.4",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "A closing that doesn’t copy the opener?",
+   "chars": 39,
+   "file": "assets/audio/guide/demo/g3ela-24-4-ww-4.mp3"
+  },
+  {
+   "lesson": "24.4",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Yes. Now my reflection: I’m proudest of my two facts. Next time, I’d add a detail about pages.",
+   "chars": 94,
+   "file": "assets/audio/guide/demo/g3ela-24-4-ww-5.mp3"
+  },
+  {
+   "lesson": "24.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Read it one last time, then write your reflection.",
+   "chars": 70,
+   "file": "assets/audio/guide/demo/g3ela-24-4-ww-end.mp3"
+  },
+  {
+   "lesson": "24.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Who will you share your paragraph with?",
+   "chars": 39,
+   "file": "assets/audio/guide/demo/g3ela-24-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "24.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Ask them which fact surprised them.",
+   "chars": 41,
+   "file": "assets/audio/guide/demo/g3ela-24-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "24.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Ask what they learned.",
+   "chars": 28,
+   "file": "assets/audio/guide/demo/g3ela-24-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "24.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Listen for the sentence you like best.",
+   "chars": 45,
+   "file": "assets/audio/guide/demo/g3ela-24-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "24.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Reading it to yourself counts.",
+   "chars": 30,
+   "file": "assets/audio/guide/demo/g3ela-24-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 2356
+}

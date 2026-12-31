@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week 15 Family Guide · The Tale of Despereaux · 3rd Grade ELA</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Nunito:wght@400;600;700;800;900&display=swap');
+:root{
+  --navy:#0E1C42; --ink:#3A4A6B; --muted:#5E6C8C; --line:#E2E8F4;
+  --sky:#55C8E8; --sky-bg:#EAF8FD; --gold:#C7922C; --gold-bg:#FFF3DC;
+  --green:#34B76F; --green-bg:#E3F8ED; --plum:#8B6FC0; --plum-bg:#F1ECFA;
+  --paper:#FAFBFF; --cream:#FFF8F0;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{background:var(--paper);color:var(--ink);font-family:"Nunito",sans-serif;font-size:18px;line-height:1.6;}
+.wrap{max-width:880px;margin:0 auto;padding:24px 16px 48px;}
+h1,h2,h3{font-family:"Lora",Georgia,serif;color:var(--navy);margin:0;}
+p{margin:0 0 10px;}
+strong{color:var(--navy);}
+
+/* header */
+.hero{background:var(--navy);color:#fff;border-radius:18px;overflow:hidden;display:grid;grid-template-columns:1.25fr 1fr;}
+.hero-text{padding:28px 28px 26px;}
+.brand{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#BFD0EE;margin-bottom:14px;}
+.brand img{width:38px;height:38px;border-radius:50%;background:#fff;}
+.hero h1{color:#fff;font-size:34px;line-height:1.2;margin-bottom:6px;}
+.hero .sub{font-size:19px;color:#DCE6F7;margin-bottom:16px;}
+.chips{display:flex;flex-wrap:wrap;gap:8px;}
+.chip{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:5px 13px;font-size:16px;font-weight:700;color:#fff;}
+.hero-art{background:#F5E6C8 center/cover no-repeat;min-height:240px;}
+
+/* cards */
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin-top:18px;}
+.card-head{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
+.card-head .ico{font-size:26px;line-height:1;}
+.card-head h2{font-size:24px;}
+.card-head .tag{margin-left:auto;font-size:14px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);}
+
+.glance{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.glance .box{border-radius:12px;padding:14px 16px;}
+.box-label{font-size:14px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px;}
+.b-sky{background:var(--sky-bg);} .b-sky .box-label{color:#1F8CB0;}
+.b-gold{background:var(--gold-bg);} .b-gold .box-label{color:#9A6C14;}
+.b-green{background:var(--green-bg);} .b-green .box-label{color:#1F8452;}
+.b-plum{background:var(--plum-bg);} .b-plum .box-label{color:#6A4FA3;}
+.quote{font-family:"Lora",Georgia,serif;font-style:italic;font-size:20px;color:var(--navy);border-left:4px solid var(--gold);padding:4px 0 4px 16px;margin:16px 0 0;}
+.quote small{display:block;font-family:"Nunito",sans-serif;font-style:normal;font-size:15px;color:var(--muted);margin-top:4px;}
+
+/* day table */
+.days{width:100%;border-collapse:collapse;}
+.days th{font-size:14px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-align:left;padding:8px 10px;border-bottom:2px solid var(--line);}
+.days td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top;}
+.days tr:last-child td{border-bottom:none;}
+.day-n{font-family:"Lora",Georgia,serif;font-weight:700;font-size:20px;color:var(--navy);white-space:nowrap;}
+.day-n span{display:block;font-family:"Nunito",sans-serif;font-size:15px;font-weight:700;color:var(--muted);}
+.ch{font-weight:800;color:var(--navy);}
+.small{font-size:16px;color:var(--muted);}
+.pill{display:inline-block;font-size:14px;font-weight:800;border-radius:999px;padding:2px 10px;margin:4px 4px 0 0;}
+.p-poem{background:var(--plum-bg);color:#6A4FA3;}
+.p-guide{background:var(--cream);color:#9A6C14;border:1px solid #F5E6C8;}
+.extra-row td{background:var(--paper);}
+
+/* words */
+.words{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
+.word{border:1px solid var(--line);border-radius:12px;padding:12px 16px;}
+.word b{font-family:"Lora",Georgia,serif;font-size:21px;color:var(--navy);display:block;}
+.word span{font-size:17px;}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px;}
+.skills .box{border-radius:12px;padding:14px 16px;font-size:17px;}
+.eg{display:block;margin-top:6px;font-weight:700;color:var(--navy);}
+
+/* poem */
+.poem-wrap{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center;}
+.poem{font-family:"Lora",Georgia,serif;font-size:22px;line-height:1.9;color:var(--navy);background:var(--plum-bg);border-radius:12px;padding:16px 22px;}
+.poem small{display:block;font-family:"Nunito",sans-serif;font-size:15px;color:var(--muted);line-height:1.4;margin-top:6px;}
+
+/* ask */
+.ask{list-style:none;margin:0;padding:0;counter-reset:q;}
+.ask li{counter-increment:q;position:relative;padding:12px 0 12px 50px;border-bottom:1px dashed var(--line);}
+.ask li:last-child{border-bottom:none;}
+.ask li::before{content:counter(q);position:absolute;left:0;top:11px;width:34px;height:34px;border-radius:50%;background:var(--gold-bg);color:#9A6C14;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:17px;}
+.ask .q{font-weight:800;color:var(--navy);display:block;}
+.ask .listen{font-size:16px;color:var(--muted);}
+
+/* checklist */
+.check{list-style:none;margin:0;padding:0;}
+.check li{padding:7px 0 7px 34px;position:relative;}
+.check li::before{content:"✓";position:absolute;left:4px;top:6px;color:var(--green);font-weight:900;font-size:19px;}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+
+.next{background:var(--navy);color:#DCE6F7;border:none;}
+.next h2{color:#fff;}
+.next strong{color:#fff;}
+.foot{text-align:center;font-size:15px;color:var(--muted);margin-top:26px;}
+
+.print-btn{display:inline-block;margin-top:16px;background:var(--gold);color:#fff;border:none;border-radius:999px;padding:9px 18px;font-family:"Nunito",sans-serif;font-weight:800;font-size:16px;cursor:pointer;}
+
+@media (max-width:720px){
+  .hero{grid-template-columns:1fr;}
+  .hero-art{min-height:180px;order:-1;}
+  .glance,.words,.skills,.poem-wrap,.two{grid-template-columns:1fr;}
+  .days thead{display:none;}
+  .days tr{display:block;border-bottom:1px solid var(--line);padding:8px 0;}
+  .days td{display:block;border:none;padding:4px 0;}
+}
+@media print{
+  body{background:#fff;font-size:15px;}
+  .wrap{padding:0;}
+  .print-btn{display:none;}
+  .card{break-inside:avoid;margin-top:12px;padding:14px 16px;}
+  .hero,.next{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+}
+
+/* lesson mechanics */
+.howto{background:var(--cream);border:1px solid #F5E6C8;border-radius:16px;padding:18px 22px;margin-top:18px;}
+.howto h2{font-size:21px;margin-bottom:10px;}
+.howto ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;}
+.howto li{position:relative;padding-left:32px;font-size:17px;line-height:1.5;}
+.howto li span{position:absolute;left:0;top:0;font-size:20px;}
+@media (max-width:760px){.howto ul{grid-template-columns:1fr;}}
+@media print{.howto{break-inside:avoid;}}
+.b-rose{background:#FDEEEE;border-radius:12px;padding:14px 16px;} .b-rose .box-label{color:#A8434A;}
+
+.p-museum{background:var(--sky-bg);color:#1F6F8C;}
+.p-extra{background:var(--green-bg);color:#1F8452;}
+.extras{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.extras .box{border-radius:12px;padding:14px 16px;font-size:17px;}
+.essay{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 12px;}
+.essay span{font-size:15px;font-weight:800;border-radius:999px;padding:4px 12px;background:var(--paper);border:1px solid var(--line);color:var(--muted);}
+.essay span.now{background:var(--gold-bg);border-color:#F5E6C8;color:#9A6C14;}
+.essay span.done{background:var(--green-bg);border-color:#CDEFDB;color:#1F8452;}
+@media (max-width:720px){.extras{grid-template-columns:1fr;}}
+.unit-link{margin:12px 0 0;font-size:16px;}.unit-link a{color:#BFD0EE;font-weight:800;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+<div class="hero-text">
+<div class="brand"><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy Online">Family Guide · 3rd Grade ELA</div>
+<h1>Week 15: <em>The Tale of Despereaux</em></h1>
+<div class="sub">Rereading key scenes · How Despereaux changes</div>
+<div class="chips">
+<span class="chip">4 lessons + fluency</span>
+<span class="chip">Reread: Chapters 1, 11, 16, 20, 40, 51</span>
+<span class="chip">Check-In at week’s end</span>
+</div>
+<button class="print-btn" onclick="window.print()">🖨️ Print this guide</button>
+</div>
+<div class="hero-art" style="background-image:url('https://optimaondemand.github.io/optima-3rd-ela/assets/art/desp/desp-saint-george.jpg');background-position:center 45%;" role="img" aria-label="An old painting of a knight on a white horse fighting a green dragon, while a princess stands beside its cave"></div>
+</header>
+
+<section class="howto">
+<h2>🧭 How the Lesson Pages Work</h2>
+<ul>
+<li><span>▶️</span><strong>Start here.</strong> The gold <strong>Start here</strong> box at the top of each page holds a short video from Opti that shows how the page works.</li>
+<li><span>🗂️</span><strong>Four tabs, in order:</strong> Warm-Up → Word Study → Reading → Assignment. Each tab shows one step at a time. Tap <strong>👆 Next</strong> to go on, or <strong>Back</strong> to look again.</li>
+<li><span>🦉</span><strong>Opti the owl teaches each activity.</strong> Before each one, Opti explains what it is and what to do. On Word Study and in Writer’s Workshop, Opti shows how first, right on the page. Every activity also has a <strong>What to do</strong> line.</li>
+<li><span>👆</span><strong>Anything with a 👆 can be tapped.</strong> Words with a dotted line show what they mean when tapped. The 🔊 buttons read words out loud.</li>
+<li><span>💾</span><strong>Answers save as you type</strong>, but only in that browser on that computer. Switching computers or clearing the browser loses them.</li>
+<li><span>📋</span><strong>Turning in work:</strong> at the end of the Assignment tab, 1. tap <strong>Copy my work</strong>, 2. go back to this lesson’s assignment in Canvas, 3. paste the work in the box, then tap Submit. A lesson isn’t turned in until it’s submitted there.</li>
+<li><span>🎙️</span><strong>Fluency is a separate page</strong> in the Canvas module. Your student can record their reading and listen to it right on the page. Keep the book nearby.</li>
+<li><span>🗺️</span><strong>The Reading Road</strong> on the Reading tab is a map of the whole year. Opti stands on this week.</li>
+</ul>
+</section>
+
+<section class="card">
+<div class="card-head"><span class="ico">🧭</span><h2>This Week at a Glance</h2></div>
+<p>There’s no new reading this week. Your student goes back to the best scenes of <em>The Tale of Despereaux</em> now that they know how it ends: the day Despereaux is born, the day Roscuro first sees light, the rat falling into the queen’s soup, and the princess offering that same rat a bowl of soup at the end. On Day 3, your student performs one scene out loud and records it. All week, they write an explanation of how Despereaux changes from the beginning of the book to the end.</p>
+<div class="glance">
+<div class="box b-sky"><div class="box-label">Reading skill</div><strong>Rereading.</strong> A book is different the second time, because you know the ending. Small details mean more.</div>
+<div class="box b-green"><div class="box-label">Big idea</div><strong>Characters change.</strong> Despereaux starts as a mouse his family gives up on, and ends as a knight the princess trusts.</div>
+</div>
+<p class="quote">“I forgive you, Pa.”<small>Despereaux, Chapter 40</small></p>
+<p class="small">A heads-up: Chapter 51, one of the reread scenes, is the moment Despereaux holds his needle to the rat and then lowers it. The lessons tell it plainly, and the Reader’s Theater scene starts after the threats.</p>
+</section>
+
+<section class="card">
+<div class="card-head"><span class="ico">📅</span><h2>Day by Day</h2></div>
+<table class="days">
+<thead><tr><th>Lesson</th><th>What your student does</th><th>Writing step</th></tr></thead>
+<tbody>
+<tr><td class="day-n">15.1<span>Day 1</span></td>
+<td><span class="ch">Reread Chapters 1 and 16 · Two Beginnings</span><br>Compares how Despereaux and Roscuro each meet light at the start of their lives. Watches Opti teach the suffix er, adverbs and r-controlled syllables, then tries each one.<br><span class="pill p-guide">Guide: Opti</span><span class="pill p-extra">Back to the Beginning</span><span class="pill p-extra">Kindness Watch</span></td>
+<td>Plan: a scene for the beginning, middle and end</td></tr>
+<tr><td class="day-n">15.2<span>Day 2</span></td>
+<td><span class="ch">Reread Chapters 20 and 51 · Two Turning Points</span><br>Explains what Roscuro’s fall into the soup caused, and how the soup is different at the end. Reads the start of “The Arrow and the Song” by Longfellow.<br><span class="pill p-guide">Guide: Opti</span><span class="pill p-extra">Kindness Watch</span></td>
+<td>Draft</td></tr>
+<tr><td class="day-n">15.3<span>Day 3</span></td>
+<td><span class="ch">Reader’s Theater · Perform a Scene</span><br>Picks one of three scenes (Chapter 11, 40 or 51), reads it three times with a voice for each character, and records it on the page.<br><span class="pill p-guide">Guide: Opti</span><span class="pill p-extra">Kindness Watch</span></td>
+<td>Revise: name a real scene</td></tr>
+<tr><td class="day-n">15.4<span>Day 4</span></td>
+<td><span class="ch">Look Back Across the Book</span><br>Rereads the three scenes in their plan and explains the moment that changed Despereaux most. Reads the whole Longfellow poem, where a song stands for kind words.<br><span class="pill p-guide">Guide: Opti</span><span class="pill p-extra">Kindness Watch</span></td>
+<td>Final copy, with a title</td></tr>
+<tr class="extra-row"><td class="day-n">🎙️<span>Fluency</span></td>
+<td colspan="2">The end of Chapter 1, when Despereaux’s family gives up on him and the narrator says, “But, reader, he did live.” Your student reads it three times and records it right on the page.</td></tr>
+<tr class="extra-row"><td class="day-n">📋<span>Check-In</span></td>
+<td colspan="2">A 14-point check in Canvas: adverbs, the suffix er, r-controlled syllables, the reread scenes, and how Despereaux changes.</td></tr>
+</tbody>
+</table>
+</section>
+
+<section class="card">
+<div class="card-head"><span class="ico">🔤</span><h2>Words to Know</h2><span class="tag">From the reread scenes</span></div>
+<div class="words">
+<div class="word"><b>exhausted</b><span>very, very tired</span></div>
+<div class="word"><b>released</b><span>let go of</span></div>
+<div class="word"><b>insult</b><span>something said to hurt someone’s feelings</span></div>
+<div class="word"><b>empathy</b><span>understanding how someone else feels</span></div>
+<div class="word"><b>forgiveness</b><span>choosing to stop being angry at someone who hurt you</span></div>
+<div class="word"><b>knight</b><span>a brave fighter who protects a king, a queen or a princess</span></div>
+</div>
+<div class="skills">
+<div class="box b-sky"><div class="box-label">Suffix er</div>After an action, <strong>er</strong> means <strong>one who</strong>. After a describing word, it means <strong>more</strong>.<span class="eg">singer · colder</span></div>
+<div class="box b-gold"><div class="box-label">Spelling</div>When <strong>r</strong> comes right after a vowel, it changes the sound: ar, or, and er, ir, ur.<span class="eg">har · bor · car · corn · her</span></div>
+<div class="box b-green"><div class="box-label">Grammar</div>An <strong>adverb</strong> tells how or when an action happens. Many end in ly.<span class="eg">whispered calmly · left early</span></div>
+</div>
+</section>
+
+<section class="card">
+<div class="card-head"><span class="ico">✨</span><h2>New This Week</h2></div>
+<div class="extras">
+<div class="box b-gold"><div class="box-label">🕯️ Back to the Beginning</div>The short word game each day. Every right answer lights a candle in the castle.</div>
+<div class="box b-plum"><div class="box-label">🎭 Reader’s Theater</div>On Day 3, your student performs one scene out loud and records it right on the page. Recordings stay on your computer.</div>
+<div class="box b-green"><div class="box-label">💛 Kindness Watch</div>Your student decides whether three moments from the reread scenes were kind.</div>
+</div>
+<p class="small" style="margin-top:12px;">For now, Opti’s and Clara’s lines are read by the computer’s built-in voice.</p>
+</section>
+
+<section class="card">
+<div class="card-head"><span class="ico">✍️</span><h2>Your Student’s Writing</h2><span class="tag">Writer’s Workshop</span></div>
+<div class="essay"><span>Wks 8–12 · Made-up story</span><span>Wk 13 · Literary Response</span><span>Wk 14 · Publish</span><span class="now">Wk 15 · How a Character Changes</span><span>Wk 16 · Compare</span></div>
+<p>This week your student explains <strong>how Despereaux changes</strong> from the beginning of the book to the end. They plan one scene for the beginning, the middle and the end, with the chapter for each. Then they draft, revise any part that’s too general so it names a real scene, and write a final copy with a title. Their last sentence says how he changes, from what to what.</p>
+<p class="small">Clara, the example writer, titles hers “The Mouse Who Became a Knight.” Ask your student to read you theirs!</p>
+</section>
+
+<section class="card">
+<div class="card-head"><span class="ico">💬</span><h2>Ask at Home</h2></div>
+<ol class="ask">
+<li><span class="q">What did you notice the second time that you missed the first time?</span><span class="listen">Listen for: a small detail, like baby Despereaux smiling at the light.</span></li>
+<li><span class="q">What happened because Roscuro fell into the queen’s soup?</span><span class="listen">Listen for: the queen died, and the king made soup against the law.</span></li>
+<li><span class="q">Will you perform your scene for me?</span><span class="listen">Listen for: a different voice for each character.</span></li>
+<li><span class="q">How does Despereaux change?</span><span class="listen">Listen for: from what, to what, with a real scene as proof.</span></li>
+</ol>
+</section>
+
+<div class="two">
+<section class="card">
+<div class="card-head"><span class="ico">📬</span><h2>What Gets Turned In</h2></div>
+<ul class="check">
+<li>Each lesson’s work, copied and pasted into Canvas</li>
+<li>The fluency recording</li>
+<li>The Week 15 Check-In in Canvas</li>
+</ul>
+</section>
+<section class="card">
+<div class="card-head"><span class="ico">🏡</span><h2>Try at Home</h2></div>
+<ul class="check">
+<li>Be the audience for your student’s Reader’s Theater scene</li>
+<li>Play “how did they do it?”: walk across the room in a funny way, and have your student name the adverb (slowly, loudly, sleepily)</li>
+<li>Look for er words: a baker, a helper, a taller tree. Which mean one who, and which mean more?</li>
+</ul>
+</section>
+</div>
+
+<section class="card next">
+<div class="card-head"><span class="ico">🔜</span><h2>Coming Up in Week 16</h2></div>
+<p>Your student compares Despereaux and Roscuro, two characters who both loved the light, and celebrates the end of the book.</p>
+</section>
+
+<p class="foot">Optima Academy Online · 3rd Grade ELA · Week 15 Family Guide · <a href="parent-guide-desp-unit.html">The Tale of Despereaux unit guide</a></p>
+</div>
+</body>
+</html>

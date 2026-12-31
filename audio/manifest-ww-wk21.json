@@ -1,0 +1,442 @@
+{
+ "week": 21,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "21.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This week I’m comparing Jemmy and the prince. Here are my rough notes.",
+   "chars": 70,
+   "file": "assets/audio/guide/demo/g3ela-21-1-ww-1.mp3"
+  },
+  {
+   "lesson": "21.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tough when? A good chart says how each boy starts, how he is later, and what changed him.",
+   "chars": 89,
+   "file": "assets/audio/guide/demo/g3ela-21-1-ww-2.mp3"
+  },
+  {
+   "lesson": "21.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Jemmy. At the beginning, he wants to escape, and he calls the prince Your Royal Awfulness in his head. Later, he tells Captain Nips to stop for his friend.",
+   "chars": 155,
+   "file": "assets/audio/guide/demo/g3ela-21-1-ww-3.mp3"
+  },
+  {
+   "lesson": "21.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Prince Brat. At the beginning, he gets Jemmy whipped and doesn’t care. Later, he takes a whipping himself without a sound.",
+   "chars": 122,
+   "file": "assets/audio/guide/demo/g3ela-21-1-ww-4.mp3"
+  },
+  {
+   "lesson": "21.1",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now you can see each change, with a chapter for each part. What changed them? That’s your last note.",
+   "chars": 100,
+   "file": "assets/audio/guide/demo/g3ela-21-1-ww-5.mp3"
+  },
+  {
+   "lesson": "21.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Fill in your chart for both boys.",
+   "chars": 53,
+   "file": "assets/audio/guide/demo/g3ela-21-1-ww-end.mp3"
+  },
+  {
+   "lesson": "21.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which boy has changed more, so far?",
+   "chars": 35,
+   "file": "assets/audio/guide/demo/g3ela-21-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "21.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Interesting. Look for when he stops wanting to leave the prince.",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-21-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "21.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Look at how he acts in Chapter 16.",
+   "chars": 40,
+   "file": "assets/audio/guide/demo/g3ela-21-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "21.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Find one change for each.",
+   "chars": 31,
+   "file": "assets/audio/guide/demo/g3ela-21-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "21.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Compare Chapter 1 with Chapter 16. Who acts most differently?",
+   "chars": 61,
+   "file": "assets/audio/guide/demo/g3ela-21-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "21.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This is my opening sentence. It’s true, but it’s short.",
+   "chars": 55,
+   "file": "assets/audio/guide/demo/g3ela-21-2-ww-1.mp3"
+  },
+  {
+   "lesson": "21.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Changed from what? Your reader hasn’t met these boys yet.",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-21-2-ww-2.mp3"
+  },
+  {
+   "lesson": "21.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "At the start of The Whipping Boy, Jemmy wants to escape the castle, and Prince Brat doesn’t care about anyone but himself. But on the road, both boys start to change.",
+   "chars": 166,
+   "file": "assets/audio/guide/demo/g3ela-21-2-ww-3.mp3"
+  },
+  {
+   "lesson": "21.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now we know how each boy starts. And the last part tells us what the paragraph is about.",
+   "chars": 88,
+   "file": "assets/audio/guide/demo/g3ela-21-2-ww-4.mp3"
+  },
+  {
+   "lesson": "21.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Name both boys and tell how each one starts.",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-21-2-ww-end.mp3"
+  },
+  {
+   "lesson": "21.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which boy will you name first?",
+   "chars": 30,
+   "file": "assets/audio/guide/demo/g3ela-21-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "21.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Then tell how the prince starts.",
+   "chars": 38,
+   "file": "assets/audio/guide/demo/g3ela-21-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "21.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Then tell how Jemmy starts.",
+   "chars": 33,
+   "file": "assets/audio/guide/demo/g3ela-21-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "21.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Just give each one his own part.",
+   "chars": 39,
+   "file": "assets/audio/guide/demo/g3ela-21-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "21.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Start with the boy you wrote the most notes about.",
+   "chars": 50,
+   "file": "assets/audio/guide/demo/g3ela-21-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "21.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "These are my notes. Now they become real sentences.",
+   "chars": 51,
+   "file": "assets/audio/guide/demo/g3ela-21-3-ww-1.mp3"
+  },
+  {
+   "lesson": "21.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Both Jemmy and Prince Brat learn to trust someone very different from themselves.",
+   "chars": 81,
+   "file": "assets/audio/guide/demo/g3ela-21-3-ww-2.mp3"
+  },
+  {
+   "lesson": "21.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "That’s how they’re alike. Starting with both tells the reader.",
+   "chars": 62,
+   "file": "assets/audio/guide/demo/g3ela-21-3-ww-3.mp3"
+  },
+  {
+   "lesson": "21.3",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "However, Jemmy changes by going back for the prince, while the prince changes by taking a whipping and keeping Jemmy’s hiding place a secret.",
+   "chars": 141,
+   "file": "assets/audio/guide/demo/g3ela-21-3-ww-4.mp3"
+  },
+  {
+   "lesson": "21.3",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "However flips to the difference. And while puts the two boys side by side.",
+   "chars": 74,
+   "file": "assets/audio/guide/demo/g3ela-21-3-ww-5.mp3"
+  },
+  {
+   "lesson": "21.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write one way they’re alike and one way they’re different.",
+   "chars": 78,
+   "file": "assets/audio/guide/demo/g3ela-21-3-ww-end.mp3"
+  },
+  {
+   "lesson": "21.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which part will be easier for you?",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-21-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "21.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Start with both, then say what they share.",
+   "chars": 48,
+   "file": "assets/audio/guide/demo/g3ela-21-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "21.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Use while to put the two boys side by side.",
+   "chars": 49,
+   "file": "assets/audio/guide/demo/g3ela-21-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "21.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Write the alike sentence first.",
+   "chars": 38,
+   "file": "assets/audio/guide/demo/g3ela-21-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "21.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Look at your chart. What’s the same in both Later boxes?",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-21-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "21.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My conclusion needs more.",
+   "chars": 25,
+   "file": "assets/audio/guide/demo/g3ela-21-4-ww-1.mp3"
+  },
+  {
+   "lesson": "21.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "In the end, Jemmy and Prince Brat come into the story as enemies, and leave as friends.",
+   "chars": 87,
+   "file": "assets/audio/guide/demo/g3ela-21-4-ww-2.mp3"
+  },
+  {
+   "lesson": "21.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Both boys named one last time, and what they both became.",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-21-4-ww-3.mp3"
+  },
+  {
+   "lesson": "21.4",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Then I added what the story teaches. The Whipping Boy shows that a friend sees who you really are, not just what you were born to be.",
+   "chars": 133,
+   "file": "assets/audio/guide/demo/g3ela-21-4-ww-4.mp3"
+  },
+  {
+   "lesson": "21.4",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "That’s a theme sentence. It’s the lesson under the story.",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-21-4-ww-5.mp3"
+  },
+  {
+   "lesson": "21.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Name both boys, then say what the story teaches.",
+   "chars": 68,
+   "file": "assets/audio/guide/demo/g3ela-21-4-ww-end.mp3"
+  },
+  {
+   "lesson": "21.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What do you think the story teaches?",
+   "chars": 36,
+   "file": "assets/audio/guide/demo/g3ela-21-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "21.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. What does the book show about friends?",
+   "chars": 44,
+   "file": "assets/audio/guide/demo/g3ela-21-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "21.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Who shows courage, and when?",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-21-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "21.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Say it in one sentence.",
+   "chars": 30,
+   "file": "assets/audio/guide/demo/g3ela-21-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "21.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Think about how the boys treat each other at the end. What lesson is that?",
+   "chars": 74,
+   "file": "assets/audio/guide/demo/g3ela-21-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 2797
+}

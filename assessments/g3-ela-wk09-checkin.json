@@ -1,0 +1,152 @@
+{
+ "id": "g3-ela-wk09-checkin",
+ "title": "Week 9 Check-In · The Tale of Despereaux, Chapters 8–15",
+ "description": "This week the Mouse Council sent Despereaux to the dungeon, and he had to find his courage in the dark. You learned possessive nouns, the prefix dis, and when to change y to i. You also gave your own character a problem. Show what you know!",
+ "quarter": 1,
+ "chapters": "Chapters 8–15",
+ "questions": [
+  {
+   "n": 1,
+   "section": "Grammar",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "Which sentence uses the apostrophe the right way to show who owns something?",
+   "options": [
+    "The cooks spoon fell on the floor.",
+    "The cook’s spoon fell on the floor.",
+    "The cooks’s spoon fell on the floor."
+   ],
+   "answer": 1,
+   "from": "9.1 sort, 9.2 Show What You Know",
+   "status": "new (the old one tested subject-verb agreement, which week 9 doesn’t teach)"
+  },
+  {
+   "n": 2,
+   "section": "Grammar",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Fix the capital letter and the missing apostrophe. Write the sentence the right way: the knights sword was very shiny",
+   "from": "9.1–9.4 Daily Oral Language, 9.4 add the missing apostrophe",
+   "status": "new (the old one tested subject-verb agreement)"
+  },
+  {
+   "n": 3,
+   "section": "Grammar",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Write two sentences about the story. Use a possessive noun in each one, like the mouse’s tail.",
+   "from": "9.2 Show What You Know, 9.3 tap the possessive",
+   "status": "new (the old one asked for subject-verb agreement)"
+  },
+  {
+   "n": 4,
+   "section": "Prefix dis",
+   "type": "essay_question",
+   "points": 1,
+   "text": "The prefix dis can mean not or the opposite of. Break the word discover into its prefix and base word. Then tell what the base word means.",
+   "from": "9.1 find the base word, 9.3 real prefix or just letters?",
+   "status": "kept the shape (disobey is a week 9 game answer, so the word changed; discover shows up only as a wrong choice in the 9.3 word game)"
+  },
+  {
+   "n": 5,
+   "section": "Prefix dis",
+   "type": "multiple_choice_question",
+   "points": 1,
+   "text": "The guard was dishonest. He told the king the dungeon was clean, but it was full of rats. What does dishonest mean?",
+   "options": [
+    "very honest",
+    "not honest",
+    "honest only at night"
+   ],
+   "answer": 1,
+   "from": "9.1 Opti’s goal, 9.4 add the prefix",
+   "status": "kept the shape (the old sentence was about Roscuro, Chapter 24+)"
+  },
+  {
+   "n": 6,
+   "section": "Prefix dis",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Add dis to the word like to make dislike. Write a sentence with dislike that shows what it means.",
+   "from": "9.1 guess the meaning, 9.2 match",
+   "status": "kept the shape (disagree is a week 9 page answer, so the word changed)"
+  },
+  {
+   "n": 7,
+   "section": "Spelling",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Each word ends in a consonant and y. Add the ending and write the new word: fancy + er, cozy + est, envy + ed",
+   "from": "9.1 sort, 9.3 fill in the word",
+   "status": "kept the shape (carried, tried and hurried are week 9 page answers, so the words changed)"
+  },
+  {
+   "n": 8,
+   "section": "Spelling",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Why does the y change to i in sleepy + er (sleepier), but stay a y in gray + er (grayer)?",
+   "from": "9.1 So the rule is…, 9.3 Show What You Know",
+   "status": "kept the shape"
+  },
+  {
+   "n": 9,
+   "section": "Spelling",
+   "type": "essay_question",
+   "points": 1,
+   "text": "One of these words is misspelled: cozily, fussier, sneakyest. Write it the right way.",
+   "from": "9.2 tap the right spelling, 9.4 sort",
+   "status": "kept the shape (new words)"
+  },
+  {
+   "n": 10,
+   "section": "Reading",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Why does the Mouse Council send Despereaux to the dungeon? Use a detail from the passage.",
+   "from": "9.1 What Good Readers Do and Chapter Thinking",
+   "status": "new (the old passage was from Chapters 24–26)"
+  },
+  {
+   "n": 11,
+   "section": "Reading",
+   "type": "essay_question",
+   "points": 1,
+   "text": "The Council gives Despereaux one chance to stay out of the dungeon. What is the chance, and what does he choose? Why do you think he chooses that?",
+   "from": "9.2 What Good Readers Do and Chapter Thinking",
+   "status": "new"
+  },
+  {
+   "n": 12,
+   "section": "Reading",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Alone in the dark, Despereaux says “Once upon a time” out loud. Why do you think those words help him feel braver?",
+   "from": "9.4 Chapter Thinking",
+   "status": "new"
+  },
+  {
+   "n": 13,
+   "section": "Writing",
+   "type": "essay_question",
+   "points": 1,
+   "text": "Model: “His father met his gaze and then shook his head and looked away.” The author doesn’t say how Lester feels. She shows it with what he does. Write a sentence that shows a feeling only with what a character does.",
+   "from": "9.2 Read like a writer",
+   "status": "new (the old model sentence was made up and said to be by the author)"
+  },
+  {
+   "n": 14,
+   "section": "Writing",
+   "type": "essay_question",
+   "points": 1,
+   "text": "This week you gave your character a problem. Write 2 or 3 sentences: what your character wants, what is in the way and who helps or makes it harder.",
+   "from": "9.1–9.4 Writer’s Workshop",
+   "status": "new (checks the story plan, the week’s writing)"
+  }
+ ],
+ "passage": {
+  "before": 10,
+  "title": "Reading passage (a retelling of Chapters 8–14)",
+  "text": "Despereaux’s father, Lester, beat his drum to call the Mouse Council. The mice were afraid, because Despereaux had let a human touch him. The Head Mouse said Despereaux must go to the dungeon, where the rats live. The Council gave him one chance: say he was sorry for loving the Princess Pea. Despereaux said no. The threadmaster tied a red thread around his neck. Then two mice in black hoods took him to the top of the dungeon stairs and pushed him down into the dark.\n— Retold from The Tale of Despereaux by Kate DiCamillo"
+ }
+}

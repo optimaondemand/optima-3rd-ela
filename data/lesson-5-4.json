@@ -373,8 +373,24 @@
      "t": "Just me, out loud",
      "reply": "That counts too. Then play your recording, and listen like a reader."
     }
+   ],
+   "clip": "assets/audio/guide/demo/g3ela-5-4-ww-ask.mp3",
+   "clips": [
+    "assets/audio/guide/demo/g3ela-5-4-ww-reply-1.mp3",
+    "assets/audio/guide/demo/g3ela-5-4-ww-reply-2.mp3",
+    "assets/audio/guide/demo/g3ela-5-4-ww-reply-3.mp3",
+    "assets/audio/guide/demo/g3ela-5-4-ww-reply-4.mp3"
    ]
-  }
+  },
+  "clips": [
+   "assets/audio/guide/demo/g3ela-5-4-ww-1.mp3",
+   "assets/audio/guide/demo/g3ela-5-4-ww-2.mp3",
+   "assets/audio/guide/demo/g3ela-5-4-ww-3.mp3",
+   "assets/audio/guide/demo/g3ela-5-4-ww-4.mp3",
+   "assets/audio/guide/demo/g3ela-5-4-ww-5.mp3",
+   "assets/audio/guide/demo/g3ela-5-4-ww-6.mp3"
+  ],
+  "endClip": "assets/audio/guide/demo/g3ela-5-4-ww-end.mp3"
  },
  "studio": {
   "boxes": [

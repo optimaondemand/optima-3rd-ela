@@ -1,0 +1,442 @@
+{
+ "week": 22,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "22.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I found a fuzzy sentence in my paragraph.",
+   "chars": 41,
+   "file": "assets/audio/guide/demo/g3ela-22-1-ww-1.mp3"
+  },
+  {
+   "lesson": "22.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Changed how? When? A fuzzy sentence makes the reader guess.",
+   "chars": 59,
+   "file": "assets/audio/guide/demo/g3ela-22-1-ww-2.mp3"
+  },
+  {
+   "lesson": "22.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "In Chapter 20, Prince Brat tells the king that Jemmy saved him, something he never would have done in Chapter 1.",
+   "chars": 112,
+   "file": "assets/audio/guide/demo/g3ela-22-1-ww-3.mp3"
+  },
+  {
+   "lesson": "22.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it has a chapter and an action. No guessing.",
+   "chars": 48,
+   "file": "assets/audio/guide/demo/g3ela-22-1-ww-4.mp3"
+  },
+  {
+   "lesson": "22.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Find a fuzzy sentence and make it specific.",
+   "chars": 63,
+   "file": "assets/audio/guide/demo/g3ela-22-1-ww-end.mp3"
+  },
+  {
+   "lesson": "22.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "How will you find your fuzzy sentence?",
+   "chars": 38,
+   "file": "assets/audio/guide/demo/g3ela-22-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "22.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Listen for words like a lot, good, or bad.",
+   "chars": 48,
+   "file": "assets/audio/guide/demo/g3ela-22-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "22.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Smart. Those words are often fuzzy.",
+   "chars": 35,
+   "file": "assets/audio/guide/demo/g3ela-22-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "22.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Ask which sentence made them wonder.",
+   "chars": 42,
+   "file": "assets/audio/guide/demo/g3ela-22-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "22.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Look for a sentence with no chapter in it.",
+   "chars": 42,
+   "file": "assets/audio/guide/demo/g3ela-22-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "22.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Here’s my conclusion. It tells what happened, but not what it teaches.",
+   "chars": 70,
+   "file": "assets/audio/guide/demo/g3ela-22-2-ww-1.mp3"
+  },
+  {
+   "lesson": "22.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This shows that real courage means standing up for someone, even when it hurts.",
+   "chars": 79,
+   "file": "assets/audio/guide/demo/g3ela-22-2-ww-2.mp3"
+  },
+  {
+   "lesson": "22.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "This shows that connects what happened to the lesson.",
+   "chars": 53,
+   "file": "assets/audio/guide/demo/g3ela-22-2-ww-3.mp3"
+  },
+  {
+   "lesson": "22.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "The prince proves it in Chapter 16, when he takes a whipping and never gives Jemmy away.",
+   "chars": 88,
+   "file": "assets/audio/guide/demo/g3ela-22-2-ww-4.mp3"
+  },
+  {
+   "lesson": "22.2",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "And now the lesson has proof from the book.",
+   "chars": 43,
+   "file": "assets/audio/guide/demo/g3ela-22-2-ww-5.mp3"
+  },
+  {
+   "lesson": "22.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Add a This shows that sentence to your conclusion.",
+   "chars": 70,
+   "file": "assets/audio/guide/demo/g3ela-22-2-ww-end.mp3"
+  },
+  {
+   "lesson": "22.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What lesson will your conclusion show?",
+   "chars": 38,
+   "file": "assets/audio/guide/demo/g3ela-22-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "22.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Find the moment the boys become friends.",
+   "chars": 46,
+   "file": "assets/audio/guide/demo/g3ela-22-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "22.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Find the moment someone is brave for someone else.",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-22-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "22.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Find the moment one boy trusts the other.",
+   "chars": 48,
+   "file": "assets/audio/guide/demo/g3ela-22-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "22.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ask yourself: what did both boys learn?",
+   "chars": 39,
+   "file": "assets/audio/guide/demo/g3ela-22-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "22.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Today I check my pronouns.",
+   "chars": 26,
+   "file": "assets/audio/guide/demo/g3ela-22-3-ww-1.mp3"
+  },
+  {
+   "lesson": "22.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Try the cover trick. Cover and Jemmy. Does him changed sound right?",
+   "chars": 67,
+   "file": "assets/audio/guide/demo/g3ela-22-3-ww-2.mp3"
+  },
+  {
+   "lesson": "22.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "No. He changed. So it’s Both he and Jemmy changed.",
+   "chars": 50,
+   "file": "assets/audio/guide/demo/g3ela-22-3-ww-3.mp3"
+  },
+  {
+   "lesson": "22.3",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Cover and Jemmy again. Betsy helped he?",
+   "chars": 39,
+   "file": "assets/audio/guide/demo/g3ela-22-3-ww-4.mp3"
+  },
+  {
+   "lesson": "22.3",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "No. Betsy helped him. So it’s him here.",
+   "chars": 39,
+   "file": "assets/audio/guide/demo/g3ela-22-3-ww-5.mp3"
+  },
+  {
+   "lesson": "22.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Find one pronoun next to a name and use the cover trick.",
+   "chars": 76,
+   "file": "assets/audio/guide/demo/g3ela-22-3-ww-end.mp3"
+  },
+  {
+   "lesson": "22.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which pronoun will you look for first?",
+   "chars": 38,
+   "file": "assets/audio/guide/demo/g3ela-22-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "22.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Most sentences about the boys use those.",
+   "chars": 46,
+   "file": "assets/audio/guide/demo/g3ela-22-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "22.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Look where you talk about both boys.",
+   "chars": 42,
+   "file": "assets/audio/guide/demo/g3ela-22-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "22.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Look for sentences about you.",
+   "chars": 36,
+   "file": "assets/audio/guide/demo/g3ela-22-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "22.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Look for the word and. A pronoun is often right next to it.",
+   "chars": 59,
+   "file": "assets/audio/guide/demo/g3ela-22-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "22.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I read my comparison out loud to my grandma.",
+   "chars": 44,
+   "file": "assets/audio/guide/demo/g3ela-22-4-ww-1.mp3"
+  },
+  {
+   "lesson": "22.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "She liked my last sentence.",
+   "chars": 27,
+   "file": "assets/audio/guide/demo/g3ela-22-4-ww-2.mp3"
+  },
+  {
+   "lesson": "22.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Then she asked me: was Chapter 16 the moment the prince really changed, or was it the sewer in Chapter 19?",
+   "chars": 106,
+   "file": "assets/audio/guide/demo/g3ela-22-4-ww-3.mp3"
+  },
+  {
+   "lesson": "22.4",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "What a good question. When a listener asks something, it means your writing made them think.",
+   "chars": 92,
+   "file": "assets/audio/guide/demo/g3ela-22-4-ww-4.mp3"
+  },
+  {
+   "lesson": "22.4",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "So I wrote her question down.",
+   "chars": 29,
+   "file": "assets/audio/guide/demo/g3ela-22-4-ww-5.mp3"
+  },
+  {
+   "lesson": "22.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Read yours out loud, and write what you noticed.",
+   "chars": 68,
+   "file": "assets/audio/guide/demo/g3ela-22-4-ww-end.mp3"
+  },
+  {
+   "lesson": "22.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Who will you share your comparison with?",
+   "chars": 40,
+   "file": "assets/audio/guide/demo/g3ela-22-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "22.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Ask them which boy they liked better.",
+   "chars": 43,
+   "file": "assets/audio/guide/demo/g3ela-22-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "22.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Ask what part they remember.",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-22-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "22.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Listen for the sentence you like most.",
+   "chars": 45,
+   "file": "assets/audio/guide/demo/g3ela-22-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "22.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Reading it to yourself counts. Read slowly.",
+   "chars": 43,
+   "file": "assets/audio/guide/demo/g3ela-22-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 2247
+}

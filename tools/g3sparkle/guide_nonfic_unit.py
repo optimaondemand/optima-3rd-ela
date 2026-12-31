@@ -1,6 +1,6 @@
 """Letters and Maps unit guide (weeks 6-7), asked for by Bethany Dec 21 2026. Head/CSS and How the Lesson Pages Work from
 parent-guide-week-23.html, the same as the medieval unit guide (also two nonfiction weeks with no fluency page). Week 6 lines
-come from the refreshed lessons; week 7 lines come from the v4 scope and the current week 7 pages (week 7 is refreshed next).
+come from the refreshed lessons; week 7 lines come from the refreshed week 7 lessons (Dec 21).
 Run from the repo root."""
 import io
 s = io.open('parent-guide-week-23.html', encoding='utf-8').read()
@@ -62,7 +62,7 @@ page += '''<body>
 <thead><tr><th>Week</th><th>Articles</th><th>Writing</th></tr></thead>
 <tbody>
 <tr><td class="day-n">6</td><td><span class="ch">Maps, mail, postcards, letters</span><br>What Is a Map? · How Does a Letter Travel? · A Short History of Postcards · The Five Parts of a Friendly Letter. Reading skill: <strong>central idea and details</strong>. Word part: the ending ing. Spelling: adding ed and ing. Grammar: common and proper nouns.</td><td>A friendly letter: learn the parts, heading and greeting, body, closing and check</td></tr>
-<tr><td class="day-n">7</td><td><span class="ch">Text features, communication, regions, travel guides</span><br>Text Features Help Readers · Communication Through History · U.S. Regions · What Makes a Travel Guide? Reading skill: <strong>text features</strong>. Word part: ful. Spelling: doubling the last letter in short-vowel words. Grammar: commas in dates and places.</td><td>A travel guide: plan, About the Place, Things to Do and Helpful Tips, publish</td></tr>
+<tr><td class="day-n">7</td><td><span class="ch">Text features, communication, regions, travel guides</span><br>Text Features Help Readers · How People Communicate Across Distance · Interesting Places in the United States · What Is a Travel Guide? Reading skill: <strong>text features</strong>. Word part: ful. Spelling: doubling the last letter in short-vowel words. Grammar: commas in dates and places.</td><td>A travel guide: plan, About the Place, Things to Do and Helpful Tips, publish</td></tr>
 </tbody>
 </table>
 </section>
@@ -117,7 +117,7 @@ page += '''<body>
 
 <section class="card">
 <div class="card-head"><span class="ico">🧭</span><h2>Where the Unit Fits</h2></div>
-<p>Before: <em>Flat Stanley</em> (weeks 1–5). After: <em>The Tale of Despereaux</em> (weeks 8–16). Each week also has its own family guide: <a href="parent-guide-week-06.html">Week 6</a>.</p>
+<p>Before: <em>Flat Stanley</em> (weeks 1–5). After: <a href="parent-guide-desp-unit.html"><em>The Tale of Despereaux</em></a> (weeks 8–17). Each week also has its own family guide: <a href="parent-guide-week-06.html">Week 6</a> and <a href="parent-guide-week-07.html">Week 7</a>.</p>
 </section>
 
 <p class="foot">Optima Academy Online · 3rd Grade ELA · Letters and Maps Unit Guide</p>

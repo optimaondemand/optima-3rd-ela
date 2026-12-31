@@ -1,0 +1,1033 @@
+{
+ "week": 14,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "_note": "ElevenLabs voices for G3 ELA (eleven_v4, one take, no filter). Clara chosen by Bethany Dec 17 2026 after a test line on two voices (flow xMmHAzDA7o671ivVhxmS). Child voices can't be designed from a prompt, so Clara uses an existing library voice.",
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "14.1",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last week, Cook held the dungeon door open, and Despereaux rolled his thread through it. This week, you’ll finish the whole book. Here’s something to watch for: Despereaux has changed a lot since the beginning. How can you tell?",
+   "chars": 242,
+   "file": "assets/audio/guide/opti/g3ela-14-1-welcome.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] This week, you finish the book! Watch how Despereaux has changed since the beginning. For example, a shy kitten might hide under the bed at the start of a story, and by the end, sleep right on your pillow. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 276,
+   "file": "assets/audio/guide/opti/g3ela-14-1-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. This week, the sentences have lists. In a list of three or more, put a comma after each thing except the last. For example: I packed socks, shirts, and shoes. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 272,
+   "file": "assets/audio/guide/opti/g3ela-14-1-teach-dol.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn the prefix over. It goes at the front of a word, and it can mean too much. For example, overfill. If you overfill a glass, it’s too full, and it spills. Watch me take it apart. Then you’ll find some base words.",
+   "chars": 241,
+   "file": "assets/audio/guide/opti/g3ela-14-1-teach-morph.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn four words from Chapters 46 and 47. Here’s a detective trick: look at what a character can do now that he couldn’t do before. For example: Leo got familiar with his new school. By Friday, he didn’t get lost anymore. Watch me try accustomed.",
+   "chars": 271,
+   "file": "assets/audio/guide/opti/g3ela-14-1-teach-vocab.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn commas in a series. A series is a list of three or more things. Put a comma after each thing, and one before and. For example: bread, butter, and jam. Watch Clara and me fix a list in her story.",
+   "chars": 225,
+   "file": "assets/audio/guide/opti/g3ela-14-1-teach-gram.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll split long words into open syllables. An open syllable ends with a vowel, so the vowel says its name. For example, silent splits into si and lent. Watch me try it.",
+   "chars": 188,
+   "file": "assets/audio/guide/opti/g3ela-14-1-teach-spell.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read Chapters 46 and 47. Despereaux goes down into the dungeon. Read the Pause and Think question first. It’s in Chapter 46, when the spool of thread rolls away. Stop there and say your answer out loud. Then read on.",
+   "chars": 229,
+   "file": "assets/audio/guide/opti/g3ela-14-1-teach-read.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud what happens to the spool of thread. Then answer the two questions in full sentences. When you decide if someone is honest, give proof. For example: I know the dog took the cookie, because there were crumbs on his nose.",
+   "chars": 269,
+   "file": "assets/audio/guide/opti/g3ela-14-1-teach-chq.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] It’s publish week! Your story is written and revised. Now you’ll get it ready for readers. Today, you edit: fix the capitals, the end marks, and the commas in lists. For example, my dog ate a sock a shoe and a hat becomes: My dog ate a sock, a shoe, and a hat. Watch Clara edit hers.",
+   "chars": 292,
+   "file": "assets/audio/guide/opti/g3ela-14-1-teach-write.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My story is finished! Before I publish it, I edit. That means I fix the capitals, the end marks and the commas.",
+   "chars": 111,
+   "file": "assets/audio/guide/demo/g3ela-14-1-ww-1.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at the first word. Wren is a name, and it’s also the first word. It needs a capital.",
+   "chars": 89,
+   "file": "assets/audio/guide/demo/g3ela-14-1-ww-2.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Wren, with a capital W.",
+   "chars": 23,
+   "file": "assets/audio/guide/demo/g3ela-14-1-ww-3.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now count the things she grabs. Three. That’s a list, so it needs commas. And look at the very end. What’s missing?",
+   "chars": 115,
+   "file": "assets/audio/guide/demo/g3ela-14-1-ww-4.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Her watering can, a trowel, and a bag of seeds. And a period at the end.",
+   "chars": 72,
+   "file": "assets/audio/guide/demo/g3ela-14-1-ww-5.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write your story again. Fix every capital, every end mark and every list as you go.",
+   "chars": 103,
+   "file": "assets/audio/guide/demo/g3ela-14-1-ww-end.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What will you check first?",
+   "chars": 26,
+   "file": "assets/audio/guide/demo/g3ela-14-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Check the first word of every sentence, every name, and I.",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-14-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Every sentence needs a period, a question mark or an exclamation point.",
+   "chars": 77,
+   "file": "assets/audio/guide/demo/g3ela-14-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ooh. Look for three or more things in a row.",
+   "chars": 44,
+   "file": "assets/audio/guide/demo/g3ela-14-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Read your story out loud slowly. Wherever you stop, check for an end mark.",
+   "chars": 74,
+   "file": "assets/audio/guide/demo/g3ela-14-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demos[0].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a word: overfill. Look at the front. See o, v, e, r? Cover it with your finger. Fill is left, and fill is a real word.",
+   "chars": 125,
+   "file": "assets/audio/guide/demo/g3ela-14-1-morph-1.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demos[0].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So the word has two parts: the prefix over, plus the base word fill.",
+   "chars": 68,
+   "file": "assets/audio/guide/demo/g3ela-14-1-morph-2.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demos[0].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Over can mean too much. If you overfill a glass, it’s too full, and the milk spills over the top.",
+   "chars": 97,
+   "file": "assets/audio/guide/demo/g3ela-14-1-morph-3.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demos[0].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now try one with me.",
+   "chars": 20,
+   "file": "assets/audio/guide/demo/g3ela-14-1-morph-end.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demos[1].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a new word: accustomed. It’s about Despereaux’s eyes.",
+   "chars": 60,
+   "file": "assets/audio/guide/demo/g3ela-14-1-vocab-1.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demos[1].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Gloom means dark. At first, he can hardly see anything on the dark stairs.",
+   "chars": 74,
+   "file": "assets/audio/guide/demo/g3ela-14-1-vocab-2.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demos[1].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "But then he moves more quickly and more surely. His eyes got used to the dark, so now he can see better.",
+   "chars": 104,
+   "file": "assets/audio/guide/demo/g3ela-14-1-vocab-3.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demos[1].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So accustomed means used to something, so it doesn’t seem strange anymore.",
+   "chars": 74,
+   "file": "assets/audio/guide/demo/g3ela-14-1-vocab-4.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demos[1].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s the trick. Look at what a character can do now that he couldn’t do before. Now try one with me.",
+   "chars": 102,
+   "file": "assets/audio/guide/demo/g3ela-14-1-vocab-end.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demos[2].clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Here’s a sentence from my story. It feels like it runs together.",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-14-1-gram-1.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demos[2].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Count the things Wren grabs: a watering can, a trowel, seeds. Three things. That’s a list, called a series.",
+   "chars": 107,
+   "file": "assets/audio/guide/demo/g3ela-14-1-gram-2.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demos[2].clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "So I put a comma after watering can, and after trowel.",
+   "chars": 54,
+   "file": "assets/audio/guide/demo/g3ela-14-1-gram-3.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demos[2].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Yes. And see the comma right before and? That one helps the reader pause before the last thing.",
+   "chars": 95,
+   "file": "assets/audio/guide/demo/g3ela-14-1-gram-4.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demos[2].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "A list of three or more? Put a comma after each thing, and one before and.",
+   "chars": 74,
+   "file": "assets/audio/guide/demo/g3ela-14-1-gram-end.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demos[3].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a long word: silent. Look in the middle. Just one consonant, l, between two vowels.",
+   "chars": 90,
+   "file": "assets/audio/guide/demo/g3ela-14-1-spell-1.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demos[3].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So I try splitting before the l: si, lent.",
+   "chars": 42,
+   "file": "assets/audio/guide/demo/g3ela-14-1-spell-2.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demos[3].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Si ends with the vowel. Nothing shuts it in, so the i says its name. That’s an open syllable. Lent ends in t, so it’s closed and short.",
+   "chars": 135,
+   "file": "assets/audio/guide/demo/g3ela-14-1-spell-3.mp3"
+  },
+  {
+   "lesson": "14.1",
+   "kind": "demo",
+   "key": "demos[3].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "One consonant between two vowels? Try splitting before it. If the first vowel says its name, it’s an open syllable.",
+   "chars": 115,
+   "file": "assets/audio/guide/demo/g3ela-14-1-spell-end.mp3"
+  },
+  {
+   "lesson": "14.2",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, Despereaux took hold of a rat’s tail and followed him into the dark. Today, the story goes back in time to Mig, the princess and Roscuro. Here’s something to watch for: someone finally asks Mig what she wants. What does she say?",
+   "chars": 253,
+   "file": "assets/audio/guide/opti/g3ela-14-2-welcome.mp3"
+  },
+  {
+   "lesson": "14.2",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today, watch Mig. Characters can change when someone finally listens to them. For example, a new boy at school is grumpy, until someone asks him to play, and then he smiles for the first time. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 263,
+   "file": "assets/audio/guide/opti/g3ela-14-2-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "14.2",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. Count the things in the list. Put a comma after each one, except the last. For example: We saw lions, tigers, and bears. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 234,
+   "file": "assets/audio/guide/opti/g3ela-14-2-teach-dol.mp3"
+  },
+  {
+   "lesson": "14.2",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll match each over word to what it means. Cover the over, say the base word, then add too much. For example, overfill. Cover the over, and fill is left. Overfill means fill too much.",
+   "chars": 204,
+   "file": "assets/audio/guide/opti/g3ela-14-2-teach-morph.mp3"
+  },
+  {
+   "lesson": "14.2",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll meet four new words from Chapters 48 and 49. First, read each sentence and flip its card. Then match each word to its meaning. Here’s a tip: picture the scene. For example: The milk smelled sour and lumpy. I can picture it, so I know it’s not nice to drink.",
+   "chars": 282,
+   "file": "assets/audio/guide/opti/g3ela-14-2-teach-vocab.mp3"
+  },
+  {
+   "lesson": "14.2",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Each list is missing one comma. Count the things in the list, then find the one without a comma. For example: I like cats, dogs and fish. Dogs needs a comma after it. Then you’ll explain commas in a list in your own words.",
+   "chars": 240,
+   "file": "assets/audio/guide/opti/g3ela-14-2-teach-gram.mp3"
+  },
+  {
+   "lesson": "14.2",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll pick the right way to split long words. Say the word. If the first vowel says its name, split right after it. For example, paper: pa, per. The a is long.",
+   "chars": 178,
+   "file": "assets/audio/guide/opti/g3ela-14-2-teach-spell.mp3"
+  },
+  {
+   "lesson": "14.2",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read Chapters 48 and 49. Chapter 48 is the scariest part of the dungeon, but it’s short. Read the Pause and Think question first. It’s at the end of Chapter 48. Stop there and say your answer out loud. Then read Chapter 49, about Mig and the princess.",
+   "chars": 264,
+   "file": "assets/audio/guide/opti/g3ela-14-2-teach-read.mp3"
+  },
+  {
+   "lesson": "14.2",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud what Despereaux sees at the end of Chapter 48. Then answer the two questions in full sentences. When you tell how a character changes, say what they did before and what they do now. For example: At first, Zoe hid at recess. Now she plays tag every day.",
+   "chars": 302,
+   "file": "assets/audio/guide/opti/g3ela-14-2-teach-chq.mp3"
+  },
+  {
+   "lesson": "14.2",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Last time, you edited capitals, end marks and lists. Today, you’ll fix the talking in your story. Put quotation marks around the exact words, and check the capital and the comma. For example: Let’s go said Pebble becomes: Let’s go, said Pebble, with quotation marks around Let’s go. Watch Clara fix hers.",
+   "chars": 313,
+   "file": "assets/audio/guide/opti/g3ela-14-2-teach-write.mp3"
+  },
+  {
+   "lesson": "14.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My characters talk a lot in my story. Today I check every line of talking.",
+   "chars": 74,
+   "file": "assets/audio/guide/demo/g3ela-14-2-ww-1.mp3"
+  },
+  {
+   "lesson": "14.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "What does Wren say, exactly? This garden is alive. Said comes first, so put a comma after said, then the quotation marks, and a capital T.",
+   "chars": 138,
+   "file": "assets/audio/guide/demo/g3ela-14-2-ww-2.mp3"
+  },
+  {
+   "lesson": "14.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Wren said, This garden is alive. With a period inside the marks.",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-14-2-ww-3.mp3"
+  },
+  {
+   "lesson": "14.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now Mason. This time, said comes after. So the comma goes inside the closing marks.",
+   "chars": 83,
+   "file": "assets/audio/guide/demo/g3ela-14-2-ww-4.mp3"
+  },
+  {
+   "lesson": "14.2",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "It’s just dirt, said Mason. Now you can tell exactly who says what.",
+   "chars": 67,
+   "file": "assets/audio/guide/demo/g3ela-14-2-ww-5.mp3"
+  },
+  {
+   "lesson": "14.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Find two places where your characters talk. Fix the quotation marks, the capital and the comma.",
+   "chars": 115,
+   "file": "assets/audio/guide/demo/g3ela-14-2-ww-end.mp3"
+  },
+  {
+   "lesson": "14.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Who talks the most in your story?",
+   "chars": 33,
+   "file": "assets/audio/guide/demo/g3ela-14-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "14.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Check every line they say.",
+   "chars": 32,
+   "file": "assets/audio/guide/demo/g3ela-14-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "14.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Troublemakers always have something to say. Check those lines.",
+   "chars": 68,
+   "file": "assets/audio/guide/demo/g3ela-14-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "14.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ooh. Check that each helpful line has its quotation marks.",
+   "chars": 58,
+   "file": "assets/audio/guide/demo/g3ela-14-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "14.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Add one line of talking now. It makes a story feel alive.",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-14-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "14.3",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, the princess asked Mig what she wanted, and Mig refused to chain her up. Today, Despereaux arrives. Here’s something to watch for: three characters make choices nobody expected. Who forgives whom?",
+   "chars": 221,
+   "file": "assets/audio/guide/opti/g3ela-14-3-welcome.mp3"
+  },
+  {
+   "lesson": "14.3",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today, more than one character changes. Watch the choices Despereaux, the princess and even Roscuro make. For example, two kids who argued all year might end up sharing a lunch table, because one of them says sorry. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 286,
+   "file": "assets/audio/guide/opti/g3ela-14-3-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "14.3",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. A list can be actions, too. For example: We ran, jumped, and played. Put a comma after each action, except the last. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 230,
+   "file": "assets/audio/guide/opti/g3ela-14-3-teach-dol.mp3"
+  },
+  {
+   "lesson": "14.3",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll build over words yourself. Read what the word means, find the base word, then put over in front. For example: to fill too much. Fill is the base word. Over plus fill is overfill.",
+   "chars": 203,
+   "file": "assets/audio/guide/opti/g3ela-14-3-teach-morph.mp3"
+  },
+  {
+   "lesson": "14.3",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll meet four words from Chapters 51 and 52. Read each sentence, flip the card, and then match each word to its meaning. Here’s a tip: say the word in your own sentence. For example, if the word is gentle: I was gentle with the baby bird.",
+   "chars": 259,
+   "file": "assets/audio/guide/opti/g3ela-14-3-teach-vocab.mp3"
+  },
+  {
+   "lesson": "14.3",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll pick the sentence with commas in the right places. Check three things: a comma after each thing in the list, one before and, and none after and. For example: pens, pencils, and markers.",
+   "chars": 210,
+   "file": "assets/audio/guide/opti/g3ela-14-3-teach-gram.mp3"
+  },
+  {
+   "lesson": "14.3",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll find the first syllable in long words. Say the word. If the first vowel says its name, split right after it. For example, robot: ro, bot. The first syllable is ro. Then you’ll explain open syllables in your own words.",
+   "chars": 242,
+   "file": "assets/audio/guide/opti/g3ela-14-3-teach-spell.mp3"
+  },
+  {
+   "lesson": "14.3",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read Chapters 50 to 52. That’s the end of the story! Read the Pause and Think question first. It’s in Chapter 51, when Despereaux holds his needle. Stop there and say your answer out loud. Then read to the end of Chapter 52.",
+   "chars": 237,
+   "file": "assets/audio/guide/opti/g3ela-14-3-teach-read.mp3"
+  },
+  {
+   "lesson": "14.3",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud what the princess offers Roscuro. Then answer the two questions in full sentences. When you explain why a character chooses something, use because. For example: Nina gave her brother the last cookie because he was sad.",
+   "chars": 268,
+   "file": "assets/audio/guide/opti/g3ela-14-3-teach-chq.mp3"
+  },
+  {
+   "lesson": "14.3",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today, you’ll write your final copy. First, pick a title that makes readers curious. For example, instead of, The Frog, try, The Frog Who Couldn’t Jump. Now readers want to know why. Then write your whole story, neatly, with all your fixes. Watch Clara pick her title.",
+   "chars": 277,
+   "file": "assets/audio/guide/opti/g3ela-14-3-teach-write.mp3"
+  },
+  {
+   "lesson": "14.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My story is edited. Now I need a title, and I’ll write my final copy.",
+   "chars": 69,
+   "file": "assets/audio/guide/demo/g3ela-14-3-ww-1.mp3"
+  },
+  {
+   "lesson": "14.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "My Story could be the name of any story. A good title makes readers curious. It makes them ask a question.",
+   "chars": 106,
+   "file": "assets/audio/guide/demo/g3ela-14-3-ww-2.mp3"
+  },
+  {
+   "lesson": "14.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What’s the most surprising thing in my story? Wren can hear what the tomato plants are feeling.",
+   "chars": 95,
+   "file": "assets/audio/guide/demo/g3ela-14-3-ww-3.mp3"
+  },
+  {
+   "lesson": "14.3",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "The Girl Who Heard the Tomatoes.",
+   "chars": 32,
+   "file": "assets/audio/guide/demo/g3ela-14-3-ww-4.mp3"
+  },
+  {
+   "lesson": "14.3",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now I want to know: how can she hear tomatoes? That’s a title that makes me open the book.",
+   "chars": 90,
+   "file": "assets/audio/guide/demo/g3ela-14-3-ww-5.mp3"
+  },
+  {
+   "lesson": "14.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Pick a title that makes readers curious. Then write your final copy, neatly, with all your fixes.",
+   "chars": 117,
+   "file": "assets/audio/guide/demo/g3ela-14-3-ww-end.mp3"
+  },
+  {
+   "lesson": "14.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What will your title be about?",
+   "chars": 30,
+   "file": "assets/audio/guide/demo/g3ela-14-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "14.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. What’s the most surprising thing about them?",
+   "chars": 50,
+   "file": "assets/audio/guide/demo/g3ela-14-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "14.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Try making the problem sound like a question readers want answered.",
+   "chars": 73,
+   "file": "assets/audio/guide/demo/g3ela-14-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "14.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ooh. A special place can make a great title.",
+   "chars": 44,
+   "file": "assets/audio/guide/demo/g3ela-14-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "14.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Find the most surprising thing in your story. Try putting it in your title.",
+   "chars": 75,
+   "file": "assets/audio/guide/demo/g3ela-14-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "14.4",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! You finished the story of Despereaux last time. Today, you’ll read the Coda, the author’s goodbye to you. And it’s publish day for your own story! Here’s something to think about: what’s the one sentence in your story you’re proudest of?",
+   "chars": 251,
+   "file": "assets/audio/guide/opti/g3ela-14-4-welcome.mp3"
+  },
+  {
+   "lesson": "14.4",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] You finished the whole book! Today, look back at how Despereaux changed from the first page to the last. For example, a girl who was afraid of the water in the first chapter might be swimming across the lake in the last one. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 295,
+   "file": "assets/audio/guide/opti/g3ela-14-4-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "14.4",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. A list can be people, too, and names need capitals. For example: Liam, Rosa, and Dev played tag. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 210,
+   "file": "assets/audio/guide/opti/g3ela-14-4-teach-dol.mp3"
+  },
+  {
+   "lesson": "14.4",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Read each meaning, and pick the word that matches. Only one has the prefix over. For example: to fill too much. Filling? No. Overfill, because over means too much.",
+   "chars": 181,
+   "file": "assets/audio/guide/opti/g3ela-14-4-teach-morph.mp3"
+  },
+  {
+   "lesson": "14.4",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll meet four words from the end of the book and match them to their meanings. Then you’ll use two of them in sentences. Here’s a tip: say your sentence out loud first, then write it. For example, if the word is snug: The kitten was snug in its basket.",
+   "chars": 273,
+   "file": "assets/audio/guide/opti/g3ela-14-4-teach-vocab.mp3"
+  },
+  {
+   "lesson": "14.4",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Each sentence has one comma mistake. A comma is missing, or one is where it doesn’t belong. Tap the word with the mistake. For example: I like red, blue, and, green. That comma after and doesn’t belong.",
+   "chars": 220,
+   "file": "assets/audio/guide/opti/g3ela-14-4-teach-gram.mp3"
+  },
+  {
+   "lesson": "14.4",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll sort long words into open and closed. Say the word, and listen to the first vowel. Does it say its name, like ba in bacon? That’s open. Is it short, like hap in happen? That’s closed.",
+   "chars": 208,
+   "file": "assets/audio/guide/opti/g3ela-14-4-teach-spell.mp3"
+  },
+  {
+   "lesson": "14.4",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read the Coda. A coda is a short ending, and this one is only one page. It’s the author’s goodbye to you. Read the Pause and Think question first. Stop there and say your answer out loud. Then read to the end.",
+   "chars": 222,
+   "file": "assets/audio/guide/opti/g3ela-14-4-teach-read.mp3"
+  },
+  {
+   "lesson": "14.4",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud who the author says she is like. Then answer the two questions in full sentences. When you tell how a character changed, give one example from the beginning and one from the end. For example: At first, Rosa was afraid of dogs. At the end, she walked her neighbor’s dog every day.",
+   "chars": 329,
+   "file": "assets/audio/guide/opti/g3ela-14-4-teach-chq.mp3"
+  },
+  {
+   "lesson": "14.4",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] It’s publish day! Publishing means sharing your writing with readers. Today, you’ll pick the sentence you’re proudest of and tell why. Then you’ll record yourself reading your whole story, title first. Read it slowly, like an author at a bookstore. Watch Clara read hers.",
+   "chars": 280,
+   "file": "assets/audio/guide/opti/g3ela-14-4-teach-write.mp3"
+  },
+  {
+   "lesson": "14.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "It’s publish day! Here’s the start of my story. I’ll read it slowly, like an author at a bookstore.",
+   "chars": 99,
+   "file": "assets/audio/guide/demo/g3ela-14-4-ww-1.mp3"
+  },
+  {
+   "lesson": "14.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "The Girl Who Heard the Tomatoes. Title first.",
+   "chars": 45,
+   "file": "assets/audio/guide/demo/g3ela-14-4-ww-2.mp3"
+  },
+  {
+   "lesson": "14.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Wren went to the garden behind the school, where tomato vines climbed the fence and the dirt smelled like rain.",
+   "chars": 111,
+   "file": "assets/audio/guide/demo/g3ela-14-4-ww-3.mp3"
+  },
+  {
+   "lesson": "14.4",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "I can see that garden. You started with a draft in week ten, and look at it now.",
+   "chars": 80,
+   "file": "assets/audio/guide/demo/g3ela-14-4-ww-4.mp3"
+  },
+  {
+   "lesson": "14.4",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My proudest sentence is the one with the bulldozer’s long shadow. I changed it three times to make it feel scary.",
+   "chars": 113,
+   "file": "assets/audio/guide/demo/g3ela-14-4-ww-5.mp3"
+  },
+  {
+   "lesson": "14.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Copy the sentence you’re proudest of and tell why. Then record yourself reading your whole story.",
+   "chars": 117,
+   "file": "assets/audio/guide/demo/g3ela-14-4-ww-end.mp3"
+  },
+  {
+   "lesson": "14.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Who will you read your story to?",
+   "chars": 32,
+   "file": "assets/audio/guide/demo/g3ela-14-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "14.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Ask them which part they liked best.",
+   "chars": 43,
+   "file": "assets/audio/guide/demo/g3ela-14-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "14.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Perfect. They’re great listeners.",
+   "chars": 33,
+   "file": "assets/audio/guide/demo/g3ela-14-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "14.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "That counts, too. Then play your recording, and listen like a reader.",
+   "chars": 69,
+   "file": "assets/audio/guide/demo/g3ela-14-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "14.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Start with the recording. You can share it later.",
+   "chars": 49,
+   "file": "assets/audio/guide/demo/g3ela-14-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 14599
+}

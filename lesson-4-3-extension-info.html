@@ -2358,8 +2358,25 @@ body {
      "t": "I’m not sure yet",
      "reply": "Tap the Stronger words button. It shows you tired words and strong ones."
     }
+   ],
+   "clip": "assets/audio/guide/demo/g3ela-4-3-ww-ask.mp3",
+   "clips": [
+    "assets/audio/guide/demo/g3ela-4-3-ww-reply-1.mp3",
+    "assets/audio/guide/demo/g3ela-4-3-ww-reply-2.mp3",
+    "assets/audio/guide/demo/g3ela-4-3-ww-reply-3.mp3",
+    "assets/audio/guide/demo/g3ela-4-3-ww-reply-4.mp3"
    ]
-  }
+  },
+  "clips": [
+   "assets/audio/guide/demo/g3ela-4-3-ww-1.mp3",
+   "assets/audio/guide/demo/g3ela-4-3-ww-2.mp3",
+   "assets/audio/guide/demo/g3ela-4-3-ww-3.mp3",
+   "assets/audio/guide/demo/g3ela-4-3-ww-4.mp3",
+   "assets/audio/guide/demo/g3ela-4-3-ww-5.mp3",
+   "assets/audio/guide/demo/g3ela-4-3-ww-6.mp3",
+   "assets/audio/guide/demo/g3ela-4-3-ww-7.mp3"
+  ],
+  "endClip": "assets/audio/guide/demo/g3ela-4-3-ww-end.mp3"
  },
  "studio": {
   "boxes": [
@@ -2535,7 +2552,10 @@ body {
   "alt": "A painting of a man lifting a red curtain to show a long museum hall full of display cases",
   "credit": "The Artist in His Museum · Charles Willson Peale, 1822 · Pennsylvania Academy of the Fine Arts · Public domain",
   "look": "Charles Willson Peale painted himself opening the curtain on his own museum in Philadelphia, one of the first in America. Look for the giant bones near his feet. Today’s article is about museums."
- }
+ },
+ "wwFill": [
+  "4.2"
+ ]
 }
 </script>
 </head>
@@ -3042,7 +3062,7 @@ function checkSpellDice(){var w=document.getElementById("spellWord").textContent
 <p class="g3-ww-say">Read each sentence. Tap the stronger word for it.</p>
 <div class="g3-guess-host" data-guess="ww"></div>
 <h3 class="chapter-section-title g3-seed-title">Your turn: swap two words</h3>
-<p class="g3-ww-say">Type one or two sentences from your story. Then find two tired words, like <em>went</em>, <em>said</em> or <em>good</em>, and swap them for strong ones. The 💪 Stronger words button can help.</p>
+<p class="g3-ww-say">Your story is already in the box. Find two tired words, like went, said or good, and swap them for strong ones right there. The 💪 Stronger words button can help.</p>
 <div class="g3-wbox">
 <div class="journal-label">📓 My sentences with stronger words <span class="saved-dot" id="dot-writing"></span></div>
 <textarea class="journal-box" id="journal-writing" data-label="My sentences with stronger words" placeholder="I ..." oninput="autoSave(this,'dot-writing');gatherAnswers();" style="min-height:130px;"></textarea>

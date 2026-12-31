@@ -1,0 +1,411 @@
+{
+ "week": 27,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ"
+ },
+ "clips": [
+  {
+   "lesson": "27.1",
+   "kind": "teach",
+   "key": "g3ela-27-1-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions, in full sentences, with details from the book. One, how two of the children feel at Aslan's name. Two, how the Beavers feel about Aslan. Three, how Edmund's feeling is different, and what that tells you.",
+   "chars": 220,
+   "file": "assets/audio/guide/opti/g3ela-27-1-teach-chq.mp3"
+  },
+  {
+   "lesson": "27.1",
+   "kind": "teach",
+   "key": "g3ela-27-1-teach-copia",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's copia: one idea, said many ways. Let me try a different sentence first. Lucy smiled. Box one, change the opener: At the dam, Lucy smiled. Box two, a stronger verb: Lucy grinned. Box three, add a detail: Little Lucy smiled at the busy beaver. Now it's your turn, one box at a time. If you get stuck, tap Show one way.",
+   "chars": 332,
+   "file": "assets/audio/guide/opti/g3ela-27-1-teach-copia.mp3"
+  },
+  {
+   "lesson": "27.1",
+   "kind": "teach",
+   "key": "g3ela-27-1-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. Mr. Beaver led the children through the snow, and Mrs. Beaver put the kettle on. Led and put never add e d. And a comma comes before and. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 267,
+   "file": "assets/audio/guide/opti/g3ela-27-1-teach-dol.mp3"
+  },
+  {
+   "lesson": "27.1",
+   "kind": "teach",
+   "key": "g3ela-27-1-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read Chapter 7 in your book, with your lens in mind. When Mr. Beaver whispers a name, watch how each child feels. Then try the Truth Watch and the three questions.",
+   "chars": 163,
+   "file": "assets/audio/guide/opti/g3ela-27-1-teach-read.mp3"
+  },
+  {
+   "lesson": "27.1",
+   "kind": "teach",
+   "key": "g3ela-27-1-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's this week's reading tip. Two characters can stand in the same room and see it in different ways. Ask what each one wants, fears or knows. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 247,
+   "file": "assets/audio/guide/opti/g3ela-27-1-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "27.1",
+   "kind": "teach",
+   "key": "g3ela-27-1-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you plan a short response. Clara's first plan just said Edmund thinks one thing and Lucy thinks another. Her new plan says how each one feels, and why. Plan yours the same way.",
+   "chars": 182,
+   "file": "assets/audio/guide/opti/g3ela-27-1-teach-write.mp3"
+  },
+  {
+   "lesson": "27.2",
+   "kind": "teach",
+   "key": "g3ela-27-2-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions, in full sentences. One, what Edmund does near the end of Chapter 8, and when the others notice. Two, how the Beavers react. Three, one detail that shows Edmund's choice is a bad one.",
+   "chars": 199,
+   "file": "assets/audio/guide/opti/g3ela-27-2-teach-chq.mp3"
+  },
+  {
+   "lesson": "27.2",
+   "kind": "teach",
+   "key": "g3ela-27-2-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. Mr. Beaver told the children about Aslan, and nobody saw Edmund go. Told and saw are past, with no e d. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 233,
+   "file": "assets/audio/guide/opti/g3ela-27-2-teach-dol.mp3"
+  },
+  {
+   "lesson": "27.2",
+   "kind": "teach",
+   "key": "g3ela-27-2-teach-poem",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[curious] Here's a limerick, a funny poem with five lines and a bouncy beat. Read the first one out loud, and listen to the last word of each line. Which lines rhyme together? Answer out loud.",
+   "chars": 192,
+   "file": "assets/audio/guide/opti/g3ela-27-2-teach-poem.mp3"
+  },
+  {
+   "lesson": "27.2",
+   "kind": "teach",
+   "key": "g3ela-27-2-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read Chapter 8 in your book, with your lens in mind. Then try the Truth Watch, and watch my video in the Read Like a Writer box before you write.",
+   "chars": 145,
+   "file": "assets/audio/guide/opti/g3ela-27-2-teach-read.mp3"
+  },
+  {
+   "lesson": "27.2",
+   "kind": "teach",
+   "key": "g3ela-27-2-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. Lewis doesn't always tell you what Edmund is thinking. Watch what Edmund does and says at dinner, and figure it out. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 247,
+   "file": "assets/audio/guide/opti/g3ela-27-2-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "27.2",
+   "kind": "teach",
+   "key": "g3ela-27-2-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you draft. Clara's first try said Lucy is good and Edmund is bad. Her draft says how each one feels, and uses the word reveals. Write your draft in full sentences.",
+   "chars": 169,
+   "file": "assets/audio/guide/opti/g3ela-27-2-teach-write.mp3"
+  },
+  {
+   "lesson": "27.3",
+   "kind": "teach",
+   "key": "g3ela-27-3-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions, in full sentences. One, two details about the Witch's castle. Two, whether Edmund's feelings about the Witch are changing. Three, who sees the truth more clearly, and why.",
+   "chars": 188,
+   "file": "assets/audio/guide/opti/g3ela-27-3-teach-chq.mp3"
+  },
+  {
+   "lesson": "27.3",
+   "kind": "teach",
+   "key": "g3ela-27-3-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. When Edmund came to the lion, he felt cold stone and knew that it was only a statue. A comma comes after the when part. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 249,
+   "file": "assets/audio/guide/opti/g3ela-27-3-teach-dol.mp3"
+  },
+  {
+   "lesson": "27.3",
+   "kind": "teach",
+   "key": "g3ela-27-3-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read Chapter 9 in your book, with your lens in mind. Follow Edmund through the snow. Then try the Truth Watch and the three questions.",
+   "chars": 134,
+   "file": "assets/audio/guide/opti/g3ela-27-3-teach-read.mp3"
+  },
+  {
+   "lesson": "27.3",
+   "kind": "teach",
+   "key": "g3ela-27-3-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. Today you see the night through Edmund's eyes. Notice what he tells himself, and what he really knows. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 233,
+   "file": "assets/audio/guide/opti/g3ela-27-3-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "27.3",
+   "kind": "teach",
+   "key": "g3ela-27-3-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you make it precise. Clara swapped a vague phrase for words that say exactly what Edmund's horror shows. Find one vague phrase in yours, and make it sharper.",
+   "chars": 163,
+   "file": "assets/audio/guide/opti/g3ela-27-3-teach-write.mp3"
+  },
+  {
+   "lesson": "27.4",
+   "kind": "teach",
+   "key": "g3ela-27-4-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions to finish the week, in full sentences. One, what Edmund's side of the story shows us. Two, the most important thing we learn from him. Three, why it helps to understand more than one character.",
+   "chars": 209,
+   "file": "assets/audio/guide/opti/g3ela-27-4-teach-chq.mp3"
+  },
+  {
+   "lesson": "27.4",
+   "kind": "teach",
+   "key": "g3ela-27-4-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. The children came to the Beavers' house, and they ate fresh fish for dinner. Came and ate are past tense, with no e d. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 248,
+   "file": "assets/audio/guide/opti/g3ela-27-4-teach-dol.mp3"
+  },
+  {
+   "lesson": "27.4",
+   "kind": "teach",
+   "key": "g3ela-27-4-teach-poem",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here are the limericks again. Say the pattern with letters: A, A, B, B, A. Then check the second limerick. Does it fit? Say it out loud.",
+   "chars": 136,
+   "file": "assets/audio/guide/opti/g3ela-27-4-teach-poem.mp3"
+  },
+  {
+   "lesson": "27.4",
+   "kind": "teach",
+   "key": "g3ela-27-4-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "No new chapters today. Look back at Chapters 7 to 9, and find a moment two characters see in different ways. Then try the Truth Watch and the three questions.",
+   "chars": 158,
+   "file": "assets/audio/guide/opti/g3ela-27-4-teach-read.mp3"
+  },
+  {
+   "lesson": "27.4",
+   "kind": "teach",
+   "key": "g3ela-27-4-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. Look back at one moment from two sides. Lucy and Edmund heard the same name. Why did they feel so differently? Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 241,
+   "file": "assets/audio/guide/opti/g3ela-27-4-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "27.4",
+   "kind": "teach",
+   "key": "g3ela-27-4-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Last step: publish. Clara ended with a big idea about choices. Write your final response, and end with what the difference between your two characters shows.",
+   "chars": 157,
+   "file": "assets/audio/guide/opti/g3ela-27-4-teach-write.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-irr1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap Now check your thinking. Then tap the four verbs that should not end in -ed.",
+   "chars": 80,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-irr1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-irr2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the wrong verbs. Tap Now check your thinking. Then tap every word that is wrong.",
+   "chars": 85,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-irr2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-irr3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the before and after. Fix the sentence and list three more verbs like these.",
+   "chars": 81,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-irr3.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-pass3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap Check yourself. Tap every word that needs fixing. Then tap See the answers.",
+   "chars": 79,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-pass3.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-icehole",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the word on the fish. Tap the right answer. A right answer lands the fish on the ice.",
+   "chars": 90,
+   "file": "assets/audio/guide/opti/g3ela-how-icehole.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-look-ch79",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 7 to 9. Then try the Truth Watch below.",
+   "chars": 61,
+   "file": "assets/audio/guide/opti/g3ela-how-look-ch79.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-morph-in1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about the question. Tap See if you were right. Type the base word in each box.",
+   "chars": 84,
+   "file": "assets/audio/guide/opti/g3ela-how-morph-in1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-poem-lim1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the first limerick out loud. Then answer the question out loud.",
+   "chars": 68,
+   "file": "assets/audio/guide/opti/g3ela-how-poem-lim1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-poem-lim2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read both limericks. Say the rhyme pattern out loud. Does the second one fit?",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-how-poem-lim2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-pre1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about the questions. Tap Now name the pattern. Then sort all eight words.",
+   "chars": 79,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-pre1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-pre2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the rule. Tap every word built from a prefix and a base word.",
+   "chars": 66,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-pre2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-pre4",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap Roll the dice. Name the prefix and the base word. Tap Check my answer.",
+   "chars": 74,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-pre4.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-vsentence79",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Choose one word. Write one sentence about Chapters 7 to 9.",
+   "chars": 58,
+   "file": "assets/audio/guide/opti/g3ela-how-vsentence79.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-cdraft",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Write your comparison in full sentences.",
+   "chars": 40,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-cdraft.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-cplan",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Plan your response: two characters, how each one sees Aslan or Narnia, and the big difference.",
+   "chars": 94,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-cplan.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-cpublish",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Write your final response. End with what the difference shows.",
+   "chars": 62,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-cpublish.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-precise",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Swap one vague phrase for more precise words.",
+   "chars": 45,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-precise.mp3"
+  }
+ ],
+ "total_chars": 5935
+}

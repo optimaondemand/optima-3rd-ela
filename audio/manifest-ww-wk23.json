@@ -1,0 +1,472 @@
+{
+ "week": 23,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "23.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This week I’m writing to teach facts. My first idea is castles.",
+   "chars": 63,
+   "file": "assets/audio/guide/demo/g3ela-23-1-ww-1.mp3"
+  },
+  {
+   "lesson": "23.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Castles is huge. Walls, kings, food, knights. That’s a whole book.",
+   "chars": 66,
+   "file": "assets/audio/guide/demo/g3ela-23-1-ww-2.mp3"
+  },
+  {
+   "lesson": "23.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "So I picked one part: what servants did in a castle.",
+   "chars": 52,
+   "file": "assets/audio/guide/demo/g3ela-23-1-ww-3.mp3"
+  },
+  {
+   "lesson": "23.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s one thing you can explain in one paragraph.",
+   "chars": 52,
+   "file": "assets/audio/guide/demo/g3ela-23-1-ww-4.mp3"
+  },
+  {
+   "lesson": "23.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Pick one thing about medieval life to explain.",
+   "chars": 66,
+   "file": "assets/audio/guide/demo/g3ela-23-1-ww-end.mp3"
+  },
+  {
+   "lesson": "23.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which part of medieval life interests you most?",
+   "chars": 47,
+   "file": "assets/audio/guide/demo/g3ela-23-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "23.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Pick one group of people, like cooks or guards.",
+   "chars": 53,
+   "file": "assets/audio/guide/demo/g3ela-23-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "23.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Yum. What did people eat, or how was it cooked?",
+   "chars": 47,
+   "file": "assets/audio/guide/demo/g3ela-23-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "23.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Pick one part, like how a boy became a knight.",
+   "chars": 52,
+   "file": "assets/audio/guide/demo/g3ela-23-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "23.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Look back at today’s article. Which fact surprised you?",
+   "chars": 55,
+   "file": "assets/audio/guide/demo/g3ela-23-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "23.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "These were my first notes. They’re fuzzy, and they came from just one place.",
+   "chars": 76,
+   "file": "assets/audio/guide/demo/g3ela-23-2-ww-1.mp3"
+  },
+  {
+   "lesson": "23.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Lots of stuff doesn’t teach anyone anything. Start with a question, so you know what to look for.",
+   "chars": 97,
+   "file": "assets/audio/guide/demo/g3ela-23-2-ww-2.mp3"
+  },
+  {
+   "lesson": "23.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My question: What work did servants do in a medieval castle?",
+   "chars": 60,
+   "file": "assets/audio/guide/demo/g3ela-23-2-ww-3.mp3"
+  },
+  {
+   "lesson": "23.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "From Life in a Medieval Castle: they cooked, cleaned, and cared for the horses.",
+   "chars": 79,
+   "file": "assets/audio/guide/demo/g3ela-23-2-ww-4.mp3"
+  },
+  {
+   "lesson": "23.2",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "From Servants and Apprentices: many children helped with work by age seven or eight.",
+   "chars": 84,
+   "file": "assets/audio/guide/demo/g3ela-23-2-ww-5.mp3"
+  },
+  {
+   "lesson": "23.2",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Two articles, and each note says where it came from. Short notes, in your own words.",
+   "chars": 84,
+   "file": "assets/audio/guide/demo/g3ela-23-2-ww-6.mp3"
+  },
+  {
+   "lesson": "23.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write your question, then notes from two articles.",
+   "chars": 70,
+   "file": "assets/audio/guide/demo/g3ela-23-2-ww-end.mp3"
+  },
+  {
+   "lesson": "23.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Where will you look for your second source?",
+   "chars": 43,
+   "file": "assets/audio/guide/demo/g3ela-23-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "23.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Look back at its facts.",
+   "chars": 29,
+   "file": "assets/audio/guide/demo/g3ela-23-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "23.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Come back and add notes when you read it.",
+   "chars": 47,
+   "file": "assets/audio/guide/demo/g3ela-23-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "23.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Use today’s for one source. Pick a different one for the second.",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-23-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "23.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Pick the article that answers your question best.",
+   "chars": 49,
+   "file": "assets/audio/guide/demo/g3ela-23-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "23.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Here are my notes. Now I put them in order.",
+   "chars": 43,
+   "file": "assets/audio/guide/demo/g3ela-23-3-ww-1.mp3"
+  },
+  {
+   "lesson": "23.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Topic sentence: Servants in medieval castles had many important jobs.",
+   "chars": 69,
+   "file": "assets/audio/guide/demo/g3ela-23-3-ww-2.mp3"
+  },
+  {
+   "lesson": "23.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Detail one: they cooked, cleaned, and cared for the horses.",
+   "chars": 59,
+   "file": "assets/audio/guide/demo/g3ela-23-3-ww-3.mp3"
+  },
+  {
+   "lesson": "23.3",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Detail two: many children helped with work by age seven or eight.",
+   "chars": 65,
+   "file": "assets/audio/guide/demo/g3ela-23-3-ww-4.mp3"
+  },
+  {
+   "lesson": "23.3",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "The topic sentence tells the big idea. Each detail proves it.",
+   "chars": 61,
+   "file": "assets/audio/guide/demo/g3ela-23-3-ww-5.mp3"
+  },
+  {
+   "lesson": "23.3",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Closing: Without servants, a castle could not have run.",
+   "chars": 55,
+   "file": "assets/audio/guide/demo/g3ela-23-3-ww-6.mp3"
+  },
+  {
+   "lesson": "23.3",
+   "kind": "demo",
+   "key": "demo.clips[6]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "And the closing wraps it up without copying the first sentence.",
+   "chars": 63,
+   "file": "assets/audio/guide/demo/g3ela-23-3-ww-7.mp3"
+  },
+  {
+   "lesson": "23.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Plan your four parts.",
+   "chars": 41,
+   "file": "assets/audio/guide/demo/g3ela-23-3-ww-end.mp3"
+  },
+  {
+   "lesson": "23.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which part of your plan will be easiest?",
+   "chars": 40,
+   "file": "assets/audio/guide/demo/g3ela-23-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "23.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Say your big idea in one sentence.",
+   "chars": 40,
+   "file": "assets/audio/guide/demo/g3ela-23-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "23.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Your notes already have them.",
+   "chars": 35,
+   "file": "assets/audio/guide/demo/g3ela-23-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "23.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Say why your topic matters.",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-23-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "23.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Start with your details. Then ask: what big idea do they prove?",
+   "chars": 63,
+   "file": "assets/audio/guide/demo/g3ela-23-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "23.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This was my first try at a topic sentence.",
+   "chars": 42,
+   "file": "assets/audio/guide/demo/g3ela-23-4-ww-1.mp3"
+  },
+  {
+   "lesson": "23.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "That tells us what you’ll do, not the big idea. Informational writing is about the topic, not the writer.",
+   "chars": 105,
+   "file": "assets/audio/guide/demo/g3ela-23-4-ww-2.mp3"
+  },
+  {
+   "lesson": "23.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Servants in medieval castles worked hard every single day.",
+   "chars": 58,
+   "file": "assets/audio/guide/demo/g3ela-23-4-ww-3.mp3"
+  },
+  {
+   "lesson": "23.4",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "They cooked meals, cleaned the castle, and cared for the horses.",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-23-4-ww-4.mp3"
+  },
+  {
+   "lesson": "23.4",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now the reader learns the big idea right away, and wants to know more.",
+   "chars": 70,
+   "file": "assets/audio/guide/demo/g3ela-23-4-ww-5.mp3"
+  },
+  {
+   "lesson": "23.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write your topic sentence and one detail.",
+   "chars": 61,
+   "file": "assets/audio/guide/demo/g3ela-23-4-ww-end.mp3"
+  },
+  {
+   "lesson": "23.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "How will your topic sentence start?",
+   "chars": 35,
+   "file": "assets/audio/guide/demo/g3ela-23-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "23.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Then say your big idea.",
+   "chars": 29,
+   "file": "assets/audio/guide/demo/g3ela-23-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "23.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Knights, cooks, castles: start right there.",
+   "chars": 49,
+   "file": "assets/audio/guide/demo/g3ela-23-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "23.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Just don’t start with I am going to.",
+   "chars": 43,
+   "file": "assets/audio/guide/demo/g3ela-23-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "23.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Look at your plan. Your topic sentence is already there.",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-23-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 2615
+}

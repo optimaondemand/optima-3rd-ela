@@ -1,0 +1,1083 @@
+{
+ "week": 11,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "_note": "ElevenLabs voices for G3 ELA (eleven_v4, one take, no filter). Clara chosen by Bethany Dec 17 2026 after a test line on two voices (flow xMmHAzDA7o671ivVhxmS). Child voices can't be designed from a prompt, so Clara uses an existing library voice.",
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "11.1",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last week, you finished Book the Second and drafted your whole story. This week, Book the Third starts, and you meet a girl named Miggery Sow. Here’s something to watch for: every big thing that happens to Mig has a cause.",
+   "chars": 236,
+   "file": "assets/audio/guide/opti/g3ela-11-1-welcome.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] This week, Book the Third goes back in time to tell the story of a girl named Miggery Sow. Watch for cause and effect. A cause is why something happens. The effect is what happens because of it. For example, you forget your umbrella, so you get soaked. Forgetting is the cause, and getting soaked is the effect. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 382,
+   "file": "assets/audio/guide/opti/g3ela-11-1-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. This week, check that the verb matches its subject. If the subject is one, the verb usually gets an s. For example: My cat sleeps. If it’s more than one, no s: My cats sleep. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 288,
+   "file": "assets/audio/guide/opti/g3ela-11-1-teach-dol.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn a new suffix: ness. Ness goes at the end of a word. It turns a describing word into a thing. For example, glad is how you feel, and gladness is the feeling itself. Watch me take one apart. Then you’ll find some base words.",
+   "chars": 253,
+   "file": "assets/audio/guide/opti/g3ela-11-1-teach-morph.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn four words from Chapters 24 and 25. Here’s a detective trick: when an author compares two things, ask what they have in common. For example: His hands were as cold as ice. Ice is cold, so his hands were very cold. Watch me try resemble.",
+   "chars": 267,
+   "file": "assets/audio/guide/opti/g3ela-11-1-teach-vocab.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn subject-verb agreement. That means the verb has to match its subject. For example: The toddler cries. One toddler, so cries gets an s. The toddlers cry. More than one, so no s. Watch Clara and me fix her sentences.",
+   "chars": 245,
+   "file": "assets/audio/guide/opti/g3ela-11-1-teach-gram.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll tell possessives from plurals. Both can end in s, so they’re easy to mix up. For example, the bike that belongs to my sister is my sister’s bike, with an apostrophe. But two sisters just means more than one, with no apostrophe. Watch me try two.",
+   "chars": 270,
+   "file": "assets/audio/guide/opti/g3ela-11-1-teach-spell.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read Chapters 24 and 25. Book the Third starts here. Some parts are sad, because Mig has a hard start in life. Read the Pause and Think question first. It’s in Chapter 24, when Mig’s father walks away. Stop there and say your answer out loud. Then read on.",
+   "chars": 269,
+   "file": "assets/audio/guide/opti/g3ela-11-1-teach-read.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud who Miggery Sow is named after. Then answer the two questions in full sentences. When you explain a cause and an effect, use because. For example: The plant died because nobody watered it.",
+   "chars": 238,
+   "file": "assets/audio/guide/opti/g3ela-11-1-teach-chq.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] This week, you’ll revise your story. To revise means to make it better. Today, you’ll show what causes something. When a reader knows why something happens, the story makes sense. For example, instead of, Pebble hid in his shell, try, The crab snapped his claws, so Pebble hid in his shell. Now we know why. Let’s see how Clara does it.",
+   "chars": 345,
+   "file": "assets/audio/guide/opti/g3ela-11-1-teach-write.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This is my revising week. Here’s a sentence from my middle. Mason tore down the posters.",
+   "chars": 88,
+   "file": "assets/audio/guide/demo/g3ela-11-1-ww-1.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "I see what he did. But why? When the reader knows the cause, the story makes sense. The book does that with Mig. Uncle hits her ears, so she can’t hear, so she makes mistakes.",
+   "chars": 175,
+   "file": "assets/audio/guide/demo/g3ela-11-1-ww-2.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Hmm. Mason thinks it’s weird that Wren talks to plants.",
+   "chars": 55,
+   "file": "assets/audio/guide/demo/g3ela-11-1-ww-3.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Mason thought talking to plants was weird, so he tore down the posters.",
+   "chars": 71,
+   "file": "assets/audio/guide/demo/g3ela-11-1-ww-4.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now we know the cause, and we see the effect. The word so joins them together.",
+   "chars": 78,
+   "file": "assets/audio/guide/demo/g3ela-11-1-ww-5.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Find one part of your story where something just happens. Add the reason, with because or so.",
+   "chars": 113,
+   "file": "assets/audio/guide/demo/g3ela-11-1-ww-end.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which part of your story needs a reason?",
+   "chars": 40,
+   "file": "assets/audio/guide/demo/g3ela-11-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Why does your character start where they are?",
+   "chars": 51,
+   "file": "assets/audio/guide/demo/g3ela-11-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Why does the troublemaker make things harder?",
+   "chars": 51,
+   "file": "assets/audio/guide/demo/g3ela-11-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ooh. What causes everything to go wrong?",
+   "chars": 40,
+   "file": "assets/audio/guide/demo/g3ela-11-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Read your story and look for a sentence where something happens, but you never said why.",
+   "chars": 88,
+   "file": "assets/audio/guide/demo/g3ela-11-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demos[0].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a word: darkness. Look at the end. See the n, e, s, s? Cover it with your finger. Dark is left, and dark is a real word.",
+   "chars": 127,
+   "file": "assets/audio/guide/demo/g3ela-11-1-morph-1.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demos[0].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So the word has two parts: the base word dark, plus the suffix ness.",
+   "chars": 68,
+   "file": "assets/audio/guide/demo/g3ela-11-1-morph-2.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demos[0].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Dark describes a place. Darkness is the thing itself: the state of being dark. Roscuro was born in the darkness of the dungeon.",
+   "chars": 127,
+   "file": "assets/audio/guide/demo/g3ela-11-1-morph-3.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demos[0].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now try one with me.",
+   "chars": 20,
+   "file": "assets/audio/guide/demo/g3ela-11-1-morph-end.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demos[1].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a new word: resemble. It’s about Mig’s ears.",
+   "chars": 51,
+   "file": "assets/audio/guide/demo/g3ela-11-1-vocab-1.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demos[1].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "The author compares her ears to pieces of cauliflower. Cauliflower is lumpy and bumpy. So her ears look lumpy, like cauliflower.",
+   "chars": 128,
+   "file": "assets/audio/guide/demo/g3ela-11-1-vocab-2.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demos[1].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Not so much ears means they don’t look much like ears anymore. They look like something else.",
+   "chars": 93,
+   "file": "assets/audio/guide/demo/g3ela-11-1-vocab-3.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demos[1].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So resemble means to look like something else.",
+   "chars": 46,
+   "file": "assets/audio/guide/demo/g3ela-11-1-vocab-4.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demos[1].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s the trick. When an author compares two things, ask what they have in common. Now try one with me.",
+   "chars": 104,
+   "file": "assets/audio/guide/demo/g3ela-11-1-vocab-end.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demos[2].clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Here are two sentences from my story. Something sounds a little off.",
+   "chars": 68,
+   "file": "assets/audio/guide/demo/g3ela-11-1-gram-1.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demos[2].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Who is the subject? Wren. That’s one girl. When the subject is one, the verb usually gets an s.",
+   "chars": 95,
+   "file": "assets/audio/guide/demo/g3ela-11-1-gram-2.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demos[2].clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Wren waters the tomatoes. That sounds right.",
+   "chars": 44,
+   "file": "assets/audio/guide/demo/g3ela-11-1-gram-3.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demos[2].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now, the kids. That’s more than one. When the subject is more than one, the verb has no s.",
+   "chars": 90,
+   "file": "assets/audio/guide/demo/g3ela-11-1-gram-4.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demos[2].clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "The kids help her. Now both verbs agree.",
+   "chars": 40,
+   "file": "assets/audio/guide/demo/g3ela-11-1-gram-5.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demos[2].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "One subject? The verb usually gets an s. More than one? No s. Read the subject, then check the verb.",
+   "chars": 100,
+   "file": "assets/audio/guide/demo/g3ela-11-1-gram-end.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demos[3].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "The bowl belongs to the cat. The cat is the owner, so I need an apostrophe and s.",
+   "chars": 81,
+   "file": "assets/audio/guide/demo/g3ela-11-1-spell-1.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demos[3].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "The cat’s bowl.",
+   "chars": 15,
+   "file": "assets/audio/guide/demo/g3ela-11-1-spell-2.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demos[3].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now two cats. They don’t own anything here. It just means more than one.",
+   "chars": 72,
+   "file": "assets/audio/guide/demo/g3ela-11-1-spell-3.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demos[3].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So I just add s. Two cats. No apostrophe.",
+   "chars": 41,
+   "file": "assets/audio/guide/demo/g3ela-11-1-spell-4.mp3"
+  },
+  {
+   "lesson": "11.1",
+   "kind": "demo",
+   "key": "demos[3].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ask: does it show who owns something? Then use ’s. Does it just mean more than one? Then just add s, with no apostrophe.",
+   "chars": 120,
+   "file": "assets/audio/guide/demo/g3ela-11-1-spell-end.mp3"
+  },
+  {
+   "lesson": "11.2",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, you met Miggery Sow and her hard life with Uncle. Today, on her seventh birthday, Mig sees something glowing in the field. Here’s something to watch for: what causes Mig to feel hope for the very first time?",
+   "chars": 232,
+   "file": "assets/audio/guide/opti/g3ela-11-2-welcome.mp3"
+  },
+  {
+   "lesson": "11.2",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today, something causes Mig to change. Watch what she sees on her birthday, and how it makes her feel. For example, you see a rainbow after a gloomy day, and suddenly you feel cheerful. The rainbow is the cause, and the cheerful feeling is the effect. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 322,
+   "file": "assets/audio/guide/opti/g3ela-11-2-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "11.2",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. Find the subject first, then check the verb. For example: The boys run fast. Boys is more than one, so run has no s. And days of the week start with a capital letter. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 280,
+   "file": "assets/audio/guide/opti/g3ela-11-2-teach-dol.mp3"
+  },
+  {
+   "lesson": "11.2",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Remember, ness means the state of being. Today you’ll match each ness word to what it means. Here’s a trick: cover the ness, say the word that’s left, then say being in front of it. For example, gladness. Cover the ness: glad. Gladness means being glad.",
+   "chars": 271,
+   "file": "assets/audio/guide/opti/g3ela-11-2-teach-morph.mp3"
+  },
+  {
+   "lesson": "11.2",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll meet four new words from Chapters 26 and 27. First, read each sentence and flip its card. Then match each word to its meaning. Here’s a tip: picture the scene. For example: The tiny kitten tiptoed across the piano keys. I can picture it stepping softly.",
+   "chars": 278,
+   "file": "assets/audio/guide/opti/g3ela-11-2-teach-vocab.mp3"
+  },
+  {
+   "lesson": "11.2",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll pick the verb that agrees with its subject. Read the subject first. Is it one, or more than one? For example: The bird sings. One bird, so sings gets an s. Then you’ll explain the rule in your own words.",
+   "chars": 228,
+   "file": "assets/audio/guide/opti/g3ela-11-2-teach-gram.mp3"
+  },
+  {
+   "lesson": "11.2",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll pick the right spelling. Ask: does it show who owns something? Then it gets an apostrophe and s. Does it just mean more than one? Then no apostrophe. For example, the coach’s whistle, but three coaches.",
+   "chars": 227,
+   "file": "assets/audio/guide/opti/g3ela-11-2-teach-spell.mp3"
+  },
+  {
+   "lesson": "11.2",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read Chapters 26 and 27. Read the Pause and Think question first. It’s in Chapter 26, when the royal family rides past Mig in the field. Stop there and say your answer out loud. Then read Chapter 27, when Mig tells Uncle her wish.",
+   "chars": 243,
+   "file": "assets/audio/guide/opti/g3ela-11-2-teach-read.mp3"
+  },
+  {
+   "lesson": "11.2",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud what Mig sees in the field. Then answer the two questions in full sentences. When you tell how something changes a character, tell what caused it. For example: The new kitten made Leo smile again, because he had been lonely.",
+   "chars": 274,
+   "file": "assets/audio/guide/opti/g3ela-11-2-teach-chq.mp3"
+  },
+  {
+   "lesson": "11.2",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Last time, you added a cause to one part of your story. Today, you’ll link two events, so the first one causes the second. For example, instead of, It rained. Pebble stayed home, try, It rained so hard that the pond flooded, so Pebble stayed home. Now one event leads to the next. Watch Clara link hers.",
+   "chars": 312,
+   "file": "assets/audio/guide/opti/g3ela-11-2-teach-write.mp3"
+  },
+  {
+   "lesson": "11.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Here are two events from my middle. They just sit there, one after the other.",
+   "chars": 77,
+   "file": "assets/audio/guide/demo/g3ela-11-2-ww-1.mp3"
+  },
+  {
+   "lesson": "11.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "What happened because Mason tore them down? In the book, one thing leads to the next. The queen dies, so the king makes soup against the law, so the soldier comes for Mig.",
+   "chars": 171,
+   "file": "assets/audio/guide/demo/g3ela-11-2-ww-2.mp3"
+  },
+  {
+   "lesson": "11.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Oh! Because the posters were gone, nobody knew the garden was in danger.",
+   "chars": 72,
+   "file": "assets/audio/guide/demo/g3ela-11-2-ww-3.mp3"
+  },
+  {
+   "lesson": "11.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Mason tore down the posters, so nobody knew the garden was in danger.",
+   "chars": 69,
+   "file": "assets/audio/guide/demo/g3ela-11-2-ww-4.mp3"
+  },
+  {
+   "lesson": "11.2",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "And because nobody knew, what happens when the bulldozer comes?",
+   "chars": 63,
+   "file": "assets/audio/guide/demo/g3ela-11-2-ww-5.mp3"
+  },
+  {
+   "lesson": "11.2",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "So on Thursday, when the bulldozer came, Wren had to face it all alone.",
+   "chars": 71,
+   "file": "assets/audio/guide/demo/g3ela-11-2-ww-6.mp3"
+  },
+  {
+   "lesson": "11.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Find two events that sit next to each other in your story. Link them, so the first one causes the second.",
+   "chars": 125,
+   "file": "assets/audio/guide/demo/g3ela-11-2-ww-end.mp3"
+  },
+  {
+   "lesson": "11.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which two events will you link?",
+   "chars": 31,
+   "file": "assets/audio/guide/demo/g3ela-11-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "11.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. What causes the problem to start?",
+   "chars": 39,
+   "file": "assets/audio/guide/demo/g3ela-11-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "11.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. How does the troublemaker make the worst moment happen?",
+   "chars": 61,
+   "file": "assets/audio/guide/demo/g3ela-11-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "11.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ooh. What does the worst moment cause your character to do?",
+   "chars": 59,
+   "file": "assets/audio/guide/demo/g3ela-11-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "11.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Read your middle out loud. After each event, ask: and because of that, what happened?",
+   "chars": 85,
+   "file": "assets/audio/guide/demo/g3ela-11-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "11.3",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, Mig saw the royal family glittering in the field, and she began to hope. Today a soldier knocks on Uncle’s door, and Mig’s life changes. Here’s something to watch for: a chain of causes, all the way back to a bowl of soup.",
+   "chars": 247,
+   "file": "assets/audio/guide/opti/g3ela-11-3-welcome.mp3"
+  },
+  {
+   "lesson": "11.3",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today, follow a chain of causes and effects, like dominoes. One falls and knocks over the next. For example, the dog chased a squirrel, so it knocked over the trash, so we had to clean up the yard. Today’s chain starts with the queen’s soup and ends with Mig. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 330,
+   "file": "assets/audio/guide/opti/g3ela-11-3-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "11.3",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. Check the subject. If two people are joined by and, that’s more than one, so the verb has no s. For example: Ana and Lee play tag. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 244,
+   "file": "assets/audio/guide/opti/g3ela-11-3-teach-dol.mp3"
+  },
+  {
+   "lesson": "11.3",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll build ness words yourself. Read what each word means, find the describing word, then add ness to the end. For example: the state of being quiet. Quiet plus ness is quietness.",
+   "chars": 199,
+   "file": "assets/audio/guide/opti/g3ela-11-3-teach-morph.mp3"
+  },
+  {
+   "lesson": "11.3",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll meet four new words from Chapters 28 and 29. First, read each sentence and flip its card. Then match each word to its meaning. If you get stuck, think about what the person in the sentence is doing or feeling.",
+   "chars": 234,
+   "file": "assets/audio/guide/opti/g3ela-11-3-teach-vocab.mp3"
+  },
+  {
+   "lesson": "11.3",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Each row has two sentences. Read both out loud, and tap the one where the verb matches the subject. For example: The frogs jumps, or the frogs jump? Frogs is more than one, so jump is right.",
+   "chars": 208,
+   "file": "assets/audio/guide/opti/g3ela-11-3-teach-gram.mp3"
+  },
+  {
+   "lesson": "11.3",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. In each sentence, one word is spelled wrong. It needs an apostrophe, or it has one it shouldn’t. For example: The two kitten’s slept. The kittens don’t own anything, so there’s no apostrophe: kittens. Then you’ll explain the rule.",
+   "chars": 248,
+   "file": "assets/audio/guide/opti/g3ela-11-3-teach-spell.mp3"
+  },
+  {
+   "lesson": "11.3",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read Chapters 28 and 29. Read the Pause and Think question first. It’s in Chapter 28, when Mig climbs into the soldier’s wagon. Stop there and say your answer out loud. Then read Chapter 29, when Mig meets the princess up close.",
+   "chars": 241,
+   "file": "assets/audio/guide/opti/g3ela-11-3-teach-read.mp3"
+  },
+  {
+   "lesson": "11.3",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud why the soldier comes to Uncle’s hut. Then answer the two questions in full sentences. When you explain a chain of events, use first, so, and that is why. For example: First, I forgot my lunch. So I was hungry. That is why I was grumpy.",
+   "chars": 286,
+   "file": "assets/audio/guide/opti/g3ela-11-3-teach-chq.mp3"
+  },
+  {
+   "lesson": "11.3",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today, you’ll add linking words that join a cause and its effect: because, so, and that’s why. They help your reader follow the story. So goes before the effect. Because goes before the cause. For example: The water was cold, so Pebble shivered. Pebble shivered because the water was cold. Watch Clara add some.",
+   "chars": 320,
+   "file": "assets/audio/guide/opti/g3ela-11-3-teach-write.mp3"
+  },
+  {
+   "lesson": "11.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Here are four sentences from my ending. They’re fine, but they sound choppy.",
+   "chars": 76,
+   "file": "assets/audio/guide/demo/g3ela-11-3-ww-1.mp3"
+  },
+  {
+   "lesson": "11.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Hearing Wren is the cause. Running out is the effect. Join them with a linking word, like so, or because. The author does it all the time. Mig couldn’t hear, so she made mistakes.",
+   "chars": 179,
+   "file": "assets/audio/guide/demo/g3ela-11-3-ww-2.mp3"
+  },
+  {
+   "lesson": "11.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "The kids heard Wren, so they ran out to help.",
+   "chars": 45,
+   "file": "assets/audio/guide/demo/g3ela-11-3-ww-3.mp3"
+  },
+  {
+   "lesson": "11.3",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now try because. It goes before the cause.",
+   "chars": 42,
+   "file": "assets/audio/guide/demo/g3ela-11-3-ww-4.mp3"
+  },
+  {
+   "lesson": "11.3",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Principal Ortiz let the garden stay because she saw how many kids cared.",
+   "chars": 72,
+   "file": "assets/audio/guide/demo/g3ela-11-3-ww-5.mp3"
+  },
+  {
+   "lesson": "11.3",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So comes before the effect. Because comes before the cause. Now your reader can follow every step.",
+   "chars": 98,
+   "file": "assets/audio/guide/demo/g3ela-11-3-ww-6.mp3"
+  },
+  {
+   "lesson": "11.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Find two or three places where one thing causes another. Join them with because, so, or that’s why.",
+   "chars": 119,
+   "file": "assets/audio/guide/demo/g3ela-11-3-ww-end.mp3"
+  },
+  {
+   "lesson": "11.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which linking word will you use most?",
+   "chars": 37,
+   "file": "assets/audio/guide/demo/g3ela-11-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "11.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Put so right before the effect.",
+   "chars": 37,
+   "file": "assets/audio/guide/demo/g3ela-11-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "11.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Put because right before the cause.",
+   "chars": 41,
+   "file": "assets/audio/guide/demo/g3ela-11-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "11.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ooh. That’s why sounds like you’re talking to your reader.",
+   "chars": 58,
+   "file": "assets/audio/guide/demo/g3ela-11-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "11.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Try both! Read your sentence with so, then with because. Pick the one that sounds best.",
+   "chars": 87,
+   "file": "assets/audio/guide/demo/g3ela-11-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "11.4",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, Mig came to the castle and met the princess up close. Today she tries job after job, and every mistake leads somewhere. Here’s something to watch for: where does Mig’s last mistake send her?",
+   "chars": 215,
+   "file": "assets/audio/guide/opti/g3ela-11-4-welcome.mp3"
+  },
+  {
+   "lesson": "11.4",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today, Mig tries job after job at the castle, and every mistake causes something. The author says it herself: every action has a consequence. For example, you leave your bike out in the rain, so the chain gets rusty, so it squeaks when you ride. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 316,
+   "file": "assets/audio/guide/opti/g3ela-11-4-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "11.4",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. This one has two subjects, so check both verbs. For example: Mom cooks, and the kids help. Mom is one, so cooks gets an s. Kids is more than one, so help has no s. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 277,
+   "file": "assets/audio/guide/opti/g3ela-11-4-teach-dol.mp3"
+  },
+  {
+   "lesson": "11.4",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll build ness words from words that end in y. Remember the rule from a few weeks ago: change the y to i. For example: the state of being silly. Silly ends in y, so it becomes silliness.",
+   "chars": 207,
+   "file": "assets/audio/guide/opti/g3ela-11-4-teach-morph.mp3"
+  },
+  {
+   "lesson": "11.4",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll meet four words from Chapter 30 and match them to their meanings. Then you’ll use two of them in sentences about Mig. Here’s a tip: say your sentence out loud first, then write it. For example, if the word is gloomy: The dungeon was dark and gloomy.",
+   "chars": 274,
+   "file": "assets/audio/guide/opti/g3ela-11-4-teach-vocab.mp3"
+  },
+  {
+   "lesson": "11.4",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. In each sentence, one verb doesn’t match its subject. Read it out loud and find it. For example: The bells rings. Bells is more than one, so it should be ring.",
+   "chars": 177,
+   "file": "assets/audio/guide/opti/g3ela-11-4-teach-gram.mp3"
+  },
+  {
+   "lesson": "11.4",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll sort eight phrases: owner, or more than one? Look for the apostrophe, and ask if it makes sense. For example, the teacher’s desk. The desk belongs to the teacher, so that one shows who owns it.",
+   "chars": 218,
+   "file": "assets/audio/guide/opti/g3ela-11-4-teach-spell.mp3"
+  },
+  {
+   "lesson": "11.4",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read Chapter 30. Read the Pause and Think question first. It’s near the end, when Cook says there’s only one place left for Mig. Stop there and say your answer out loud. Then read to the end, and watch Mig go down the stairs.",
+   "chars": 238,
+   "file": "assets/audio/guide/opti/g3ela-11-4-teach-read.mp3"
+  },
+  {
+   "lesson": "11.4",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud two jobs Mig tries, and what goes wrong. Then answer the two questions in full sentences. When you make a prediction, give a reason from the book. For example: I think the dog will dig up the garden, because he dug a hole yesterday.",
+   "chars": 282,
+   "file": "assets/audio/guide/opti/g3ela-11-4-teach-chq.mp3"
+  },
+  {
+   "lesson": "11.4",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today, you’ll put all your revisions together and read your whole story out loud. As you read, ask after each event: why did that happen? Does my reader know? For example, if you read, Pebble swam across the pond, ask: why? Because his friend called for help. Then make sure that’s in the story. Watch Clara read hers.",
+   "chars": 327,
+   "file": "assets/audio/guide/opti/g3ela-11-4-teach-write.mp3"
+  },
+  {
+   "lesson": "11.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I’m reading my whole revised story out loud, from the beginning. I’m almost at the end.",
+   "chars": 87,
+   "file": "assets/audio/guide/demo/g3ela-11-4-ww-1.mp3"
+  },
+  {
+   "lesson": "11.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Good. As you read, ask after every event: why did that happen? Does the reader know?",
+   "chars": 84,
+   "file": "assets/audio/guide/demo/g3ela-11-4-ww-2.mp3"
+  },
+  {
+   "lesson": "11.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Wait. Principal Ortiz came outside. Why? What made her come out?",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-11-4-ww-3.mp3"
+  },
+  {
+   "lesson": "11.4",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "You found a gap. Reading out loud helps you hear it. What could cause the principal to come out?",
+   "chars": 96,
+   "file": "assets/audio/guide/demo/g3ela-11-4-ww-4.mp3"
+  },
+  {
+   "lesson": "11.4",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "All the shouting was so loud that Principal Ortiz came outside to see.",
+   "chars": 70,
+   "file": "assets/audio/guide/demo/g3ela-11-4-ww-5.mp3"
+  },
+  {
+   "lesson": "11.4",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now every event has a reason. That’s what revising is: you read it, you find a gap, and you fix it.",
+   "chars": 99,
+   "file": "assets/audio/guide/demo/g3ela-11-4-ww-6.mp3"
+  },
+  {
+   "lesson": "11.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write your whole story with your revisions in it. Then read it out loud, and check that each event has a reason.",
+   "chars": 132,
+   "file": "assets/audio/guide/demo/g3ela-11-4-ww-end.mp3"
+  },
+  {
+   "lesson": "11.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What did you find when you read your story out loud?",
+   "chars": 52,
+   "file": "assets/audio/guide/demo/g3ela-11-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "11.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great catch! Add the cause with so or because.",
+   "chars": 46,
+   "file": "assets/audio/guide/demo/g3ela-11-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "11.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Try joining it to the sentence next to it with a linking word.",
+   "chars": 62,
+   "file": "assets/audio/guide/demo/g3ela-11-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "11.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice work. Read it one more time to someone at home.",
+   "chars": 52,
+   "file": "assets/audio/guide/demo/g3ela-11-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "11.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Read slowly, one event at a time. After each one, ask: why did that happen?",
+   "chars": 75,
+   "file": "assets/audio/guide/demo/g3ela-11-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 15661
+}

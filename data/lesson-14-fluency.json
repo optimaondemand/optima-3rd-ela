@@ -1,0 +1,10 @@
+{
+ "refresh": 1,
+ "mic": 1,
+ "howto": true,
+ "record": {
+  "after": "The 4 Steps",
+  "title": "Record your reading",
+  "todo": "Tap Record. Read the passage out loud. Tap Stop when you finish. Then play it back. Record again later this week and hear how you’ve grown."
+ }
+}

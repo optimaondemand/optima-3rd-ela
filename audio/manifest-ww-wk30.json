@@ -1,0 +1,462 @@
+{
+ "week": 30,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "30.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My response covers Chapters 4, 14 and 15. Nothing from the very end.",
+   "chars": 68,
+   "file": "assets/audio/guide/demo/g3ela-30-1-ww-1.mp3"
+  },
+  {
+   "lesson": "30.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "The theme is completed in Chapter 17. Edmund, who once helped the Witch, breaks her wand in battle and is crowned King Edmund the Just.",
+   "chars": 135,
+   "file": "assets/audio/guide/demo/g3ela-30-1-ww-2.mp3"
+  },
+  {
+   "lesson": "30.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Is completed in tells the reader the ending finishes the theme.",
+   "chars": 63,
+   "file": "assets/audio/guide/demo/g3ela-30-1-ww-3.mp3"
+  },
+  {
+   "lesson": "30.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This shows that forgiveness can turn a mistake into a fresh start.",
+   "chars": 66,
+   "file": "assets/audio/guide/demo/g3ela-30-1-ww-4.mp3"
+  },
+  {
+   "lesson": "30.1",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "And this connects it back to your theme.",
+   "chars": 40,
+   "file": "assets/audio/guide/demo/g3ela-30-1-ww-5.mp3"
+  },
+  {
+   "lesson": "30.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Add your ending proof.",
+   "chars": 42,
+   "file": "assets/audio/guide/demo/g3ela-30-1-ww-end.mp3"
+  },
+  {
+   "lesson": "30.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which part of the ending will you use?",
+   "chars": 38,
+   "file": "assets/audio/guide/demo/g3ela-30-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "30.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. What does Edmund do there?",
+   "chars": 32,
+   "file": "assets/audio/guide/demo/g3ela-30-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "30.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. What are the children called?",
+   "chars": 35,
+   "file": "assets/audio/guide/demo/g3ela-30-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "30.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. How does it finish the story?",
+   "chars": 36,
+   "file": "assets/audio/guide/demo/g3ela-30-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "30.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Look for where your character ends up.",
+   "chars": 38,
+   "file": "assets/audio/guide/demo/g3ela-30-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "30.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I found three mistakes in one sentence.",
+   "chars": 39,
+   "file": "assets/audio/guide/demo/g3ela-30-2-ww-1.mp3"
+  },
+  {
+   "lesson": "30.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Narnia is the name of a place.",
+   "chars": 30,
+   "file": "assets/audio/guide/demo/g3ela-30-2-ww-2.mp3"
+  },
+  {
+   "lesson": "30.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Capital N.",
+   "chars": 10,
+   "file": "assets/audio/guide/demo/g3ela-30-2-ww-3.mp3"
+  },
+  {
+   "lesson": "30.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Whose friends? They belong to Aslan.",
+   "chars": 36,
+   "file": "assets/audio/guide/demo/g3ela-30-2-ww-4.mp3"
+  },
+  {
+   "lesson": "30.2",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Capital A, and an apostrophe before the s.",
+   "chars": 42,
+   "file": "assets/audio/guide/demo/g3ela-30-2-ww-5.mp3"
+  },
+  {
+   "lesson": "30.2",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Two sentences are stuck together with just a comma.",
+   "chars": 51,
+   "file": "assets/audio/guide/demo/g3ela-30-2-ww-6.mp3"
+  },
+  {
+   "lesson": "30.2",
+   "kind": "demo",
+   "key": "demo.clips[6]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "So I added and.",
+   "chars": 15,
+   "file": "assets/audio/guide/demo/g3ela-30-2-ww-7.mp3"
+  },
+  {
+   "lesson": "30.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Check capitals, apostrophes, and commas.",
+   "chars": 60,
+   "file": "assets/audio/guide/demo/g3ela-30-2-ww-end.mp3"
+  },
+  {
+   "lesson": "30.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which mistake do you make most often?",
+   "chars": 37,
+   "file": "assets/audio/guide/demo/g3ela-30-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "30.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Check every name: Narnia, Aslan, Edmund.",
+   "chars": 46,
+   "file": "assets/audio/guide/demo/g3ela-30-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "30.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Look for words that show who owns something.",
+   "chars": 50,
+   "file": "assets/audio/guide/demo/g3ela-30-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "30.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Look for two sentences stuck together.",
+   "chars": 45,
+   "file": "assets/audio/guide/demo/g3ela-30-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "30.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Read it out loud. Where you stumble, look closer.",
+   "chars": 49,
+   "file": "assets/audio/guide/demo/g3ela-30-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "30.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I read my response start to finish.",
+   "chars": 35,
+   "file": "assets/audio/guide/demo/g3ela-30-3-ww-1.mp3"
+  },
+  {
+   "lesson": "30.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "A good thing is fuzzy. What kind of thing?",
+   "chars": 42,
+   "file": "assets/audio/guide/demo/g3ela-30-3-ww-2.mp3"
+  },
+  {
+   "lesson": "30.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "A selfless thing. He gives up his own life.",
+   "chars": 43,
+   "file": "assets/audio/guide/demo/g3ela-30-3-ww-3.mp3"
+  },
+  {
+   "lesson": "30.3",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "And my title: Forgiveness and the Deeper Magic.",
+   "chars": 47,
+   "file": "assets/audio/guide/demo/g3ela-30-3-ww-4.mp3"
+  },
+  {
+   "lesson": "30.3",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now a reader knows what it’s about before the first sentence.",
+   "chars": 61,
+   "file": "assets/audio/guide/demo/g3ela-30-3-ww-5.mp3"
+  },
+  {
+   "lesson": "30.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Add a title and make one last change.",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-30-3-ww-end.mp3"
+  },
+  {
+   "lesson": "30.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What will your title name?",
+   "chars": 26,
+   "file": "assets/audio/guide/demo/g3ela-30-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "30.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Say it in a few words.",
+   "chars": 28,
+   "file": "assets/audio/guide/demo/g3ela-30-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "30.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Add what happens to them.",
+   "chars": 31,
+   "file": "assets/audio/guide/demo/g3ela-30-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "30.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Use a colon between them.",
+   "chars": 32,
+   "file": "assets/audio/guide/demo/g3ela-30-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "30.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Try your theme word, a colon, then the book.",
+   "chars": 44,
+   "file": "assets/audio/guide/demo/g3ela-30-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "30.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I read it out loud one last time.",
+   "chars": 33,
+   "file": "assets/audio/guide/demo/g3ela-30-4-ww-1.mp3"
+  },
+  {
+   "lesson": "30.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I like my last line the best.",
+   "chars": 29,
+   "file": "assets/audio/guide/demo/g3ela-30-4-ww-2.mp3"
+  },
+  {
+   "lesson": "30.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "When you’d be glad for a reader to see it, it’s ready. That’s publishing.",
+   "chars": 73,
+   "file": "assets/audio/guide/demo/g3ela-30-4-ww-3.mp3"
+  },
+  {
+   "lesson": "30.4",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I’m glad. It’s done.",
+   "chars": 20,
+   "file": "assets/audio/guide/demo/g3ela-30-4-ww-4.mp3"
+  },
+  {
+   "lesson": "30.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Read it out loud, then publish it.",
+   "chars": 54,
+   "file": "assets/audio/guide/demo/g3ela-30-4-ww-end.mp3"
+  },
+  {
+   "lesson": "30.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Who will hear your finished response?",
+   "chars": 37,
+   "file": "assets/audio/guide/demo/g3ela-30-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "30.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Ask them what lesson they heard.",
+   "chars": 38,
+   "file": "assets/audio/guide/demo/g3ela-30-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "30.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Ask which proof they liked best.",
+   "chars": 38,
+   "file": "assets/audio/guide/demo/g3ela-30-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "30.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Listen for your favorite line.",
+   "chars": 37,
+   "file": "assets/audio/guide/demo/g3ela-30-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "30.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Reading it to yourself counts.",
+   "chars": 30,
+   "file": "assets/audio/guide/demo/g3ela-30-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 1938
+}

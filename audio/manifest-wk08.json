@@ -1,0 +1,1083 @@
+{
+ "week": 8,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "_note": "ElevenLabs voices for G3 ELA (eleven_v4, one take, no filter). Clara chosen by Bethany Dec 17 2026 after a test line on two voices (flow xMmHAzDA7o671ivVhxmS). Child voices can't be designed from a prompt, so Clara uses an existing library voice.",
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "8.1",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome to week 8! Today you’ll start a brand-new book, The Tale of Despereaux. It’s about a very small mouse with very big ears, who lives in a castle. Here’s something to watch for: the first things an author tells you about a character are clues. What do you find out about Despereaux first?",
+   "chars": 294,
+   "file": "assets/audio/guide/opti/g3ela-8-1-welcome.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] This week, watch how an author introduces a character. The first things the author tells you are clues about who that character is. For example, if a story starts with a boy reading under his blanket with a flashlight, you already know he loves books. Pick one of the two lenses below. Then write about one detail in your journal.",
+   "chars": 339,
+   "file": "assets/audio/guide/opti/g3ela-8-1-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. This week, watch for nouns that mean more than one. Most add s, like one cat, two cats. Words that end in x add es, like one box, two boxes. And a few change in the middle, like one man, two men. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 309,
+   "file": "assets/audio/guide/opti/g3ela-8-1-teach-dol.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn a new suffix: less. Less means without. For example, a sleepless night is a night without sleep. Less is the opposite of ful, which you learned last week. Watch me take one apart. Then you’ll find some base words.",
+   "chars": 244,
+   "file": "assets/audio/guide/opti/g3ela-8-1-teach-morph.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn four words from Chapters 1 and 2. Here’s a detective trick: when you meet a new word, read the next sentence too. It often shows what the word means. For example: Sam was famished. He ate three sandwiches and still wanted more. The second sentence shows that famished means very hungry. Watch me try sickly.",
+   "chars": 338,
+   "file": "assets/audio/guide/opti/g3ela-8-1-teach-vocab.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll sort nouns into one and more than one. One is called singular. More than one is called plural. Most plurals just add s. For example: one dog, two dogs. But a word that ends in s, x, ch or sh adds es: one bus, two buses. Watch Clara and me fix her sentence.",
+   "chars": 281,
+   "file": "assets/audio/guide/opti/g3ela-8-1-teach-gram.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll learn when to drop a silent e. Look at the first letter of the ending. For example, hope plus ing. Ing starts with i, a vowel, so the e drops: hoping. But hope plus ful keeps the e, because f is a consonant: hopeful. Watch me try two endings.",
+   "chars": 267,
+   "file": "assets/audio/guide/opti/g3ela-8-1-teach-spell.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll start The Tale of Despereaux. Read Chapters 1 and 2. Read the Pause and Think question first. It’s at the very end of Chapter 1. Stop there and say your answer out loud. Then read Chapter 2, and listen with Despereaux for a sweet sound.",
+   "chars": 249,
+   "file": "assets/audio/guide/opti/g3ela-8-1-teach-read.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud how Despereaux is different from the other mice, even on the day he’s born. Then answer the two questions in full sentences. When you decide if something is kind, give a reason with because. For example: It was kind, because she shared her umbrella in the rain.",
+   "chars": 311,
+   "file": "assets/audio/guide/opti/g3ela-8-1-teach-chq.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] This week you’ll start a brand-new story, and this time you get to make it up. Every good made-up story starts with a character. The best ones are different from everyone else, like a mouse who reads books instead of eating them. For example, instead of a dog who plays fetch, try a dog who is afraid of tennis balls. Let’s see how Clara finds her character.",
+   "chars": 367,
+   "file": "assets/audio/guide/opti/g3ela-8-1-teach-write.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I made a list of character ideas for my made-up story. My first one is a girl who likes animals.",
+   "chars": 96,
+   "file": "assets/audio/guide/demo/g3ela-8-1-ww-1.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Lots of kids like animals. What makes your girl different from everyone else? Despereaux was born with his eyes open, and no other mouse was.",
+   "chars": 141,
+   "file": "assets/audio/guide/demo/g3ela-8-1-ww-2.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Oh! What if she can hear what plants are feeling? Her name is Wren.",
+   "chars": 67,
+   "file": "assets/audio/guide/demo/g3ela-8-1-ww-3.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now I want to read about her! That’s unusual. Unusual means not like everyone else.",
+   "chars": 83,
+   "file": "assets/audio/guide/demo/g3ela-8-1-ww-4.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My cat could be unusual too. A cat who is afraid of yarn!",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-8-1-ww-5.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I like Wren best, so I’ll put a star by her.",
+   "chars": 44,
+   "file": "assets/audio/guide/demo/g3ela-8-1-ww-6.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write three character ideas. Tell who it is and what makes them different. Then put a star by your favorite.",
+   "chars": 128,
+   "file": "assets/audio/guide/demo/g3ela-8-1-ww-end.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What kind of character will you make up?",
+   "chars": 40,
+   "file": "assets/audio/guide/demo/g3ela-8-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great! What can your kid do that no one else can?",
+   "chars": 49,
+   "file": "assets/audio/guide/demo/g3ela-8-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Fun! Think about what that animal would never usually do.",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-8-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ooh. What’s the magic, and who knows about it?",
+   "chars": 46,
+   "file": "assets/audio/guide/demo/g3ela-8-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Think of a regular kid or animal. Then ask: what if they were different in one big way?",
+   "chars": 87,
+   "file": "assets/audio/guide/demo/g3ela-8-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demos[0].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a word: sleepless. Look at the very end. See the l, e, s, s? Cover it with your finger. Sleep is left, and sleep is a real word.",
+   "chars": 135,
+   "file": "assets/audio/guide/demo/g3ela-8-1-morph-1.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demos[0].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So the word has two parts: the base word sleep, plus the suffix less.",
+   "chars": 69,
+   "file": "assets/audio/guide/demo/g3ela-8-1-morph-2.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demos[0].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Less means without. A sleepless night is a night without any sleep. Maybe a thunderstorm kept you up!",
+   "chars": 101,
+   "file": "assets/audio/guide/demo/g3ela-8-1-morph-3.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demos[0].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now try one with me.",
+   "chars": 20,
+   "file": "assets/audio/guide/demo/g3ela-8-1-morph-end.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demos[1].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s a new word: sickly. The author uses it about Despereaux.",
+   "chars": 63,
+   "file": "assets/audio/guide/demo/g3ela-8-1-vocab-1.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demos[1].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "And he was sickly. That sentence doesn’t tell me much by itself. So I read the next sentence.",
+   "chars": 93,
+   "file": "assets/audio/guide/demo/g3ela-8-1-vocab-2.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demos[1].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "He coughed and sneezed so often. You cough and sneeze when you’re sick. And so often means a lot of the time.",
+   "chars": 109,
+   "file": "assets/audio/guide/demo/g3ela-8-1-vocab-3.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demos[1].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So sickly means sick a lot of the time.",
+   "chars": 39,
+   "file": "assets/audio/guide/demo/g3ela-8-1-vocab-4.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demos[1].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s the trick. When a sentence doesn’t tell you enough, read the next one. It often shows what the word means. Now try one with me.",
+   "chars": 134,
+   "file": "assets/audio/guide/demo/g3ela-8-1-vocab-end.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demos[2].clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I wrote about my trip to the farm. At the farm, I saw two goose and three fox.",
+   "chars": 78,
+   "file": "assets/audio/guide/demo/g3ela-8-1-gram-1.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demos[2].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Two means more than one. So goose has to change. More than one goose is geese.",
+   "chars": 78,
+   "file": "assets/audio/guide/demo/g3ela-8-1-gram-2.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demos[2].clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Two geese! Goose changes in the middle.",
+   "chars": 39,
+   "file": "assets/audio/guide/demo/g3ela-8-1-gram-3.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demos[2].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three is more than one again. Fox ends in x, so it adds es.",
+   "chars": 59,
+   "file": "assets/audio/guide/demo/g3ela-8-1-gram-4.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demos[2].clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Three foxes. Now each noun matches how many I saw.",
+   "chars": 50,
+   "file": "assets/audio/guide/demo/g3ela-8-1-gram-5.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demos[2].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "A plural noun names more than one. Most add s. After s, x, ch or sh, add es. A few change their middle.",
+   "chars": 103,
+   "file": "assets/audio/guide/demo/g3ela-8-1-gram-end.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demos[3].clips[0]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s time. It ends in a silent e. Let’s add ing.",
+   "chars": 50,
+   "file": "assets/audio/guide/demo/g3ela-8-1-spell-1.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demos[3].clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Ing starts with i. That’s a vowel, so the silent e drops: timing. If you kept the e, you’d get two vowels bumping together.",
+   "chars": 123,
+   "file": "assets/audio/guide/demo/g3ela-8-1-spell-2.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demos[3].clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now time plus less. Less starts with l. That’s a consonant.",
+   "chars": 59,
+   "file": "assets/audio/guide/demo/g3ela-8-1-spell-3.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demos[3].clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "So the e stays: timeless. A timeless story never gets old.",
+   "chars": 58,
+   "file": "assets/audio/guide/demo/g3ela-8-1-spell-4.mp3"
+  },
+  {
+   "lesson": "8.1",
+   "kind": "demo",
+   "key": "demos[3].endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look at the first letter of the ending. A vowel? Drop the e. A consonant? Keep it.",
+   "chars": 82,
+   "file": "assets/audio/guide/demo/g3ela-8-1-spell-end.mp3"
+  },
+  {
+   "lesson": "8.2",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, you met Despereaux, a tiny mouse born with his eyes open. Today his brother and sister try to teach him how to be a regular mouse. Here’s something to watch for: what does Despereaux love more than crumbs?",
+   "chars": 230,
+   "file": "assets/audio/guide/opti/g3ela-8-2-welcome.mp3"
+  },
+  {
+   "lesson": "8.2",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Good readers keep collecting clues about a character. Today, watch what Despereaux does, and what he loves. For example, if a girl in a story stops to pet every dog she sees, you know she loves animals, even if the author never says so. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 307,
+   "file": "assets/audio/guide/opti/g3ela-8-2-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "8.2",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. Look for a noun that means more than one. Remember, a few nouns change in the middle instead of adding s. For example, one woman, two women. And names always get capital letters. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 292,
+   "file": "assets/audio/guide/opti/g3ela-8-2-teach-dol.mp3"
+  },
+  {
+   "lesson": "8.2",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Remember, the suffix less means without. Today you’ll match each less word to what it means. Here’s a trick: cover the less, say the word that’s left, then say without in front of it. For example, cordless. Cover the less, and you get cord. A cordless phone works without a cord.",
+   "chars": 297,
+   "file": "assets/audio/guide/opti/g3ela-8-2-teach-morph.mp3"
+  },
+  {
+   "lesson": "8.2",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll meet four new words from Chapters 3 and 4. First, read each sentence and flip its card. Then match each word to its meaning. Here’s a tip: sometimes the author explains a word right after it, with the words that is. For example: The owl was nocturnal; that is, it was awake all night.",
+   "chars": 309,
+   "file": "assets/audio/guide/opti/g3ela-8-2-teach-vocab.mp3"
+  },
+  {
+   "lesson": "8.2",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll find the plural noun in each sentence. Look for a noun that means more than one. It usually ends in s. For example: The goats ate the grass. Goats ends in s, and it means more than one goat. Then you’ll explain plurals in your own words.",
+   "chars": 262,
+   "file": "assets/audio/guide/opti/g3ela-8-2-teach-gram.mp3"
+  },
+  {
+   "lesson": "8.2",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll find the word that dropped its silent e. Take the ending off each word. Then ask: did the base word end in a silent e? For example, biked. Take off the ed, and you have bike, with a silent e. So biked dropped its e.",
+   "chars": 240,
+   "file": "assets/audio/guide/opti/g3ela-8-2-teach-spell.mp3"
+  },
+  {
+   "lesson": "8.2",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read Chapters 3 and 4. Read the Pause and Think question first. It’s the part in the library, when Despereaux sees the first words in a book. Stop there and say your answer out loud. Then keep reading, and find out where the sweet sound comes from.",
+   "chars": 261,
+   "file": "assets/audio/guide/opti/g3ela-8-2-teach-read.mp3"
+  },
+  {
+   "lesson": "8.2",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud what Furlough and Merlot try to teach Despereaux. Then answer the two questions in full sentences. When you tell why a character does something, use because. For example: Max hid under the bed because he was scared of the thunder.",
+   "chars": 280,
+   "file": "assets/audio/guide/opti/g3ela-8-2-teach-chq.mp3"
+  },
+  {
+   "lesson": "8.2",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Last time, you picked an unusual character. Today you’ll give your character a name and a look. This book tells us Despereaux is tiny, with huge ears, before we know much else. For example, instead of, My dog is cute, try, My dog has one floppy ear and one ear that sticks straight up. Now your reader can see him. Watch Clara help you picture Wren.",
+   "chars": 358,
+   "file": "assets/audio/guide/opti/g3ela-8-2-teach-write.mp3"
+  },
+  {
+   "lesson": "8.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I picked Wren. I wrote two sentences about her. Wren is a girl. She is nice.",
+   "chars": 76,
+   "file": "assets/audio/guide/demo/g3ela-8-2-ww-1.mp3"
+  },
+  {
+   "lesson": "8.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Nice doesn’t help me picture her. The author tells us Despereaux is tiny, with huge ears. What does Wren look like?",
+   "chars": 115,
+   "file": "assets/audio/guide/demo/g3ela-8-2-ww-2.mp3"
+  },
+  {
+   "lesson": "8.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "She has a long braid with leaves stuck in it.",
+   "chars": 45,
+   "file": "assets/audio/guide/demo/g3ela-8-2-ww-3.mp3"
+  },
+  {
+   "lesson": "8.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "And there’s always dirt on her sneakers.",
+   "chars": 40,
+   "file": "assets/audio/guide/demo/g3ela-8-2-ww-4.mp3"
+  },
+  {
+   "lesson": "8.2",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now I can see her! What does she do that shows she’s different?",
+   "chars": 63,
+   "file": "assets/audio/guide/demo/g3ela-8-2-ww-5.mp3"
+  },
+  {
+   "lesson": "8.2",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "She hums to the tomato plants so they won’t feel lonely.",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-8-2-ww-6.mp3"
+  },
+  {
+   "lesson": "8.2",
+   "kind": "demo",
+   "key": "demo.clips[6]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "A name, a look, and something she does. Now Wren feels like a real character.",
+   "chars": 77,
+   "file": "assets/audio/guide/demo/g3ela-8-2-ww-7.mp3"
+  },
+  {
+   "lesson": "8.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Give your character a name. Write how they look, and one thing they do that shows they’re different.",
+   "chars": 120,
+   "file": "assets/audio/guide/demo/g3ela-8-2-ww-end.mp3"
+  },
+  {
+   "lesson": "8.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What will you name your character?",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-8-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "8.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Say it out loud. Does it sound like your character?",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-8-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "8.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Fun! Despereaux has an unusual name too.",
+   "chars": 40,
+   "file": "assets/audio/guide/demo/g3ela-8-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "8.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great idea! Despereaux’s mother picked his name because of how she felt.",
+   "chars": 72,
+   "file": "assets/audio/guide/demo/g3ela-8-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "8.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Try three names out loud. Pick the one that fits best.",
+   "chars": 54,
+   "file": "assets/audio/guide/demo/g3ela-8-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "8.3",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, Despereaux followed the music all the way to the king’s feet. Today the Princess Pea gets a close look at him, and so does his brother Furlough. Here’s something to watch for: each character treats Despereaux differently. Who is kind to him, and who isn’t?",
+   "chars": 281,
+   "file": "assets/audio/guide/opti/g3ela-8-3-welcome.mp3"
+  },
+  {
+   "lesson": "8.3",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Good readers notice how other characters treat a character. It tells you about both of them. For example, if one kid shares her snack with the new kid, and another kid laughs at him, you learn something about all three. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 290,
+   "file": "assets/audio/guide/opti/g3ela-8-3-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "8.3",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. Look for a noun that ends in y. When a word ends in a consonant and y, change the y to i and add es. For example, one fly, two flies. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 247,
+   "file": "assets/audio/guide/opti/g3ela-8-3-teach-dol.mp3"
+  },
+  {
+   "lesson": "8.3",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Remember, ful means full of, and less means without. Today you’ll pick the word that means without. For example, joyful means full of joy, and joyless means without any joy. Read both words. Then tap the less word.",
+   "chars": 232,
+   "file": "assets/audio/guide/opti/g3ela-8-3-teach-morph.mp3"
+  },
+  {
+   "lesson": "8.3",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll meet four new words from Chapters 5, 6 and 7. First, read each sentence and flip its card. Then match each word to its meaning. If you get stuck, think about who is talking. For example, if a coach says, Great hustle! you know hustle is something good to do on a team.",
+   "chars": 293,
+   "file": "assets/audio/guide/opti/g3ela-8-3-teach-vocab.mp3"
+  },
+  {
+   "lesson": "8.3",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll write plural nouns yourself. Check the end of each word first. Words that end in sh add es. Words that end in a consonant and y change the y to i, then add es. For example: one puppy, two puppies. And a few change in the middle.",
+   "chars": 253,
+   "file": "assets/audio/guide/opti/g3ela-8-3-teach-gram.mp3"
+  },
+  {
+   "lesson": "8.3",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll add endings yourself, and then explain the rule. Look at the first letter of each ending. For example, fine plus est. Est starts with a vowel, so the e drops: finest. Then tell when the e drops and when it stays.",
+   "chars": 237,
+   "file": "assets/audio/guide/opti/g3ela-8-3-teach-spell.mp3"
+  },
+  {
+   "lesson": "8.3",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you’ll read Chapters 5, 6 and 7. Read the Pause and Think question first. It’s the part where Furlough sees Despereaux with the princess. Stop there and say your answer out loud. Then keep reading, and watch how each character treats Despereaux.",
+   "chars": 251,
+   "file": "assets/audio/guide/opti/g3ela-8-3-teach-read.mp3"
+  },
+  {
+   "lesson": "8.3",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, say out loud who sees Despereaux at the king’s feet, and what that mouse does. Then answer the two questions in full sentences. When you compare two characters, use but. For example: My cat loves the bath, but my dog runs away from it.",
+   "chars": 272,
+   "file": "assets/audio/guide/opti/g3ela-8-3-teach-chq.mp3"
+  },
+  {
+   "lesson": "8.3",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today you’ll show how other characters treat yours. In this book, the princess is kind to Despereaux, and his own brother runs off to tell on him. Show it, don’t just tell it. For example, instead of, Her sister was mean, try, Her sister grabbed the last cookie and laughed. Now your reader can see it. Watch how Clara does it.",
+   "chars": 336,
+   "file": "assets/audio/guide/opti/g3ela-8-3-teach-write.mp3"
+  },
+  {
+   "lesson": "8.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I wrote how other kids treat Wren. The other kids think Wren is weird.",
+   "chars": 70,
+   "file": "assets/audio/guide/demo/g3ela-8-3-ww-1.mp3"
+  },
+  {
+   "lesson": "8.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "That tells me, but it doesn’t show me. In the book, Furlough yells, “He’s nuts!” and runs off. What does one kid say or do to Wren?",
+   "chars": 131,
+   "file": "assets/audio/guide/demo/g3ela-8-3-ww-2.mp3"
+  },
+  {
+   "lesson": "8.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Mason rolled his eyes. She talks to weeds, he said.",
+   "chars": 51,
+   "file": "assets/audio/guide/demo/g3ela-8-3-ww-3.mp3"
+  },
+  {
+   "lesson": "8.3",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now I can see it. Is anyone kind to Wren, like the Princess Pea was kind to Despereaux?",
+   "chars": 87,
+   "file": "assets/audio/guide/demo/g3ela-8-3-ww-4.mp3"
+  },
+  {
+   "lesson": "8.3",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "But Grandpa Joe handed her a watering can. What are the beans saying today? he asked.",
+   "chars": 85,
+   "file": "assets/audio/guide/demo/g3ela-8-3-ww-5.mp3"
+  },
+  {
+   "lesson": "8.3",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "One unkind, one kind. Each one shows what the person says or does, so your reader figures out how they feel.",
+   "chars": 108,
+   "file": "assets/audio/guide/demo/g3ela-8-3-ww-6.mp3"
+  },
+  {
+   "lesson": "8.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Show how two characters treat yours: one who is unkind, and one who is kind.",
+   "chars": 96,
+   "file": "assets/audio/guide/demo/g3ela-8-3-ww-end.mp3"
+  },
+  {
+   "lesson": "8.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Who will be kind to your character?",
+   "chars": 35,
+   "file": "assets/audio/guide/demo/g3ela-8-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "8.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. What does your friend do that shows they care?",
+   "chars": 52,
+   "file": "assets/audio/guide/demo/g3ela-8-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "8.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Someone in a family can be kind, even when others aren’t.",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-8-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "8.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ooh, I love that. The princess was a surprise for Despereaux too.",
+   "chars": 65,
+   "file": "assets/audio/guide/demo/g3ela-8-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "8.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Think about who might understand your character. Start with them.",
+   "chars": 65,
+   "file": "assets/audio/guide/demo/g3ela-8-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "8.4",
+   "kind": "welcome",
+   "key": "transcripts.welcome",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Welcome back! Last time, Despereaux fell in love with the Princess Pea, and his father called the Mouse Council. Today there’s no new chapter. You’ll look back at Chapters 1 to 7. Here’s something to think about: what do you know about Despereaux now that you didn’t know on the first page?",
+   "chars": 290,
+   "file": "assets/audio/guide/opti/g3ela-8-4-welcome.mp3"
+  },
+  {
+   "lesson": "8.4",
+   "kind": "teach",
+   "key": "teach.wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today, good readers look back. You’ve read seven chapters, and the author has given you lots of clues about Despereaux. For example, on the first page you learned he was very small. By Chapter 7, you know he’s brave enough to speak to a princess. Pick one of the two lenses below. Then write in your journal.",
+   "chars": 317,
+   "file": "assets/audio/guide/opti/g3ela-8-4-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "8.4",
+   "kind": "teach",
+   "key": "teach.dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let’s fix a sentence. Look for nouns that mean more than one, and fix their endings. Remember, some plurals change in the middle. For example, one man, two men. And the name of a city starts with a capital letter. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way.",
+   "chars": 305,
+   "file": "assets/audio/guide/opti/g3ela-8-4-teach-dol.mp3"
+  },
+  {
+   "lesson": "8.4",
+   "kind": "teach",
+   "key": "teach.morph",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll build less words yourself. Read what each word means, then put less on the end. For example: without a key. Key plus less is keyless. A keyless door opens without a key.",
+   "chars": 194,
+   "file": "assets/audio/guide/opti/g3ela-8-4-teach-morph.mp3"
+  },
+  {
+   "lesson": "8.4",
+   "kind": "teach",
+   "key": "teach.vocab",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll match this week’s words to their meanings. Then you’ll use two of them in sentences about Despereaux. Here’s a tip: say the sentence out loud first, then write it. For example, if the word is cozy: My bed is cozy on a cold night.",
+   "chars": 254,
+   "file": "assets/audio/guide/opti/g3ela-8-4-teach-vocab.mp3"
+  },
+  {
+   "lesson": "8.4",
+   "kind": "teach",
+   "key": "teach.gram",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. Each sentence has one plural noun with the wrong ending. Find it. Read each noun and ask: is this how it really looks when there’s more than one? For example, womans isn’t right. It should be women.",
+   "chars": 216,
+   "file": "assets/audio/guide/opti/g3ela-8-4-teach-gram.mp3"
+  },
+  {
+   "lesson": "8.4",
+   "kind": "teach",
+   "key": "teach.spell",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here’s your goal. You’ll sort eight words: did they drop the silent e, or keep it? Take off the ending first. For example, riding. Take off the ing, and you get ride. Ing starts with a vowel, so the e dropped.",
+   "chars": 209,
+   "file": "assets/audio/guide/opti/g3ela-8-4-teach-spell.mp3"
+  },
+  {
+   "lesson": "8.4",
+   "kind": "teach",
+   "key": "teach.read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today there’s no new chapter. Read the Pause and Think question first. It sends you back to Chapter 1, where Despereaux gets his name. Find that part and say your answer out loud. Then read the author’s words below it.",
+   "chars": 218,
+   "file": "assets/audio/guide/opti/g3ela-8-4-teach-read.mp3"
+  },
+  {
+   "lesson": "8.4",
+   "kind": "teach",
+   "key": "teach.chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now show what you understood. First, tell what has happened in Chapters 1 to 7, in order, in three sentences. Then answer the two questions in full sentences. When you predict, give a reason. For example: I think it will rain, because the clouds are dark and gray.",
+   "chars": 264,
+   "file": "assets/audio/guide/opti/g3ela-8-4-teach-chq.mp3"
+  },
+  {
+   "lesson": "8.4",
+   "kind": "teach",
+   "key": "teach.write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Today you’ll put your character card together. A character card has four parts: who your character is, what makes them unusual, how others treat them, and what they love most. Despereaux loves music, stories and the Princess Pea. For example, a turtle who is scared of water might love his warm, dry rock most of all. Watch Clara add the last piece.",
+   "chars": 358,
+   "file": "assets/audio/guide/opti/g3ela-8-4-teach-write.mp3"
+  },
+  {
+   "lesson": "8.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Here’s my character card. It tells who Wren is, what’s unusual about her and how other people treat her.",
+   "chars": 104,
+   "file": "assets/audio/guide/demo/g3ela-8-4-ww-1.mp3"
+  },
+  {
+   "lesson": "8.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "One more piece. What does Wren love most? Despereaux loves music, stories and the Princess Pea.",
+   "chars": 95,
+   "file": "assets/audio/guide/demo/g3ela-8-4-ww-2.mp3"
+  },
+  {
+   "lesson": "8.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "More than anything, Wren loves the school garden.",
+   "chars": 49,
+   "file": "assets/audio/guide/demo/g3ela-8-4-ww-3.mp3"
+  },
+  {
+   "lesson": "8.4",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "That’s important. Next week, you’ll give Wren a problem. The best problems put the thing a character loves in danger.",
+   "chars": 117,
+   "file": "assets/audio/guide/demo/g3ela-8-4-ww-4.mp3"
+  },
+  {
+   "lesson": "8.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write your character card in 4 sentences: who, what’s unusual, how others treat them and what they love most.",
+   "chars": 129,
+   "file": "assets/audio/guide/demo/g3ela-8-4-ww-end.mp3"
+  },
+  {
+   "lesson": "8.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What does your character love most?",
+   "chars": 35,
+   "file": "assets/audio/guide/demo/g3ela-8-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "8.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Despereaux loves a person too, the Princess Pea.",
+   "chars": 54,
+   "file": "assets/audio/guide/demo/g3ela-8-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "8.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Wren loves a place, the school garden.",
+   "chars": 45,
+   "file": "assets/audio/guide/demo/g3ela-8-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "8.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Fun! Despereaux loves listening to music and reading stories.",
+   "chars": 61,
+   "file": "assets/audio/guide/demo/g3ela-8-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "8.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ask: what would make your character really sad to lose? That’s what they love.",
+   "chars": 78,
+   "file": "assets/audio/guide/demo/g3ela-8-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 16114
+}

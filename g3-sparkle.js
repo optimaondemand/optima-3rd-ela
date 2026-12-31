@@ -6373,19 +6373,25 @@ function demoOne(D) {
       });
     }
     paint();
-    if (!mine && playing) { var cq = A.clip; if (cq) { var au = new Audio(cq); au.onerror = function () { g3Say(A.q, who); }; au.play().catch(au.onerror); } else g3Say(A.q, who); }
+    /* the caller speaks the question, after the demo's closing line; recorded clip only */
+    return mine || !A.clip ? null : function () { if (Sparkle.get(KEY, null)) return; new Audio(A.clip).play().catch(function () {}); };
   }
   function show(n, animate) {
     token++; var my = token; clearTimeout(timer); if ('speechSynthesis' in window) speechSynthesis.cancel();
     cur = n;
-    stepL.textContent = n < 0 ? '' : n >= N ? 'Done' : 'Part ' + (n + 1) + ' of ' + N;
+    stepL.textContent = n < 0 || n >= N ? '' : 'Part ' + (n + 1) + ' of ' + N;
     box.querySelector('.g3-demo-back').disabled = n < 0; box.querySelector('.g3-demo-next').disabled = n >= N;
     if (n < N) askB.hidden = true;
     paintChat(n);
     if (n < 0) { render(states[0], null, null, 0); return; }
     if (n >= N) {
-      render(states[N], null, null, N); var wasPlaying = playing; playing = false; playB.textContent = '↺ Again'; showAsk();
-      if (animate && wasPlaying && D.end) { if (D.endClip) { var ae = new Audio(D.endClip); ae.onerror = function () { g3Say(D.end, D.endWho || 'opti'); }; ae.play().catch(ae.onerror); } else g3Say(D.end, D.endWho || 'opti'); }
+      render(states[N], null, null, N); var wasPlaying = playing; playing = false; playB.textContent = '↺ Again'; var sayAsk = showAsk();
+      if (animate && wasPlaying) {
+        var then = function () { if (my === token && sayAsk) sayAsk(); };
+        if (!D.end) then();
+        else if (D.endClip) { var ae = new Audio(D.endClip); ae.onended = then; ae.onerror = function () { g3Say(D.end, D.endWho || 'opti', then); }; ae.play().catch(ae.onerror); }
+        else g3Say(D.end, D.endWho || 'opti', then);
+      }
       return;
     }
     var mv = D.moves[n];
@@ -6683,6 +6689,12 @@ function buildWsProg() {
 
 /* ═════════ Opti the helper: floats beside the page, a hint for what's on screen ═════════
    DATA.helper = { spots:[ {sel, say, ask:[{q, a}]} ] }  (sel: a CSS selector; first match on the page) */
+/* one recording per distinct hint line, named from its text (FNV-1a): guide/opti/g3ela-hint-<key>.mp3 */
+function g3hintKey(t) {
+  t = String(t).replace(/\s+/g, ' ').trim();
+  for (var h = 2166136261, i = 0; i < t.length; i++) h = Math.imul(h ^ t.charCodeAt(i), 16777619) >>> 0;
+  return ('0000000' + h.toString(16)).slice(-8);
+}
 function buildHelper() {
   var H = DATA.helper; if (!H || !(H.spots || []).length) return;
   document.body.classList.add('g3-has-help');
@@ -6690,7 +6702,8 @@ function buildHelper() {
   btn.innerHTML = '<button type="button" class="g3-help-who" aria-label="Ask Opti for a hint about this part">' + (typeof owlSVG === 'function' ? owlSVG('opti', 64) : '🦉') + '<span>Ask Opti</span></button>';
   var card = document.createElement('div'); card.className = 'g3-help-card'; card.setAttribute('role', 'dialog'); card.setAttribute('aria-label', 'Opti’s hint'); card.hidden = true;
   document.body.appendChild(btn); document.body.appendChild(card);
-  var who = btn.querySelector('.g3-help-who'), cur = null, tmr = null;
+  var who = btn.querySelector('.g3-help-who'), cur = null, tmr = null, hintAudio = null;
+  function hush() { if (hintAudio) hintAudio.pause(); }
   function spots() {
     return H.spots.map(function (s) { var e = null, list = s.sel ? document.querySelectorAll(s.sel) : [].filter.call(document.querySelectorAll('.tab-panel .activity, .tab-panel .spk-card'), function (a) { var t = a.querySelector('.activity-title, .spk-card-title'); return t && new RegExp(s.find, 'i').test(t.textContent); }); [].forEach.call(list, function (x) { if (!e && x.offsetParent && !x.closest('[hidden], .os-hide')) e = x; }); return { s: s, e: e }; }).filter(function (x) { return x.e; });
   }
@@ -6714,7 +6727,7 @@ function buildHelper() {
     btn.classList.add('show');
   }
   function open() {
-    var x = inView(); cur = x;
+    var x = inView(); cur = x; hush();
     var s = x ? x.s : { say: H.idle || 'Scroll to an activity, then tap me. I’ll give you a hint about that part.' };
     card.innerHTML = '<div class="g3-help-hd"><span class="g3-help-f" aria-hidden="true">' + (typeof owlSVG === 'function' ? owlSVG('opti', 34) : '🦉') + '</span><b>Opti’s hint</b>' +
       '<button type="button" class="g3-help-hear" aria-label="Read the hint aloud">🔊</button><button type="button" class="g3-help-x" aria-label="Close">✕</button></div>' +
@@ -6722,10 +6735,19 @@ function buildHelper() {
       ((s.ask || []).length ? '<div class="g3-help-askk">Ask Opti</div>' + s.ask.map(function (a) { return '<details><summary>' + a.q + '</summary><p>' + a.a + '</p></details>'; }).join('') : '');
     card.hidden = false; place();
     card.querySelector('.g3-help-x').onclick = close;
-    card.querySelector('.g3-help-hear').onclick = function () { g3Speak(card.querySelector('.g3-help-tip').textContent); };
+    /* recorded clip only: the speaker stays hidden until the file is really there */
+    var hear = card.querySelector('.g3-help-hear'), a = hintAudio = new Audio();
+    hear.style.display = 'none'; a.preload = 'metadata';
+    a.addEventListener('loadedmetadata', function () { hear.style.display = ''; });
+    a.src = MEDIA.audioBase + 'guide/opti/g3ela-hint-' + g3hintKey(card.querySelector('.g3-help-tip').textContent) + '.mp3';
+    hear.onclick = function () {
+      if (!a.paused) { a.pause(); return; }
+      if (typeof audioStopAll === 'function') audioStopAll(a);
+      _nowPlaying = a; a.currentTime = 0; a.play().catch(function () {});
+    };
     if (x) { x.e.classList.add('g3-help-glow'); setTimeout(function () { x.e.classList.remove('g3-help-glow'); }, 1600); }
   }
-  function close() { card.hidden = true; if ('speechSynthesis' in window) speechSynthesis.cancel(); who.focus({ preventScroll: true }); }
+  function close() { card.hidden = true; hush(); who.focus({ preventScroll: true }); }
   who.addEventListener('click', function () { card.hidden ? open() : close(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !card.hidden) close(); });
   function later() { clearTimeout(tmr); tmr = setTimeout(function () { place(); if (!card.hidden) { var x = inView(); if (x !== cur && (!x || !cur || x.s !== cur.s)) open(); } }, 140); }
@@ -7044,10 +7066,11 @@ function buildWhy() {
      - a new step scrolls so its direction sits right under the tabs
    ══════════════════════════════════════════════════════════════ */
 function buildRefresh() {
+  /* the 5-week path (.g3-arc) replaces the older "What you are writing" card, so the card leaves the page (not just hidden: a hidden block would still be an empty step).
+     Runs before the refresh check: Q3/Q4 pages got the refreshed Writer's Workshop (week 18 on) without the rest of the refresh. */
+  document.querySelectorAll('.tab-panel .activity').forEach(function (a) { if (a.querySelector('.g3-arc')) a.querySelectorAll('.spk-goal, .spk-write-tools, .spk-wc' + (DATA.refresh ? '' : ', .spk-earlier')).forEach(function (g) { g.remove(); }); });
   if (!DATA.refresh) return;
   document.body.classList.add('g3-r1');
-  /* the 5-week path (.g3-arc) replaces the older "What you are writing" card, so the card leaves the page (not just hidden: a hidden block would still be an empty step) */
-  document.querySelectorAll('.tab-panel .activity').forEach(function (a) { if (a.querySelector('.g3-arc')) a.querySelectorAll('.spk-goal, .spk-write-tools, .spk-wc').forEach(function (g) { g.remove(); }); });
   var EMO = /^\s*((?:\p{Extended_Pictographic}️?‍?)+)\s*/u;
   document.querySelectorAll('.tab-panel .activity').forEach(function (a) {
     var head = a.querySelector(':scope > .activity-head'), t = head && head.querySelector('.activity-title');
@@ -7255,23 +7278,67 @@ function buildSeed3() {
   if (seedText(st)) save();
 }
 
-/* layer_wk06: after the narrative (friendly letter and on), the day's earlier notebook pages come back on their own. */
+/* "Your writing from last time:" (Bethany, Dec 25 2026: copying last time's writing didn't work).
+   The earlier writing now sits right on the page where the student writes:
+   - add-on days (DATA.carryLids): a card right above the box, "Your writing from last time:", with the newest
+     earlier page in full and older ones folded underneath;
+   - editing and revising days (DATA.wwFill = [lids]): last time's writing is put IN the box, so the student
+     edits it right there (only when the box is still empty, so nothing they typed is ever replaced).
+   Text comes from the keystroke mirror (oao.g3ela.writing, saved on every lesson since Nov 2026), then from
+   the notebook page saved by the checklist. This computer and browser only. The old "Your writing so far"
+   step (heading + .g3-carry-host) leaves the page, because the writing now shows where it's used. */
+function g3EarlierText(lid) {
+  lid = String(lid);
+  var w = (Sparkle.get('oao.g3ela.writing', {}) || {})[lid];
+  if (w && w.text && w.text.trim()) return w.text.trim();
+  var nb = (Sparkle.get(NB_KEY, []) || []).filter(function (p) { return String(p.lid) === lid; })[0];
+  return nb && nb.text && nb.text.trim() ? nb.text.trim() : '';
+}
+function g3DropCarryStep(body) {
+  var h = body.querySelector('.g3-carry-host'); if (!h) return;
+  var p = h.previousElementSibling, t = p && p.previousElementSibling;
+  if (p && p.classList.contains('g3-ww-say')) { if (t && t.classList.contains('g3-seed-title')) t.remove(); p.remove(); }
+  h.remove();
+}
 function buildPageCarry(box) {
   var act = box.closest('.activity'), body = act && act.querySelector('.activity-body'); if (!body) return;
-  var pages = (Sparkle.get(NB_KEY, []) || []).filter(function (p) { return p.lid !== LID && DATA.carryLids.indexOf(String(p.lid)) >= 0; });
-  if (!pages.length) return;
-  var c = document.createElement('div'); c.className = 'g3-seed-carry g3-page-carry';
-  c.innerHTML = '<div class="g3-seed-carry-k">📒 ' + esc(DATA.carryTitle || 'Your writing so far') + '</div><div class="g3-carry-pages">' + pages.map(function (p) {
-    return '<div class="g3-carry-page"><b>Lesson ' + esc(p.lid) + ' · ' + esc(p.title) + '</b><p>' + esc(p.text).replace(/\n/g, '<br>') + '</p></div>'; }).join('') + '</div>' +
-    '<p class="g3-seed-carry-note">This only remembers work done on this computer.</p>';
-  var hostEl = body.querySelector('.g3-carry-host'); if (hostEl) hostEl.appendChild(c); else body.insertBefore(c, body.firstChild);
+  if (body.querySelector('.g3-lasttime')) return;
+  g3DropCarryStep(body);
+  var wrap = box.closest('.g3-wbox') || box;
+  var fill = DATA.wwFill && DATA.wwFill.length ? DATA.wwFill.map(String) : null;
+  var lids = (fill || DATA.carryLids || []).map(String).filter(function (l) { return l !== String(LID); });
+  var got = lids.map(function (l) { return { lid: l, text: g3EarlierText(l) }; }).filter(function (x) { return x.text; });
+  var c = document.createElement('div'); c.className = 'g3-seed-carry g3-lasttime';
+  var none = '<p class="g3-lasttime-none">We couldn’t find your writing from last time on this computer. Type it in, or copy it from your own document.</p>';
+  if (fill) {
+    c.innerHTML = '<div class="g3-seed-carry-k">✏️ Your writing from last time</div>' +
+      (got.length ? '<p class="g3-lasttime-note">It’s already in the box below. Make your changes right there.</p>' : none);
+    /* the page has already put back anything typed here (restoreJournals runs inline), and the Studio keeps its own
+       copy: fill only a box with nothing in either, and before the Studio is built, so its editor starts with the text */
+    var st = Sparkle.get('oao.g3ela.st.' + LID + '.' + box.id, null);
+    if (!box.value.trim() && !(st && st.text && st.text.trim()) && got.length) {
+      box.value = got.map(function (x) { return x.text; }).join('\n\n');
+      try { box.dispatchEvent(new Event('input', { bubbles: true })); } catch (e) {}
+    }
+  } else {
+    var last = got[got.length - 1], older = got.slice(0, -1);
+    c.innerHTML = '<div class="g3-seed-carry-k">📒 Your writing from last time:</div>' +
+      (last ? '<div class="g3-lasttime-text">' + esc(last.text).replace(/\n/g, '<br>') + '</div>' +
+        (older.length ? '<details class="g3-seed-carry-more"><summary>Your earlier pages (' + older.length + ')</summary><div class="g3-carry-pages">' + older.map(function (p) {
+          return '<div class="g3-carry-page"><b>Lesson ' + esc(p.lid) + '</b><p>' + esc(p.text).replace(/\n/g, '<br>') + '</p></div>'; }).join('') + '</div></details>' : '') +
+        '<p class="g3-lasttime-note">Add on in the box below.</p>' : none);
+  }
+  /* inside the box's wrapper, so onestep keeps the card, the Your turn direction and the box on one step */
+  if (wrap !== box) wrap.insertBefore(c, wrap.firstChild); else box.parentNode.insertBefore(c, box);
+  /* every keystroke here is saved for the next lesson, even on pages where the older Workshop card isn't built */
+  if (typeof writingSaveEntry === 'function' && !box._lt) { box._lt = 1; box.addEventListener('input', function () { writingSaveEntry(box.value); }); }
 }
 
 /* Later lessons of the personal narrative: the starred moment comes back. */
 function buildSeedCarry() {
   if (document.querySelector('.g3-seed')) return;
   var box = document.getElementById('journal-writing') || document.getElementById('journal-wp'); if (!box || document.querySelector('.g3-seed-carry')) return;
-  var arc = writingArc(LESSON.week); if (arc && arc.weeks[0] !== 1 && DATA.carryLids && DATA.carryLids.length) return buildPageCarry(box);   /* layer_wk06 */
+  var arc = writingArc(LESSON.week); if ((DATA.carryLids && DATA.carryLids.length) || (DATA.wwFill && DATA.wwFill.length)) return buildPageCarry(box);   /* Dec 25 2026: last time's writing sits by the box */
   if (!arc || arc.weeks[0] !== 1) return;
   var st = Sparkle.get(SEED_KEY, null); if (!st || st.pick < 0 || !st.ideas || !(st.ideas[st.pick] || '').trim()) return;
   var act = box.closest('.activity'), body = act && act.querySelector('.activity-body'); if (!body) return;
@@ -7377,7 +7444,14 @@ function buildSayDo() {
     a.addEventListener('play', function () { b.classList.add('on'); });
     a.addEventListener('pause', function () { b.classList.remove('on'); });
     a.addEventListener('ended', function () { b.classList.remove('on'); });
-    a.src = MEDIA.audioBase + 'guide/opti/g3ela-how-' + p.getAttribute('data-say') + '.mp3';
+    /* Ask for the clip one tick later: a line Opti's teaching covers has lost its button by then. */
+    setTimeout(function () {
+      if (!b.isConnected) return;
+      var slug = p.getAttribute('data-say');
+      /* weeks 6-7 stamp a plain envelope, not Stanley's, so that line has its own recording */
+      if (slug === 'mail' && p.textContent.indexOf('Stanley') < 0) slug = 'mail-nonfiction';
+      a.src = MEDIA.audioBase + 'guide/opti/g3ela-how-' + slug + '.mp3';
+    }, 0);
     b.onclick = function () {
       if (!a.paused) { a.pause(); return; }
       if (typeof audioStopAll === 'function') audioStopAll(a);

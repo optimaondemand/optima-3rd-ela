@@ -105,3 +105,53 @@ Downloaded from Wikimedia Commons at 900 px wide (smaller originals kept at full
 - `nonfic/nonfic-mail-coach.jpg` (6.2): Mail Coaches on the Road: the Louth-London Royal Mail · Charles Cooper Henderson, about 1820–1830 · Public domain. Wikimedia Commons: File:Charles Cooper Henderson - Mail Coaches on the Road- the Louth-London Royal Mail progressing at Speed - Google Art Project.jpg
 - `nonfic/nonfic-florida-postcard.jpg` (6.3): “Greetings from Florida” postcard · about 1910 · State Library and Archives of Florida · Public domain. Wikimedia Commons: File:"Greetings from Florida - Kumquats Baby Alligators and Orange Blossoms" (11403252864).jpg
 - `nonfic/nonfic-lady-writing.jpg` (6.4): A Lady Writing · Johannes Vermeer, about 1665 · National Gallery of Art · Public domain. Wikimedia Commons: File:Johannes Vermeer - A Lady Writing - Google Art Project.jpg
+- `nonfic/nonfic-orbis-pictus.jpg` (7.1): Orbis Pictus, chapter 137 · John Amos Comenius, 1658 · Public domain. Wikimedia Commons: File:Orbis-pictus-032.jpg
+- `nonfic/nonfic-stagecoach.jpg` (7.2): The Arrival of the Stagecoach · Carl Spitzweg, about 1859 · Public domain. Wikimedia Commons: File:Carl Spitzweg - Ankunft der Postkutsche (ca. 1859).jpg
+- `nonfic/nonfic-canyon.jpg` (7.3): The Chasm of the Colorado · Thomas Moran, 1873–1874 · Smithsonian American Art Museum · Public domain. Wikimedia Commons: File:Thomas Moran - The Chasm of the Colorado - L.1968.84.2 - Smithsonian American Art Museum.jpg
+- `nonfic/nonfic-see-america.jpg` (7.4): See America: Welcome to Montana · WPA poster, about 1937 · Library of Congress · Public domain. Wikimedia Commons: File:See America, Welcome to Montana, WPA poster, ca. 1937.jpg
+- `desp/desp-castle.jpg` (8.1): Les Très Riches Heures du duc de Berry, September · the Limbourg brothers, 1412–1416 · Musée Condé, Chantilly · Public domain. Wikimedia Commons: File:Les Très Riches Heures du duc de Berry septembre.jpg
+- `desp/desp-lute.jpg` (8.2): The Lute Player · Orazio Gentileschi, about 1612–1620 · National Gallery of Art · CC0. Wikimedia Commons: File:Orazio Gentileschi, The Lute Player, c. 1612-1620, NGA 46434.jpg
+- `desp/desp-god-speed.jpg` (8.3): God Speed! · Edmund Blair Leighton, 1900 · Public domain. Wikimedia Commons: File:Edmund Blair Leighton - God Speed (1900).jpg
+- `desp/desp-accolade.jpg` (8.4): The Accolade · Edmund Blair Leighton, 1901 · Public domain. Wikimedia Commons: File:Accolade by Edmund Blair Leighton.jpg
+- `desp/desp-syndics.jpg` (9.1): The Syndics of the Drapers’ Guild · Rembrandt, 1662 · Rijksmuseum, Amsterdam · Public domain. Wikimedia Commons: File:Rembrandt - De Staalmeesters- het college van staalmeesters (waardijns) van het Amsterdamse lakenbereidersgilde - Google Art Project.jpg
+- `desp/desp-lacemaker.jpg` (9.2): The Lacemaker · Johannes Vermeer, about 1669–1671 · Louvre, Paris · Public domain. Wikimedia Commons: File:Johannes Vermeer - The lacemaker (c.1669-1671).jpg
+- `desp/desp-prison-stairs.jpg` (9.3): The Drawbridge, from the Imaginary Prisons · Giovanni Battista Piranesi, 1745, printed later · Public domain. Wikimedia Commons: File:Giovanni Battista Piranesi - The Drawbridge, plate VII from the series Carceri d'Invenzione - Google Art Project.jpg
+- `desp/desp-candle.jpg` (9.4): Saint Joseph the Carpenter · Georges de La Tour, about 1642 · Louvre, Paris · Public domain. Wikimedia Commons: File:Georges de La Tour 048.jpg
+- `desp/desp-orrery.jpg` (10.1): A Philosopher Lecturing on the Orrery · Joseph Wright of Derby, about 1766 · Derby Museum and Art Gallery · Public domain. Wikimedia Commons: File:Wright of Derby, The Orrery.jpg
+- `desp/desp-banquet.jpg` (10.2): Les Très Riches Heures du duc de Berry, January · the Limbourg brothers, 1412–1416 · Musée Condé, Chantilly · Public domain. Wikimedia Commons: File:Les Très Riches Heures du duc de Berry Janvier.jpg
+- `desp/desp-chandelier.jpg` (10.3): The Arnolfini Portrait · Jan van Eyck, 1434 · National Gallery, London · Public domain. Wikimedia Commons: File:Van Eyck - Arnolfini Portrait.jpg
+- `desp/desp-wagon.jpg` (10.4): The Hay Wain · John Constable, 1821 · National Gallery, London · Public domain. Wikimedia Commons: File:John Constable - The Hay Wain (1821).jpg
+- `desp/desp-shepherdess.jpg` (11.1): Shepherdess with Her Flock · Jean-François Millet, about 1863 · Musée d’Orsay, Paris · Public domain. Wikimedia Commons: File:Millet - Bergère avec son troupeau, RF 1879.jpg
+- `desp/desp-procession.jpg` (11.2): Procession of the Youngest King (detail) · Benozzo Gozzoli, 1459 · Palazzo Medici Riccardi, Florence · Public domain (photo of a two-dimensional public-domain work). Wikimedia Commons: File:Detail-Procession of the Youngest King by Benozzo Gozzoli-Cappella dei Magi-Palazzo Medici Riccardi-Florence.jpg
+- `desp/desp-tapestry.jpg` (11.3): The Bayeux Tapestry, scene 1 · English embroiderers, about 1070s · Bayeux Museum, France · Public domain. Wikimedia Commons: File:Bayeux Tapestry scene1 Edward.jpg
+- `desp/desp-milkmaid.jpg` (11.4): The Milkmaid · Johannes Vermeer, about 1658 · Rijksmuseum, Amsterdam · Public domain. Wikimedia Commons: File:Johannes Vermeer - Het melkmeisje - Google Art Project.jpg
+
+## Semester Refresh 1 plates, week 12 (Dec 22 2026)
+- `desp/desp-crypt.jpg` (12.1): The Crypt of San Martino ai Monti, Rome · François-Marius Granet, about 1806 · Public domain. Wikimedia Commons: File:François-Marius Granet - Crypt of San Martino ai Monti, Rome - WGA10363.jpg
+- `desp/desp-scullery-maid.jpg` (12.2): The Scullery Maid · Jean-Siméon Chardin, about 1738 · National Gallery of Art, Washington · Public domain. Wikimedia Commons: File:Jean-Siméon Chardin, The Scullery Maid, c. 1738, NGA 110960.jpg
+- `desp/desp-knight-dream.jpg` (12.3): Vision of a Knight · Raphael, about 1504 · National Gallery, London · Public domain. Wikimedia Commons: File:Vision of a Knight.jpg
+- `desp/desp-candle-girl.jpg` (12.4): Young Girl with a Candle · Godfried Schalcken, late 1600s · Public domain. Wikimedia Commons: File:Godfried Schalcken - Young Girl with a Candle - WGA20944.jpg
+
+## Semester Refresh 1 plates, week 13 (Dec 22 2026)
+- `desp/desp-prodigal.jpg` (13.1): The Return of the Prodigal Son · Rembrandt, about 1669 · Hermitage Museum, St. Petersburg · Public domain. Wikimedia Commons: File:Rembrandt Harmensz van Rijn - Return of the Prodigal Son - Google Art Project.jpg
+- `desp/desp-galahad.jpg` (13.2): Sir Galahad · George Frederic Watts, 1860–1862 · Harvard Art Museums · Public domain. Wikimedia Commons: File:George Frederick Watts, 1860-62, Sir Galahad, oil on canvas, 191.8 x 107 cm, Harvard Art Museums, Fogg Museum.jpg
+- `desp/desp-kitchen.jpg` (13.3): Interior of a Kitchen · Martin Drolling, 1815 · Musée du Louvre, Paris · Public domain. Wikimedia Commons: File:Martin Drolling - Interior of a Kitchen - WGA6678.jpg
+- `desp/desp-soup-girl.jpg` (13.4): Girl Eating Soup · Albert Anker, 1898 · Public domain. Wikimedia Commons: File:Albert Anker - Suppe essendes Mädchen (1898).jpg
+
+## Semester Refresh 1 plates, week 14 (Dec 23 2026)
+- `desp/desp-spiral-stairs.jpg` (14.1): Philosopher in Meditation · Rembrandt, 1632 · Musée du Louvre, Paris · Public domain. Wikimedia Commons.
+- `desp/desp-mother-sewing.jpg` (14.2): Young Mother Sewing · Mary Cassatt, 1900 · The Metropolitan Museum of Art, New York · Public domain (CC0). Wikimedia Commons: File:Young Mother Sewing MET DP139632.jpg
+- `desp/desp-feast.jpg` (14.3): The Feast of St. Nicholas · Jan Steen, about 1665–1668 · Rijksmuseum, Amsterdam · Public domain. Wikimedia Commons.
+- `desp/desp-storyteller.jpg` (14.4): The Boyhood of Raleigh · John Everett Millais, 1870 · Tate Britain, London · Public domain. Wikimedia Commons.
+
+## Semester Refresh 1 plates, week 15 (Dec 23 2026)
+- `desp/desp-sunbeams.jpg` (15.1): Dust Motes Dancing in the Sunbeams · Vilhelm Hammershøi, 1900 · Ordrupgaard, Copenhagen · Public domain. Wikimedia Commons: File:Hammershøi Dust motes dancing.jpg
+- `desp/desp-wedding-feast.jpg` (15.2): The Peasant Wedding · Pieter Bruegel the Elder, 1567 · Kunsthistorisches Museum, Vienna · Public domain. Wikimedia Commons: File:Pieter Bruegel the Elder - Peasant Wedding - Google Art Project 2.jpg
+- `desp/desp-drama.jpg` (15.3): The Drama · Honoré Daumier, about 1860 · Neue Pinakothek, Munich · Public domain. Wikimedia Commons: File:Honoré Daumier - The Drama - WGA5961.jpg
+- `desp/desp-saint-george.jpg` (15.4): Saint George and the Dragon · Paolo Uccello, about 1470 · The National Gallery, London · Public domain. Wikimedia Commons: File:Paolo Uccello - Saint George and the Dragon (National Gallery).jpg
+
+## Semester Refresh 1 plates, week 16 (Dec 23 2026)
+- `desp/desp-music-lesson.jpg` (16.1): The Music Lesson · Johannes Vermeer, about 1662–1665 · Royal Collection, London · Public domain. Wikimedia Commons: File:Johannes Vermeer - Lady at the Virginal with a Gentleman, 'The Music Lesson' - Google Art Project.jpg
+- `desp/desp-blacksmith.jpg` (16.2): The Blacksmith’s Shop · Joseph Wright of Derby, 1771 · Yale Center for British Art, New Haven · Public domain. Wikimedia Commons: File:Joseph Wright of Derby - The Blacksmith's Shop - Google Art Project.jpg
+- `desp/desp-boating-party.jpg` (16.3): Luncheon of the Boating Party · Pierre-Auguste Renoir, 1880–1881 · The Phillips Collection, Washington, D.C. · Public domain. Wikimedia Commons: File:Pierre-Auguste Renoir - Luncheon of the Boating Party - Google Art Project.jpg
+- `desp/desp-woman-reading.jpg` (16.4, and the week 16 family guide): Old Woman Reading · Gerrit Dou, about 1631–1632 · Rijksmuseum, Amsterdam · Public domain. Wikimedia Commons: File:Lezende oude vrouw … SK-A-2627.jpg

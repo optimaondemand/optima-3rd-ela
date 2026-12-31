@@ -1,0 +1,472 @@
+{
+ "week": 26,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "26.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This week I’m writing about Edmund’s choice. Here’s my first try.",
+   "chars": 65,
+   "file": "assets/audio/guide/demo/g3ela-26-1-ww-1.mp3"
+  },
+  {
+   "lesson": "26.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "What choice, exactly? And what happened because of it?",
+   "chars": 54,
+   "file": "assets/audio/guide/demo/g3ela-26-1-ww-2.mp3"
+  },
+  {
+   "lesson": "26.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Edmund chooses to trust the White Witch because the enchanted Turkish Delight makes him want more and more.",
+   "chars": 107,
+   "file": "assets/audio/guide/demo/g3ela-26-1-ww-3.mp3"
+  },
+  {
+   "lesson": "26.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "That’s the choice.",
+   "chars": 18,
+   "file": "assets/audio/guide/demo/g3ela-26-1-ww-4.mp3"
+  },
+  {
+   "lesson": "26.1",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "And that’s the reason.",
+   "chars": 22,
+   "file": "assets/audio/guide/demo/g3ela-26-1-ww-5.mp3"
+  },
+  {
+   "lesson": "26.1",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "As a result, he promises to bring his brother and sisters to her house.",
+   "chars": 71,
+   "file": "assets/audio/guide/demo/g3ela-26-1-ww-6.mp3"
+  },
+  {
+   "lesson": "26.1",
+   "kind": "demo",
+   "key": "demo.clips[6]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "And what happened because of it. Choice, reason, result.",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-26-1-ww-7.mp3"
+  },
+  {
+   "lesson": "26.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Choice, reason, result.",
+   "chars": 43,
+   "file": "assets/audio/guide/demo/g3ela-26-1-ww-end.mp3"
+  },
+  {
+   "lesson": "26.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Whose choice will you write about?",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-26-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "26.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Think about what he wants most.",
+   "chars": 37,
+   "file": "assets/audio/guide/demo/g3ela-26-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "26.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Think about what she does when no one believes her.",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-26-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "26.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Think about what he decides to do with Lucy.",
+   "chars": 51,
+   "file": "assets/audio/guide/demo/g3ela-26-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "26.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Pick the choice that surprised you most.",
+   "chars": 40,
+   "file": "assets/audio/guide/demo/g3ela-26-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "26.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My draft is three short sentences. They don’t show how they connect.",
+   "chars": 68,
+   "file": "assets/audio/guide/demo/g3ela-26-2-ww-1.mp3"
+  },
+  {
+   "lesson": "26.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Edmund trusts the White Witch because she gives him enchanted Turkish Delight.",
+   "chars": 78,
+   "file": "assets/audio/guide/demo/g3ela-26-2-ww-2.mp3"
+  },
+  {
+   "lesson": "26.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Because tells why.",
+   "chars": 18,
+   "file": "assets/audio/guide/demo/g3ela-26-2-ww-3.mp3"
+  },
+  {
+   "lesson": "26.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "As a result, he promises to bring his brother and sisters to her.",
+   "chars": 65,
+   "file": "assets/audio/guide/demo/g3ela-26-2-ww-4.mp3"
+  },
+  {
+   "lesson": "26.2",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Even after Lucy says the Witch is a terrible person, he still wants more.",
+   "chars": 73,
+   "file": "assets/audio/guide/demo/g3ela-26-2-ww-5.mp3"
+  },
+  {
+   "lesson": "26.2",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Even after shows the surprise. He was warned, and he still wants it.",
+   "chars": 68,
+   "file": "assets/audio/guide/demo/g3ela-26-2-ww-6.mp3"
+  },
+  {
+   "lesson": "26.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Add connecting words to your paragraph.",
+   "chars": 59,
+   "file": "assets/audio/guide/demo/g3ela-26-2-ww-end.mp3"
+  },
+  {
+   "lesson": "26.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which connecting word will you try first?",
+   "chars": 41,
+   "file": "assets/audio/guide/demo/g3ela-26-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "26.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Put it right before the reason.",
+   "chars": 37,
+   "file": "assets/audio/guide/demo/g3ela-26-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "26.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Put it before what happened next.",
+   "chars": 39,
+   "file": "assets/audio/guide/demo/g3ela-26-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "26.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Use it for a surprise.",
+   "chars": 29,
+   "file": "assets/audio/guide/demo/g3ela-26-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "26.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Start with because. Almost every choice has a reason.",
+   "chars": 53,
+   "file": "assets/audio/guide/demo/g3ela-26-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "26.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I start with my opening. It names the book and the choice.",
+   "chars": 58,
+   "file": "assets/audio/guide/demo/g3ela-26-3-ww-1.mp3"
+  },
+  {
+   "lesson": "26.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Edmund trusts the White Witch because she gives him enchanted Turkish Delight. As a result, he promises to bring his brother and sisters to her.",
+   "chars": 144,
+   "file": "assets/audio/guide/demo/g3ela-26-3-ww-2.mp3"
+  },
+  {
+   "lesson": "26.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Even after Lucy says the Witch is a terrible person, he still wants more.",
+   "chars": 73,
+   "file": "assets/audio/guide/demo/g3ela-26-3-ww-3.mp3"
+  },
+  {
+   "lesson": "26.3",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "One bad choice, made for a box of sweets, changes everything for the Pevensies.",
+   "chars": 79,
+   "file": "assets/audio/guide/demo/g3ela-26-3-ww-4.mp3"
+  },
+  {
+   "lesson": "26.3",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Opening, evidence, closing. And the connecting words hold it together.",
+   "chars": 70,
+   "file": "assets/audio/guide/demo/g3ela-26-3-ww-5.mp3"
+  },
+  {
+   "lesson": "26.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Put your pieces into one paragraph.",
+   "chars": 55,
+   "file": "assets/audio/guide/demo/g3ela-26-3-ww-end.mp3"
+  },
+  {
+   "lesson": "26.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which part do you feel best about?",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-26-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "26.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Put it first.",
+   "chars": 19,
+   "file": "assets/audio/guide/demo/g3ela-26-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "26.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. It goes in the middle.",
+   "chars": 28,
+   "file": "assets/audio/guide/demo/g3ela-26-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "26.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. It goes last.",
+   "chars": 20,
+   "file": "assets/audio/guide/demo/g3ela-26-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "26.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Write the evidence first. Then add an opening and a closing around it.",
+   "chars": 70,
+   "file": "assets/audio/guide/demo/g3ela-26-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "26.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I read my paragraph one more time, looking for weak words.",
+   "chars": 58,
+   "file": "assets/audio/guide/demo/g3ela-26-4-ww-1.mp3"
+  },
+  {
+   "lesson": "26.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Bad is fuzzy. Bad how?",
+   "chars": 22,
+   "file": "assets/audio/guide/demo/g3ela-26-4-ww-2.mp3"
+  },
+  {
+   "lesson": "26.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Dangerous. That says exactly what kind of choice it was.",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-26-4-ww-3.mp3"
+  },
+  {
+   "lesson": "26.4",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "One word, and the whole sentence is sharper.",
+   "chars": 44,
+   "file": "assets/audio/guide/demo/g3ela-26-4-ww-4.mp3"
+  },
+  {
+   "lesson": "26.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Find one weak word and swap it.",
+   "chars": 51,
+   "file": "assets/audio/guide/demo/g3ela-26-4-ww-end.mp3"
+  },
+  {
+   "lesson": "26.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which weak word will you look for?",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-26-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "26.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Try helpful, brave, or kind, whichever fits.",
+   "chars": 44,
+   "file": "assets/audio/guide/demo/g3ela-26-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "26.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Try dangerous, selfish, or sneaky, whichever fits.",
+   "chars": 50,
+   "file": "assets/audio/guide/demo/g3ela-26-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "26.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Try generous or gentle, whichever fits.",
+   "chars": 39,
+   "file": "assets/audio/guide/demo/g3ela-26-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "26.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Read it out loud. The word that sounds plain is the one.",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-26-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 2387
+}

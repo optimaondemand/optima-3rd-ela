@@ -367,7 +367,7 @@ function demoOne(D) {
   function show(n, animate) {
     token++; var my = token; clearTimeout(timer); if ('speechSynthesis' in window) speechSynthesis.cancel();
     cur = n;
-    stepL.textContent = n < 0 ? '' : n >= N ? 'Done' : 'Part ' + (n + 1) + ' of ' + N;
+    stepL.textContent = n < 0 || n >= N ? '' : 'Part ' + (n + 1) + ' of ' + N;
     box.querySelector('.g3-demo-back').disabled = n < 0; box.querySelector('.g3-demo-next').disabled = n >= N;
     if (n < N) askB.hidden = true;
     paintChat(n);

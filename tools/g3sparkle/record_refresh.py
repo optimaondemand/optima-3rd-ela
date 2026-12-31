@@ -23,7 +23,7 @@ def load_log():
 def norm_key(t):
     return re.sub(r'\s+', ' ', t.replace('\u2019', "'").lower()).strip()
 
-def plan(weeks):
+def plan(weeks, prefix='manifest-wk'):
     log = load_log()
     by = {}
     for r in log:
@@ -31,7 +31,7 @@ def plan(weeks):
             by.setdefault((r['voice'], r['text']), r['file'])
     rows = []
     for w in weeks:
-        mp = os.path.join(ROOT, 'audio', 'manifest-wk%02d.json' % w)
+        mp = os.path.join(ROOT, 'audio', '%s%02d.json' % (prefix, w))
         man = json.load(io.open(mp, encoding='utf-8'))
         assert man.get('model') == 'eleven_v4', 'manifest model is %r' % man.get('model')
         for c in man['clips']:
@@ -40,7 +40,7 @@ def plan(weeks):
             rows.append(dict(week=w, lesson=c['lesson'], kind=c['kind'], key=c.get('key', ''), voice=c['voice'], voice_id=c['voice_id'],
                              text=c['text'], chars=len(c['text']), file=c['file'], model=man['model'],
                              action='skip' if exists else ('reuse' if src else 'record'), src=src,
-                             source='audio\\manifest-wk%02d.json' % w))
+                             source='audio\\%s%02d.json' % (prefix, w)))
     return rows
 
 def credits():
@@ -88,8 +88,9 @@ def record(r, key):
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('weeks', nargs='+', type=int); ap.add_argument('--dry-run', action='store_true')
+    ap.add_argument('--prefix', default='manifest-wk', help='manifest-ww-wk for the Q3/Q4 Writer\'s Workshop demo clips (ww_audio_q3.py)')
     a = ap.parse_args()
-    rows = plan(a.weeks)
+    rows = plan(a.weeks, a.prefix)
     if a.dry_run: dry_run(rows); sys.exit()
     key = os.environ.get('ELEVENLABS_API_KEY')
     if not key: sys.exit('ELEVENLABS_API_KEY is not set')

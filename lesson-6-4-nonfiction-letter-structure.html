@@ -2282,8 +2282,23 @@ body {
      "t": "I’m not sure yet",
      "reply": "Think about who your letter is for. Love is great for family, and Your friend is great for friends."
     }
+   ],
+   "clip": "assets/audio/guide/demo/g3ela-6-4-ww-ask.mp3",
+   "clips": [
+    "assets/audio/guide/demo/g3ela-6-4-ww-reply-1.mp3",
+    "assets/audio/guide/demo/g3ela-6-4-ww-reply-2.mp3",
+    "assets/audio/guide/demo/g3ela-6-4-ww-reply-3.mp3",
+    "assets/audio/guide/demo/g3ela-6-4-ww-reply-4.mp3"
    ]
-  }
+  },
+  "clips": [
+   "assets/audio/guide/demo/g3ela-6-4-ww-1.mp3",
+   "assets/audio/guide/demo/g3ela-6-4-ww-2.mp3",
+   "assets/audio/guide/demo/g3ela-6-4-ww-3.mp3",
+   "assets/audio/guide/demo/g3ela-6-4-ww-4.mp3",
+   "assets/audio/guide/demo/g3ela-6-4-ww-5.mp3"
+  ],
+  "endClip": "assets/audio/guide/demo/g3ela-6-4-ww-end.mp3"
  },
  "studio": {
   "boxes": [
@@ -2458,7 +2473,11 @@ body {
   "alt": "A painting of a woman in a yellow jacket at a table, holding a feather pen and looking up from her letter",
   "credit": "A Lady Writing · Johannes Vermeer, about 1665 · National Gallery of Art · Public domain",
   "look": "Johannes Vermeer painted a woman writing a letter with a feather pen, more than 350 years ago. People have written letters to friends for a very long time. Today you’ll finish your own friendly letter."
- }
+ },
+ "wwFill": [
+  "6.2",
+  "6.3"
+ ]
 }
 </script>
 </head>
@@ -2974,7 +2993,7 @@ function checkSpellDice(){var w=document.getElementById("spellWord").textContent
 <p class="g3-ww-say">Read all three. Then tap the one written the right way.</p>
 <div class="g3-guess-host" data-guess="ww"></div>
 <h3 class="chapter-section-title g3-seed-title">Your turn: write your whole letter</h3>
-<p class="g3-ww-say">Type your whole letter: heading, greeting, body, closing and signature. Skip a line between the parts.</p>
+<p class="g3-ww-say">Your heading, greeting and body are already in the box. Add your closing and signature at the bottom. Skip a line between the parts.</p>
 <div class="g3-wbox">
 <div class="journal-label">📓 My friendly letter <span class="saved-dot" id="dot-writing"></span></div>
 <textarea class="journal-box" id="journal-writing" data-label="My friendly letter" placeholder="Street address&#10;City, State ZIP&#10;Month Day, Year&#10;&#10;Dear ...,&#10;&#10;...&#10;&#10;Your friend,&#10;..." oninput="autoSave(this,'dot-writing');gatherAnswers();" style="min-height:300px;"></textarea>

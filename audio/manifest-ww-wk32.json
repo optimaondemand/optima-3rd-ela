@@ -1,0 +1,422 @@
+{
+ "week": 32,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "32.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I picked Edmund. But my plan needs examples.",
+   "chars": 44,
+   "file": "assets/audio/guide/demo/g3ela-32-1-ww-1.mp3"
+  },
+  {
+   "lesson": "32.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Shows them when? Each pillar needs a real moment from the book.",
+   "chars": 63,
+   "file": "assets/audio/guide/demo/g3ela-32-1-ww-2.mp3"
+  },
+  {
+   "lesson": "32.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Responsibility: he says I’m sorry to each of his brother and sisters.",
+   "chars": 69,
+   "file": "assets/audio/guide/demo/g3ela-32-1-ww-3.mp3"
+  },
+  {
+   "lesson": "32.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "A pillar and a moment, with a chapter. That’s a plan.",
+   "chars": 53,
+   "file": "assets/audio/guide/demo/g3ela-32-1-ww-4.mp3"
+  },
+  {
+   "lesson": "32.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Answer Q1 to Q3 on the Reading tab. That’s your plan.",
+   "chars": 73,
+   "file": "assets/audio/guide/demo/g3ela-32-1-ww-end.mp3"
+  },
+  {
+   "lesson": "32.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which book will your character come from?",
+   "chars": 41,
+   "file": "assets/audio/guide/demo/g3ela-32-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "32.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Jemmy and the prince both change a lot.",
+   "chars": 45,
+   "file": "assets/audio/guide/demo/g3ela-32-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "32.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Despereaux has plenty of courage.",
+   "chars": 39,
+   "file": "assets/audio/guide/demo/g3ela-32-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "32.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Think about Edmund or Lucy.",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-32-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "32.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Pick the character you remember best.",
+   "chars": 37,
+   "file": "assets/audio/guide/demo/g3ela-32-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "32.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "This is the start of my courage paragraph.",
+   "chars": 42,
+   "file": "assets/audio/guide/demo/g3ela-32-2-ww-1.mp3"
+  },
+  {
+   "lesson": "32.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Edmund shows courage in the final battle. Peter says he fought his way through three ogres to break the Witch’s wand.",
+   "chars": 117,
+   "file": "assets/audio/guide/demo/g3ela-32-2-ww-2.mp3"
+  },
+  {
+   "lesson": "32.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "The pillar and the example. What does it show?",
+   "chars": 46,
+   "file": "assets/audio/guide/demo/g3ela-32-2-ww-3.mp3"
+  },
+  {
+   "lesson": "32.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Earlier, Edmund helped the Witch. Now he is the one who stops her.",
+   "chars": 66,
+   "file": "assets/audio/guide/demo/g3ela-32-2-ww-4.mp3"
+  },
+  {
+   "lesson": "32.2",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "That’s what it shows: how far he has come.",
+   "chars": 42,
+   "file": "assets/audio/guide/demo/g3ela-32-2-ww-5.mp3"
+  },
+  {
+   "lesson": "32.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Answer Q1 and Q2 on the Reading tab. That’s your draft.",
+   "chars": 75,
+   "file": "assets/audio/guide/demo/g3ela-32-2-ww-end.mp3"
+  },
+  {
+   "lesson": "32.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which pillar will you write about first?",
+   "chars": 40,
+   "file": "assets/audio/guide/demo/g3ela-32-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "32.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Find the bravest moment.",
+   "chars": 30,
+   "file": "assets/audio/guide/demo/g3ela-32-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "32.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Find when they own a mistake.",
+   "chars": 35,
+   "file": "assets/audio/guide/demo/g3ela-32-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "32.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Find one clear moment.",
+   "chars": 29,
+   "file": "assets/audio/guide/demo/g3ela-32-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "32.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Start with the pillar you have the best example for.",
+   "chars": 52,
+   "file": "assets/audio/guide/demo/g3ela-32-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "32.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I started writing my notes, but this is way too long to read out loud.",
+   "chars": 70,
+   "file": "assets/audio/guide/demo/g3ela-32-3-ww-1.mp3"
+  },
+  {
+   "lesson": "32.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Notes are short. Just enough to remind you.",
+   "chars": 43,
+   "file": "assets/audio/guide/demo/g3ela-32-3-ww-2.mp3"
+  },
+  {
+   "lesson": "32.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Character: Edmund. Most important pillar: responsibility. Best detail: he says I’m sorry to each one.",
+   "chars": 101,
+   "file": "assets/audio/guide/demo/g3ela-32-3-ww-3.mp3"
+  },
+  {
+   "lesson": "32.3",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "And I’ll show a drawing of the broken wand when I talk about courage.",
+   "chars": 69,
+   "file": "assets/audio/guide/demo/g3ela-32-3-ww-4.mp3"
+  },
+  {
+   "lesson": "32.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Three short notes and one thing to show.",
+   "chars": 60,
+   "file": "assets/audio/guide/demo/g3ela-32-3-ww-end.mp3"
+  },
+  {
+   "lesson": "32.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "What will you show?",
+   "chars": 19,
+   "file": "assets/audio/guide/demo/g3ela-32-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "32.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Draw your character at their big moment.",
+   "chars": 46,
+   "file": "assets/audio/guide/demo/g3ela-32-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "32.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Hold it up at the start.",
+   "chars": 30,
+   "file": "assets/audio/guide/demo/g3ela-32-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "32.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Put your pillar in big letters.",
+   "chars": 38,
+   "file": "assets/audio/guide/demo/g3ela-32-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "32.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "A quick drawing works great.",
+   "chars": 28,
+   "file": "assets/audio/guide/demo/g3ela-32-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "32.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My title is just his name. It doesn’t tell my big idea.",
+   "chars": 55,
+   "file": "assets/audio/guide/demo/g3ela-32-4-ww-1.mp3"
+  },
+  {
+   "lesson": "32.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "One Choice at a Time: Edmund and the Pillars of Virtue.",
+   "chars": 55,
+   "file": "assets/audio/guide/demo/g3ela-32-4-ww-2.mp3"
+  },
+  {
+   "lesson": "32.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "One choice at a time. That’s your big idea, right in the title.",
+   "chars": 63,
+   "file": "assets/audio/guide/demo/g3ela-32-4-ww-3.mp3"
+  },
+  {
+   "lesson": "32.4",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Now I’m reading it out loud to my family.",
+   "chars": 41,
+   "file": "assets/audio/guide/demo/g3ela-32-4-ww-4.mp3"
+  },
+  {
+   "lesson": "32.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Title it, then share it.",
+   "chars": 44,
+   "file": "assets/audio/guide/demo/g3ela-32-4-ww-end.mp3"
+  },
+  {
+   "lesson": "32.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Who will you share your project with?",
+   "chars": 37,
+   "file": "assets/audio/guide/demo/g3ela-32-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "32.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Show them your one thing, too.",
+   "chars": 36,
+   "file": "assets/audio/guide/demo/g3ela-32-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "32.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Ask what pillar they’d pick.",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-32-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "32.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Look up at the end, like a real speaker.",
+   "chars": 47,
+   "file": "assets/audio/guide/demo/g3ela-32-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "32.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Anyone who will listen for two minutes is perfect.",
+   "chars": 50,
+   "file": "assets/audio/guide/demo/g3ela-32-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 2038
+}

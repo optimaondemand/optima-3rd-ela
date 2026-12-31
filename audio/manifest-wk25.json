@@ -1,0 +1,421 @@
+{
+ "week": 25,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ"
+ },
+ "clips": [
+  {
+   "lesson": "25.1",
+   "kind": "teach",
+   "key": "g3ela-25-1-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions, in full sentences, with details from the book. One, two details about the snowy wood. Two, Lucy has two feelings at once. Name them both. Three, the most surprising detail in Chapter 1, and why it surprised you.",
+   "chars": 228,
+   "file": "assets/audio/guide/opti/g3ela-25-1-teach-chq.mp3"
+  },
+  {
+   "lesson": "25.1",
+   "kind": "teach",
+   "key": "g3ela-25-1-teach-copia",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's copia: one idea, said many ways. Let me try a different sentence first. The Faun dropped his parcels. Box one, change the opener: In the snowy wood, the Faun dropped his parcels. Box two, a stronger verb: The Faun spilled his parcels. Box three, add a detail: The surprised Faun dropped all his brown-paper parcels. Now it's your turn, one box at a time. If you get stuck, tap Show one way.",
+   "chars": 406,
+   "file": "assets/audio/guide/opti/g3ela-25-1-teach-copia.mp3"
+  },
+  {
+   "lesson": "25.1",
+   "kind": "teach",
+   "key": "g3ela-25-1-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. Lucy met the Faun by the lamp-post, and he invited her home for tea. Lucy is a name, so it gets a capital. See the comma before and? It joins two complete thoughts. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 294,
+   "file": "assets/audio/guide/opti/g3ela-25-1-teach-dol.mp3"
+  },
+  {
+   "lesson": "25.1",
+   "kind": "teach",
+   "key": "g3ela-25-1-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read Chapter 1 in your book, with your lens in mind. Watch for the moment the wardrobe stops being a wardrobe. When you finish, try the Truth Watch right after this box. Then answer the three questions.",
+   "chars": 202,
+   "file": "assets/audio/guide/opti/g3ela-25-1-teach-read.mp3"
+  },
+  {
+   "lesson": "25.1",
+   "kind": "teach",
+   "key": "g3ela-25-1-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's this week's reading tip. In a fantasy story, the author builds a whole new world out of words. So slow down. Notice the weather, the light, and anything that could never happen at home. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 295,
+   "file": "assets/audio/guide/opti/g3ela-25-1-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "25.1",
+   "kind": "teach",
+   "key": "g3ela-25-1-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you brainstorm. Clara's first try just said Narnia has snow and a lamp-post. Then she looked back at the book and found what the snow felt like and sounded like. Look back at Chapter 1. Write two or three details Lewis uses to describe Narnia.",
+   "chars": 249,
+   "file": "assets/audio/guide/opti/g3ela-25-1-teach-write.mp3"
+  },
+  {
+   "lesson": "25.2",
+   "kind": "teach",
+   "key": "g3ela-25-2-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions, in full sentences. One, two details that make Mr. Tumnus's cave cozy. Two, why the others don't believe Lucy. Think about the time, and the back of the wardrobe. Three, how Narnia and the Professor's house feel different.",
+   "chars": 238,
+   "file": "assets/audio/guide/opti/g3ela-25-2-teach-chq.mp3"
+  },
+  {
+   "lesson": "25.2",
+   "kind": "teach",
+   "key": "g3ela-25-2-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. The Queen told the dwarf to stop, and Edmund stared at her golden crown. Queen gets a capital, because it's used as her name. And there's that comma before and again. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 296,
+   "file": "assets/audio/guide/opti/g3ela-25-2-teach-dol.mp3"
+  },
+  {
+   "lesson": "25.2",
+   "kind": "teach",
+   "key": "g3ela-25-2-teach-poem",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[curious] Here's a poem by William Blake, written more than two hundred years ago. Read it out loud. Blake talks right to the tiger and asks it a question, even though a tiger can't answer. Then answer the question: what is Blake asking the tiger?",
+   "chars": 247,
+   "file": "assets/audio/guide/opti/g3ela-25-2-teach-poem.mp3"
+  },
+  {
+   "lesson": "25.2",
+   "kind": "teach",
+   "key": "g3ela-25-2-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read Chapters 2 and 3 in your book, with your lens in mind. Then try the Truth Watch, and watch my video in the Read Like a Writer box before you write.",
+   "chars": 152,
+   "file": "assets/audio/guide/opti/g3ela-25-2-teach-read.mp3"
+  },
+  {
+   "lesson": "25.2",
+   "kind": "teach",
+   "key": "g3ela-25-2-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. A setting can change with the mood. A warm cave with a fire feels very different from a cold, quiet wood. Notice how each place makes you feel. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 274,
+   "file": "assets/audio/guide/opti/g3ela-25-2-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "25.2",
+   "kind": "teach",
+   "key": "g3ela-25-2-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you write one sentence: your opening. Clara's rough try didn't say much. Her new one names the book, the author, and what she will prove. Do the same for yours.",
+   "chars": 166,
+   "file": "assets/audio/guide/opti/g3ela-25-2-teach-write.mp3"
+  },
+  {
+   "lesson": "25.3",
+   "kind": "teach",
+   "key": "g3ela-25-3-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions, in full sentences. One, a detail you can touch and one you can hear, in Lewis's own words. Two, why the lamp-post is there, and how it makes you feel. Three, how the wardrobe seems ordinary at first, then magical.",
+   "chars": 230,
+   "file": "assets/audio/guide/opti/g3ela-25-3-teach-chq.mp3"
+  },
+  {
+   "lesson": "25.3",
+   "kind": "teach",
+   "key": "g3ela-25-3-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. When Lucy stepped through the fur coats, she felt snow under her shoes. When starts the part that can't stand alone. The comma goes right where that part ends. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 289,
+   "file": "assets/audio/guide/opti/g3ela-25-3-teach-dol.mp3"
+  },
+  {
+   "lesson": "25.3",
+   "kind": "teach",
+   "key": "g3ela-25-3-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "No new chapters today. Look back through Chapters 1 to 3, and find Lewis's exact words. Then try the Truth Watch and the three questions.",
+   "chars": 137,
+   "file": "assets/audio/guide/opti/g3ela-25-3-teach-read.mp3"
+  },
+  {
+   "lesson": "25.3",
+   "kind": "teach",
+   "key": "g3ela-25-3-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. Detectives point to proof. When you say Narnia feels real, point to Lewis's exact words: what Lucy felt, and what she heard. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 255,
+   "file": "assets/audio/guide/opti/g3ela-25-3-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "25.3",
+   "kind": "teach",
+   "key": "g3ela-25-3-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you add evidence. Clara used a short quote from the book, then told what it shows. Quote, then explain. Write two evidence sentences like that.",
+   "chars": 149,
+   "file": "assets/audio/guide/opti/g3ela-25-3-teach-write.mp3"
+  },
+  {
+   "lesson": "25.4",
+   "kind": "teach",
+   "key": "g3ela-25-4-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions to finish the week, in full sentences. One, finish the sentence: Lewis makes Narnia feel real by. Two, the one best detail, and why it works. Three, one example that proves authors create a world with details.",
+   "chars": 225,
+   "file": "assets/audio/guide/opti/g3ela-25-4-teach-chq.mp3"
+  },
+  {
+   "lesson": "25.4",
+   "kind": "teach",
+   "key": "g3ela-25-4-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. Although Mr. Tumnus served a fine tea, he could not hide his sadness from Lucy. Although starts the part that can't stand alone, so a comma follows tea. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 282,
+   "file": "assets/audio/guide/opti/g3ela-25-4-teach-dol.mp3"
+  },
+  {
+   "lesson": "25.4",
+   "kind": "teach",
+   "key": "g3ela-25-4-teach-poem",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Here's Blake's tiger poem again. Now think about Mr. Tumnus. He's a Faun, not a person, but he does so many things people do. Read the poem out loud again. Then answer the question about Mr. Tumnus out loud.",
+   "chars": 207,
+   "file": "assets/audio/guide/opti/g3ela-25-4-teach-poem.mp3"
+  },
+  {
+   "lesson": "25.4",
+   "kind": "teach",
+   "key": "g3ela-25-4-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "No new chapters today. Look back at Chapters 1 to 3, and choose the one detail that makes Narnia feel most real. Then try the Truth Watch and the three questions.",
+   "chars": 162,
+   "file": "assets/audio/guide/opti/g3ela-25-4-teach-read.mp3"
+  },
+  {
+   "lesson": "25.4",
+   "kind": "teach",
+   "key": "g3ela-25-4-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. Why do readers believe in a world that isn't real? Because the small details feel true. Look for the one detail that convinces you most. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 267,
+   "file": "assets/audio/guide/opti/g3ela-25-4-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "25.4",
+   "kind": "teach",
+   "key": "g3ela-25-4-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Last step: your closing. Clara's first try just stopped. Her new closing says her main idea in a new way, and tells why it matters. Write your closing sentence.",
+   "chars": 160,
+   "file": "assets/audio/guide/opti/g3ela-25-4-teach-write.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-cx1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap Now check your thinking. Then tap the word each missing comma goes after.",
+   "chars": 77,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-cx1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-cx2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find the connecting words. Tap Now check your thinking. Then tap every word that is wrong.",
+   "chars": 90,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-cx2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-cx3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the before and after. Join the two sentences in the box.",
+   "chars": 61,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-cx3.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-morph-tele1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about the question. Tap See what was hiding. Type each whole word.",
+   "chars": 72,
+   "file": "assets/audio/guide/opti/g3ela-how-morph-tele1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-poem-tyger1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the poem out loud. Then answer the question.",
+   "chars": 49,
+   "file": "assets/audio/guide/opti/g3ela-how-poem-tyger1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-poem-tyger2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the poem again. Then answer the question out loud.",
+   "chars": 55,
+   "file": "assets/audio/guide/opti/g3ela-how-poem-tyger2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-schwa1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Say the words. Tap Now name the pattern. Then sort all eight words.",
+   "chars": 67,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-schwa1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-schwa2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the rule. Tap every word with a lazy schwa beat.",
+   "chars": 53,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-schwa2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-schwa3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the rule. Tap each card to see which vowel blurred.",
+   "chars": 56,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-schwa3.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-schwa4",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap Roll the dice. Find the lazy beat. Tap Check my answer. Roll all six.",
+   "chars": 73,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-schwa4.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-vmatch",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap a word, then tap its meaning. Match all four words.",
+   "chars": 55,
+   "file": "assets/audio/guide/opti/g3ela-how-vmatch.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-vselect",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read each sentence. Pick the word that fits.",
+   "chars": 44,
+   "file": "assets/audio/guide/opti/g3ela-how-vselect.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-vsentence",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Choose one word. Write one sentence about Chapters 1 to 3.",
+   "chars": 58,
+   "file": "assets/audio/guide/opti/g3ela-how-vsentence.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-wardrobe",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the word on the coat. Tap the vowel that makes its lazy schwa sound. A right answer pushes the coat aside.",
+   "chars": 111,
+   "file": "assets/audio/guide/opti/g3ela-how-wardrobe.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-brain",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapter 1. Write two or three details Lewis uses to describe Narnia.",
+   "chars": 81,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-brain.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-close",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Write your closing sentence. Say your main idea in a new way.",
+   "chars": 61,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-close.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-evid",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Write two evidence sentences. Use a short quote and say what it shows.",
+   "chars": 70,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-evid.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-litopen",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Write your opening sentence: the book, the author, and what you will show.",
+   "chars": 74,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-litopen.mp3"
+  }
+ ],
+ "total_chars": 6617
+}

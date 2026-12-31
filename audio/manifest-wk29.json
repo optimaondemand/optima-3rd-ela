@@ -1,0 +1,431 @@
+{
+ "week": 29,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ"
+ },
+ "clips": [
+  {
+   "lesson": "29.1",
+   "kind": "teach",
+   "key": "g3ela-29-1-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions, in full sentences, with details from the book. One, what the Deep Magic is, in your own words. Two, what you think Aslan offered the Witch, and why. Three, a big idea you see forming.",
+   "chars": 200,
+   "file": "assets/audio/guide/opti/g3ela-29-1-teach-chq.mp3"
+  },
+  {
+   "lesson": "29.1",
+   "kind": "teach",
+   "key": "g3ela-29-1-teach-copia",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's copia: one idea, said many ways. Let me try a different sentence first. Lucy cried. Box one, change the opener: On the quiet hilltop, Lucy cried. Box two, a stronger verb: Lucy sobbed. Box three, add a detail: Lucy cried for her brother Edmund. Now it's your turn, one box at a time. If you get stuck, tap Show one way.",
+   "chars": 335,
+   "file": "assets/audio/guide/opti/g3ela-29-1-teach-copia.mp3"
+  },
+  {
+   "lesson": "29.1",
+   "kind": "teach",
+   "key": "g3ela-29-1-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. Let him approach, said Aslan. The words Aslan says sit inside the quotation marks. Let starts with a capital, and the comma goes inside, before the closing mark. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 291,
+   "file": "assets/audio/guide/opti/g3ela-29-1-teach-dol.mp3"
+  },
+  {
+   "lesson": "29.1",
+   "kind": "teach",
+   "key": "g3ela-29-1-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read Chapter 13 in your book, with your lens in mind. At the start, the Witch tries to hurt Edmund, but Aslan's friends rescue him in time. Then try the Truth Watch and the three questions.",
+   "chars": 189,
+   "file": "assets/audio/guide/opti/g3ela-29-1-teach-read.mp3"
+  },
+  {
+   "lesson": "29.1",
+   "kind": "teach",
+   "key": "g3ela-29-1-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's this week's reading tip. A topic is one word, like loyalty. A theme is the big lesson, said as a full sentence. Watch for big ideas in Chapter 13. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 256,
+   "file": "assets/audio/guide/opti/g3ela-29-1-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "29.1",
+   "kind": "teach",
+   "key": "g3ela-29-1-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you brainstorm themes. Clara's first try was just: being good. Her new list says each theme as a full sentence that starts, The story shows that. Write two or three of your own.",
+   "chars": 183,
+   "file": "assets/audio/guide/opti/g3ela-29-1-teach-write.mp3"
+  },
+  {
+   "lesson": "29.2",
+   "kind": "teach",
+   "key": "g3ela-29-2-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions, in full sentences. One, what happens at the Stone Table, in order. Two, how Lucy and Susan show they are loyal. Three, how Chapter 14 is proof for your theme.",
+   "chars": 175,
+   "file": "assets/audio/guide/opti/g3ela-29-2-teach-chq.mp3"
+  },
+  {
+   "lesson": "29.2",
+   "kind": "teach",
+   "key": "g3ela-29-2-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. We couldn't sleep, said Lucy. We starts with a capital. The comma goes inside the quotation mark, and the tag, said Lucy, ends with a period. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 271,
+   "file": "assets/audio/guide/opti/g3ela-29-2-teach-dol.mp3"
+  },
+  {
+   "lesson": "29.2",
+   "kind": "teach",
+   "key": "g3ela-29-2-teach-poem",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[curious] Here's a short poem by Emily Dickinson. Read it out loud. Count the lines, and listen to the ends of the lines. Is it free verse, rhymed verse, a haiku, or a limerick? Answer out loud.",
+   "chars": 194,
+   "file": "assets/audio/guide/opti/g3ela-29-2-teach-poem.mp3"
+  },
+  {
+   "lesson": "29.2",
+   "kind": "teach",
+   "key": "g3ela-29-2-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read Chapter 14 in your book, with your lens in mind. It is the saddest chapter in the book, and something very sad happens to Aslan. Read it slowly, and take a break if you need one. It is okay to feel sad. The story is not over yet. Then try the Truth Watch, and watch my video in the Read Like a Writer box.",
+   "chars": 310,
+   "file": "assets/audio/guide/opti/g3ela-29-2-teach-read.mp3"
+  },
+  {
+   "lesson": "29.2",
+   "kind": "teach",
+   "key": "g3ela-29-2-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. In Chapter 14, notice what Aslan chooses to do. A choice like that can be strong proof for a theme. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 230,
+   "file": "assets/audio/guide/opti/g3ela-29-2-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "29.2",
+   "kind": "teach",
+   "key": "g3ela-29-2-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you draft. Clara said her theme as a full sentence. Then she gave proof from the beginning and the middle of the story. Write your draft the same way.",
+   "chars": 156,
+   "file": "assets/audio/guide/opti/g3ela-29-2-teach-write.mp3"
+  },
+  {
+   "lesson": "29.3",
+   "kind": "teach",
+   "key": "g3ela-29-3-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions, in full sentences. One, the Deeper Magic in your own words. Two, how Lucy and Susan feel at sunrise, and what that shows. Three, the new proof Chapter 15 gives your theme.",
+   "chars": 188,
+   "file": "assets/audio/guide/opti/g3ela-29-3-teach-chq.mp3"
+  },
+  {
+   "lesson": "29.3",
+   "kind": "teach",
+   "key": "g3ela-29-3-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. And now, said Aslan presently, to business. The tag sits in the middle. A comma comes after presently, and to stays small, because it is the same sentence. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 285,
+   "file": "assets/audio/guide/opti/g3ela-29-3-teach-dol.mp3"
+  },
+  {
+   "lesson": "29.3",
+   "kind": "teach",
+   "key": "g3ela-29-3-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read Chapter 15 in your book, with your lens in mind. It starts on a sad, quiet night. Keep going to the sunrise. Then try the Truth Watch and the three questions.",
+   "chars": 163,
+   "file": "assets/audio/guide/opti/g3ela-29-3-teach-read.mp3"
+  },
+  {
+   "lesson": "29.3",
+   "kind": "teach",
+   "key": "g3ela-29-3-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. In Chapter 15, listen closely to what Aslan explains. Ask how it changes the big lesson you have been building. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 242,
+   "file": "assets/audio/guide/opti/g3ela-29-3-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "29.3",
+   "kind": "teach",
+   "key": "g3ela-29-3-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Today you revise. Clara added proof from Chapter 15 with a joining phrase: goes even deeper. Add two sentences of Chapter 15 proof to yours.",
+   "chars": 140,
+   "file": "assets/audio/guide/opti/g3ela-29-3-teach-write.mp3"
+  },
+  {
+   "lesson": "29.4",
+   "kind": "teach",
+   "key": "g3ela-29-4-teach-chq",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Three questions to finish the week, in full sentences. One, your theme as a full sentence. Two, three moments from different chapters, with chapter numbers. Three, why proof from more than one chapter matters.",
+   "chars": 209,
+   "file": "assets/audio/guide/opti/g3ela-29-4-teach-chq.mp3"
+  },
+  {
+   "lesson": "29.4",
+   "kind": "teach",
+   "key": "g3ela-29-4-teach-dol",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Let's fix a sentence. The correct one first. Fall back, all of you, said Aslan, and I will talk to the Witch alone. The tag sits in the middle, and the second part, and I will talk, stays small. Tap the yellow parts. Then pick Sentence A or Sentence B, and type it the right way.",
+   "chars": 279,
+   "file": "assets/audio/guide/opti/g3ela-29-4-teach-dol.mp3"
+  },
+  {
+   "lesson": "29.4",
+   "kind": "teach",
+   "key": "g3ela-29-4-teach-poem",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Your turn to sort! Think of every poem you read this year: haiku, limericks, poems that rhyme, and poems that don't. Put each one in a column on paper.",
+   "chars": 151,
+   "file": "assets/audio/guide/opti/g3ela-29-4-teach-poem.mp3"
+  },
+  {
+   "lesson": "29.4",
+   "kind": "teach",
+   "key": "g3ela-29-4-teach-read",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "No new chapters today. Look back at the whole book so far, and find your strongest proof from the start, the middle and the end. Then try the Truth Watch and the three questions.",
+   "chars": 178,
+   "file": "assets/audio/guide/opti/g3ela-29-4-teach-read.mp3"
+  },
+  {
+   "lesson": "29.4",
+   "kind": "teach",
+   "key": "g3ela-29-4-teach-wgrd",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "[warmly] Here's today's reading tip. A theme needs proof from the start, the middle and the end of a book. Look back and choose your strongest three. Then tap one of the two lenses below to use while you read. You don't need to write anything.",
+   "chars": 243,
+   "file": "assets/audio/guide/opti/g3ela-29-4-teach-wgrd.mp3"
+  },
+  {
+   "lesson": "29.4",
+   "kind": "teach",
+   "key": "g3ela-29-4-teach-write",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Last step: put it all together. Clara put her proof in order, earliest first and strongest last. Write your whole response, with a closing sentence.",
+   "chars": 148,
+   "file": "assets/audio/guide/opti/g3ela-29-4-teach-write.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-dlg1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap Now check your thinking. Then tap the three words with a dialogue mistake.",
+   "chars": 78,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-dlg1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-dlg2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Find each mistake. Tap Now check your thinking. Then tap every word that is wrong.",
+   "chars": 82,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-dlg2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-dlg3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the before and after. Fix the line in the gray box.",
+   "chars": 56,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-dlg3.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-gram-pass5",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Fix it in passes. Then tap every word that needs fixing.",
+   "chars": 56,
+   "file": "assets/audio/guide/opti/g3ela-how-gram-pass5.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-look-ch1315",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Look back at Chapters 13 to 15. Then try the Truth Watch below.",
+   "chars": 63,
+   "file": "assets/audio/guide/opti/g3ela-how-look-ch1315.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-morph-ject1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about the question. Tap See if you were right. Type the missing part in each box.",
+   "chars": 87,
+   "file": "assets/audio/guide/opti/g3ela-how-morph-ject1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-poem-form1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the poem out loud. Say which kind it is, and two reasons why.",
+   "chars": 66,
+   "file": "assets/audio/guide/opti/g3ela-how-poem-form1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-poem-sort",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think of the poems you read this year. Put each one in a column on paper.",
+   "chars": 73,
+   "file": "assets/audio/guide/opti/g3ela-how-poem-sort.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-skip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the word on the stone. Tap the right answer. A right answer skips the stone across the river.",
+   "chars": 98,
+   "file": "assets/audio/guide/opti/g3ela-how-skip.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-root1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Think about the questions. Tap Now name the pattern. Then sort all eight words.",
+   "chars": 79,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-root1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-root2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the rule. Tap every word built from a root with parts added.",
+   "chars": 65,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-root2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-root3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Read the rule. Cover each word, write it, then tap to check.",
+   "chars": 60,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-root3.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-spell-root4",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Roll the dice. Name the root and the parts. Then check.",
+   "chars": 55,
+   "file": "assets/audio/guide/opti/g3ela-how-spell-root4.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-vmatch3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Tap a word, then tap its meaning. Match all three words.",
+   "chars": 56,
+   "file": "assets/audio/guide/opti/g3ela-how-vmatch3.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-vsentence1315",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Choose one word. Write one sentence about the theme.",
+   "chars": 52,
+   "file": "assets/audio/guide/opti/g3ela-how-vsentence1315.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-thm1",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Write two or three possible themes, each as a full sentence.",
+   "chars": 60,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-thm1.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-thm2",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Draft your response: your theme, and proof from two parts of the story.",
+   "chars": 71,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-thm2.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-thm3",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Add two sentences of proof from Chapter 15 to your response.",
+   "chars": 60,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-thm3.mp3"
+  },
+  {
+   "lesson": "shared",
+   "kind": "how",
+   "key": "g3ela-how-ww-thm4",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Write your whole response: theme, proof from three chapters, and a closing.",
+   "chars": 75,
+   "file": "assets/audio/guide/opti/g3ela-how-ww-thm4.mp3"
+  }
+ ],
+ "total_chars": 6308
+}

@@ -1,0 +1,38 @@
+{
+ "week": 31,
+ "model": "eleven_v4",
+ "takes": 1,
+ "clips": [
+  {
+   "lesson": "31.1",
+   "kind": "word",
+   "key": "courage",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "courage",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-courage.mp3"
+  },
+  {
+   "lesson": "31.1",
+   "kind": "word",
+   "key": "suffix",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "suffix",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-suffix.mp3"
+  },
+  {
+   "lesson": "31.1",
+   "kind": "word",
+   "key": "claim",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "claim",
+   "chars": 5,
+   "file": "assets/audio/words/g3ela-word-claim.mp3"
+  }
+ ],
+ "total_chars": 18
+}

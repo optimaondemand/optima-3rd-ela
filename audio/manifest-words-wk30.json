@@ -1,0 +1,28 @@
+{
+ "week": 30,
+ "model": "eleven_v4",
+ "takes": 1,
+ "clips": [
+  {
+   "lesson": "30.1",
+   "kind": "word",
+   "key": "editor",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "editor",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-editor.mp3"
+  },
+  {
+   "lesson": "30.1",
+   "kind": "word",
+   "key": "syllable",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "syllable",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-syllable.mp3"
+  }
+ ],
+ "total_chars": 14
+}

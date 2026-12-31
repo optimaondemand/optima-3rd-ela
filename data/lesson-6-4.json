@@ -376,8 +376,23 @@
      "t": "I’m not sure yet",
      "reply": "Think about who your letter is for. Love is great for family, and Your friend is great for friends."
     }
+   ],
+   "clip": "assets/audio/guide/demo/g3ela-6-4-ww-ask.mp3",
+   "clips": [
+    "assets/audio/guide/demo/g3ela-6-4-ww-reply-1.mp3",
+    "assets/audio/guide/demo/g3ela-6-4-ww-reply-2.mp3",
+    "assets/audio/guide/demo/g3ela-6-4-ww-reply-3.mp3",
+    "assets/audio/guide/demo/g3ela-6-4-ww-reply-4.mp3"
    ]
-  }
+  },
+  "clips": [
+   "assets/audio/guide/demo/g3ela-6-4-ww-1.mp3",
+   "assets/audio/guide/demo/g3ela-6-4-ww-2.mp3",
+   "assets/audio/guide/demo/g3ela-6-4-ww-3.mp3",
+   "assets/audio/guide/demo/g3ela-6-4-ww-4.mp3",
+   "assets/audio/guide/demo/g3ela-6-4-ww-5.mp3"
+  ],
+  "endClip": "assets/audio/guide/demo/g3ela-6-4-ww-end.mp3"
  },
  "studio": {
   "boxes": [
@@ -552,5 +567,9 @@
   "alt": "A painting of a woman in a yellow jacket at a table, holding a feather pen and looking up from her letter",
   "credit": "A Lady Writing · Johannes Vermeer, about 1665 · National Gallery of Art · Public domain",
   "look": "Johannes Vermeer painted a woman writing a letter with a feather pen, more than 350 years ago. People have written letters to friends for a very long time. Today you’ll finish your own friendly letter."
- }
+ },
+ "wwFill": [
+  "6.2",
+  "6.3"
+ ]
 }

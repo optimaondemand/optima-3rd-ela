@@ -1,0 +1,472 @@
+{
+ "week": 19,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "19.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My claim is about Prince Brat. But what would someone who disagrees say?",
+   "chars": 72,
+   "file": "assets/audio/guide/demo/g3ela-19-1-ww-1.mp3"
+  },
+  {
+   "lesson": "19.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Good question. Strong writers think about the other side before a reader does.",
+   "chars": 78,
+   "file": "assets/audio/guide/demo/g3ela-19-1-ww-2.mp3"
+  },
+  {
+   "lesson": "19.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Some people might think Jemmy is unfair, because he tricks the outlaws and calls the prince a servant boy.",
+   "chars": 106,
+   "file": "assets/audio/guide/demo/g3ela-19-1-ww-3.mp3"
+  },
+  {
+   "lesson": "19.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "That’s the other side. Now tell why you still believe your claim.",
+   "chars": 65,
+   "file": "assets/audio/guide/demo/g3ela-19-1-ww-4.mp3"
+  },
+  {
+   "lesson": "19.1",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "But I believe Prince Brat is worse, because he started everything by running away.",
+   "chars": 82,
+   "file": "assets/audio/guide/demo/g3ela-19-1-ww-5.mp3"
+  },
+  {
+   "lesson": "19.1",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "But I believe turns the reader back to your side.",
+   "chars": 49,
+   "file": "assets/audio/guide/demo/g3ela-19-1-ww-6.mp3"
+  },
+  {
+   "lesson": "19.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Tell what someone who disagrees might think. Then answer it.",
+   "chars": 80,
+   "file": "assets/audio/guide/demo/g3ela-19-1-ww-end.mp3"
+  },
+  {
+   "lesson": "19.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Who do you think would disagree with you?",
+   "chars": 41,
+   "file": "assets/audio/guide/demo/g3ela-19-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "19.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Picture them. What would they say about your character?",
+   "chars": 55,
+   "file": "assets/audio/guide/demo/g3ela-19-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "19.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. What do they like about him?",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-19-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "19.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Which character would they pick, and why?",
+   "chars": 47,
+   "file": "assets/audio/guide/demo/g3ela-19-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "19.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ask yourself: what is one good thing someone could say about my character?",
+   "chars": 74,
+   "file": "assets/audio/guide/demo/g3ela-19-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I’m reading my writing out loud. Listen to how it sounds.",
+   "chars": 57,
+   "file": "assets/audio/guide/demo/g3ela-19-2-ww-1.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Did you hear it? Two sentences in a row start with He. And nothing tells us a reason is coming.",
+   "chars": 95,
+   "file": "assets/audio/guide/demo/g3ela-19-2-ww-2.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "So I’ll start the reason with One reason is that.",
+   "chars": 49,
+   "file": "assets/audio/guide/demo/g3ela-19-2-ww-3.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "And my example gets For example in front.",
+   "chars": 41,
+   "file": "assets/audio/guide/demo/g3ela-19-2-ww-4.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now a reader knows where they are: the claim, a reason, then proof.",
+   "chars": 67,
+   "file": "assets/audio/guide/demo/g3ela-19-2-ww-5.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Read yours out loud. Then add a transition word to one sentence.",
+   "chars": 84,
+   "file": "assets/audio/guide/demo/g3ela-19-2-ww-end.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Who will you read your writing to?",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-19-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Read slowly, so your ears can catch the bumps.",
+   "chars": 52,
+   "file": "assets/audio/guide/demo/g3ela-19-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Ask them which sentence was hardest to follow.",
+   "chars": 52,
+   "file": "assets/audio/guide/demo/g3ela-19-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Pets are great listeners! Read it slowly.",
+   "chars": 41,
+   "file": "assets/audio/guide/demo/g3ela-19-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "19.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Reading it out loud to yourself works just fine.",
+   "chars": 48,
+   "file": "assets/audio/guide/demo/g3ela-19-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "19.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My writing needs an ending. Here’s my claim at the top.",
+   "chars": 55,
+   "file": "assets/audio/guide/demo/g3ela-19-3-ww-1.mp3"
+  },
+  {
+   "lesson": "19.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My first try: In the end, Prince Brat is the most unfair character, because he uses his power to hurt others.",
+   "chars": 109,
+   "file": "assets/audio/guide/demo/g3ela-19-3-ww-2.mp3"
+  },
+  {
+   "lesson": "19.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Hmm. That’s your first sentence again, word for word. A reader already heard it.",
+   "chars": 80,
+   "file": "assets/audio/guide/demo/g3ela-19-3-ww-3.mp3"
+  },
+  {
+   "lesson": "19.3",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "So I’ll say my big idea a new way. In the end, a prince who never thinks about others hurts everyone around him.",
+   "chars": 112,
+   "file": "assets/audio/guide/demo/g3ela-19-3-ww-4.mp3"
+  },
+  {
+   "lesson": "19.3",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it sounds like an ending. Same idea, fresh words.",
+   "chars": 53,
+   "file": "assets/audio/guide/demo/g3ela-19-3-ww-5.mp3"
+  },
+  {
+   "lesson": "19.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write an ending that says your big idea in new words.",
+   "chars": 73,
+   "file": "assets/audio/guide/demo/g3ela-19-3-ww-end.mp3"
+  },
+  {
+   "lesson": "19.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "How will your conclusion start?",
+   "chars": 31,
+   "file": "assets/audio/guide/demo/g3ela-19-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "19.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Then say your big idea in new words.",
+   "chars": 42,
+   "file": "assets/audio/guide/demo/g3ela-19-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "19.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Tell what your reasons prove.",
+   "chars": 35,
+   "file": "assets/audio/guide/demo/g3ela-19-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "19.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Just don’t copy your first sentence.",
+   "chars": 43,
+   "file": "assets/audio/guide/demo/g3ela-19-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "19.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Try In the end. Then finish it without using your claim’s words.",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-19-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "19.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I had five pieces in my notebook. Now they go in one paragraph, in order.",
+   "chars": 73,
+   "file": "assets/audio/guide/demo/g3ela-19-4-ww-1.mp3"
+  },
+  {
+   "lesson": "19.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "First, the claim.",
+   "chars": 17,
+   "file": "assets/audio/guide/demo/g3ela-19-4-ww-2.mp3"
+  },
+  {
+   "lesson": "19.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Then a reason.",
+   "chars": 14,
+   "file": "assets/audio/guide/demo/g3ela-19-4-ww-3.mp3"
+  },
+  {
+   "lesson": "19.4",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Then proof from the book.",
+   "chars": 25,
+   "file": "assets/audio/guide/demo/g3ela-19-4-ww-4.mp3"
+  },
+  {
+   "lesson": "19.4",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Then the other side, and Clara’s answer.",
+   "chars": 40,
+   "file": "assets/audio/guide/demo/g3ela-19-4-ww-5.mp3"
+  },
+  {
+   "lesson": "19.4",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "And last, the conclusion. Five parts, one paragraph.",
+   "chars": 52,
+   "file": "assets/audio/guide/demo/g3ela-19-4-ww-6.mp3"
+  },
+  {
+   "lesson": "19.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Line up your five parts in one paragraph.",
+   "chars": 61,
+   "file": "assets/audio/guide/demo/g3ela-19-4-ww-end.mp3"
+  },
+  {
+   "lesson": "19.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which part are you proudest of?",
+   "chars": 31,
+   "file": "assets/audio/guide/demo/g3ela-19-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "19.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Put it first, loud and clear.",
+   "chars": 35,
+   "file": "assets/audio/guide/demo/g3ela-19-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "19.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Make sure the chapter is in it.",
+   "chars": 38,
+   "file": "assets/audio/guide/demo/g3ela-19-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "19.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "That’s the hardest part, so be proud!",
+   "chars": 37,
+   "file": "assets/audio/guide/demo/g3ela-19-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "19.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. End with it, and you’re done.",
+   "chars": 35,
+   "file": "assets/audio/guide/demo/g3ela-19-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 2558
+}

@@ -1,0 +1,28 @@
+{
+ "week": 32,
+ "model": "eleven_v4",
+ "takes": 1,
+ "clips": [
+  {
+   "lesson": "32.1",
+   "kind": "word",
+   "key": "pillar",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "pillar",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-pillar.mp3"
+  },
+  {
+   "lesson": "32.1",
+   "kind": "word",
+   "key": "virtue",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "virtue",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-virtue.mp3"
+  }
+ ],
+ "total_chars": 12
+}

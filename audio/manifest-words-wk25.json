@@ -1,0 +1,58 @@
+{
+ "week": 25,
+ "model": "eleven_v4",
+ "takes": 1,
+ "clips": [
+  {
+   "lesson": "25.1",
+   "kind": "word",
+   "key": "setting",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "setting",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-setting.mp3"
+  },
+  {
+   "lesson": "25.1",
+   "kind": "word",
+   "key": "schwa",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "schwa",
+   "chars": 5,
+   "file": "assets/audio/words/g3ela-word-schwa.mp3"
+  },
+  {
+   "lesson": "25.1",
+   "kind": "word",
+   "key": "complex-sentence",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "complex sentence",
+   "chars": 16,
+   "file": "assets/audio/words/g3ela-word-complex-sentence.mp3"
+  },
+  {
+   "lesson": "25.1",
+   "kind": "word",
+   "key": "personification",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "personification",
+   "chars": 15,
+   "file": "assets/audio/words/g3ela-word-personification.mp3"
+  },
+  {
+   "lesson": "25.1",
+   "kind": "word",
+   "key": "honesty",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "honesty",
+   "chars": 7,
+   "file": "assets/audio/words/g3ela-word-honesty.mp3"
+  }
+ ],
+ "total_chars": 50
+}

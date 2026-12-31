@@ -1,0 +1,553 @@
+{
+ "refresh": 1,
+ "wsprog": 1,
+ "writingFocus": "response",
+ "carryLids": [
+  "10.4",
+  "14.3",
+  "15.4",
+  "16.3"
+ ],
+ "carryTitle": "Your writing in this book unit",
+ "connector": "Last time, you gave your comparison a strong last sentence. Today you publish it, and you celebrate finishing The Tale of Despereaux.",
+ "transcripts": {
+  "welcome": "Welcome back! This is the very last lesson with Despereaux. You read the whole book, you wrote a story, and you compared a mouse and a rat. Today, we celebrate. Here’s something to think about: which character will you miss the most?"
+ },
+ "glossary": [
+  {
+   "w": "compare",
+   "m": "to tell how two things are alike and how they are different"
+  },
+  {
+   "w": "alike",
+   "m": "the same in some way"
+  },
+  {
+   "w": "different",
+   "m": "not the same"
+  },
+  {
+   "w": "perspective",
+   "m": "how one character sees things"
+  },
+  {
+   "w": "suffix",
+   "m": "a word part added to the end of a word, like est in darkest"
+  },
+  {
+   "w": "closed syllable",
+   "m": "a syllable that ends with a consonant, so the vowel is short: nap"
+  },
+  {
+   "w": "open syllable",
+   "m": "a syllable that ends with a vowel, so the vowel says its name: ti in tiger"
+  },
+  {
+   "w": "silent e syllable",
+   "m": "a syllable that ends with a consonant and an e, so the vowel says its name: home"
+  },
+  {
+   "w": "free verse",
+   "m": "a poem with no rhymes and no steady beat"
+  },
+  {
+   "w": "rhymed verse",
+   "m": "a poem whose line endings sound alike"
+  }
+ ],
+ "sayWords": [
+  "chiaroscuro",
+  "illumination",
+  "mend",
+  "perfidy"
+ ],
+ "notes": {
+  "wgrd": "Good readers compare two characters: how are they alike, and how are they different?",
+  "vocab": [
+   [
+    "chiaroscuro",
+    "light and dark arranged together"
+   ],
+   [
+    "illumination",
+    "light, or lighting something up"
+   ],
+   [
+    "mend",
+    "to fix something that is broken"
+   ],
+   [
+    "perfidy",
+    "being a false friend; breaking someone’s trust"
+   ]
+  ],
+  "wordParts": "The suffix est means the most. It compares three or more things: dark, darker, darkest.",
+  "grammar": "Commas have two jobs: between the talking and said (“Sit,” said Mom.), and after each thing in a list except the last (red, blue, and green).",
+  "spelling": "Closed syllables end with a consonant (short vowel). Open syllables end with a vowel (long vowel). Silent e syllables end with a consonant and a quiet e (long vowel)."
+ },
+ "dol": {
+  "a": {
+   "raw": "the teacher said read write and draw",
+   "fixed": "<strong>T</strong>he teacher said<strong>, &ldquo;R</strong>ead<strong>,</strong> write<strong>,</strong> and draw<strong>.&rdquo;</strong>",
+   "why": "The sentence starts with a capital. A comma goes after said, then the quotation marks, and the talking starts with a capital R. Read, write and draw are a list, so a comma goes after read and after write. The period goes inside the closing marks."
+  },
+  "b": {
+   "raw": "grandpa said grab a bucket a net and a pole",
+   "fixed": "<strong>G</strong>randpa said<strong>, &ldquo;G</strong>rab a bucket<strong>,</strong> a net<strong>,</strong> and a pole<strong>.&rdquo;</strong>",
+   "why": "Grandpa is used as a name, so it gets a capital. A comma goes after said, then the quotation marks, and the talking starts with a capital G. A bucket, a net and a pole are a list, so a comma goes after bucket and after net. The period goes inside the closing marks."
+  }
+ },
+ "flags": {
+  "journal-q2": {
+   "quote": false,
+   "count": 2
+  },
+  "journal-q3": {
+   "quote": false,
+   "count": 2
+  }
+ },
+ "scholar": {
+  "journal-q2": "… and tell what each of them does about it by the end of the book.",
+  "journal-q3": "… and tell the chapter it’s in."
+ },
+ "virtue": {
+  "name": "kindness",
+  "title": "Kindness Watch: Was it kind?",
+  "items": [
+   {
+    "t": "The princess holds Mig’s hand and says she misses her mother, too.",
+    "ok": true,
+    "why": "She shows Mig she understands how she feels."
+   },
+   {
+    "t": "Gregory hides Despereaux in a napkin, so the rats can’t get him.",
+    "ok": true,
+    "why": "Gregory saves the little mouse, and asks only for a story."
+   },
+   {
+    "t": "The Mouse Council sends Despereaux to the dungeon for loving the princess.",
+    "ok": false,
+    "why": "They punish him for loving someone."
+   }
+  ]
+ },
+ "wordgame": {
+  "type": "tower",
+  "title": "Light and Dark",
+  "sub": "A mouse who loves music and a rat who loves light. Every right answer lights a candle in the castle.",
+  "look": "This is a castle tower at night. Tiny stairs zig-zag up the stone wall. You light 8 steps each day this week. On Day 4 you reach the glowing window at the top.",
+  "todo": "Read the question. Tap the answer you think is right. A right answer lights the next step.",
+  "win": "Today’s 8 steps are lit. Come back next lesson to climb higher.",
+  "winWeek": "You lit every candle, from the dungeon to the banquet hall!",
+  "items": [
+   {
+    "title": "Find the base word",
+    "q": "What is the base word in <b>largest</b>?",
+    "opts": [
+     "larg",
+     "large"
+    ],
+    "a": 1,
+    "why": "large + est = largest. The e at the end of large and the e in est share.",
+    "miss": {
+     "0": "Larg isn’t a word. Put the e back on. What’s the real word?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "What does it mean?",
+    "q": "What does <b>happiest</b> mean?",
+    "opts": [
+     "the most happy",
+     "more happy"
+    ],
+    "a": 0,
+    "why": "happy + est = happiest. The y changes to i, and it means the most happy.",
+    "miss": {
+     "1": "More happy would be happier, with er. What does est mean?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Pick the word",
+    "q": "Which word means <b>the most big</b>?",
+    "opts": [
+     "bigger",
+     "biggest"
+    ],
+    "a": 1,
+    "why": "big + est = biggest. The g doubles, and it means the most big.",
+    "miss": {
+     "0": "Bigger has er. It compares just two. Which word means the most?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "Fill the blank",
+    "q": "Of all my friends, Jo lives the ___ away.",
+    "opts": [
+     "farthest",
+     "farther"
+    ],
+    "a": 0,
+    "why": "All my friends is more than two, so it’s farthest.",
+    "miss": {
+     "1": "Farther compares just two. You’re comparing all your friends. Which word picks the top one?"
+    },
+    "s": "morph"
+   },
+   {
+    "title": "What kind?",
+    "q": "What kind of syllable is the first syllable of <b>tulip</b>?",
+    "opts": [
+     "open, so the u says its name",
+     "closed, so the u is short"
+    ],
+    "a": 0,
+    "why": "Tu ends with the vowel, so it’s open, and the u says its name.",
+    "miss": {
+     "1": "Say tulip. Is the u short, like in cup? Look at how tu ends."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Where does it split?",
+    "q": "How do you split <b>comet</b> into syllables?",
+    "opts": [
+     "co · met",
+     "com · et"
+    ],
+    "a": 1,
+    "why": "Say it. The o is short, so the m stays with it: com · et.",
+    "miss": {
+     "0": "Say comet. Is the o long, like in go? If it’s short, the m closes it in."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Silent e",
+    "q": "Which word starts with a silent e syllable?",
+    "opts": [
+     "cutting",
+     "cuteness"
+    ],
+    "a": 1,
+    "why": "Cute ends with t and a quiet e, so the u says its name: cute · ness.",
+    "miss": {
+     "0": "Cut ends with t, so the u is short. There’s no quiet e."
+    },
+    "s": "spell"
+   },
+   {
+    "title": "Open or not?",
+    "q": "Which word starts with an open syllable?",
+    "opts": [
+     "biscuit",
+     "bison"
+    ],
+    "a": 1,
+    "why": "Bi ends with the vowel, so the i says its name: bi · son.",
+    "miss": {
+     "0": "Bis ends with s, so the i in biscuit is short. Which one has a long i?"
+    },
+    "s": "spell"
+   }
+  ]
+ },
+ "miss": {
+  "match": {
+   "chiaroscuro": "Roscuro’s full name means light and dark together. Which meaning is about light and dark?",
+   "illumination": "Roscuro loves light of all kinds. Which meaning is about light?",
+   "mend": "Some broken hearts never get fixed. Which meaning is about fixing?",
+   "perfidy": "Despereaux’s own father and brother turned against him. Which meaning is about breaking trust?"
+  },
+  "sort": {
+   "The Swing": "Think of the swing poem. Swing and thing, blue and do. Do the line endings sound alike?",
+   "Who Has Seen the Wind?": "Think of the wind poem. You and through sound alike at the ends of the lines.",
+   "Dreams": "Think of the broken-winged bird. Die and fly sound alike. So do go and snow.",
+   "The Arrow and the Song": "Think of the arrow. Air and where sound alike at the ends of the lines.",
+   "Fog": "Think of the fog on little cat feet. Do the line endings sound alike?",
+   "In a Station of the Metro": "Think of the faces like petals. Crowd and bough: do they rhyme?",
+   "Wind and Silver": "Think of the autumn moon over the fish ponds. Do the line endings sound alike?",
+   "Window": "Think of night from a train. Window, thing, light: do they rhyme?",
+   "muffin": "Split it: muf · fin. Muf ends with f, a consonant, so the u is short.",
+   "contest": "Split it: con · test. Con ends with n, a consonant, so the o is short.",
+   "signal": "Split it: sig · nal. Sig ends with g, a consonant, so the i is short.",
+   "bacon": "Split it: ba · con. Ba ends with the vowel, so the a says its name.",
+   "lady": "Split it: la · dy. La ends with the vowel, so the a says its name.",
+   "spider": "Split it: spi · der. Spi ends with the vowel, so the i says its name.",
+   "lifetime": "Split it: life · time. Life has a quiet e, so the i says its name.",
+   "homesick": "Split it: home · sick. Home has a quiet e, so the o says its name.",
+   "safely": "Split it: safe · ly. Safe has a quiet e, so the a says its name."
+  },
+  "spot": {
+   "mspot1": "Of all means three or more. Which word has est, meaning the most?",
+   "mspot2": "Than one other means just two. Which word has er, meaning more?",
+   "mspot3": "Of all means three or more. Which word has est, meaning the most?",
+   "mspot4": "Than one other means just two. Which word has er, meaning more?",
+   "gspot1": "The talking comes first: I am a knight. What goes right after knight, inside the marks?",
+   "gspot2": "Look right after and. Does a comma belong there?",
+   "gspot3": "Said comes first. What mark goes after said, before the talking starts?",
+   "gspot4": "Count the things Mig liked: hats, crowns, cake. Which one is missing its comma?"
+  }
+ },
+ "guess": [
+  {
+   "id": "ww",
+   "q": "Which part of Clara’s paragraph did you like best?",
+   "opts": [
+    {
+     "t": "Both of them love light",
+     "ok": true,
+     "why": "Clara says: Thanks! I didn’t notice that until I reread Chapter 16."
+    },
+    {
+     "t": "Despereaux forgives his father",
+     "ok": true,
+     "why": "Clara says: Thanks! That’s the part that made me want to cry."
+    },
+    {
+     "t": "What you do with a hurting heart matters",
+     "ok": true,
+     "why": "Clara says: Thanks! That last sentence took me the longest."
+    },
+    {
+     "t": "Her title",
+     "ok": true,
+     "why": "Clara says: Thanks! I wanted a title that sounds like a fairy tale."
+    }
+   ]
+  }
+ ],
+ "demo": {
+  "title": "Clara celebrates",
+  "doc": "The Mouse and the Rat\nDespereaux and Roscuro are alike in some ways. Both of them love light…\nSo the book shows that what you do with a hurting heart matters.",
+  "moves": [
+   {
+    "who": "clara",
+    "act": "none",
+    "say": "This is my final copy. I gave it a title: The Mouse and the Rat. Here’s how it starts."
+   },
+   {
+    "who": "clara",
+    "act": "highlight",
+    "find": "Despereaux and Roscuro are alike in some ways. Both of them love light…",
+    "say": "Despereaux and Roscuro are alike in some ways. Both of them love light."
+   },
+   {
+    "who": "clara",
+    "act": "highlight",
+    "find": "So the book shows that what you do with a hurting heart matters.",
+    "say": "And here’s how it ends. So the book shows that what you do with a hurting heart matters."
+   },
+   {
+    "who": "opti",
+    "act": "none",
+    "say": "Back in week eight, you were just picking a character for a story. Now you can compare two characters across a whole book. That’s a lot of growing."
+   }
+  ],
+  "end": "Now it’s your turn. Write your final copy with a title. Then read it out loud to someone, and celebrate.",
+  "ask": {
+   "who": "clara",
+   "q": "How will you celebrate finishing the book?",
+   "opts": [
+    {
+     "t": "A bowl of soup",
+     "reply": "Perfect! Despereaux would be proud."
+    },
+    {
+     "t": "Read it to my family",
+     "reply": "Great. Ask them which character they’d want to meet."
+    },
+    {
+     "t": "Start a new book",
+     "reply": "Ooh. Every good reader needs a next book."
+    },
+    {
+     "t": "Something else",
+     "reply": "Whatever it is, you earned it!"
+    }
+   ]
+  }
+ },
+ "studio": {
+  "boxes": [
+   "journal-writing"
+  ],
+  "label": "My final comparison",
+  "glasses": [
+   "capital",
+   "endmark",
+   "i",
+   "andthen"
+  ],
+  "stronger": false,
+  "compareNb": [
+   "16.2"
+  ]
+ },
+ "wwcheck": {
+  "box": "journal-writing",
+  "title": "My final comparison",
+  "min": 80,
+  "items": [
+   "My title is on the first line.",
+   "I told how they’re alike and how they’re different.",
+   "My last sentence tells what the comparison shows."
+  ],
+  "next": "Next, you’ll start a brand-new book after the break."
+ },
+ "helper": {
+  "idle": "Scroll to any activity, then tap me. I’ll give you a hint about that part.",
+  "spots": [
+   {
+    "find": "Daily Oral",
+    "say": "Find the talking first, then the list. Each one needs its own commas."
+   },
+   {
+    "find": "Copywork",
+    "say": "Copy one word at a time. Look back at your book after each word to check it."
+   },
+   {
+    "find": "Light and Dark",
+    "say": "Read both choices out loud. You can scroll up to look at today’s rules again."
+   },
+   {
+    "find": "My Word Study Week",
+    "say": "These stars show your first try on each activity. Doing an activity again is great practice, but the stars stay the same."
+   },
+   {
+    "find": "Kindness Watch",
+    "say": "Ask: is this really kind, or does it only look kind?"
+   },
+   {
+    "find": "What Good Readers",
+    "say": "Pick any two characters. Ask how they’re alike and how they’re different."
+   },
+   {
+    "find": "Poetry",
+    "say": "Say the last word of each line out loud. If they sound alike, the poem rhymes."
+   },
+   {
+    "find": "Morphology",
+    "say": "Read the meaning. Of all? Pick est. Than one other? Pick er."
+   },
+   {
+    "find": "Vocabulary",
+    "say": "You met these words before. Read the sentence, then flip the card to check."
+   },
+   {
+    "find": "Grammar",
+    "say": "Read each sentence out loud. Check the talking and the list. Which word has the mistake?"
+   },
+   {
+    "find": "Spelling",
+    "say": "Say the word slowly. How does the first syllable end?"
+   },
+   {
+    "find": "Read:",
+    "say": "Pick the chapter you liked best. Read it out loud with a voice for each character."
+   },
+   {
+    "find": "Chapter Thinking",
+    "say": "Think about Mig and the princess in Chapter 49. What do they both miss?"
+   },
+   {
+    "find": "Writer",
+    "say": "Add a title. Then write your whole paragraph neatly, with every fix.",
+    "ask": [
+     {
+      "q": "How do I pick a title?",
+      "a": "Name the two things you compared, like The Mouse and the Rat, or say the big idea, like Two Broken Hearts."
+     }
+    ]
+   }
+  ]
+ },
+ "teach": {
+  "dropTurnNotes": true,
+  "mods": [
+   {
+    "id": "wgrd",
+    "find": "What Good Readers",
+    "fold": [
+     ":scope > p:not(.g3-do)",
+     ":scope > .key-concept"
+    ],
+    "todo": "Listen to Opti. Then tap the lens you will use today.",
+    "script": "[warmly] You finished the whole book! Today, try comparing two more characters. You can pick any two. For example, a teacher and a coach are both helpers, but one helps in a classroom and one helps on a field. Pick one of the two lenses below. Then write in your journal."
+   },
+   {
+    "id": "dol",
+    "find": "Daily Oral",
+    "fold": [],
+    "todo": "Tap the yellow parts. Then pick Sentence A or B and type it the right way.",
+    "script": "Let’s fix one last sentence. Said comes first, so the comma goes after said, and the list inside gets its commas, too. For example: Nan said, buy milk, eggs, and bread. Tap each yellow part to see its rule. Then pick Sentence A or B, and type it the right way."
+   },
+   {
+    "id": "morph",
+    "find": "Morphology",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. Read each meaning, and pick e, r or e, s, t. If it says than one other, that’s two things, so pick e, r. If it says of all, that’s three or more, so pick e, s, t. For example: the shortest of all four cousins.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "vocab",
+    "find": "Vocabulary",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll meet four big words again, all about light and hearts. Match each word to its meaning. Then use two of them to compare Despereaux and Roscuro. Here’s a tip: some long words have a small word inside, like light in delight.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "gram",
+    "find": "Grammar",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. Each sentence has one comma mistake. A comma is missing, or one is where it doesn’t belong. Tap the word with the mistake. For example: I like pie, cake, and, tea. The comma after and doesn’t belong.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "spell",
+    "find": "Spelling",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen.",
+    "script": "Here’s your goal. You’ll sort long words by their first syllable: closed, open, or silent e. Say the word, and look at how the first syllable ends. For example, in hotdog, hot ends with t, so it’s closed.",
+    "label": "Opti: today’s goal"
+   },
+   {
+    "id": "read",
+    "find": "^\\s*\\S*\\s*Read:",
+    "fold": [],
+    "todo": "Read the question first. Then pick your favorite chapter and read it out loud.",
+    "script": "Today is a celebration! Pick the chapter you liked best in the whole book, and read it out loud to someone. Give each character a voice, the way you did in Reader’s Theater. Read the Pause and Think question first, and say your answer before you start."
+   },
+   {
+    "id": "chq",
+    "find": "Chapter Thinking",
+    "fold": [],
+    "todo": "Say your answer to the first question out loud. Then answer the two questions in full sentences.",
+    "script": "Now show what you’ll remember. First, say out loud who your favorite character is. Then answer the two questions in full sentences. When you compare two characters, use both and but. For example: Both kittens love yarn, but one likes to nap and one likes to pounce."
+   },
+   {
+    "id": "write",
+    "find": "Writer.s Workshop",
+    "fold": [],
+    "todo": "Tap Opti: today’s goal and listen. Then find Publish on the path below. That’s your step today.",
+    "script": "[warmly] It’s publish day! Today, you write the final copy of your comparison, with a title. Then you read it out loud and celebrate. For example, a title can name the two things you compared, like The Cat and the Dog. Watch Clara celebrate.",
+    "label": "Opti: today’s goal"
+   }
+  ]
+ },
+ "plate": {
+  "src": "art/desp/desp-woman-reading.jpg",
+  "alt": "A painting of an old woman in a fur-trimmed coat reading a large book, with light falling on its pages",
+  "credit": "Old Woman Reading · Gerrit Dou, about 1631–1632 · Rijksmuseum, Amsterdam · Public domain",
+  "look": "Light falling on the pages of a book, with darkness all around. Chiaroscuro means light and dark, and so does this whole story."
+ },
+ "wwFill": [
+  "16.3"
+ ]
+}

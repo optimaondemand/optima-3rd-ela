@@ -2305,8 +2305,23 @@ body {
      "t": "Nobody talked",
      "reply": "Think again. Did anyone shout, laugh or whisper? You can even use what you said to yourself."
     }
+   ],
+   "clip": "assets/audio/guide/demo/g3ela-4-2-ww-ask.mp3",
+   "clips": [
+    "assets/audio/guide/demo/g3ela-4-2-ww-reply-1.mp3",
+    "assets/audio/guide/demo/g3ela-4-2-ww-reply-2.mp3",
+    "assets/audio/guide/demo/g3ela-4-2-ww-reply-3.mp3",
+    "assets/audio/guide/demo/g3ela-4-2-ww-reply-4.mp3"
    ]
-  }
+  },
+  "clips": [
+   "assets/audio/guide/demo/g3ela-4-2-ww-1.mp3",
+   "assets/audio/guide/demo/g3ela-4-2-ww-2.mp3",
+   "assets/audio/guide/demo/g3ela-4-2-ww-3.mp3",
+   "assets/audio/guide/demo/g3ela-4-2-ww-4.mp3",
+   "assets/audio/guide/demo/g3ela-4-2-ww-5.mp3"
+  ],
+  "endClip": "assets/audio/guide/demo/g3ela-4-2-ww-end.mp3"
  },
  "studio": {
   "boxes": [
@@ -2486,7 +2501,10 @@ body {
   "alt": "An old hand-colored map of the United States with each state in a different color",
   "credit": "Map of the United States · Samuel Augustus Mitchell, 1867 · Public domain",
   "look": "A map of the United States made in 1867, colored by hand. Some states you know weren’t states yet! Find California on the left side. That’s where Stanley went."
- }
+ },
+ "wwFill": [
+  "4.1"
+ ]
 }
 </script>
 </head>
@@ -2996,7 +3014,7 @@ function morphMatchClick(item){var g=item.closest('.match-grid');if(!g)return;if
 <p class="g3-ww-say">Read all three. Then tap the one that’s right.</p>
 <div class="g3-guess-host" data-guess="ww"></div>
 <h3 class="chapter-section-title g3-seed-title">Your turn: add what someone said</h3>
-<p class="g3-ww-say">Pick a spot in your story where someone talked. Type that sentence with their exact words in quotation marks.</p>
+<p class="g3-ww-say">Your story is already in the box. Find a spot where someone talked. Add their exact words in quotation marks right there.</p>
 <div class="g3-wbox">
 <div class="journal-label">📓 My sentence with talking <span class="saved-dot" id="dot-writing"></span></div>
 <textarea class="journal-box" id="journal-writing" data-label="My sentence with talking" placeholder="“...,” Mom said." oninput="autoSave(this,'dot-writing');gatherAnswers();" style="min-height:120px;"></textarea>

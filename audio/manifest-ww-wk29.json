@@ -1,0 +1,442 @@
+{
+ "week": 29,
+ "model": "eleven_v4",
+ "takes": 1,
+ "voices": {
+  "opti": "LRkukhGJZOFsyrZCwQaZ",
+  "clara": "B4wUDSZmHFnxqY60nxXm"
+ },
+ "clips": [
+  {
+   "lesson": "29.1",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My first idea is pretty fuzzy.",
+   "chars": 30,
+   "file": "assets/audio/guide/demo/g3ela-29-1-ww-1.mp3"
+  },
+  {
+   "lesson": "29.1",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Being good is a topic. A theme is a full sentence about what the story teaches.",
+   "chars": 79,
+   "file": "assets/audio/guide/demo/g3ela-29-1-ww-2.mp3"
+  },
+  {
+   "lesson": "29.1",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "The story shows that forgiveness can give someone a fresh start.",
+   "chars": 64,
+   "file": "assets/audio/guide/demo/g3ela-29-1-ww-3.mp3"
+  },
+  {
+   "lesson": "29.1",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "The story shows that love is stronger than the Witch’s law.",
+   "chars": 59,
+   "file": "assets/audio/guide/demo/g3ela-29-1-ww-4.mp3"
+  },
+  {
+   "lesson": "29.1",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I’ll write about the first one. It goes all the way from Edmund’s choice in Chapter 4 to Aslan.",
+   "chars": 95,
+   "file": "assets/audio/guide/demo/g3ela-29-1-ww-5.mp3"
+  },
+  {
+   "lesson": "29.1",
+   "kind": "demo",
+   "key": "demo.clips[5]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Smart. Pick the theme with the most proof.",
+   "chars": 42,
+   "file": "assets/audio/guide/demo/g3ela-29-1-ww-6.mp3"
+  },
+  {
+   "lesson": "29.1",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Write two or three themes, then pick one.",
+   "chars": 61,
+   "file": "assets/audio/guide/demo/g3ela-29-1-ww-end.mp3"
+  },
+  {
+   "lesson": "29.1",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which theme are you leaning toward?",
+   "chars": 35,
+   "file": "assets/audio/guide/demo/g3ela-29-1-ww-ask.mp3"
+  },
+  {
+   "lesson": "29.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Find who gets forgiven, and when.",
+   "chars": 39,
+   "file": "assets/audio/guide/demo/g3ela-29-1-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "29.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Think about Chapter 14.",
+   "chars": 29,
+   "file": "assets/audio/guide/demo/g3ela-29-1-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "29.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Find who is brave, and when.",
+   "chars": 35,
+   "file": "assets/audio/guide/demo/g3ela-29-1-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "29.1",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Ask yourself: what did Edmund learn?",
+   "chars": 36,
+   "file": "assets/audio/guide/demo/g3ela-29-1-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "29.2",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My rough draft doesn’t say the theme, and it has no chapters.",
+   "chars": 61,
+   "file": "assets/audio/guide/demo/g3ela-29-2-ww-1.mp3"
+  },
+  {
+   "lesson": "29.2",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "The central theme of The Lion, the Witch and the Wardrobe is that even serious mistakes can be forgiven.",
+   "chars": 104,
+   "file": "assets/audio/guide/demo/g3ela-29-2-ww-2.mp3"
+  },
+  {
+   "lesson": "29.2",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "In Chapter 4, Edmund promises to bring his family to the White Witch for more Turkish Delight.",
+   "chars": 94,
+   "file": "assets/audio/guide/demo/g3ela-29-2-ww-3.mp3"
+  },
+  {
+   "lesson": "29.2",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "In Chapter 14, Aslan gives his own life to set Edmund free.",
+   "chars": 59,
+   "file": "assets/audio/guide/demo/g3ela-29-2-ww-4.mp3"
+  },
+  {
+   "lesson": "29.2",
+   "kind": "demo",
+   "key": "demo.clips[4]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Proof from the beginning, and proof from later. Two chapters.",
+   "chars": 61,
+   "file": "assets/audio/guide/demo/g3ela-29-2-ww-5.mp3"
+  },
+  {
+   "lesson": "29.2",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Your theme, then proof from two parts.",
+   "chars": 58,
+   "file": "assets/audio/guide/demo/g3ela-29-2-ww-end.mp3"
+  },
+  {
+   "lesson": "29.2",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which part of the story will your first proof come from?",
+   "chars": 56,
+   "file": "assets/audio/guide/demo/g3ela-29-2-ww-ask.mp3"
+  },
+  {
+   "lesson": "29.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Start with what the character does wrong.",
+   "chars": 47,
+   "file": "assets/audio/guide/demo/g3ela-29-2-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "29.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Then find proof from later too.",
+   "chars": 37,
+   "file": "assets/audio/guide/demo/g3ela-29-2-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "29.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Then find an earlier moment it connects to.",
+   "chars": 50,
+   "file": "assets/audio/guide/demo/g3ela-29-2-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "29.2",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Start where your character makes a choice.",
+   "chars": 42,
+   "file": "assets/audio/guide/demo/g3ela-29-2-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "29.3",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "My draft stops at Chapter 14. But Chapter 15 is the strongest part.",
+   "chars": 67,
+   "file": "assets/audio/guide/demo/g3ela-29-3-ww-1.mp3"
+  },
+  {
+   "lesson": "29.3",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Even more importantly, in Chapter 15, Aslan comes back to life because of the Deeper Magic. This shows that love is stronger than the Witch’s law.",
+   "chars": 146,
+   "file": "assets/audio/guide/demo/g3ela-29-3-ww-2.mp3"
+  },
+  {
+   "lesson": "29.3",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Even more importantly tells the reader this proof is the strongest.",
+   "chars": 67,
+   "file": "assets/audio/guide/demo/g3ela-29-3-ww-3.mp3"
+  },
+  {
+   "lesson": "29.3",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "And this explains what it shows.",
+   "chars": 32,
+   "file": "assets/audio/guide/demo/g3ela-29-3-ww-4.mp3"
+  },
+  {
+   "lesson": "29.3",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Add your Chapter 15 proof.",
+   "chars": 46,
+   "file": "assets/audio/guide/demo/g3ela-29-3-ww-end.mp3"
+  },
+  {
+   "lesson": "29.3",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which joining phrase will you use?",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-29-3-ww-ask.mp3"
+  },
+  {
+   "lesson": "29.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Then give your strongest proof.",
+   "chars": 37,
+   "file": "assets/audio/guide/demo/g3ela-29-3-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "29.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. It means and also.",
+   "chars": 24,
+   "file": "assets/audio/guide/demo/g3ela-29-3-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "29.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Then name the moment.",
+   "chars": 28,
+   "file": "assets/audio/guide/demo/g3ela-29-3-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "29.3",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Try Even more importantly.",
+   "chars": 26,
+   "file": "assets/audio/guide/demo/g3ela-29-3-ww-reply-4.mp3"
+  },
+  {
+   "lesson": "29.4",
+   "kind": "demo",
+   "key": "demo.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "I have my three pieces of proof, but they’re jumbled.",
+   "chars": 53,
+   "file": "assets/audio/guide/demo/g3ela-29-4-ww-1.mp3"
+  },
+  {
+   "lesson": "29.4",
+   "kind": "demo",
+   "key": "demo.clips[1]",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "This is your strongest proof. Should it go first?",
+   "chars": 49,
+   "file": "assets/audio/guide/demo/g3ela-29-4-ww-2.mp3"
+  },
+  {
+   "lesson": "29.4",
+   "kind": "demo",
+   "key": "demo.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "No. I’ll put them in story order: Chapter 4, then 14, then 15. Strongest last.",
+   "chars": 78,
+   "file": "assets/audio/guide/demo/g3ela-29-4-ww-3.mp3"
+  },
+  {
+   "lesson": "29.4",
+   "kind": "demo",
+   "key": "demo.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "And my closing: From Chapter 4 to Chapter 15, Lewis shows that no one is too far gone to be forgiven.",
+   "chars": 101,
+   "file": "assets/audio/guide/demo/g3ela-29-4-ww-4.mp3"
+  },
+  {
+   "lesson": "29.4",
+   "kind": "demo",
+   "key": "demo.endClip",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "Now it’s your turn. Story order, then a closing.",
+   "chars": 48,
+   "file": "assets/audio/guide/demo/g3ela-29-4-ww-end.mp3"
+  },
+  {
+   "lesson": "29.4",
+   "kind": "demo",
+   "key": "demo.ask.clip",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Which proof will go last?",
+   "chars": 25,
+   "file": "assets/audio/guide/demo/g3ela-29-4-ww-ask.mp3"
+  },
+  {
+   "lesson": "29.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[0]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Good. Save the strongest for last.",
+   "chars": 34,
+   "file": "assets/audio/guide/demo/g3ela-29-4-ww-reply-1.mp3"
+  },
+  {
+   "lesson": "29.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[1]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Nice. Then check: is anything after it?",
+   "chars": 39,
+   "file": "assets/audio/guide/demo/g3ela-29-4-ww-reply-2.mp3"
+  },
+  {
+   "lesson": "29.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[2]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Great. Just keep them in story order.",
+   "chars": 37,
+   "file": "assets/audio/guide/demo/g3ela-29-4-ww-reply-3.mp3"
+  },
+  {
+   "lesson": "29.4",
+   "kind": "demo",
+   "key": "demo.ask.clips[3]",
+   "voice": "clara",
+   "voice_id": "B4wUDSZmHFnxqY60nxXm",
+   "text": "Put them in the order they happen in the book.",
+   "chars": 46,
+   "file": "assets/audio/guide/demo/g3ela-29-4-ww-reply-4.mp3"
+  }
+ ],
+ "total_chars": 2290
+}

@@ -1,0 +1,78 @@
+{
+ "week": 21,
+ "model": "eleven_v4",
+ "takes": 1,
+ "clips": [
+  {
+   "lesson": "21.1",
+   "kind": "word",
+   "key": "pluck",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "pluck",
+   "chars": 5,
+   "file": "assets/audio/words/g3ela-word-pluck.mp3"
+  },
+  {
+   "lesson": "21.1",
+   "kind": "word",
+   "key": "girded",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "girded",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-girded.mp3"
+  },
+  {
+   "lesson": "21.1",
+   "kind": "word",
+   "key": "snarling",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "snarling",
+   "chars": 8,
+   "file": "assets/audio/words/g3ela-word-snarling.mp3"
+  },
+  {
+   "lesson": "21.2",
+   "kind": "word",
+   "key": "merriment",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "merriment",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-merriment.mp3"
+  },
+  {
+   "lesson": "21.2",
+   "kind": "word",
+   "key": "hubbub",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "hubbub",
+   "chars": 6,
+   "file": "assets/audio/words/g3ela-word-hubbub.mp3"
+  },
+  {
+   "lesson": "21.2",
+   "kind": "word",
+   "key": "broadside",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "broadside",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-broadside.mp3"
+  },
+  {
+   "lesson": "21.2",
+   "kind": "word",
+   "key": "grain-fed",
+   "voice": "opti",
+   "voice_id": "LRkukhGJZOFsyrZCwQaZ",
+   "text": "grain-fed",
+   "chars": 9,
+   "file": "assets/audio/words/g3ela-word-grain-fed.mp3"
+  }
+ ],
+ "total_chars": 52
+}

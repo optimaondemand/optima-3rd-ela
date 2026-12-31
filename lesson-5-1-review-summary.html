@@ -2317,7 +2317,14 @@ body {
      "text": "\n= it already happened",
      "say": "Ed tells you it already happened. I cook means now. I cooked means it’s done. Dinner is on the table."
     }
-   ]
+   ],
+   "clips": [
+    "assets/audio/guide/demo/g3ela-5-1-morph-1.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-morph-2.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-morph-3.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-morph-4.mp3"
+   ],
+   "endClip": "assets/audio/guide/demo/g3ela-5-1-morph-end.mp3"
   },
   {
    "id": "vocab",
@@ -2350,7 +2357,14 @@ body {
      "text": "\nmarvel = to be amazed or surprised by something",
      "say": "So marvel means to be amazed by something."
     }
-   ]
+   ],
+   "clips": [
+    "assets/audio/guide/demo/g3ela-5-1-vocab-1.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-vocab-2.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-vocab-3.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-vocab-4.mp3"
+   ],
+   "endClip": "assets/audio/guide/demo/g3ela-5-1-vocab-end.mp3"
   },
   {
    "id": "gram",
@@ -2390,7 +2404,15 @@ body {
      "find": "chased",
      "say": "Now the whole story happened yesterday. Your verbs match the time."
     }
-   ]
+   ],
+   "clips": [
+    "assets/audio/guide/demo/g3ela-5-1-gram-1.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-gram-2.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-gram-3.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-gram-4.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-gram-5.mp3"
+   ],
+   "endClip": "assets/audio/guide/demo/g3ela-5-1-gram-end.mp3"
   },
   {
    "id": "spell",
@@ -2422,7 +2444,14 @@ body {
      "act": "none",
      "say": "All three end with the same two letters, e and d. But they make three different sounds."
     }
-   ]
+   ],
+   "clips": [
+    "assets/audio/guide/demo/g3ela-5-1-spell-1.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-spell-2.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-spell-3.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-spell-4.mp3"
+   ],
+   "endClip": "assets/audio/guide/demo/g3ela-5-1-spell-end.mp3"
   }
  ],
  "clues": {
@@ -2627,8 +2656,25 @@ body {
      "t": "Names",
      "reply": "Look for people, pets, places and days. Each one gets a capital."
     }
+   ],
+   "clip": "assets/audio/guide/demo/g3ela-5-1-ww-ask.mp3",
+   "clips": [
+    "assets/audio/guide/demo/g3ela-5-1-ww-reply-1.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-ww-reply-2.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-ww-reply-3.mp3",
+    "assets/audio/guide/demo/g3ela-5-1-ww-reply-4.mp3"
    ]
-  }
+  },
+  "clips": [
+   "assets/audio/guide/demo/g3ela-5-1-ww-1.mp3",
+   "assets/audio/guide/demo/g3ela-5-1-ww-2.mp3",
+   "assets/audio/guide/demo/g3ela-5-1-ww-3.mp3",
+   "assets/audio/guide/demo/g3ela-5-1-ww-4.mp3",
+   "assets/audio/guide/demo/g3ela-5-1-ww-5.mp3",
+   "assets/audio/guide/demo/g3ela-5-1-ww-6.mp3",
+   "assets/audio/guide/demo/g3ela-5-1-ww-7.mp3"
+  ],
+  "endClip": "assets/audio/guide/demo/g3ela-5-1-ww-end.mp3"
  },
  "studio": {
   "boxes": [
@@ -2813,7 +2859,10 @@ body {
   "alt": "A painting of two wooden shelves packed with old books",
   "credit": "Bookshelves · Giuseppe Maria Crespi, about 1725 · Museo internazionale e biblioteca della musica, Bologna · Public domain",
   "look": "Almost 300 years ago, Giuseppe Maria Crespi painted shelves full of old books. A summary is like a book on a shelf: small, but it holds the whole story. Today you’ll summarize all of Flat Stanley."
- }
+ },
+ "wwFill": [
+  "4.4"
+ ]
 }
 </script>
 </head>
@@ -3325,7 +3374,7 @@ function checkMorphFill(btn){var g=btn.closest('.fillin-game');var all=true;g.qu
 <div class="activity bl-cyan">
 <div class="activity-head"><div class="activity-num" style="background:#55C8E8;">1</div><div style="flex:1;"><div class="activity-title">📕 Look Back: The Whole Book</div><div class="activity-sub">Find the most important events</div></div></div>
 <div class="activity-body">
-<p class="g3-do" data-say="read"><b>What to do:</b> Read the Pause and Think question first. Then flip back through your book. Stop at the question and say your answer out loud.</p>
+<p class="g3-do" data-say="read-review"><b>What to do:</b> Read the Pause and Think question first. Then flip back through your book. Stop at the question and say your answer out loud.</p>
 <div class="pause-columns"><div class="pause-col">
 <div class="socratic-box" style="margin-bottom:0;"><div class="socratic-label">⏸️ Pause &amp; Think</div>
 <p class="socratic-q"><strong>Flip back to Chapter 3, where Stanley is the kite.</strong> Two things happen: Stanley flies high above the trees, and he’s wearing a red shirt and blue trousers. Which one belongs in a summary? Why can you leave out the other one? Say it out loud.</p></div>
@@ -3373,7 +3422,7 @@ function checkMorphFill(btn){var g=btn.closest('.fillin-game');var all=true;g.qu
 <p class="g3-ww-say">Read all three. Then tap the one with every capital and end mark right.</p>
 <div class="g3-guess-host" data-guess="ww"></div>
 <h3 class="chapter-section-title g3-seed-title">Your turn: edit your story</h3>
-<p class="g3-ww-say">Type your story below. Check each sentence: a capital at the start, a capital on every name and on I, and an end mark at the end. Tap 👓 Opti’s glasses for help.</p>
+<p class="g3-ww-say">Your story is already in the box. Check each sentence: a capital at the start, a capital on every name and on I, and an end mark at the end. Tap 👓 Opti’s glasses for help.</p>
 <div class="g3-wbox">
 <div class="journal-label">📓 My edited story <span class="saved-dot" id="dot-writing"></span></div>
 <textarea class="journal-box" id="journal-writing" data-label="My edited story" placeholder="I ..." oninput="autoSave(this,'dot-writing');gatherAnswers();" style="min-height:220px;"></textarea>
